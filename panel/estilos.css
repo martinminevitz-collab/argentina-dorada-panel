@@ -775,3 +775,15 @@ details.prox-multi summary b { text-transform: none; }
 .w-otra [data-c="fuente"] { grid-column: span 3; }
 .w-otras > button { justify-self: start; }
 @media (max-width: 560px) { .w-otra { grid-template-columns: 1fr 1fr; } .w-otra [data-c="evento"], .w-otra [data-c="fuente"] { grid-column: 1 / -1; } }
+
+/* relleno mientras carga (tarjetas grises que titilan) */
+.relleno { height: 150px; margin-bottom: 12px; border-radius: 16px; background: var(--tarjeta); border: 1px solid var(--borde); position: relative; overflow: hidden; }
+.relleno::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(128,128,128,.12), transparent); animation: relleno 1.2s infinite; }
+@keyframes relleno { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .relleno::after { animation: none; } }
+/* celular: los botones de cada tarjeta en filas de a dos, sin cortarse */
+@media (max-width: 600px) {
+  .evento .pie { flex-wrap: wrap; justify-content: stretch; }
+  .evento .pie button { flex: 1 1 calc(50% - 4px); min-width: 0; padding: 8px 6px; white-space: nowrap; }
+  .evento .pie .borrar { margin-left: 0; }
+}
