@@ -92,6 +92,8 @@ async function cargar() {
   } finally {
     $("#recargar").classList.remove("girando");
   }
+  // la 1ª vez espera a la base (publicados, a mano, datos agregados; máx. 3 s): si no, se veía 1 segundo lo viejo de los archivos y "saltaba"
+  if (!estado.listo) { await Promise.race([baseLista, new Promise((r) => setTimeout(r, 3000))]); estado.listo = true; }
   mostrarEstado(); llenarDeportes(); dibujar();
 }
 
@@ -1748,15 +1750,18 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.addEventListener("controllerchange", () => { if (!recargado) { recargado = true; location.reload(); } });
 }
 // la base compartida avisa cuando cambian los publicados (de este u otro dispositivo)
-window.alCambiarPublicados = (mapa) => { estado.publicados = mapa ?? leerPublicados(); enFondo(dibujar); };
-window.alCambiarAgregados = (filas) => { estado.agregadosBase = filas; combinar(); enFondo(dibujar); };
+// la base avisa la 1ª vez (con datos o null si no hay sesión): cuando llegaron las tres, se dibuja (ver cargar())
+const llegoBase = new Set(); let baseOk; const baseLista = new Promise((r) => (baseOk = r));
+const base1 = (k) => { llegoBase.add(k); if (llegoBase.size >= 3) baseOk(); return estado.listo; };
+window.alCambiarPublicados = (mapa) => { estado.publicados = mapa ?? leerPublicados(); if (base1("p")) enFondo(dibujar); };
+window.alCambiarAgregados = (filas) => { estado.agregadosBase = filas; combinar(); if (base1("a")) enFondo(dibujar); };
 window.alCambiarContactos = (mapa) => { estado.contactos = mapa; if (estado.tab === "ba" && !document.querySelector(".acred-form")) dibujar(); };
 window.alCambiarAcred = (filas) => {
   // no redibujar mientras alguien escribe el pedido
   estado.acred = filas;
   if (estado.tab === "ba" && !document.querySelector(".acred-form")) dibujar();
 };
-window.alCambiarManuales = (filas) => { estado.manualesBase = filas; combinar(); llenarDeportes(); enFondo(dibujar); };
+window.alCambiarManuales = (filas) => { estado.manualesBase = filas; combinar(); if (base1("m")) { llenarDeportes(); enFondo(dibujar); } };
 window.Base?.iniciar();
 cargar();
 
