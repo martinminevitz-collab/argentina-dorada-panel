@@ -766,3 +766,12 @@ details.prox-multi summary b { text-transform: none; }
 .g-sc1-ad { top: 60px; right: 60px; width: 170px; height: 170px; }
 
 .g-c1-abajo .g-linea { align-self: stretch; }
+
+/* Web → Atletas: "Otras medallas" (una fila por medalla) */
+.w-otras { display: grid; gap: 8px; }
+.w-otra { display: grid; grid-template-columns: 110px 1fr 1fr 80px; gap: 6px; padding: 8px; border: 1px solid var(--borde); border-radius: 8px; }
+.w-otra [data-c="evento"] { grid-column: span 2; }
+.w-otra [data-c="sede"], .w-otra [data-c="prueba"] { grid-column: span 2; }
+.w-otra [data-c="fuente"] { grid-column: span 3; }
+.w-otras > button { justify-self: start; }
+@media (max-width: 560px) { .w-otra { grid-template-columns: 1fr 1fr; } .w-otra [data-c="evento"], .w-otra [data-c="fuente"] { grid-column: 1 / -1; } }
