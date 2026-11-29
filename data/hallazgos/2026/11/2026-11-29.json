@@ -1,5 +1,47 @@
 [
  {
+  "id": "3ac975789d20",
+  "titulo": "\"Amañado\": Diana Fernández retiene su cinturón del CMB, pero en Argentina denuncian favoritismo",
+  "resumen": "\"Amañado\": Diana Fernández retiene su cinturón del CMB, pero en Argentina denuncian favoritismo Juanfutbol",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjRYTUdLS3J5eVFnUVlxUXpnQnlDWWIyamY4aXdfaDRkNVIweXpaQUZBU3JISXFMd2t3ckIyVG5FRmxOdENQdEloMzFwcWpvWEd5NXR2T3d5Nl9qU0hQUlZXY0dRbGo1THBXck95alpTMEVDM0tKVFBwUDZyTkRLeHdROW4zTzBnNTg5QU41WFc2c3pVeEVFblFtNHdMamFhU3ZybEdkdDJfa29Pb096QWFYT0ZMdVJSUHV1Rw?oc=5",
+  "fuente": "Juanfutbol",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T06:16+00:00",
+  "encontrado": "2026-11-29T04:35-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a7524e5b8da5",
+  "titulo": "Diego Maradona en la Copa Davis: los cruces con los rivales de Argentina y su recordada presencia en la final de 2016",
+  "resumen": "Diego Maradona en la Copa Davis: los cruces con los rivales de Argentina y su recordada presencia en la final de 2016 Infobae",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU0N1Q2s0dXVheE5tVW92ZU5XRi0wSjFCbTd3UDAzaHJWalVjcXJyTFBCOUJFSV9rbkZYaUxZRGthckJsR0JWZlFtR3dtRVFxZkh2enlFSDNsRmE4Nmc4aXZWSmFkZkluRW5sRmMzZ0NIbXZMRV9ZTmdiVjNPR1FubkIyUFpNNGp6WFZEb0xsNllla3FGUWpOSk9vM0tKaXNnaUVDcGRCdndSTzNhN3dBNnpMTmx1UVVfYnZ2bTk4NENfTUstaG51bk55YWU0Rmd2V1V5UUdRXzNWWkJTVFQyQnlDb1pFa1ZEckN0QVhQZ0NIWWvSAY4CQVVfeXFMTVduM3l6TERndlo0aXpRdUd5SmlkOTBvTnFndW5ib1I2cmRVNVBwUVdsWUs5NFFnY0dycXFzX1JrdnhVRWMzSWtSVi1ZSWRWd3BJQV9nbzJfTC1qTG1ETUFDTmlyVVJ3RndSbWNCRUVIbHB2UFk5UDJfS09XNkpYdV9hWHIzdXVXR1pRYWJfUFJ0RUR6eTRfbmdjaGV1RVNBSWVWZ0JxM3NPSnhOdlN6NmxwS0YtbEdCQVBIamo3MmpFaDAzTG5rZE5qbk9xNTQxZTE1TkFHVWRKSjFydWxPQkFodjU2N2FXY01laWNjcm02U0JTbmRnTGdjRjRyZlpzZF9GM0psZ1VFTHpDc1Z3?oc=5",
+  "fuente": "Infobae",
+  "deporte": "Tenis",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T05:58+00:00",
+  "encontrado": "2026-11-29T04:37-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "da3236fad78f",
+  "titulo": "Agustina Albertario habló sobre su salida de Las Leonas: “No fue el cierre que hubiera querido”",
+  "resumen": "Agustina Albertario habló sobre su salida de Las Leonas: “No fue el cierre que hubiera querido” La Nación",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYW9hUGY4OEtWOXFMR21PRkdpSFRNXzZJTU04MnFuTk42VXpJSURMZExkYi04WUhEV3hYV2g5STdvNEpBNGFmZzZzb0ltdEpWMXg4R1N4bDdBLWxzQUdVa2Y2blUyclc1VTVSb05VODdtX2RiUkRQMVUzd3EyeDBWRnkyc29ZSWFPeUp6djFtY2ozNG05Wk42R01lR2hKTDFLT2ZYcEdmLXRLSDZKeEYzVHhPcUtZbW9OMEhMU0RqZmpjVmhQZ3oySGdXaU5WaTJ3T0VFRDZtcTVudw?oc=5",
+  "fuente": "La Nación",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T04:34+00:00",
+  "encontrado": "2026-11-29T04:36-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "9b257c427d29",
   "titulo": "El Buenos Aires Rowing Club se consagró tetracampeón argentino de remo con una demoledora actuación",
   "resumen": "El Buenos Aires Rowing Club se consagró tetracampeón argentino de remo con una demoledora actuación La Nación",
@@ -28,6 +70,20 @@
   "noticia": false
  },
  {
+  "id": "23f7b4e98255",
+  "titulo": "Los Pumas, a menos de un año del Mundial, cierran la temporada con actuaciones y números que preocupan",
+  "resumen": "Los Pumas, a menos de un año del Mundial, cierran la temporada con actuaciones y números que preocupan Rugby Champagne",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2NDQTZGbk83bUwxT1I4bXgzdlR3cHN0WW5BNGRiNGIxUWVSSzNlMjhTUjJJSExtMzJkal80UGUtZW92TkRnT3Z2elZXWmhScVl5S0EyQnRPb01YdU5pYWJGYkZzRmNZZlFhRS1fRHJqM3NwNTctYl81Q1ZSbXBPVTh2NEJYY3ZiWlVWcy1aTGZ2QXZoaF80R1A5Q2dNYjdDWW5GVGphRWZldl9LLUdsQnNSc0FGMkZ4REhBRTdWUE9lbGRsUnduWnFuLVRCSTE5WGFRdE5GSWtzZlRyRFlUbzRR?oc=5",
+  "fuente": "Rugby Champagne",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T02:35+00:00",
+  "encontrado": "2026-11-29T04:37-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "b3a229f815fd",
   "titulo": "Los Pumas 7s van en busca de la final ante Francia en Dubai",
   "resumen": "Los Pumas 7s van en busca de la final ante Francia en Dubai Rugby Champagne",
@@ -38,6 +94,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-29T02:30+00:00",
   "encontrado": "2026-11-29T01:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "68d1ff4e6a75",
+  "titulo": "Mexicano Emilio Molina, argentino Tobías Ortiz y ecuatoriano Luis Castillo destacan en la Copa Presidente de la IBA",
+  "resumen": "Mexicano Emilio Molina, argentino Tobías Ortiz y ecuatoriano Luis Castillo destacan en la Copa Presidente de la IBA NotiFight",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV00ybHVHT1c0dzFXb1RQZ1Nhc0ltRno3U2xxYnFQVURBMzczZUQ4UV82cUJWUzR2OFE3aE91cjcxc1ZOQ3hZaE9oNGt6N2FiMEdWbmFzZzJpS01mYWQ4RlBhMlhQTDBTYkp3Ym9OUGVkSXYySmN0ell2cjFQcktodEtzTndwYVR4cGM2UWMzbXF4MjVMUkxQYjRYeHVpMFpIX21EYzNJSF9PaWZvWE9fOEw1X2tEMnhZ0gGwAUFVX3lxTE1sSWJrWVdaOUJNNEFwN1VjN09RY0M0aDdHM1BJMXNMUExHVkgwNUY5NXNpcTI1MFBZcGRicUFJT0IwY1lVMk1BS0JFWlBBZjlMbXUwdGlENHpLQXhvOF8teGJ1X3B3cXpqTkhOX1dwdVhFUE9wSEZEX0NMaGtqcmV3YnRPQ0FDSlIydjY3bFl3bE93bC1pczdsNEYtUE1jVWF6N0R5Q3U3cW9Da1FSM01Q?oc=5",
+  "fuente": "NotiFight",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T02:29+00:00",
+  "encontrado": "2026-11-29T04:35-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -420,6 +490,20 @@
   "noticia": false
  },
  {
+  "id": "abf8ddb6b4b6",
+  "titulo": "Contepomi mete mano: Los Pumas tienen XV confirmado para cerrar ante Escocia",
+  "resumen": "Contepomi mete mano: Los Pumas tienen XV confirmado para cerrar ante Escocia Nuevo Diario Web",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaC1BeXpiZWNObFdILTlSdEp5Mm5xRDBiQUlHUkNYTmhNQ1c5MVNxcGpsTlNUOGZNVUIxOWVaV2ptUzZUb2hWZUFxSVlaR05BTXdMVTBpMzg2U3oxbGFLbkMwQWF2Z0lBVlFTQXZvMFZHUVFwVmI0MmREZzhTRWdlYXFYZ1FXNmF0bE8yWEhIR1F3dHdHalFrVHR1NzUyaDREQ1llM0VmLTQ4OTZhZnNiRlIwV1J0TWllM3c?oc=5",
+  "fuente": "Nuevo Diario Web",
+  "deporte": "Jiu-jitsu",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-27T17:10+00:00",
+  "encontrado": "2026-11-29T04:36-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "2cca6e393217",
   "titulo": "¿Qué necesita Argentina para clasificarse al Mundial de Básquet?",
   "resumen": "¿Qué necesita Argentina para clasificarse al Mundial de Básquet? Radio 3 Cadena Patagonia",
@@ -500,6 +584,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-27T10:58+00:00",
   "encontrado": "2026-11-29T01:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "546d82480ea6",
+  "titulo": "A 10 años de la epopeya en Zagreb: la Copa Davis y el eterno dilema del tenis argentino",
+  "resumen": "A 10 años de la epopeya en Zagreb: la Copa Davis y el eterno dilema del tenis argentino SgoSports",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORmRhY1NKSTVWbjIzSUowUklBa3lZcmNZc2NfcXB0Ml95anRBYVJTS1RjcDNKUnN0a1BWbXNpZ0h5QUNXOGFxRFNjMDJSMC13YzFJTW9WbkpvckV1N2xEeHlEWDhCV3RQM1FEN1JOa3lyOVJTSFVUZTR4ZDdGcnhTbGw2Yi1Wd1FBRDRnWWNGQ0ZoTER2ajBJVHM0aVBkYkFjNXdFUU1aV0M1dkljSklfWlVyaHVEV1EyaDAyMVJIMXhCeTdCNl9Z?oc=5",
+  "fuente": "SgoSports",
+  "deporte": "Tenis",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-27T10:45+00:00",
+  "encontrado": "2026-11-29T04:37-03:00",
   "bot": "resultados",
   "noticia": false
  },
