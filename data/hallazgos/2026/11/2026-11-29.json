@@ -1,5 +1,19 @@
 [
  {
+  "id": "3f34867fde5e",
+  "titulo": "Kevin Vallejos recuerda lo complicado que fue sobresalir en las MMA viviendo en Argentina",
+  "resumen": "Kevin Vallejos recuerda lo complicado que fue sobresalir en las MMA viviendo en Argentina MILENIO",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFV0bF9vdFdWd3VjcVpweTZiWUQ1ano4NWlfYVAxcmVqOEJsS1Y3REFTT1NkNk1LZVRrNmFLYTVZS3pldUdfdDEtWGVQQTFGTWxyd1pMVk13RjlqM0lQRjM3Vjc2bm16UmlPZUNWeVJyeC1CUDBRNWV3WjlmQ0FBc2tzREl3LWlIQVhDWFJWQXlNelBHWEltVFphbDJKMHVDSkJOR09TUjVDRjjSAasBQVVfeXFMTm8tY3JFUU12ZjI0OVR1UFFtcHd2NU42Slgta0ZEdFd5S3JES1dtU085N2JNY3ZRaWR0RVI3WHNjbDFtTFVON1JNemowVUVrVy1SeDRhaGZfMW1xYVlqbG1neUp6bVA3MUNtLU5nVHkzZTIxemZ3YTZUTEplSUY0WVY1ZEh3Y1hMQmt3QV9iQVZ6LXJ1V2Q1N1l4RlFENExMY2QzLWJXZ191NTNF?oc=5",
+  "fuente": "MILENIO",
+  "deporte": "UFC",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T09:08+00:00",
+  "encontrado": "2026-11-29T07:11-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "3ac975789d20",
   "titulo": "\"Amañado\": Diana Fernández retiene su cinturón del CMB, pero en Argentina denuncian favoritismo",
   "resumen": "\"Amañado\": Diana Fernández retiene su cinturón del CMB, pero en Argentina denuncian favoritismo Juanfutbol",
@@ -24,6 +38,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-29T05:58+00:00",
   "encontrado": "2026-11-29T04:37-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "f1d70466135f",
+  "titulo": "Argentina busca el pasaje al Mundial frente a Canadá - El Litoral",
+  "resumen": "Argentina busca el pasaje al Mundial frente a Canadá El Litoral | Novedades de Corrientes",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjhPb3ZpeHA4SkdCS2tpNTZlTDdMNzN2dXpIZ3lKbmgycmNsYTJwUndWUUVUemp4ckx4MkVGaWpvY1VtUE1iZ3hVMEFDYWIyb1JuS0tNYk9sTi1zRDZnZF9rY0d6WXpUWmpiWmhoSndhMVRNa0pvQldGUnBnT3A0WmhUWm1WanlZMXlWbkl5QTZpM1p6d1A5VlUxeE1RWDJZZVYxRGJyWFFRSDQ?oc=5",
+  "fuente": "El Litoral | Novedades de Corrientes",
+  "deporte": "Basquet",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T05:00+00:00",
+  "encontrado": "2026-11-29T07:08-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -252,6 +280,34 @@
   "noticia": true
  },
  {
+  "id": "fbfdf91782ba",
+  "titulo": "Tribunal del Mar: quiénes son los jueces de Brasil y Chile que votaron contra la Argentina y quiénes son los tres que lo hicieron a favor - La Señal FM",
+  "resumen": "Tribunal del Mar: quiénes son los jueces de Brasil y Chile que votaron contra la Argentina y quiénes son los tres que lo hicieron a favor La Señal FM - 97.7",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEZ3TG5JNDZHT3UwSHBZdW1ZS2NkaGtDOE91LWFwYnRZZlVrWG1TdzYyV0lPLVl2eXFqTklNeHdYc3ZXM2h3ZlczQzVpODRQNjVVdkR0dEphd1dEVHBJMXk0RmdmUGtRc3VBeFV3d3ZzbFBOS0ItSVo4WUEyMzZkRmFUQWNyQUxMUkFfS3Fsem5OekpiSVBEenhBdGxyR0E2cmtFTjNDckJiYl9jb0t6R25oX1ltdzhXOFBieElvS3NucjJHcl84aW1kX0tPUDRCOGU2NmFEUnhtTjNXSGY3UGZoZ3R3T1M0YnB6Q0lOdDR2R01wRUtKS3VYWGhRemZEalhBUnNJVDVIZw?oc=5",
+  "fuente": "La Señal FM - 97.7",
+  "deporte": "Hyrox",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-28T21:22+00:00",
+  "encontrado": "2026-11-29T07:10-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "cc35d8158c3b",
+  "titulo": "Cuándo juega y cómo ver a la Selección Argentina de básquet: Día, hora, canal de TV y streaming online del partido vs. Canadá por las Eliminatorias",
+  "resumen": "Cuándo juega y cómo ver a la Selección Argentina de básquet: Día, hora, canal de TV y streaming online del partido vs. Canadá por las Eliminatorias Sporting News",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZk5kS0IyczN6cVpnamZlYy1GUmNNQndlVlZCUWhrTW42THdCNmpTMVBhQzJ3NUFXOU1GelBXd3k2Q1FtSVFtRlFxQ3JObUp3dktxSlpVc0NlYVFBMC1kRlRnUUJWVkF6dzVldDdqcl9Zb2RZZ0hMZWV4YlZDOUZ0YWRLWWl1bG5uVTlweXRBWWlsX19TakRJV0hQZC02N0V6VTQ5UVZyN1h4T2htdDdYVnlLeXhjZlFOT0psMDZiUGFpNy02LU53T2N3UFZaUXZ3X3JocmpNcmtzcVd3bDlVaWZqYnpHbFo2UFFPRVVrdjRiR1U?oc=5",
+  "fuente": "Sporting News",
+  "deporte": "Basquet",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-28T20:50+00:00",
+  "encontrado": "2026-11-29T07:08-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "615abe80d136",
   "titulo": "Quirno cruzó al gobierno británico por afirmar que Argentina \"fracasó\" ante el Tribunal del Mar por Malvinas: \"Interpretación sesgada\" - La Señal FM",
   "resumen": "Quirno cruzó al gobierno británico por afirmar que Argentina \"fracasó\" ante el Tribunal del Mar por Malvinas: \"Interpretación sesgada\" La Señal FM - 97.7",
@@ -276,6 +332,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-28T20:11+00:00",
   "encontrado": "2026-11-29T01:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ada35b33239b",
+  "titulo": "El compositor argentino Gabriel Sivak estrena en Francia una ópera sobre la memoria y la violencia - La Señal FM",
+  "resumen": "El compositor argentino Gabriel Sivak estrena en Francia una ópera sobre la memoria y la violencia La Señal FM - 97.7",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmN2eEcyX0VGczA0akFOMTBibEg3T1BVXzd4ZkxGMHpjR19XV29sbm9vcDAtNW5RTzYyOGIxQUVNQjVHSnpZbG42dVJRUjM5S2hqNTRTbkMxVmtOdFJ1YUhJaXhuZ19td2FFeklBM2dDbG1kSVN6Q01IaVZIZ21RWHM4djZxZzBNZHNLZi11M2JVTjh4Q3ZHRzdFN3NYOFZKTXRpTmVVdFZhZzQ4UlZVRlFOQW1WRTZ0R1llYVdoMWxVTXozMFZaUEh3OWdfUVdBYmp6TU5zRQ?oc=5",
+  "fuente": "La Señal FM - 97.7",
+  "deporte": "Hyrox",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-28T20:08+00:00",
+  "encontrado": "2026-11-29T07:10-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -318,6 +388,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-28T16:00+00:00",
   "encontrado": "2026-11-29T01:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "6eab90ce8718",
+  "titulo": "Ya es oficial el estadio y la hora en que se jugará la final entre Argentina e Italia",
+  "resumen": "Ya es oficial el estadio y la hora en que se jugará la final entre Argentina e Italia Nuevo Diario Web",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMkprTU1iQS13SXNKZVp2VmZUVmlrX3ZNcHZFUGlvZDdjZEQ4anZPTVdvLVI1czVhU3F3YTVwOWQxcndEWlNtb081SzBhTUlRb0QwUnZqbzNPSHJCNTQ5anhPVTN3clVwY3pKOGhHNEs3MGxvZWVLelhnVVVVOGtuOU1pWG4wdjdzRG5teFhNOXlpbllqVHBqLUNvYVQtU25zY0x2OXVwaGtpM0VGSFRkcHRvQmt6MnlOVFlmbmZZYUVIeW9IR1VMcXdXQ0NaLU9l?oc=5",
+  "fuente": "Nuevo Diario Web",
+  "deporte": "Jiu-jitsu",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-28T15:45+00:00",
+  "encontrado": "2026-11-29T07:10-03:00",
   "bot": "resultados",
   "noticia": false
  },
