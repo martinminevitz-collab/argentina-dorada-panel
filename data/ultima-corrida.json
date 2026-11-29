@@ -42,13 +42,13 @@
   "segundos": 288
  },
  "doc": {
-  "cuando": "2026-11-29T10:01-03:00",
+  "cuando": "2026-11-29T11:08-03:00",
   "ok": true,
-  "eventos": 59,
-  "publicable": 9,
-  "en_curso": 16,
-  "mas_info": 5,
+  "eventos": 47,
+  "publicable": 4,
+  "en_curso": 11,
+  "mas_info": 3,
   "agenda": 29,
-  "actualizado_doc": "28/11/2026 22:56"
+  "actualizado_doc": "29/11/2026 10:55"
  }
 }

@@ -38,6 +38,18 @@
    "creado_en": "2026-11-13T02:36:03.002114+00:00"
   },
   {
+   "ref": "e8637829",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "REMO",
+   "titulo": "Campeonato Argentino de Remo",
+   "fechas": "20 al 22/11",
+   "lugar": "Tigre, Buenos Aires",
+   "detalle": null,
+   "link": null,
+   "creado_en": "2026-11-16T00:53:50.246957+00:00"
+  },
+  {
    "ref": "403905cd",
    "seccion": "resultados",
    "estado": "publicable",
@@ -86,6 +98,42 @@
    "creado_en": "2026-11-19T22:34:30.277973+00:00"
   },
   {
+   "ref": "61c14a16",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "GOLF",
+   "titulo": "WALA (Womens Amateur Latin America)",
+   "fechas": "19 al 22/11",
+   "lugar": "Guatemala",
+   "detalle": "Argentina está representada por: María Cabanillas, María Olivero, Mía Yaya, Bernardita Villalba, Ana Giuliano, Malena Castro, Mercedes Aldana y Clementina Castaño",
+   "link": "https://walagolf.com/leaderboard/T20261112-452",
+   "creado_en": "2026-11-19T22:40:52.460556+00:00"
+  },
+  {
+   "ref": "27aa5cea",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "BOCHAS",
+   "titulo": "Mundial de Petanca",
+   "fechas": "20 al 25/11",
+   "lugar": "Khon Kaen, Tailandia",
+   "detalle": "Competirán: Juan Roldán, Gabriel Crespi, Ezequiel Pereyra y José Giménez",
+   "link": "https://khon-kaen2026.fipjp.com/",
+   "creado_en": "2026-11-19T22:44:46.060669+00:00"
+  },
+  {
+   "ref": "50809f8d",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "ESQUI CROSS COUNTRY",
+   "titulo": "Campeonato FIS",
+   "fechas": "20 al 22/11",
+   "lugar": "Beitostoelen, Noruega",
+   "detalle": "Compite Agustina Groetzner",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63292&seasoncode=2027",
+   "creado_en": "2026-11-19T23:23:20.913901+00:00"
+  },
+  {
    "ref": "8c841a02",
    "seccion": "resultados",
    "estado": "publicable",
@@ -96,6 +144,42 @@
    "detalle": "Alberto \"Beto\" Palmetta venció al irlandes Willy Gilheany, por Decisión Unánime (96-95 97-93 97-93) y ganó el Titulo Continental Gold AMB de la categoría Welter",
    "link": null,
    "creado_en": "2026-11-23T15:26:09.398106+00:00"
+  },
+  {
+   "ref": "ff8a5211",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "SURF",
+   "titulo": "ISA WORLD PARA SURFING CHAMPIONSHIP 2026",
+   "fechas": "19 al 22/11/2026",
+   "lugar": "Palm Desert, California",
+   "detalle": "Con participación de Nicolas Gallegos y Lara Llanos Alfonso",
+   "link": null,
+   "creado_en": "2026-11-23T15:39:45.935238+00:00"
+  },
+  {
+   "ref": "03f26685",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "BMX FREESTYLE",
+   "titulo": "Campeonato Panamericano",
+   "fechas": "18 al 21-11",
+   "lugar": "Santiago, Chile",
+   "detalle": "Del 18 al 21 de noviembre, Manuel Turone, Analía Zacarías, Santiago Dotta y Octavio Augusto Miranda competirán en el Parque Estadio Nacional. Las finales están agendadas para este sábado 21, una cita clave para el equipo.",
+   "link": null,
+   "creado_en": "2026-11-23T15:41:11.845707+00:00"
+  },
+  {
+   "ref": "b716fff1",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "BADMINTON",
+   "titulo": "Guatemala International Series",
+   "fechas": null,
+   "lugar": "Guatemala",
+   "detalle": "Iona Gualdi logró 3 medallas (1 plateada y 2 bronces)",
+   "link": null,
+   "creado_en": "2026-11-23T15:46:19.034017+00:00"
   }
  ]
 }

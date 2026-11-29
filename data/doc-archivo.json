@@ -494,14 +494,22 @@
    "visto": "2026-11-29"
   },
   "2c66086da0a9": {
-   "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ (25 al 28 de noviembre)",
+   "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ",
    "deporte": "GOLF",
    "evento": "COPA LOS ANDES EN LIMA, PERÚ",
-   "fechas": "25 al 28 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 25 al 28/11"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -668,18 +676,50 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://elcomercio.pe/deporte-total/copa-los-andes-2026-colombia-y-brasil-se-coronaron-campeones-mientras-que-peru-subio-al-podio-en-el-lima-golf-club-noticia/",
+       "href": "https://elcomercio.pe/deporte-total/copa-los-andes-2026-colombia-y-brasil-se-coronaron-campeones-mientras-que-peru-subio-al-podio-en-el-lima-golf-club-noticia/"
+      },
+      {
+       "t": " (Posiciones finales)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Las damas cierran el sábado 28/11 vs Perú y Colombia con chances de ganar el título",
+       "t": "Posiciones finales",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Damas: Argentina terminó 4° con 10 puntos (55 puntos chicos), empatada en puntos con Brasil, que fue 3°. Campeón: Colombia"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Caballeros: Argentina terminó 5° con 7 puntos. Campeón: Brasil"
       }
      ]
     }
    ],
    "id": "2c66086da0a9",
-   "version": "994ba5f0b4",
+   "version": "7b9b49e7e1",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-11-29",
    "visto": "2026-11-29"
   },
   "350ac4239230": {
@@ -1297,14 +1337,22 @@
    "visto": "2026-11-29"
   },
   "4fbf664ae03e": {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO (22 al 28 de noviembre)",
+   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
    "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
    "evento": "COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
-   "fechas": "22 al 28 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 22 al 28/11"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -1410,6 +1458,14 @@
        "href": "https://www.youtube.com/@femepashidi"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan confirmar los puntajes finales (tras el programa largo) de Stefaniia Soloveva y Lola Ocampo"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -1417,8 +1473,9 @@
     "c6e4bd1a"
    ],
    "id": "4fbf664ae03e",
-   "version": "7ae51b0c14",
+   "version": "2c609af774",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-11-29",
    "visto": "2026-11-29"
   },
   "52871f18efdc": {
@@ -1596,25 +1653,53 @@
        "t": ". Bolivia amenazó con no presentarse por la suspensión de uno de sus jugadores. La final es Paraguay vs Marruecos"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://diez.bo/futbol/bolivia-va-por-el-bronce-ante-argentina-y-quiere-cerrar-el-mundial-en-el-podio_1795907774",
+       "href": "https://diez.bo/futbol/bolivia-va-por-el-bronce-ante-argentina-y-quiere-cerrar-el-mundial-en-el-podio_1795907774"
+      },
+      {
+       "t": " (Previa)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El partido se estima para las 13hs de Argentina (Creo)"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "779d361e"
    ],
    "id": "52871f18efdc",
-   "version": "f5da23f662",
+   "version": "946caa5068",
    "publicado_en_doc": false,
    "visto": "2026-11-29"
   },
   "55fa6f0b3b60": {
-   "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA (27 al 29 de noviembre)",
+   "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
    "deporte": "HANDBALL",
    "evento": "TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
-   "fechas": "27 al 29 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 27 al 29/11"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -1694,18 +1779,47 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/",
+       "href": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "vs Portugal el domingo 29/11 a las 7:30hs",
+       "t": "vs Portugal (domingo 29/11)",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 29-18 vs Portugal (Giuliana Gavilán 3, Mora Carballo 3, Luciana Martinelli 3, Martina Lang 2, Macarena Sans 2, Martina Romero 1, Micaela Casasola 1, Malena Cavo 1, Carolina Luque 1 y Yamila Baggio 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Garra cerró el torneo con 1 triunfo y 2 derrotas. Ahora juega el Sur-Centro en Mariana (Brasil) del 7 al 12/12"
       }
      ]
     }
    ],
    "id": "55fa6f0b3b60",
-   "version": "12a54146c5",
+   "version": "5e3102482a",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-11-29",
    "visto": "2026-11-29"
   },
   "5dc4078d3657": {
@@ -1966,10 +2080,43 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-del-seven-de-dubai-ante-fiji-nid29112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-del-seven-de-dubai-ante-fiji-nid29112026/"
+      },
+      {
+       "t": " (Resultado semis)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Semis vs Francia el domingo 29/11 a las 7:06hs",
+       "t": "Semis",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 15-12 a Francia (Luciano González x2 y Marcos Moneta) y "
+      },
+      {
+       "t": "CLASIFICÓ A LA FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final vs Fiyi el domingo 29/11 a las 13:11hs",
        "b": true
       }
      ]
@@ -2020,7 +2167,7 @@
     }
    ],
    "id": "6e4c0acfdf32",
-   "version": "053a85fd29",
+   "version": "826558edb5",
    "publicado_en_doc": false,
    "visto": "2026-11-29"
   },
@@ -4347,14 +4494,22 @@
    "visto": "2026-11-25"
   },
   "f3cfad5fd630": {
-   "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL (23 al 28 de noviembre)",
+   "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
    "deporte": "CLAVADOS",
    "evento": "COPA CONSADA EN JOÃO PESSOA, BRASIL",
-   "fechas": "23 al 28 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 23 al 28/11"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -4435,6 +4590,14 @@
        "b": true
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar si las argentinas compitieron en otras pruebas y link de resultados"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -4442,8 +4605,9 @@
     "82b660f2"
    ],
    "id": "f3cfad5fd630",
-   "version": "3f0bcf5089",
+   "version": "310b2df88c",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-11-29",
    "visto": "2026-11-29"
   },
   "f9141d114373": {

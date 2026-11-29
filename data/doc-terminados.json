@@ -51,6 +51,10 @@
   "titulo": "ESGRIMA - COPA DEL MUNDO JUVENIL EN COSTA RICA",
   "desde": "2026-11-10"
  },
+ "2c66086da0a9": {
+  "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ",
+  "desde": "2026-11-29"
+ },
  "31518371aee9": {
   "titulo": "SURF - ISA WORLD SURFING GAMES EN PUNTA ROCAS, PERÚ",
   "desde": "2026-11-17"
@@ -79,9 +83,17 @@
   "titulo": "BREAKING - DUBAI OPEN BREAKING: CLASIFICATORIO ARGENTINA",
   "desde": "2026-11-10"
  },
+ "4fbf664ae03e": {
+  "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
+  "desde": "2026-11-29"
+ },
  "5401fa89bfab": {
   "titulo": "BMX RACING - COPA DEL MUNDO (RONDAS 9 Y 10) EN SARASOTA, ESTADOS UNIDOS",
   "desde": "2026-11-10"
+ },
+ "55fa6f0b3b60": {
+  "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
+  "desde": "2026-11-29"
  },
  "57e43cf2bfed": {
   "titulo": "BATALLA DE ESTRELLAS DE CALISTENIA EN PANAMÁ",
@@ -230,6 +242,10 @@
  "eb926937b172": {
   "titulo": "BOXEO - BETO PALMETTA VS WILLY GILHEANEY (GBR) EN CARDIFF, GALES",
   "desde": "2026-11-20"
+ },
+ "f3cfad5fd630": {
+  "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
+  "desde": "2026-11-29"
  },
  "f9141d114373": {
   "titulo": "UFC - FIGHT NIGHT EN DOHA, QATAR",

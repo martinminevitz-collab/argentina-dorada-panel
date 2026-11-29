@@ -50,12 +50,28 @@
    "creado_en": "2026-11-16T03:18:50.71713+00:00"
   },
   {
+   "ref": "cbdcf02f",
+   "evento_id": "dfbf893bf031",
+   "evento_titulo": "REMO - CAMPEONATO ARGENTINO EN TIGRE, BUENOS AIRES (20 al 22 de noviembre)",
+   "tipo": "dato",
+   "texto": "Sede: Pista Nacional de Remo, Tigre.\nParticipación récord de la serie 2021–2026: 377 botes, 416 atletas y 36 clubes.\nSerán 53 pruebas.\n\nDato extra: La AARA cumple 125 años. (Fuente: https://www.remodeprimera.com.ar/2026/?m=1)",
+   "creado_en": "2026-11-18T23:02:26.14073+00:00"
+  },
+  {
    "ref": "9d7a0eca",
    "evento_id": "321e6c965b68",
    "evento_titulo": "BOCHAS - CAMPEONATO MUNDIAL EN RIJEKA, CROACIA",
    "tipo": "correccion",
    "texto": "[PUBLICABLE] Ya está completo: en el título cambiar (Necesito más info) por PUBLICABLE",
    "creado_en": "2026-11-19T20:08:31.793848+00:00"
+  },
+  {
+   "ref": "bd1103ad",
+   "evento_id": "manual:50809f8d",
+   "evento_titulo": "Campeonato FIS",
+   "tipo": "dato",
+   "texto": "Compiten tambien Franco Dal Farra, Nahiara Diaz Gonzalez y Mateo Sauma",
+   "creado_en": "2026-11-19T23:24:12.029842+00:00"
   },
   {
    "ref": "6dc4877c",
@@ -72,6 +88,14 @@
    "tipo": "dato",
    "texto": "Ignacio Landolfi ( -81 kg) \nPerdió en primera ronda ante el polaco Szulik por IPPON. (Fuente: https://ijf.org/judoka/100377/contests)",
    "creado_en": "2026-11-21T20:00:56.789038+00:00"
+  },
+  {
+   "ref": "da07196c",
+   "evento_id": "manual:b716fff1",
+   "evento_titulo": "Guatemala International Series",
+   "tipo": "dato",
+   "texto": "Compiten Nicolas Oliva, Santiago Otero, Iona Gualdi, Ailen Oliva (Fuente: https://bwfbadminton.com/tournament/5755/guatemala-international-series-2026/draws/)",
+   "creado_en": "2026-11-25T00:05:06.120034+00:00"
   }
  ],
  "noticias": [
