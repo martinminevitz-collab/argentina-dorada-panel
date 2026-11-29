@@ -779,19 +779,244 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Senior Femenino (GAF)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.facebook.com/gimnasialatina/posts/-argentina-se-consagr%C3%B3-campeona-sudamericana-en-lima-2026-la-gimnasia-art%C3%ADstica-/1684112716417691/",
+       "href": "https://www.facebook.com/gimnasialatina/posts/-argentina-se-consagr%C3%B3-campeona-sudamericana-en-lima-2026-la-gimnasia-art%C3%ADstica-/1684112716417691/"
+      },
+      {
+       "t": " (Fuente)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan el resto de la delegación y los resultados (la web de resultados no se pudo abrir)"
+       "t": "El equipo argentino (Rocío Saucedo, Delfina Estoco, Sira Macías, Meline Mesropian, Yasmín Aizpitarte Saravia y Fila Dalinger) logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " por equipos y se consagró "
+      },
+      {
+       "t": "CAMPEÓN SUDAMERICANO",
+       "b": true
+      },
+      {
+       "t": " (2° Brasil y 3° Perú)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Rocío Saucedo logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en el All Around con 51.050 puntos (Salto 13.000, Barras 12.700, Viga 12.700 y Suelo 12.650) y se consagró "
+      },
+      {
+       "t": "CAMPEONA SUDAMERICANA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María Delfina Estoco logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en el All Around con 50.650, empatada con Julia Coutinho (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fila Dalinger fue 4° en el All Around"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sira Macías logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la final de Barras asimétricas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Meline Mesropian logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en la final de Barras asimétricas"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Prejuvenil Femenino (GAF)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo argentino (Alma Viñas, Delfina Lucas, Luna Cesana, Ámbar Rial y Clara Biancotto) logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " por equipos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alma Viñas logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en el All Around y se consagró "
+      },
+      {
+       "t": "CAMPEONA SUDAMERICANA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alma Viñas logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la final de Viga"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Clara Biancotto logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la final de Suelo"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Senior Masculino (GAM)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo masculino logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " por equipos con 296.400 puntos, detrás de Brasil y Chile"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados individuales del equipo masculino (Nahuel Martínez, Mariano Cornejo, Felipe Bruni)"
       }
      ]
     }
    ],
    "refs_panel": [
-    "407a3c54"
+    "407a3c54",
+    "f1940aaf",
+    "0f01d38c",
+    "405999e3",
+    "86741d90"
    ],
    "id": "350ac4239230",
-   "version": "66bf5eb1bd",
+   "version": "e37793dcf2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-25",
    "visto": "2026-11-28"
@@ -1017,6 +1242,35 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.analisisdigital.com.ar/deportes/2026/11/28/colapinto-clasifico-14deg-y-debera-remontar-en-qatar",
+       "href": "https://www.analisisdigital.com.ar/deportes/2026/11/28/colapinto-clasifico-14deg-y-debera-remontar-en-qatar"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 28/11: Colapinto fue 16° en la FP3 con 1:24.300. En la clasificación pasó la Q1 16° con 1:24.274 y quedó eliminado en la Q2, 14° con 1:23.659 (a cinco décimas del 10°). Gasly larga 12°. Pole para George Russell con 1:21.695 (2° Antonelli y 3° Norris)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Carrera el domingo 29/11 a las 13hs: Colapinto larga 14°",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -1038,7 +1292,7 @@
     }
    ],
    "id": "3f83ee1c3780",
-   "version": "987964b2e8",
+   "version": "9e3fba6091",
    "publicado_en_doc": false,
    "visto": "2026-11-28"
   },
@@ -1320,6 +1574,18 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://eju.tv/2026/11/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja/",
+       "href": "https://eju.tv/2026/11/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja/"
+      },
+      {
+       "t": " (3er puesto)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -1327,7 +1593,7 @@
        "b": true
       },
       {
-       "t": " (Creo)"
+       "t": ". Bolivia amenazó con no presentarse por la suspensión de uno de sus jugadores. La final es Paraguay vs Marruecos"
       }
      ]
     }
@@ -1336,7 +1602,7 @@
     "779d361e"
    ],
    "id": "52871f18efdc",
-   "version": "470a296eb7",
+   "version": "f5da23f662",
    "publicado_en_doc": false,
    "visto": "2026-11-28"
   },
@@ -1399,11 +1665,31 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/11/la-garra-no-pudo-con-espana-en-su-segundo-partido-del-tie/",
+       "href": "https://handballargentina.org/cah/2026/11/la-garra-no-pudo-con-espana-en-su-segundo-partido-del-tie/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "vs España el sábado 28/11 a las 12:15hs",
+       "t": "vs España (sábado 28/11)",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 23-17 vs España (Martina Romero 3, Macarena Sans 3, Giuliana Gavilán 2, Micaela Casasola 2, Martina Lang, Antonela Mena, Sol Azcune, Carolina Bono, Malena Cavo, Carolina Luque y Martina Mazza 1)"
       }
      ]
     },
@@ -1418,7 +1704,7 @@
     }
    ],
    "id": "55fa6f0b3b60",
-   "version": "e7c4ab9096",
+   "version": "12a54146c5",
    "publicado_en_doc": false,
    "visto": "2026-11-28"
   },
@@ -1648,10 +1934,34 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-superaron-a-australia-y-quedaron-primeros-en-el-grupo-en-el-seven-de-dubai-nid28112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-superaron-a-australia-y-quedaron-primeros-en-el-grupo-en-el-seven-de-dubai-nid28112026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Con los dos triunfos quedó prácticamente en semis: le alcanza con perder por menos de 7 vs Australia"
+       "t": "Le ganó 26-17 a Australia (Santino Zangara, Luciano González, Sebastián Dubuc y Marcos Moneta). Luciano González llegó a 190 tries en el Circuito Mundial"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s terminaron 1° del Grupo A, invictos, y "
+      },
+      {
+       "t": "CLASIFICARON A SEMIS",
+       "b": true
       }
      ]
     },
@@ -1659,7 +1969,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "vs Australia el sábado 28/11 a las 12:16hs",
+       "t": "Semis vs Francia el domingo 29/11 a las 7:06hs",
        "b": true
       }
      ]
@@ -1710,7 +2020,7 @@
     }
    ],
    "id": "6e4c0acfdf32",
-   "version": "3b358ba2fa",
+   "version": "053a85fd29",
    "publicado_en_doc": false,
    "visto": "2026-11-28"
   },
