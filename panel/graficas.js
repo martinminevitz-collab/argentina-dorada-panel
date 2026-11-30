@@ -23,6 +23,8 @@
     credito: { label: "Crédito de la foto", ej: "CAB" },
     tam: { label: "Tamaño del texto", rango: [60, 150, 5] },
   };
+  // plantillas apagadas por ahora: "medalla" (Medalla multideportivo / Portada medalla) tiene el estilo de Dakar 2026 → que no la usen sin querer. Para volver, sacarla de acá.
+  const APAGADAS = new Set(["medalla"]);
   const TIPOS = {
     portada: { formato: "feed", nombre: "Portada", campos: ["deporte", "torneo", "titulo", "credito"] },
     placa: { formato: "feed", nombre: "Placa de texto", campos: ["titulo", "texto", "tam", "credito",
@@ -346,11 +348,11 @@
 
   function armar() {
     if (G.sel >= G.paginas.length) G.sel = 0;
-    const otros = Object.entries(TIPOS).filter(([, t]) => t.formato === formato());
+    const otros = Object.entries(TIPOS).filter(([k, t]) => !APAGADAS.has(k) && t.formato === formato());
     raiz.innerHTML = `
       ${G.origen ? `<p class="g-origen">Con los datos de <b>${esc(G.origen.evento || G.origen.deporte)}</b>. Tocá otra plantilla para pasarlos (feed o historia). <button class="g-soltar">Empezar de cero</button></p>` : ""}
       <div class="g-plantillas-grupos">${[["feed", "Feed"], ["story", "Historias"]].map(([f, titulo]) => `<div class="g-grupo"><span>${titulo}</span>
-        <div class="g-plantillas" role="tablist">${Object.entries(PLANTILLAS).filter(([, pl]) => TIPOS[pl.paginas()[0].tipo].formato === f).map(([id, pl]) =>
+        <div class="g-plantillas" role="tablist">${Object.entries(PLANTILLAS).filter(([id, pl]) => !APAGADAS.has(id) && TIPOS[pl.paginas()[0].tipo].formato === f).map(([id, pl]) =>
         `<button data-p="${id}" class="${id === G.plantilla ? "activo" : ""}">${esc(pl.nombre)}</button>`).join("")}</div></div>`).join("")}</div>
       <div class="g-tira">${G.paginas.map((p, i) => `<button class="g-mini ${i === G.sel ? "activo" : ""}" data-i="${i}">${escalada(p, i, 92)}<span>${num(i)}</span></button>`).join("")}
         <div class="g-agregar"><select aria-label="Agregar página">${otros.map(([k, t]) => `<option value="${k}">${esc(t.nombre)}</option>`).join("")}</select><button class="g-mas">+ Página</button></div></div>
@@ -847,7 +849,7 @@
     }
     // máximo 3 renglones por placa: si hay más, sigue en otra placa con el mismo título (así la letra no queda chiquita)
     if (!porColor) placas = placas.flatMap((pl) => { const r = []; for (let i = 0; i < pl.texto.length; i += 3) r.push({ ...pl, texto: pl.texto.slice(i, i + 3) }); return r; });
-    if (!plantilla) plantilla = medalla && o.medallaAuto && !porColor ? "medalla" : "carrusel";
+    if (!plantilla || APAGADAS.has(plantilla)) plantilla = "carrusel"; // (antes con medallaAuto salía "medalla", hoy apagada)
     const acento = plantilla === "medalla" ? "naranja" : undefined;
     const tipoPlaca = plantilla === "lateral" ? "lateral" : "placa";
     const lasPlacas = placas.slice(0, 9).map((pl) => pag(tipoPlaca, { titulo: pl.titulo, texto: pl.texto.join("\n"), credito: "", acento }));
