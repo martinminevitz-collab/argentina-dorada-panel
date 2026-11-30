@@ -122,6 +122,30 @@
    "creado_en": "2026-11-19T22:44:46.060669+00:00"
   },
   {
+   "ref": "fe2c6321",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "PICKLEBALL",
+   "titulo": "Campeonato Sudamericano",
+   "fechas": "17 al 22/11",
+   "lugar": "Carmelo, Uruguay",
+   "detalle": "Argentina estará representada por:\n**OPEN:**\nMariela Coien, Sofia Andino, Lupe Ubeda, Jesica Orseli, Nicolas Yannuzzi, Fernando Zurita, Tomás Alaimo y Martín Petagna\n\n**SENIOR:**\nRomina Rosales, Karina Rossi, Gonzalo Valdez, Patricio Bertero, Marcelo Galati y Mariano Garcia Malbrán\n\n**JUNIOR:**\nAna Lombardo, Sara Marcos, Luana Galati, Joaquin Bertainam Thiago Balmaceda y Martino De Santis",
+   "link": "https://www.sudamericanodepickleball.com/cronograma",
+   "creado_en": "2026-11-19T22:49:45.356155+00:00"
+  },
+  {
+   "ref": "92863303",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "ESQUI ALPINO",
+   "titulo": "Copa del Mundo",
+   "fechas": "21/11",
+   "lugar": "Gurgl, Austria",
+   "detalle": "Compite Francesca Baruzzi en Slalom",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62773&seasoncode=2027",
+   "creado_en": "2026-11-19T23:22:01.487265+00:00"
+  },
+  {
    "ref": "50809f8d",
    "seccion": "agenda",
    "estado": "agenda",
@@ -132,6 +156,18 @@
    "detalle": "Compite Agustina Groetzner",
    "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63292&seasoncode=2027",
    "creado_en": "2026-11-19T23:23:20.913901+00:00"
+  },
+  {
+   "ref": "407a3c54",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "GIMNASIA ARTÍSTICA",
+   "titulo": "Campeonato Sudamericano",
+   "fechas": "17 al 23/11",
+   "lugar": "Lima, Perú",
+   "detalle": null,
+   "link": "https://consugi.consugisoft.com/Artistica/151?subdivision=1&categoria=SENIOR&ver=resultados&concurso=I&modalidad=SUELO&genero=MASCULINO",
+   "creado_en": "2026-11-19T23:32:49.471798+00:00"
   },
   {
    "ref": "8c841a02",
