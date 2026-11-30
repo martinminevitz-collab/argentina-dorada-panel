@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-11-30T05:01-03:00",
-  "nuevos": 6,
+  "cuando": "2026-11-30T07:45-03:00",
+  "nuevos": 4,
   "resultado": 1,
   "agenda": 0,
-  "otro": 5,
+  "otro": 3,
   "noticias": 0,
   "en_buenos_aires": 0,
-  "revisadas": 2764,
-  "viejas": 170,
-  "no_argentinas": 641,
+  "revisadas": 2715,
+  "viejas": 213,
+  "no_argentinas": 627,
   "excluidas": 24,
-  "repetidas": 409,
+  "repetidas": 395,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -30,15 +30,17 @@
    "allsportdb.com",
    "totallympics.com",
    "infinity.worldskate.org",
+   "uww.org",
    "iwf.sport",
+   "remodeprimera.com.ar",
    "atptour.com",
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 280
+  "segundos": 296
  },
  "doc": {
-  "cuando": "2026-11-30T05:50-03:00",
+  "cuando": "2026-11-30T07:45-03:00",
   "ok": true,
   "eventos": 50,
   "publicable": 13,
