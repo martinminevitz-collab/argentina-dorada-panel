@@ -195,6 +195,10 @@ function llenarDeportes() {
 // ---------- eventos cargados a mano ("+ Crear evento") ----------
 // Viven en la base compartida. Si no estás logueado, se ven igual con la copia que guarda el bot.
 // Cuando el agente los pasa al Doc (línea "Ref panel: xxxxxxxx"), el del panel desaparece y queda el del Doc.
+// deportes que AD no cubre (Martín, 30/11): nunca aparecen, vengan de donde vengan
+const NO_CUBRIMOS = /\b(ajedrez|ajedrecista|chess)/i;
+function noCubrimos(t) { return NO_CUBRIMOS.test(sinTildes(t || "")); }
+
 function refDe(fila) { return fila.ref || String(fila.id).replace(/-/g, "").slice(0, 8); }
 
 function partesConNegrita(linea) {
@@ -248,7 +252,7 @@ function combinar() {
   const enDoc = new Set(doc.map((e) => e.id));
   const archivados = (estado.archivo || []).filter((e) => !enDoc.has(e.id)).map((e) => ({ ...e, publicado_en_doc: true, archivado: true }));
   const esDe = (a, e) => a.evento_id === e.id || sinTildes(a.evento_titulo) === sinTildes(e.titulo);
-  estado.eventos = [...manuales, ...doc, ...archivados].map((e) => {
+  estado.eventos = [...manuales, ...doc, ...archivados].filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
     const baja = bajas.find((a) => esDe(a, e));
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
     const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e));
@@ -670,7 +674,7 @@ function dentroDelRango(n) {
 }
 function noticiasFiltradas(conFiltros = true) {
   return estado.noticias.filter((n) => {
-    if (!dentroDelRango(n)) return false;
+    if (!dentroDelRango(n) || noCubrimos(`${n.deporte} ${n.titulo}`)) return false;
     if (!conFiltros) return true;
     const t = estado.filtroTipo;
     if (t === "ba" ? !n.en_buenos_aires : t && n.tipo !== t) return false;
