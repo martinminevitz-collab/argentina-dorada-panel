@@ -143,7 +143,7 @@ input[type=search], select { width: 100%; background: var(--tarjeta); color: var
 .cabeza { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; width: 100%; text-align: left;
   background: none; border: 0; padding: 12px 14px 8px; cursor: pointer; }
 .cabeza .chips, .cabeza .titulo, .cabeza .fechas { grid-column: 1; }
-.cabeza .titulo { font-size: 17px; font-weight: 700; line-height: 1.2; text-transform: uppercase; color: var(--texto); letter-spacing: .2px; }
+.cabeza .titulo { font-size: 19px; font-weight: 600; line-height: 1.2; color: var(--texto); letter-spacing: .1px; }
 .cabeza .fechas { font-size: 13px; color: var(--texto-2); }
 .cabeza .flecha { grid-column: 2; grid-row: 1 / span 3; align-self: center; color: var(--texto-2); font-size: 18px; transition: transform .2s; }
 .evento.abierto .flecha { transform: rotate(180deg); }
@@ -184,7 +184,7 @@ input[type=search], select { width: 100%; background: var(--tarjeta); color: var
 
 @media (max-width: 420px) {
   .marca h1 { font-size: 21px; }
-  .cabeza .titulo { font-size: 16px; }
+  .cabeza .titulo { font-size: 18px; }
 }
 
 /* ---------- compu: menús y filtros en una franja arriba; la lista usa todo el ancho ---------- */
@@ -786,4 +786,14 @@ details.prox-multi summary b { text-transform: none; }
   .evento .pie { flex-wrap: wrap; justify-content: stretch; }
   .evento .pie button { flex: 1 1 calc(50% - 4px); min-width: 0; padding: 8px 6px; white-space: nowrap; }
   .evento .pie .borrar { margin-left: 0; }
+}
+
+/* menú de arriba parejo: todas las pestañas iguales (alto, letra, forma); en el celu en una sola fila que se desliza */
+.pestanas button { height: 36px; padding: 0 14px; font-size: 16px; font-weight: 600; letter-spacing: .2px; display: inline-flex; align-items: center; gap: 6px; }
+.pestanas button.multi { background: var(--suave); color: var(--oro); }
+.pestanas button.multi.activa { background: var(--oro); color: #fff; }
+@media (max-width: 999px) {
+  .pestanas { flex-wrap: nowrap; overflow-x: auto; overflow-y: visible; padding-inline: 12px; }
+  .pestanas button { padding: 0 10px; font-size: 15px; }
+  .pestanas { gap: 5px; }
 }

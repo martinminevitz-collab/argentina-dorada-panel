@@ -133,6 +133,25 @@ function conTilde(d) {
 }
 
 // nombre único de cada deporte: con tilde, primera letra en mayúscula (siglas quedan) y sinónimos juntos
+// títulos que llegan TODO EN MAYÚSCULAS (del Doc) → "Copa del Mundo en Sakai, Japón": se leen mejor en el celu.
+// Se respetan siglas (HSBC, SVNS, AMB, BMX, 3x3…): palabras sin vocales, con números raros o de la lista.
+const MINUS_TIT = new Set(["de", "del", "la", "las", "el", "los", "en", "y", "e", "o", "a", "al", "vs", "por", "para", "con"]);
+function tituloLindo(t) {
+  t = String(t || "");
+  const letras = t.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, "");
+  if (!letras || letras !== letras.toUpperCase()) return t; // ya viene con minúsculas: no se toca
+  let i = 0, ant = "";
+  return t.replace(/[A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9]+/g, (w) => {
+    const pos = i++, prev = ant; ant = w.toLowerCase();
+    if (ant === "vs") return "vs";
+    if (prev === "en" && ["la", "las", "el", "los"].includes(ant)) return ant[0].toUpperCase() + ant.slice(1); // en La Plata, en Los Ángeles
+    if (SIGLAS.has(w) || (/[A-ZÁÉÍÓÚÑ]/.test(w) && !/[AEIOUÁÉÍÓÚ]/.test(w)) || /^[A-Z]{2,4}$/.test(w) && ["HSBC", "SVNS", "AMB", "FIFA", "COA", "ODESUR", "WBC", "WBA", "IBF", "WBO"].includes(w)) return w;
+    const m = w.toLowerCase();
+    if (pos > 0 && MINUS_TIT.has(m)) return m;
+    if (/^\d/.test(m)) return m; // 5ta, 2026
+    return m[0].toUpperCase() + m.slice(1);
+  });
+}
 const SIGLAS = new Set(["BMX", "MMA", "ATP", "WTA", "HYROX", "3X3", "F1", "UCI", "FIBA", "II", "III", "OCR", "UFC"]);
 const SINONIMO = { "flag football": "flag fútbol", "basquetbol": "básquet", "basquet 3x3": "básquet 3x3", "voleibol": "vóley", "voley playa": "beach vóley",
   "futbol de playa": "fútbol playa", "softball": "sóftbol", "baseball": "béisbol", "equitacion": "equitación",
@@ -670,7 +689,7 @@ function pestanasMulti() {
   const caja = $("#tabs-multi");
   const activos = multiActivos();
   const tabs = activos.map((e) => ({ tab: "m:" + e.id, txt: e.multi.nombre, en_vivo: true }));
-  if (multiProximo()) tabs.push({ tab: "m:prox", txt: "Próximamente" });
+  if (multiProximo()) tabs.push({ tab: "m:prox", txt: "Próximos" });
   caja.innerHTML = tabs.map((t) =>
     `<button role="tab" data-tab="${t.tab}" class="multi">${t.en_vivo ? '<span class="vivo">●</span> ' : ""}${escapar(t.txt)} <span class="n"></span></button>`).join("");
   caja.querySelectorAll("button[data-tab]").forEach((b) => (b.onclick = () => { estado.tab = b.dataset.tab; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); }));
@@ -719,7 +738,7 @@ function tarjetaEvento(e, tpl) {
   const et = t.querySelector(".etiqueta");
   et.textContent = ETIQUETAS[e.etiqueta] || e.etiqueta; et.classList.add(e.etiqueta);
   t.querySelector(".novedad").hidden = !tieneNovedades(e);
-  t.querySelector(".titulo").textContent = e.evento || e.titulo;
+  t.querySelector(".titulo").textContent = tituloLindo(e.evento || e.titulo);
   const f = t.querySelector(".fechas"); f.textContent = e.fechas || ""; f.hidden = !e.fechas;
 
   const abierto = estado.abiertos.has(e.id);
@@ -1314,7 +1333,7 @@ function cajaMulti(e, clave, titulo, bloques, { sub = "", cerrada = false, sinPu
   t.querySelector(".deporte").hidden = true;
   t.querySelector(".etiqueta").hidden = true;
   t.querySelector(".novedad").hidden = !tieneNovedades(mini);
-  t.querySelector(".titulo").textContent = titulo;
+  t.querySelector(".titulo").textContent = tituloLindo(titulo);
   t.querySelector(".fechas").hidden = true;
   const abierto = cerrada ? estado.abiertos.has(id) : !estado.cerrados?.has(id);
   const det = t.querySelector(".detalle");
