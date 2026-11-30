@@ -14,6 +14,20 @@
   "noticia": false
  },
  {
+  "id": "1f4eaced4cd3",
+  "titulo": "Luis Ventura se hizo presente en los Premios Martín Fierro Latino 2026 con un mensaje desde la Argentina",
+  "resumen": "Luis Ventura se hizo presente en los Premios Martín Fierro Latino 2026 con un mensaje desde la Argentina A24.com",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcU94V2dzRlRVWFNFVmVhTDdTSnk5M3R4U2wyUEh2YzBVZWpKX2JHUGFOVWRnY0R4V3hlLUx3YnNkTTVHYlBrM3l5QWd5eGpsdXpvdnNGaktWR01KN1JvZWQtVjlsUUtHUWx0ank3Q2pJV243SXp4SXBQQUxOVm9WaTBJSkRmb203clZ6VjhRYUktNTctcHRUalpjNV80QWVVVS1BZnN0UU1zLVF3c0JLQmhZTHlpVGJ1R1Q1OVJpNV93cmxwcjhXUm1aLXjSAdIBQVVfeXFMTVZqckNpZXhlSGVRTkxHSUVrWmxTcGROdlEzZDZQVmxwenMxRk5RQUF1N01WUHNWbkRPLU9xMEFRekxfSFF5YUIya01IWGhiczhHRUdxT0VPUDhodzZLdGFkOGE0NXdBNlliYXFwZ2pkTWhST2lvMTE3aTd2U1BBZWtwNHpGNWxkbHJWYWY2YWJNZmpnWGljc3ZaWTBQRkFURFd6TXNiWGtaV1oyOENOU0Z4WXZNR2ppb3FkUC1pVUlRUDdOR1FzcnZoRnExNE9ZNm5n?oc=5",
+  "fuente": "A24.com",
+  "deporte": "Remo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T03:43+00:00",
+  "encontrado": "2026-11-30T04:58-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "5ceb37ed587f",
   "titulo": "La Selección argentina le ganó a Canadá y se clasificó al Mundial de básquet de Qatar 2027",
   "resumen": "La Selección argentina le ganó a Canadá y se clasificó al Mundial de básquet de Qatar 2027 TN",
@@ -96,6 +110,20 @@
   "encontrado": "2026-11-30T01:40-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "d207ca754c90",
+  "titulo": "Lucho González lideró a Los Pumas 7s hasta la final, pero Fiyi se quedó con el título",
+  "resumen": "Lucho González lideró a Los Pumas 7s hasta la final, pero Fiyi se quedó con el título Alternativa en Papel",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVE0xUTR2aEZaUnoyVGNDWVh4MTRDZnVLT0Fwc1UzbnkzaUJkb0FPYkxGYWdCejhfSXZJTmZKNXRfOVNDclZUQnF6cExxYzViQmJ4b200ZjQ3Q185dHMzWTR4Rk5pMjhWVTN4WS1KSWtwV1JpSmhiS09jbDRXOFNqdkFKSFB5b092cGhvUWROc3BaM01qSXRnN05HaWMzQk9YNzBub1BNS2pQdDZMd3B2LUoxRXl3RmhVN1lpUDNudHhzZmdEalg1TjhR?oc=5",
+  "fuente": "Alternativa en Papel",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T01:57+00:00",
+  "encontrado": "2026-11-30T04:58-03:00",
+  "bot": "resultados",
+  "noticia": false
  },
  {
   "id": "be799fc2ee98",
@@ -224,6 +252,20 @@
   "noticia": false
  },
  {
+  "id": "4ffa00f178b7",
+  "titulo": "Con el salteño Carlos Rivero, Argentina ya busca la clasificación al Mundial de básquet",
+  "resumen": "Con el salteño Carlos Rivero, Argentina ya busca la clasificación al Mundial de básquet El Tribuno",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemJSZF9PRHpYckJJOTFoS0pTOGNyRDNPYkFKdHlfWklfUUJPOHN6WkVTSjlRdzlqaDE2UGptZmw2YVVFRjRFb0MzSTlfWTRCZ1hhd2hNYVRBa19Ga2g0cVQwWHgtUjAtaFE2M3kxTjZncE91Z0ZaRWRyMUlGUlY3Yzk0Wk15VEdrNDFCY2lUTmhDcE5aTWZjSWw0Y0o5UXl6OGRoSlBmYzYtenp1My1uM0piLXpZYnFYYUhScUt2T19GT3FIdjJubGc5dWNCTERSMDNkakgwR3JpWnhT?oc=5",
+  "fuente": "El Tribuno",
+  "deporte": "Basquet",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T20:58+00:00",
+  "encontrado": "2026-11-30T04:56-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "8d27dd8c6dcc",
   "titulo": "A Los Pumas 7s se les escapó en la última y cayeron ante Fiyi en la final del Seven de Dubái | 29 de",
   "resumen": "A Los Pumas 7s se les escapó en la última y cayeron ante Fiyi en la final del Seven de Dubái | 29 de Hoy Día Córdoba",
@@ -318,6 +360,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-29T17:38+00:00",
   "encontrado": "2026-11-30T01:40-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "dca8cefe0fff",
+  "titulo": "Franco Colapinto hizo su parte, pero el Alpine no dio para más",
+  "resumen": "Franco Colapinto hizo su parte, pero el Alpine no dio para más Automundo Argentina",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pRVQ1UTIxWVhKZ3hhY181Y3d3MmhSMkhRRVMwZzJmd3VPZjhNenFwWnNuOWs0YklrQXlqWnl2c0RfZy1BRWJsT0tCb2NITU56RV9ERXUtaENha3NBdnFlSFVHc3N5UWd4OXBrSTc5R25wVjdhRDVSWkVLMA?oc=5",
+  "fuente": "Automundo Argentina",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T17:34+00:00",
+  "encontrado": "2026-11-30T04:57-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -472,6 +528,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-29T14:27+00:00",
   "encontrado": "2026-11-30T01:39-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "69732fb3c96d",
+  "titulo": "El presidente del Comité Olímpico Argentino visitó Concepción del Uruguay",
+  "resumen": "El presidente del Comité Olímpico Argentino visitó Concepción del Uruguay Diario Río Uruguay",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTURHS3ZZSXdSeXdPd1k1eHBxU3RVR1Z2azdpckU3dUpsWHRMODFpS3RvbV93UG1xa0E0S0hJLS1HMXY3ZzJzX1AtTjhwaGRkcnR5QVR2b3VIRFBySHlUdFFyTTY0R3pUSHRFNl9pZWNyU2ZOMTk5dEh3U0RaYVI3TjctZERVMVJmUjlmWUxmY3JEN3B4YnozRFY2OHk3T1ZaaEVkR19UanFKS3p2LXZfT3VaLXlYWkRSb1BEUTk5VdIBrwFBVV95cUxOZHR4alVHam9pLXloZ21ZWWRjdmNsNzZWaWNyU0VDc1J4T19YdkNzdVdmaGQzaGtpNU5GeVZoakhibG5jWERNVi1ZenJVams1WExZYzZzRV9xUHQzaElvdkJEQTFyd0pydEhPdmlYblpQRFJhRlR5MTNWXzlvTUtocTBkY2luaWlhdnVJQXpzZUQ1MEhaVHd6OVpmTDRqdTN6TDVDZ3ItczNxajdTOWs0?oc=5",
+  "fuente": "Diario Río Uruguay",
+  "deporte": "Adaptados",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-29T14:11+00:00",
+  "encontrado": "2026-11-30T04:56-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -724,6 +794,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-28T11:02+00:00",
   "encontrado": "2026-11-30T01:39-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "97bd0dee87d6",
+  "titulo": "BMX: El equipo de Asabi se presentará en el Argentino",
+  "resumen": "BMX: El equipo de Asabi se presentará en el Argentino Nuevo Diario Web",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSm9BLTUzRFJGTGE2bU8tSEpKTHBoTW9sZkRkUjZpVVBKTVVSM3F5UEhVSE1WWUswWWZDb1NCTHFJUVF1YXpYV3Z5aVluR1p0V3VsVnhDTDlkVGtBWEgzYnJSRWRWSENCTnZRRjQ3bE53TTNfZGhjQkFoelVxT0hkWm45eVdsc3hFUXZIWWl1dFZUZnR6cXdfN3VHTXE0QXZtSGNn?oc=5",
+  "fuente": "Nuevo Diario Web",
+  "deporte": "Ciclismo BMX",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-28T08:00+00:00",
+  "encontrado": "2026-11-30T04:56-03:00",
   "bot": "resultados",
   "noticia": false
  }
