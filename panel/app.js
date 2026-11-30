@@ -82,6 +82,8 @@ async function cargar() {
     estado.agregadosBot = [...(agregados.pendientes || []), ...(agregados.noticias || [])];
     estado.ba = ba;
     estado.manualesBot = manuales.pendientes || [];
+    // multideportivos que suma solo la tarea mensual (data/multideportivos-auto.json): aparecen como cargados a mano
+    estado.multiAuto = (await bajarJSON("multideportivos-auto.json").catch(() => ({}))).pendientes || [];
     estado.medalleros = medalleros;
     estado.doc = doc; estado.corrida = corrida;
     estado.docEventos = doc?.eventos || [];
@@ -221,7 +223,11 @@ function combinar() {
   const doc = estado.docEventos || [];
   // también los que ya estuvieron en el Doc y el agente sacó (publicados/eliminados/vencidos): si no, el de a mano reaparecía
   const refs = new Set([...doc.flatMap((e) => e.refs_panel || []), ...Object.keys(estado.refsVistos || {})]);
-  const filas = estado.manualesBase ?? estado.manualesBot ?? [];
+  const base = estado.manualesBase ?? estado.manualesBot ?? [];
+  // + los multideportivos automáticos, salvo que ya haya uno parecido (cargado a mano o en el Doc): manda el de ustedes
+  const nombre = (t) => String(t || "").split(/\s+en\s+|,|\(/i)[0]; // sin sede ni fechas: "Juegos Panamericanos Lima 2027"
+  const yaEstan = [...base.filter((f) => String(f.detalle || "").startsWith("[MULTIDEPORTIVO]")), ...doc.filter((e) => e.multideportivo || e.esMulti)];
+  const filas = [...base, ...(estado.multiAuto || []).filter((a) => !parecidos(nombre(a.titulo), "", yaEstan, (x) => nombre(x.titulo || x.evento)).length)];
   // cargados a mano: desaparecen cuando el agente los pasa al Doc (Ref panel) o 5 días después de su fecha final
   const manuales = filas.map(aEvento).filter((m) => !refs.has(m.ref) && !(m.etiqueta !== "agenda" && fechaFin(m.fechas) < Date.now() - DIAS_VISIBLE * 864e5));
   // datos agregados desde el panel ("+ Agregar dato"): se suman al final del evento hasta que el agente los pasa al Doc
