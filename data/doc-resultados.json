@@ -1,7 +1,1106 @@
 {
- "leido": "2026-11-29T11:08-03:00",
- "actualizado_doc": "29/11/2026 10:55",
+ "leido": "2026-11-30T00:04-03:00",
+ "actualizado_doc": "29/11/2026 23:15",
  "eventos": [
+  {
+   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
+   "deporte": "RUGBY 7",
+   "evento": "HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/",
+       "href": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s arrancan la temporada en Dubái"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/"
+      },
+      {
+       "t": " (Fixture)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Grupo A con Sudáfrica, Estados Unidos y Australia",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariouno.com.ar/ovacion/rugby/como-les-fue-los-pumas-7s-la-jornada-inicial-del-seven-dubai-n1620804",
+       "href": "https://www.diariouno.com.ar/ovacion/rugby/como-les-fue-los-pumas-7s-la-jornada-inicial-del-seven-dubai-n1620804"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 26-19 a Sudáfrica (Luciano González x3 y Matteo Graziano; conversiones de Santiago Vera Feld x2 y Santiago Mare)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 35-24 a Estados Unidos (Luciano González x2, Matteo Graziano, Santiago Vera Feld y Martiniano Arrieta; Vera Feld convirtió las 5) (Creo: La Nación lo da 35-26)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-superaron-a-australia-y-quedaron-primeros-en-el-grupo-en-el-seven-de-dubai-nid28112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-superaron-a-australia-y-quedaron-primeros-en-el-grupo-en-el-seven-de-dubai-nid28112026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 26-17 a Australia (Santino Zangara, Luciano González, Sebastián Dubuc y Marcos Moneta). Luciano González llegó a 190 tries en el Circuito Mundial"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s terminaron 1° del Grupo A, invictos, y "
+      },
+      {
+       "t": "CLASIFICARON A SEMIS",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-del-seven-de-dubai-ante-fiji-nid29112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-del-seven-de-dubai-ante-fiji-nid29112026/"
+      },
+      {
+       "t": " (Resultado semis)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Semis",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 15-12 a Francia (Luciano González x2 y Marcos Moneta) y "
+      },
+      {
+       "t": "CLASIFICÓ A LA FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final vs Fiyi (domingo 29/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.svns.com/en/news/1049926/fiji-claim-dubai-crown-with-thrilling-final-victory-over-argentina",
+       "href": "https://www.svns.com/en/news/1049926/fiji-claim-dubai-crown-with-thrilling-final-victory-over-argentina"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s lograron la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " tras perder la final 21-14 vs Fiyi (tries de Santino Zangara y Santiago Vera Feld). Argentina ganaba en el 2° tiempo y Fiyi lo dio vuelta con un try en la última jugada"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Próxima etapa: Ciudad del Cabo, el 5 y 6/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/"
+      },
+      {
+       "t": " (Plantel)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Plantel",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Luca Juliano, Santiago Mare, Marcos Moneta, Joaquín Pellandini, Gregorio Pérez Pardo, Santiago Vera Feld y Santino Zangara. DT: Santiago Gómez Cora"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: Fox Sports y Disney+ Premium "
+      },
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/"
+      }
+     ]
+    }
+   ],
+   "id": "6e4c0acfdf32",
+   "version": "d678efaa94",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "RUGBY - NATIONS CHAMPIONSHIP",
+   "deporte": "RUGBY",
+   "evento": "NATIONS CHAMPIONSHIP",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Torneo de 12 equipos divididos en 2 zonas, donde ARG integra la zona SUR (la de los equipos no europeos) y juega 6 partidos contra los de la zona NORTE (los europeos del 6 Naciones)."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "De visitante:"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://442.perfil.com/noticias/rugby/los-pumas-perdieron-42-12-ante-irlanda-en-dublin-por-el-nations-championship.phtml",
+       "href": "https://442.perfil.com/noticias/rugby/los-pumas-perdieron-42-12-ante-irlanda-en-dublin-por-el-nations-championship.phtml"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "06-11 Vs Irlanda: perdió 42-12 en Dublín (Mateo Carreras x2)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.0223.com.ar/nota/2026-11-14-10-46-0-los-pumas-sobrevivieron-a-un-final-increible-en-italia-y-se-llevaron-un-triunfazo",
+       "href": "https://www.0223.com.ar/nota/2026-11-14-10-46-0-los-pumas-sobrevivieron-a-un-final-increible-en-italia-y-se-llevaron-un-triunfazo"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "14-11 Vs Italia: ganó 19-14 en Génova (tries de Bautista Bernasconi, Rodrigo Isgró y Mateo Carreras; 2 conversiones de Tomás Albornoz)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.adnsur.com.ar/deportes/los-pumas-se-derrumbaron-ante-francia--45-17-y-jugaran-por-el-septimo-puesto-del-nations-championship_a6b02382bfd7203bb626680aa",
+       "href": "https://www.adnsur.com.ar/deportes/los-pumas-se-derrumbaron-ante-francia--45-17-y-jugaran-por-el-septimo-puesto-del-nations-championship_a6b02382bfd7203bb626680aa"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "21-11 Vs Francia: perdió 45-17 en el Stade de France (tries de Justo Piccardo y Pablo Matera, 2 conversiones de Tomás Albornoz). Iba 14-10 abajo al descanso. Roja para Mayco Vivas y amarilla para Julián Montoya"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina cerró 4° de la conferencia Sur con 11 pts y juega por el 7° puesto"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://lapostadiario.com/los-pumas-plagados-de-bajas-se-aferran-a-escocia-para-cerrar-un-ano-gris-en-el-nations-championship/",
+       "href": "https://lapostadiario.com/los-pumas-plagados-de-bajas-se-aferran-a-escocia-para-cerrar-un-ano-gris-en-el-nations-championship/"
+      },
+      {
+       "t": " (Previa)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cba24n.com.ar/deportes/los-pumas-cierran-el-ano-ante-escocia--equipo-confirmado-y-hora-del-partido_a6b098012ac9a07069d072832",
+       "href": "https://www.cba24n.com.ar/deportes/los-pumas-cierran-el-ano-ante-escocia--equipo-confirmado-y-hora-del-partido_a6b098012ac9a07069d072832"
+      },
+      {
+       "t": " (Equipo y horario)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "7° puesto vs Escocia en Twickenham (Londres) (domingo 29/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Titulares: Rodrigo Martínez, Julián Montoya (C), Francisco Moreno, Guido Petti, Pedro Rubiolo, Juan Martín González, Joaquín Moro, Juan Martín Scelzo, Gonzalo García, Tomás Albornoz, Ignacio Mendy, Faustino Sánchez Valarolo, Lucio Cinti, Rodrigo Isgró y Gerónimo Prisciantelli"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bajas: Mayco Vivas (suspendido por la roja), Pablo Matera (motivos personales), Boris Wenger, Mateo Carreras, Santiago Chocobares y Bautista Delguy (lesionados). Julián Montoya en protocolo de conmoción. 14 bajas en toda la gira"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.losandes.com.ar/deportes/los-pumas-cerraron-el-nations-championship-una-victoria-escocia-y-terminaron-septimos-n6016003",
+       "href": "https://www.losandes.com.ar/deportes/los-pumas-cerraron-el-nations-championship-una-victoria-escocia-y-terminaron-septimos-n6016003"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 34-26 a Escocia y terminó 7° del Nations Championship. Fueron 5 tries: Ignacio Mendy, Rodrigo Isgró, Julián Montoya y Juan Martín Scelzo (su primer try con Los Pumas), entre otros. Amarilla para Rodrigo Martínez"
+      }
+     ]
+    }
+   ],
+   "id": "de102f71eab3",
+   "version": "21532053a3",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
+   "deporte": "BÁSQUET",
+   "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/",
+       "href": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se juega en el Espacio DAM de Zárate (iba a ser en Mar del Plata)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.rosario3.com/deportes/basquet-con-campazzo-laprovittola-y-un-rosarino-la-seleccion-argentina-presento-su-prelista-para-la-ventana-de-noviembre-20261118-0058.html",
+       "href": "https://www.rosario3.com/deportes/basquet-con-campazzo-laprovittola-y-un-rosarino-la-seleccion-argentina-presento-su-prelista-para-la-ventana-de-noviembre-20261118-0058.html"
+      },
+      {
+       "t": " (Horarios y prelista)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Bahamas (jueves 26/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/",
+       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 102-65 a Bahamas (Gonzalo Corbalán 20, Alex Negrete 15, Marcos 14, Juan Pablo Vaulet 13 y 9 rebotes, Nicolás Laprovittola 10) y quedó a un triunfo de clasificarse al Mundial"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Canadá (domingo 29/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-volvera-a-jugar-el-mundial-de-basquetbol-le-gano-a-canada-y-se-clasifico-a-nid29112026/",
+       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-volvera-a-jugar-el-mundial-de-basquetbol-le-gano-a-canada-y-se-clasifico-a-nid29112026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 85-68 a Canadá (Nicolás Laprovittola 15 y 8 asistencias, Gonzalo Corbalán 13, Nicolás Brussino 12 y Francisco Cáffaro 10 y 9 rebotes) y "
+      },
+      {
+       "t": "CLASIFICÓ AL MUNDIAL QATAR 2027",
+       "b": true
+      },
+      {
+       "t": ". Vuelve a un Mundial después de quedarse afuera en 2023"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Próxima ventana (ya clasificado): vs Puerto Rico el viernes 26/2/2027 y vs Bahamas el lunes 1/3/2027"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Prelista de 24 de Pablo Prigioni con Facundo Campazzo, Nicolás Laprovittola, Leandro Bolmaro, Nicolás Brussino, Luca y José Vildoza, Juan Pablo Vaulet, Leonardo Dato, Francisco y Alejo Cáffaro, Juan Gallizzi y Gabriel Fernández, entre otros"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-de-basquetbol-llega-a-zarate-por-primera-vez-para-buscar-la-clasificacion-al-nid26112026/",
+       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-de-basquetbol-llega-a-zarate-por-primera-vez-para-buscar-la-clasificacion-al-nid26112026/"
+      },
+      {
+       "t": " (Plantel)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Plantel para Bahamas y Canadá",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gonzalo Bressan, Nicolás Brussino, Agustín Cáffaro, Francisco Cáffaro, Gonzalo Corbalán, Martiniano Dato, Nicolás Laprovittola, Carlos Rivero, Leonardo Lema, Juan Ignacio Marcos, Alex Negrete, Juan Pablo Vaulet y José Vildoza (son 13, uno queda afuera de cada partido)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: TyC Sports y DSports "
+      },
+      {
+       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/",
+       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2d1d6986"
+   ],
+   "id": "a3a1e029406d",
+   "version": "68a0f0c8b4",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS",
+   "deporte": "FÚTBOL TALLA BAJA",
+   "evento": "MUNDIAL EN MARRUECOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/24/la-seleccion-argentina-de-talla-baja-goleo-5-1-a-brasil-y-se-clasifico-a-los-cuartos-de-final-del-mundial-el-particular-festejo/",
+       "href": "https://www.infobae.com/deportes/2026/11/24/la-seleccion-argentina-de-talla-baja-goleo-5-1-a-brasil-y-se-clasifico-a-los-cuartos-de-final-del-mundial-el-particular-festejo/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina es la campeona del mundo vigente (ganó la 1° edición en 2023). Son 16 selecciones en 4 grupos y los dos primeros de cada uno pasan a 4tos"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fase de grupos",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 5-0 a Jordania"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 3-1 a Irak (Martín Antúnez x3)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 5-1 a Brasil (Lucas Deamigo x4 y Martín Antúnez)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Terminó 1° de su grupo con puntaje ideal: 9 puntos, 13 goles a favor y 2 en contra"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://agenciafe.com/nota/404455-Argentina-choca-ante-Egipto-por-un-lugar-en-semifinales",
+       "href": "https://agenciafe.com/nota/404455-Argentina-choca-ante-Egipto-por-un-lugar-en-semifinales"
+      },
+      {
+       "t": " (Previa)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/27/argentina-elimino-3-2-a-egipto-y-avanzo-a-las-semifinales-del-mundial-de-talla-baja-el-caotico-cierre-con-empujones-e-insultos/",
+       "href": "https://www.infobae.com/deportes/2026/11/27/argentina-elimino-3-2-a-egipto-y-avanzo-a-las-semifinales-del-mundial-de-talla-baja-el-caotico-cierre-con-empujones-e-insultos/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos de final",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 3-2 a Egipto en Rabat el jueves 26/11 (Martín Antúnez, Catriel Brassesco y Facundo Rojas de cabeza en el cierre). Iba 2-1 abajo en el primer tiempo y el arquero Cristian Soto le atajó un penal a Egipto en el final. El partido terminó con incidentes: un jugador egipcio intentó agredir a los argentinos en el festejo"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://d10.ultimahora.com/los-karape-van-por-el-boleto-a-la-final",
+       "href": "https://d10.ultimahora.com/los-karape-van-por-el-boleto-a-la-final"
+      },
+      {
+       "t": " (Previa semis)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.unoentrerios.com.ar/ovacion/argentina-perdio-paraguay-y-jugara-el-tercer-puesto-el-mundial-talla-baja-n10294641.html",
+       "href": "https://www.unoentrerios.com.ar/ovacion/argentina-perdio-paraguay-y-jugara-el-tercer-puesto-el-mundial-talla-baja-n10294641.html"
+      },
+      {
+       "t": " (Resultado semis)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Semis vs Paraguay (viernes 27/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 4-1 vs Paraguay y se quedó sin chance de defender el título. Descontó Martín Antúnez cuando iba 2-0 abajo"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://eju.tv/2026/11/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja/",
+       "href": "https://eju.tv/2026/11/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja/"
+      },
+      {
+       "t": " (3er puesto)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "3er puesto vs Bolivia (domingo 29/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://diez.bo/futbol/bolivia-va-por-el-bronce-ante-argentina-y-quiere-cerrar-el-mundial-en-el-podio_1795907774",
+       "href": "https://diez.bo/futbol/bolivia-va-por-el-bronce-ante-argentina-y-quiere-cerrar-el-mundial-en-el-podio_1795907774"
+      },
+      {
+       "t": " (Previa)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diarioellibertador.com.ar/argentina-se-subio-al-podio-en-el-mundial-de-talla-baja-ante-la-no-presentacion-de-bolivia/",
+       "href": "https://www.diarioellibertador.com.ar/argentina-se-subio-al-podio-en-el-mundial-de-talla-baja-ante-la-no-presentacion-de-bolivia/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": ": Bolivia no se presentó al partido (en protesta por la suspensión de uno de sus jugadores) y se le dio el triunfo 3-0 a Argentina"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Paraguay se consagró campeón tras ganarle 7-2 a Marruecos en la final"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "779d361e"
+   ],
+   "id": "52871f18efdc",
+   "version": "fe921e1c57",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
+   "deporte": "FÚTBOL",
+   "evento": "AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-femenina-hizo-historia-derroto-por-primera-vez-a-alemania-en-la-reinauguracion-del-estadio-de-la-plata/",
+       "href": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-femenina-hizo-historia-derroto-por-primera-vez-a-alemania-en-la-reinauguracion-del-estadio-de-la-plata/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Selección femenina le ganó 2-1 a Alemania el domingo 29/11 en el Estadio Único de La Plata (Agostina Holzheier a los 43' y Maricel Pereyra a los 57'; para Alemania había abierto Sjoeke Nüsken a los 30'). Fue el primer triunfo de la historia ante Alemania, con más de 20.000 personas en la reinauguración del estadio"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Uruguay el viernes 4/12",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "97682b19"
+   ],
+   "id": "b533ebd242c4",
+   "version": "bae836f2d0",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
+   "deporte": "BMX FREESTYLE",
+   "evento": "COPA DEL MUNDO EN SAKAI, JAPÓN",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.uci.org/competition-hub/2026-uci-bmx-freestyle-world-cup-park-and-flatland/19nvb2ERrb8zJiGcehM38w",
+       "href": "https://www.uci.org/competition-hub/2026-uci-bmx-freestyle-world-cup-park-and-flatland/19nvb2ERrb8zJiGcehM38w"
+      },
+      {
+       "t": " (UCI)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Park Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Manuel Turone ("
+      },
+      {
+       "t": "https://www.instagram.com/manu_turone/",
+       "href": "https://www.instagram.com/manu_turone/"
+      },
+      {
+       "t": ") fue 18° en la clasificación con 76.20 puntos y "
+      },
+      {
+       "t": "CLASIFICÓ A LA SEMIFINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras la semifinal terminó 23° en la clasificación final"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "c4ef77e2",
+    "d1b5873b",
+    "bd929914"
+   ],
+   "id": "78530b96ebb7",
+   "version": "55e68a627a",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corrió el 28 y 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?raceid=131584&sectorcode=AL&competitorid=194678&use_local_time=0",
+       "href": "https://www.fis-ski.com/DB/general/results.html?raceid=131584&sectorcode=AL&competitorid=194678&use_local_time=0"
+      },
+      {
+       "t": " (Resultados Gigante)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Gigante Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francesca Baruzzi Farriol ("
+      },
+      {
+       "t": "https://www.instagram.com/franbaruzzi/",
+       "href": "https://www.instagram.com/franbaruzzi/"
+      },
+      {
+       "t": ") fue 28° con un tiempo de 2:09.47. Es su mejor resultado personal en una Copa del Mundo"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compitió Francesca Baruzzi Farriol ("
+      },
+      {
+       "t": "https://www.instagram.com/franbaruzzi/",
+       "href": "https://www.instagram.com/franbaruzzi/"
+      },
+      {
+       "t": ") el domingo 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado del Slalom"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "5e6cd624"
+   ],
+   "id": "8404f3a7d334",
+   "version": "cbce47b182",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
+   "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
+   "deporte": "JUDO",
+   "evento": "EUROPEAN OPEN DE ROMA, ITALIA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.ijf.org/index.php/country/arg",
+       "href": "https://www.ijf.org/index.php/country/arg"
+      },
+      {
+       "t": " (Inscriptos ARG)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió el 28 y 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina tenía 3 judokas inscriptos (2 varones y 1 mujer)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results",
+       "href": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "-70kg Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Belén Tittarelli fue 7°"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los nombres y resultados de los 2 judokas varones y los combates de Tittarelli"
+      }
+     ]
+    }
+   ],
+   "id": "fd616fd33d8c",
+   "version": "34893838a1",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
   {
    "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
    "deporte": "HANDBALL",
@@ -369,11 +1468,61 @@
    "terminado_desde": "2026-11-29"
   },
   {
+   "titulo": "BOXEO - ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
+   "deporte": "BOXEO",
+   "evento": "ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se peleó el sábado 28/11"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Peso Mínimo",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Florencia \"La Avispa\" López ("
+      },
+      {
+       "t": "https://www.instagram.com/florencia_aldana_lopez/",
+       "href": "https://www.instagram.com/florencia_aldana_lopez/"
+      },
+      {
+       "t": ") le ganó a Sibulele Soboois por decisión unánime y subió su récord a 17-0. Con este resultado se acerca a un combate por el título mundial"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "6c1daca5"
+   ],
+   "id": "a819ccc2468a",
+   "version": "123b2211c1",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30"
+  },
+  {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
    "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
    "evento": "COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -438,28 +1587,6 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Stefaniia Soloveva ("
-      },
-      {
-       "t": "https://www.instagram.com/soloveva_s__/",
-       "href": "https://www.instagram.com/soloveva_s__/"
-      },
-      {
-       "t": ") y Lola Ocampo ("
-      },
-      {
-       "t": "https://www.instagram.com/lolaocampoo/",
-       "href": "https://www.instagram.com/lolaocampoo/"
-      },
-      {
-       "t": "). Ya hicieron el programa corto y el sábado 28/11 compiten en el programa largo"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
@@ -475,19 +1602,14 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "En Junior Femenino, Stefaniia Soloveva es 12° con 34.50 puntos y Lola Ocampo 28° con 17.05 (Creo que es la clasificación tras el programa corto)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: YouTube de la Federación Mexicana "
+       "t": "En Junior Femenino, Stefaniia Soloveva ("
       },
       {
-       "t": "https://www.youtube.com/@femepashidi",
-       "href": "https://www.youtube.com/@femepashidi"
+       "t": "https://www.instagram.com/soloveva_s__/",
+       "href": "https://www.instagram.com/soloveva_s__/"
+      },
+      {
+       "t": ") terminó 16° con 75.00 puntos (12° en el programa corto y 25° en el largo)"
       }
      ]
     },
@@ -495,7 +1617,14 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan confirmar los puntajes finales (tras el programa largo) de Stefaniia Soloveva y Lola Ocampo"
+       "t": "Lola Ocampo ("
+      },
+      {
+       "t": "https://www.instagram.com/lolaocampoo/",
+       "href": "https://www.instagram.com/lolaocampoo/"
+      },
+      {
+       "t": ") terminó 28° con 50.70 puntos (28° en el corto y en el largo)"
       }
      ]
     }
@@ -505,7 +1634,7 @@
     "c6e4bd1a"
    ],
    "id": "4fbf664ae03e",
-   "version": "2c609af774",
+   "version": "dee2c7f29b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29"
   },
@@ -514,7 +1643,7 @@
    "deporte": "CLAVADOS",
    "evento": "COPA CONSADA EN JOÃO PESSOA, BRASIL",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -608,20 +1737,45 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Trampolín 3m Femenino Senior",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta confirmar si las argentinas compitieron en otras pruebas y link de resultados"
+       "t": "Azul Chiorazzo ("
+      },
+      {
+       "t": "https://www.instagram.com/azulchiorazzo/",
+       "href": "https://www.instagram.com/azulchiorazzo/"
+      },
+      {
+       "t": ") logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
       }
      ]
     }
    ],
    "refs_panel": [
     "e5b34f6a",
-    "82b660f2"
+    "82b660f2",
+    "6e9be882",
+    "d614a160"
    ],
    "id": "f3cfad5fd630",
-   "version": "310b2df88c",
+   "version": "5bc2aefd8c",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29"
   },
@@ -834,7 +1988,8 @@
    "id": "1683acdc480f",
    "version": "8e48d816b2",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25"
+   "terminado_desde": "2026-11-25",
+   "vencido": true
   },
   {
    "titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
@@ -1172,7 +2327,8 @@
    "id": "350ac4239230",
    "version": "e37793dcf2",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25"
+   "terminado_desde": "2026-11-25",
+   "vencido": true
   },
   {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN GURGL, AUSTRIA",
@@ -1227,154 +2383,8 @@
    "id": "62a1f09b395b",
    "version": "04e935d202",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25"
-  },
-  {
-   "titulo": "RUGBY - NATIONS CHAMPIONSHIP (06 al 29 de noviembre)",
-   "deporte": "RUGBY",
-   "evento": "NATIONS CHAMPIONSHIP",
-   "fechas": "06 al 29 de noviembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Torneo de 12 equipos divididos en 2 zonas, donde ARG integra la zona SUR (la de los equipos no europeos) y juega 6 partidos contra los de la zona NORTE (los europeos del 6 Naciones)."
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "De visitante:"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://442.perfil.com/noticias/rugby/los-pumas-perdieron-42-12-ante-irlanda-en-dublin-por-el-nations-championship.phtml",
-       "href": "https://442.perfil.com/noticias/rugby/los-pumas-perdieron-42-12-ante-irlanda-en-dublin-por-el-nations-championship.phtml"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "06-11 Vs Irlanda: perdió 42-12 en Dublín (Mateo Carreras x2)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.0223.com.ar/nota/2026-11-14-10-46-0-los-pumas-sobrevivieron-a-un-final-increible-en-italia-y-se-llevaron-un-triunfazo",
-       "href": "https://www.0223.com.ar/nota/2026-11-14-10-46-0-los-pumas-sobrevivieron-a-un-final-increible-en-italia-y-se-llevaron-un-triunfazo"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "14-11 Vs Italia: ganó 19-14 en Génova (tries de Bautista Bernasconi, Rodrigo Isgró y Mateo Carreras; 2 conversiones de Tomás Albornoz)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.adnsur.com.ar/deportes/los-pumas-se-derrumbaron-ante-francia--45-17-y-jugaran-por-el-septimo-puesto-del-nations-championship_a6b02382bfd7203bb626680aa",
-       "href": "https://www.adnsur.com.ar/deportes/los-pumas-se-derrumbaron-ante-francia--45-17-y-jugaran-por-el-septimo-puesto-del-nations-championship_a6b02382bfd7203bb626680aa"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "21-11 Vs Francia: perdió 45-17 en el Stade de France (tries de Justo Piccardo y Pablo Matera, 2 conversiones de Tomás Albornoz). Iba 14-10 abajo al descanso. Roja para Mayco Vivas y amarilla para Julián Montoya"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina cerró 4° de la conferencia Sur con 11 pts y juega por el 7° puesto"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://lapostadiario.com/los-pumas-plagados-de-bajas-se-aferran-a-escocia-para-cerrar-un-ano-gris-en-el-nations-championship/",
-       "href": "https://lapostadiario.com/los-pumas-plagados-de-bajas-se-aferran-a-escocia-para-cerrar-un-ano-gris-en-el-nations-championship/"
-      },
-      {
-       "t": " (Previa)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cba24n.com.ar/deportes/los-pumas-cierran-el-ano-ante-escocia--equipo-confirmado-y-hora-del-partido_a6b098012ac9a07069d072832",
-       "href": "https://www.cba24n.com.ar/deportes/los-pumas-cierran-el-ano-ante-escocia--equipo-confirmado-y-hora-del-partido_a6b098012ac9a07069d072832"
-      },
-      {
-       "t": " (Equipo y horario)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "7° puesto vs Escocia en Twickenham (Londres) el domingo 29/11 a las 10:10hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Titulares: Rodrigo Martínez, Julián Montoya (C), Francisco Moreno, Guido Petti, Pedro Rubiolo, Juan Martín González, Joaquín Moro, Juan Martín Scelzo, Gonzalo García, Tomás Albornoz, Ignacio Mendy, Faustino Sánchez Valarolo, Lucio Cinti, Rodrigo Isgró y Gerónimo Prisciantelli"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Bajas: Mayco Vivas (suspendido por la roja), Pablo Matera (motivos personales), Boris Wenger, Mateo Carreras, Santiago Chocobares y Bautista Delguy (lesionados). Julián Montoya en protocolo de conmoción. 14 bajas en toda la gira"
-      }
-     ]
-    }
-   ],
-   "id": "de102f71eab3",
-   "version": "263089791b",
-   "publicado_en_doc": false
+   "terminado_desde": "2026-11-25",
+   "vencido": true
   },
   {
    "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
@@ -1569,210 +2579,6 @@
    ],
    "id": "da9041c32bff",
    "version": "3699a273f0",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS (fechas a confirmar)",
-   "deporte": "FÚTBOL TALLA BAJA",
-   "evento": "MUNDIAL EN MARRUECOS (fechas a confirmar)",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/deportes/2026/11/24/la-seleccion-argentina-de-talla-baja-goleo-5-1-a-brasil-y-se-clasifico-a-los-cuartos-de-final-del-mundial-el-particular-festejo/",
-       "href": "https://www.infobae.com/deportes/2026/11/24/la-seleccion-argentina-de-talla-baja-goleo-5-1-a-brasil-y-se-clasifico-a-los-cuartos-de-final-del-mundial-el-particular-festejo/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina es la campeona del mundo vigente (ganó la 1° edición en 2023). Son 16 selecciones en 4 grupos y los dos primeros de cada uno pasan a 4tos"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Fase de grupos",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 5-0 a Jordania"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 3-1 a Irak (Martín Antúnez x3)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 5-1 a Brasil (Lucas Deamigo x4 y Martín Antúnez)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Terminó 1° de su grupo con puntaje ideal: 9 puntos, 13 goles a favor y 2 en contra"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://agenciafe.com/nota/404455-Argentina-choca-ante-Egipto-por-un-lugar-en-semifinales",
-       "href": "https://agenciafe.com/nota/404455-Argentina-choca-ante-Egipto-por-un-lugar-en-semifinales"
-      },
-      {
-       "t": " (Previa)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/deportes/2026/11/27/argentina-elimino-3-2-a-egipto-y-avanzo-a-las-semifinales-del-mundial-de-talla-baja-el-caotico-cierre-con-empujones-e-insultos/",
-       "href": "https://www.infobae.com/deportes/2026/11/27/argentina-elimino-3-2-a-egipto-y-avanzo-a-las-semifinales-del-mundial-de-talla-baja-el-caotico-cierre-con-empujones-e-insultos/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "4tos de final",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 3-2 a Egipto en Rabat el jueves 26/11 (Martín Antúnez, Catriel Brassesco y Facundo Rojas de cabeza en el cierre). Iba 2-1 abajo en el primer tiempo y el arquero Cristian Soto le atajó un penal a Egipto en el final. El partido terminó con incidentes: un jugador egipcio intentó agredir a los argentinos en el festejo"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://d10.ultimahora.com/los-karape-van-por-el-boleto-a-la-final",
-       "href": "https://d10.ultimahora.com/los-karape-van-por-el-boleto-a-la-final"
-      },
-      {
-       "t": " (Previa semis)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.unoentrerios.com.ar/ovacion/argentina-perdio-paraguay-y-jugara-el-tercer-puesto-el-mundial-talla-baja-n10294641.html",
-       "href": "https://www.unoentrerios.com.ar/ovacion/argentina-perdio-paraguay-y-jugara-el-tercer-puesto-el-mundial-talla-baja-n10294641.html"
-      },
-      {
-       "t": " (Resultado semis)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Semis vs Paraguay (viernes 27/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 4-1 vs Paraguay y se quedó sin chance de defender el título. Descontó Martín Antúnez cuando iba 2-0 abajo"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://eju.tv/2026/11/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja/",
-       "href": "https://eju.tv/2026/11/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja/"
-      },
-      {
-       "t": " (3er puesto)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "3er puesto vs Bolivia el domingo 29/11",
-       "b": true
-      },
-      {
-       "t": ". Bolivia amenazó con no presentarse por la suspensión de uno de sus jugadores. La final es Paraguay vs Marruecos"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://diez.bo/futbol/bolivia-va-por-el-bronce-ante-argentina-y-quiere-cerrar-el-mundial-en-el-podio_1795907774",
-       "href": "https://diez.bo/futbol/bolivia-va-por-el-bronce-ante-argentina-y-quiere-cerrar-el-mundial-en-el-podio_1795907774"
-      },
-      {
-       "t": " (Previa)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El partido se estima para las 13hs de Argentina (Creo)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "779d361e"
-   ],
-   "id": "52871f18efdc",
-   "version": "946caa5068",
    "publicado_en_doc": false
   },
   {
@@ -2257,214 +3063,6 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA (26 y 29 de noviembre)",
-   "deporte": "BÁSQUET",
-   "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
-   "fechas": "26 y 29 de noviembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/",
-       "href": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se juega en el Espacio DAM de Zárate (iba a ser en Mar del Plata)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.rosario3.com/deportes/basquet-con-campazzo-laprovittola-y-un-rosarino-la-seleccion-argentina-presento-su-prelista-para-la-ventana-de-noviembre-20261118-0058.html",
-       "href": "https://www.rosario3.com/deportes/basquet-con-campazzo-laprovittola-y-un-rosarino-la-seleccion-argentina-presento-su-prelista-para-la-ventana-de-noviembre-20261118-0058.html"
-      },
-      {
-       "t": " (Horarios y prelista)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Bahamas (jueves 26/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/",
-       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 102-65 a Bahamas (Gonzalo Corbalán 20, Alex Negrete 15, Marcos 14, Juan Pablo Vaulet 13 y 9 rebotes, Nicolás Laprovittola 10) y quedó a un triunfo de clasificarse al Mundial"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "vs Canadá el domingo 29/11 a las 18:10hs",
-       "b": true
-      },
-      {
-       "t": ": si gana, "
-      },
-      {
-       "t": "CLASIFICA AL MUNDIAL QATAR 2027",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Prelista de 24 de Pablo Prigioni con Facundo Campazzo, Nicolás Laprovittola, Leandro Bolmaro, Nicolás Brussino, Luca y José Vildoza, Juan Pablo Vaulet, Leonardo Dato, Francisco y Alejo Cáffaro, Juan Gallizzi y Gabriel Fernández, entre otros"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina llega con 6 victorias y 2 derrotas. Si gana los dos partidos se clasifica directo al Mundial; también puede clasificarse ganándole a Bahamas si Panamá le gana a Bahamas en esta ventana"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-de-basquetbol-llega-a-zarate-por-primera-vez-para-buscar-la-clasificacion-al-nid26112026/",
-       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-de-basquetbol-llega-a-zarate-por-primera-vez-para-buscar-la-clasificacion-al-nid26112026/"
-      },
-      {
-       "t": " (Plantel)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Plantel para Bahamas y Canadá",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gonzalo Bressan, Nicolás Brussino, Agustín Cáffaro, Francisco Cáffaro, Gonzalo Corbalán, Martiniano Dato, Nicolás Laprovittola, Carlos Rivero, Leonardo Lema, Juan Ignacio Marcos, Alex Negrete, Juan Pablo Vaulet y José Vildoza (son 13, uno queda afuera de cada partido)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: TyC Sports y DSports "
-      },
-      {
-       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/",
-       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-no-sintio-las-ausencias-barrio-a-bahamas-y-quedo-a-un-paso-de-volver-a-jugar-nid26112026/"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "2d1d6986"
-   ],
-   "id": "a3a1e029406d",
-   "version": "28e2ff352b",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN (26 al 29 de noviembre)",
-   "deporte": "BMX FREESTYLE",
-   "evento": "COPA DEL MUNDO EN SAKAI, JAPÓN",
-   "fechas": "26 al 29 de noviembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.uci.org/competition-hub/2026-uci-bmx-freestyle-world-cup-park-and-flatland/19nvb2ERrb8zJiGcehM38w",
-       "href": "https://www.uci.org/competition-hub/2026-uci-bmx-freestyle-world-cup-park-and-flatland/19nvb2ERrb8zJiGcehM38w"
-      },
-      {
-       "t": " (UCI)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Park Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Manuel Turone ("
-      },
-      {
-       "t": "https://www.instagram.com/manu_turone/",
-       "href": "https://www.instagram.com/manu_turone/"
-      },
-      {
-       "t": ") fue 18° en la clasificación con 76.20 puntos y "
-      },
-      {
-       "t": "CLASIFICÓ A LA SEMIFINAL",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "c4ef77e2"
-   ],
-   "id": "78530b96ebb7",
-   "version": "e5c8f05ac2",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
    "deporte": "PARA BÁDMINTON",
    "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
@@ -2494,270 +3092,6 @@
    ],
    "id": "78b397fb3996",
    "version": "6ed9074ae5",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS (28 al 29 de noviembre)",
-   "deporte": "RUGBY 7",
-   "evento": "HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
-   "fechas": "28 al 29 de noviembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/",
-       "href": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Los Pumas 7s arrancan la temporada en Dubái"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/"
-      },
-      {
-       "t": " (Fixture)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Grupo A con Sudáfrica, Estados Unidos y Australia",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariouno.com.ar/ovacion/rugby/como-les-fue-los-pumas-7s-la-jornada-inicial-del-seven-dubai-n1620804",
-       "href": "https://www.diariouno.com.ar/ovacion/rugby/como-les-fue-los-pumas-7s-la-jornada-inicial-del-seven-dubai-n1620804"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 26-19 a Sudáfrica (Luciano González x3 y Matteo Graziano; conversiones de Santiago Vera Feld x2 y Santiago Mare)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 35-24 a Estados Unidos (Luciano González x2, Matteo Graziano, Santiago Vera Feld y Martiniano Arrieta; Vera Feld convirtió las 5) (Creo: La Nación lo da 35-26)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-superaron-a-australia-y-quedaron-primeros-en-el-grupo-en-el-seven-de-dubai-nid28112026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-superaron-a-australia-y-quedaron-primeros-en-el-grupo-en-el-seven-de-dubai-nid28112026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 26-17 a Australia (Santino Zangara, Luciano González, Sebastián Dubuc y Marcos Moneta). Luciano González llegó a 190 tries en el Circuito Mundial"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Los Pumas 7s terminaron 1° del Grupo A, invictos, y "
-      },
-      {
-       "t": "CLASIFICARON A SEMIS",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-del-seven-de-dubai-ante-fiji-nid29112026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-del-seven-de-dubai-ante-fiji-nid29112026/"
-      },
-      {
-       "t": " (Resultado semis)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Semis",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 15-12 a Francia (Luciano González x2 y Marcos Moneta) y "
-      },
-      {
-       "t": "CLASIFICÓ A LA FINAL",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Final vs Fiyi el domingo 29/11 a las 13:11hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/"
-      },
-      {
-       "t": " (Plantel)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Plantel",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Luca Juliano, Santiago Mare, Marcos Moneta, Joaquín Pellandini, Gregorio Pérez Pardo, Santiago Vera Feld y Santino Zangara. DT: Santiago Gómez Cora"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: Fox Sports y Disney+ Premium "
-      },
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-dubai-por-el-circuito-mundial-2026-2027-nid24112026/"
-      }
-     ]
-    }
-   ],
-   "id": "6e4c0acfdf32",
-   "version": "826558edb5",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA (28 y 29 de noviembre)",
-   "deporte": "JUDO",
-   "evento": "EUROPEAN OPEN DE ROMA, ITALIA",
-   "fechas": "28 y 29 de noviembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ijf.org/index.php/country/arg",
-       "href": "https://www.ijf.org/index.php/country/arg"
-      },
-      {
-       "t": " (Inscriptos ARG)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina tiene 3 judokas inscriptos (2 varones y 1 mujer). Faltan los nombres"
-      }
-     ]
-    }
-   ],
-   "id": "fd616fd33d8c",
-   "version": "acc46ef535",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA (29 de noviembre)",
-   "deporte": "FÚTBOL",
-   "evento": "AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
-   "fechas": "29 de noviembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "vs Alemania el domingo 29/11 a las 19hs",
-       "b": true
-      },
-      {
-       "t": " en el Estadio Único Tricampeones del Mundo - Diego Armando Maradona de La Plata"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "97682b19"
-   ],
-   "id": "b533ebd242c4",
-   "version": "e7bc207d0d",
    "publicado_en_doc": false
   },
   {
@@ -4138,6 +4472,48 @@
    ],
    "id": "7a7ae83319ac",
    "version": "3a7cf95340",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "TENIS - COPA DAVIS 2027: QUALIFIERS ARGENTINA VS ESLOVAQUIA EN ARGENTINA (5 al 7 de febrero de 2027)",
+   "deporte": "TENIS",
+   "evento": "COPA DAVIS 2027: QUALIFIERS ARGENTINA VS ESLOVAQUIA EN ARGENTINA",
+   "fechas": "5 al 7 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.losandes.com.ar/deportes/copa-davis-argentina-recibira-eslovaquia-la-primera-ronda-los-qualifiers-2027-n6016034",
+       "href": "https://www.losandes.com.ar/deportes/copa-davis-argentina-recibira-eslovaquia-la-primera-ronda-los-qualifiers-2027-n6016034"
+      },
+      {
+       "t": " (Sorteo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Primera ronda de los Qualifiers: Argentina es local vs Eslovaquia, en polvo de ladrillo. Se juega el 5-6 o el 6-7/2 (a confirmar). Sede a definir. Capitán: Javier Frana"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Si gana, enfrenta al ganador de Bélgica vs Mónaco"
+      }
+     ]
+    }
+   ],
+   "id": "e4216247aa3e",
+   "version": "e33e669b50",
    "publicado_en_doc": false
   },
   {

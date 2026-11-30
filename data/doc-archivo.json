@@ -720,7 +720,7 @@
    "version": "7b9b49e7e1",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "350ac4239230": {
    "titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
@@ -1093,7 +1093,7 @@
    "id": "37884a6ee621",
    "version": "ca183e7615",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "3f83ee1c3780": {
    "titulo": "FÓRMULA 1 - CIERRE DE TEMPORADA CON FRANCO COLAPINTO (6 de noviembre al 6 de diciembre)",
@@ -1341,7 +1341,7 @@
    "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
    "evento": "COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1406,28 +1406,6 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Stefaniia Soloveva ("
-      },
-      {
-       "t": "https://www.instagram.com/soloveva_s__/",
-       "href": "https://www.instagram.com/soloveva_s__/"
-      },
-      {
-       "t": ") y Lola Ocampo ("
-      },
-      {
-       "t": "https://www.instagram.com/lolaocampoo/",
-       "href": "https://www.instagram.com/lolaocampoo/"
-      },
-      {
-       "t": "). Ya hicieron el programa corto y el sábado 28/11 compiten en el programa largo"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
@@ -1443,19 +1421,14 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "En Junior Femenino, Stefaniia Soloveva es 12° con 34.50 puntos y Lola Ocampo 28° con 17.05 (Creo que es la clasificación tras el programa corto)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: YouTube de la Federación Mexicana "
+       "t": "En Junior Femenino, Stefaniia Soloveva ("
       },
       {
-       "t": "https://www.youtube.com/@femepashidi",
-       "href": "https://www.youtube.com/@femepashidi"
+       "t": "https://www.instagram.com/soloveva_s__/",
+       "href": "https://www.instagram.com/soloveva_s__/"
+      },
+      {
+       "t": ") terminó 16° con 75.00 puntos (12° en el programa corto y 25° en el largo)"
       }
      ]
     },
@@ -1463,7 +1436,14 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan confirmar los puntajes finales (tras el programa largo) de Stefaniia Soloveva y Lola Ocampo"
+       "t": "Lola Ocampo ("
+      },
+      {
+       "t": "https://www.instagram.com/lolaocampoo/",
+       "href": "https://www.instagram.com/lolaocampoo/"
+      },
+      {
+       "t": ") terminó 28° con 50.70 puntos (28° en el corto y en el largo)"
       }
      ]
     }
@@ -1473,17 +1453,17 @@
     "c6e4bd1a"
    ],
    "id": "4fbf664ae03e",
-   "version": "2c609af774",
+   "version": "dee2c7f29b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "52871f18efdc": {
-   "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS (fechas a confirmar)",
+   "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS",
    "deporte": "FÚTBOL TALLA BAJA",
-   "evento": "MUNDIAL EN MARRUECOS (fechas a confirmar)",
+   "evento": "MUNDIAL EN MARRUECOS",
    "fechas": null,
-   "etiqueta": "en_curso",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1643,14 +1623,11 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "sub",
      "partes": [
       {
-       "t": "3er puesto vs Bolivia el domingo 29/11",
+       "t": "3er puesto vs Bolivia (domingo 29/11)",
        "b": true
-      },
-      {
-       "t": ". Bolivia amenazó con no presentarse por la suspensión de uno de sus jugadores. La final es Paraguay vs Marruecos"
       }
      ]
     },
@@ -1667,10 +1644,37 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diarioellibertador.com.ar/argentina-se-subio-al-podio-en-el-mundial-de-talla-baja-ante-la-no-presentacion-de-bolivia/",
+       "href": "https://www.diarioellibertador.com.ar/argentina-se-subio-al-podio-en-el-mundial-de-talla-baja-ante-la-no-presentacion-de-bolivia/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "El partido se estima para las 13hs de Argentina (Creo)"
+       "t": "Argentina logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": ": Bolivia no se presentó al partido (en protesta por la suspensión de uno de sus jugadores) y se le dio el triunfo 3-0 a Argentina"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Paraguay se consagró campeón tras ganarle 7-2 a Marruecos en la final"
       }
      ]
     }
@@ -1679,9 +1683,10 @@
     "779d361e"
    ],
    "id": "52871f18efdc",
-   "version": "946caa5068",
+   "version": "fe921e1c57",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "55fa6f0b3b60": {
    "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
@@ -1820,7 +1825,7 @@
    "version": "5e3102482a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "5dc4078d3657": {
    "titulo": "TENIS ADAPTADO - WHEELCHAIR SINGLES FINALS (MASTERS) EN BARCELONA, ESPAÑA",
@@ -1970,11 +1975,11 @@
    "visto": "2026-11-29"
   },
   "6e4c0acfdf32": {
-   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS (28 al 29 de noviembre)",
+   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "deporte": "RUGBY 7",
    "evento": "HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
-   "fechas": "28 al 29 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -2116,7 +2121,43 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Final vs Fiyi el domingo 29/11 a las 13:11hs",
+       "t": "Final vs Fiyi (domingo 29/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.svns.com/en/news/1049926/fiji-claim-dubai-crown-with-thrilling-final-victory-over-argentina",
+       "href": "https://www.svns.com/en/news/1049926/fiji-claim-dubai-crown-with-thrilling-final-victory-over-argentina"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s lograron la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " tras perder la final 21-14 vs Fiyi (tries de Santino Zangara y Santiago Vera Feld). Argentina ganaba en el 2° tiempo y Fiyi lo dio vuelta con un try en la última jugada"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Próxima etapa: Ciudad del Cabo, el 5 y 6/12",
        "b": true
       }
      ]
@@ -2167,9 +2208,10 @@
     }
    ],
    "id": "6e4c0acfdf32",
-   "version": "826558edb5",
+   "version": "d678efaa94",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "7749c05218ce": {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
@@ -2427,14 +2469,14 @@
    "id": "7749c05218ce",
    "version": "4e17bfdd8a",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "78530b96ebb7": {
-   "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN (26 al 29 de noviembre)",
+   "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
    "deporte": "BMX FREESTYLE",
    "evento": "COPA DEL MUNDO EN SAKAI, JAPÓN",
-   "fechas": "26 al 29 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -2477,15 +2519,26 @@
        "b": true
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras la semifinal terminó 23° en la clasificación final"
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "c4ef77e2"
+    "c4ef77e2",
+    "d1b5873b",
+    "bd929914"
    ],
    "id": "78530b96ebb7",
-   "version": "e5c8f05ac2",
+   "version": "55e68a627a",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "78b397fb3996": {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
@@ -2518,7 +2571,102 @@
    "id": "78b397fb3996",
    "version": "6ed9074ae5",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
+  },
+  "8404f3a7d334": {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corrió el 28 y 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?raceid=131584&sectorcode=AL&competitorid=194678&use_local_time=0",
+       "href": "https://www.fis-ski.com/DB/general/results.html?raceid=131584&sectorcode=AL&competitorid=194678&use_local_time=0"
+      },
+      {
+       "t": " (Resultados Gigante)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Gigante Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francesca Baruzzi Farriol ("
+      },
+      {
+       "t": "https://www.instagram.com/franbaruzzi/",
+       "href": "https://www.instagram.com/franbaruzzi/"
+      },
+      {
+       "t": ") fue 28° con un tiempo de 2:09.47. Es su mejor resultado personal en una Copa del Mundo"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compitió Francesca Baruzzi Farriol ("
+      },
+      {
+       "t": "https://www.instagram.com/franbaruzzi/",
+       "href": "https://www.instagram.com/franbaruzzi/"
+      },
+      {
+       "t": ") el domingo 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado del Slalom"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "5e6cd624"
+   ],
+   "id": "8404f3a7d334",
+   "version": "cbce47b182",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "8732aea1ca0a": {
    "titulo": "FLAG FOOTBALL - PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
@@ -2552,7 +2700,7 @@
    "id": "8732aea1ca0a",
    "version": "aeaa6e6544",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "9aac4f5ebb84": {
    "titulo": "TENIS - BILLIE JEAN KING CUP PLAY-OFFS: JAPÓN VS ARGENTINA EN TOKIO, JAPÓN",
@@ -2692,11 +2840,11 @@
    "visto": "2026-11-29"
   },
   "a3a1e029406d": {
-   "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA (26 y 29 de noviembre)",
+   "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
    "deporte": "BÁSQUET",
    "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
-   "fechas": "26 y 29 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -2762,34 +2910,57 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "sub",
      "partes": [
       {
-       "t": "vs Canadá el domingo 29/11 a las 18:10hs",
-       "b": true
-      },
-      {
-       "t": ": si gana, "
-      },
-      {
-       "t": "CLASIFICA AL MUNDIAL QATAR 2027",
+       "t": "vs Canadá (domingo 29/11)",
        "b": true
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-volvera-a-jugar-el-mundial-de-basquetbol-le-gano-a-canada-y-se-clasifico-a-nid29112026/",
+       "href": "https://www.lanacion.com.ar/deportes/basquetbol/la-seleccion-argentina-volvera-a-jugar-el-mundial-de-basquetbol-le-gano-a-canada-y-se-clasifico-a-nid29112026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 85-68 a Canadá (Nicolás Laprovittola 15 y 8 asistencias, Gonzalo Corbalán 13, Nicolás Brussino 12 y Francisco Cáffaro 10 y 9 rebotes) y "
+      },
+      {
+       "t": "CLASIFICÓ AL MUNDIAL QATAR 2027",
+       "b": true
+      },
+      {
+       "t": ". Vuelve a un Mundial después de quedarse afuera en 2023"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Próxima ventana (ya clasificado): vs Puerto Rico el viernes 26/2/2027 y vs Bahamas el lunes 1/3/2027"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "texto",
      "partes": [
       {
        "t": "Prelista de 24 de Pablo Prigioni con Facundo Campazzo, Nicolás Laprovittola, Leandro Bolmaro, Nicolás Brussino, Luca y José Vildoza, Juan Pablo Vaulet, Leonardo Dato, Francisco y Alejo Cáffaro, Juan Gallizzi y Gabriel Fernández, entre otros"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina llega con 6 victorias y 2 derrotas. Si gana los dos partidos se clasifica directo al Mundial; también puede clasificarse ganándole a Bahamas si Panamá le gana a Bahamas en esta ventana"
       }
      ]
     },
@@ -2839,9 +3010,10 @@
     "2d1d6986"
    ],
    "id": "a3a1e029406d",
-   "version": "28e2ff352b",
+   "version": "68a0f0c8b4",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "a4a04cccb1b7": {
    "titulo": "BÁDMINTON - GUATEMALA INTERNATIONAL SERIES EN CIUDAD DE GUATEMALA, GUATEMALA",
@@ -3117,6 +3289,105 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-25",
    "visto": "2026-11-29"
+  },
+  "a819ccc2468a": {
+   "titulo": "BOXEO - ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
+   "deporte": "BOXEO",
+   "evento": "ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se peleó el sábado 28/11"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Peso Mínimo",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Florencia \"La Avispa\" López ("
+      },
+      {
+       "t": "https://www.instagram.com/florencia_aldana_lopez/",
+       "href": "https://www.instagram.com/florencia_aldana_lopez/"
+      },
+      {
+       "t": ") le ganó a Sibulele Soboois por decisión unánime y subió su récord a 17-0. Con este resultado se acerca a un combate por el título mundial"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "6c1daca5"
+   ],
+   "id": "a819ccc2468a",
+   "version": "123b2211c1",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
+  },
+  "b533ebd242c4": {
+   "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
+   "deporte": "FÚTBOL",
+   "evento": "AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-femenina-hizo-historia-derroto-por-primera-vez-a-alemania-en-la-reinauguracion-del-estadio-de-la-plata/",
+       "href": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-femenina-hizo-historia-derroto-por-primera-vez-a-alemania-en-la-reinauguracion-del-estadio-de-la-plata/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Selección femenina le ganó 2-1 a Alemania el domingo 29/11 en el Estadio Único de La Plata (Agostina Holzheier a los 43' y Maricel Pereyra a los 57'; para Alemania había abierto Sjoeke Nüsken a los 30'). Fue el primer triunfo de la historia ante Alemania, con más de 20.000 personas en la reinauguración del estadio"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Uruguay el viernes 4/12",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "97682b19"
+   ],
+   "id": "b533ebd242c4",
+   "version": "bae836f2d0",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "b650cbbb9356": {
    "titulo": "SURF ADAPTADO - ISA WORLD PARA SURFING CHAMPIONSHIP EN PALM DESERT, ESTADOS UNIDOS",
@@ -3945,7 +4216,7 @@
    "id": "da9041c32bff",
    "version": "3699a273f0",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "daca2fda8556": {
    "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ (21 de noviembre al 1 de diciembre)",
@@ -4104,7 +4375,7 @@
    "id": "daca2fda8556",
    "version": "e9fb6cf850",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "dafa7a05a13b": {
    "titulo": "OCEANMAN - FINAL MUNDIAL EN REPÚBLICA DOMINICANA",
@@ -4190,11 +4461,11 @@
    "visto": "2026-11-25"
   },
   "de102f71eab3": {
-   "titulo": "RUGBY - NATIONS CHAMPIONSHIP (06 al 29 de noviembre)",
+   "titulo": "RUGBY - NATIONS CHAMPIONSHIP",
    "deporte": "RUGBY",
    "evento": "NATIONS CHAMPIONSHIP",
-   "fechas": "06 al 29 de noviembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4310,7 +4581,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "7° puesto vs Escocia en Twickenham (Londres) el domingo 29/11 a las 10:10hs",
+       "t": "7° puesto vs Escocia en Twickenham (Londres) (domingo 29/11)",
        "b": true
       }
      ]
@@ -4330,12 +4601,33 @@
        "t": "Bajas: Mayco Vivas (suspendido por la roja), Pablo Matera (motivos personales), Boris Wenger, Mateo Carreras, Santiago Chocobares y Bautista Delguy (lesionados). Julián Montoya en protocolo de conmoción. 14 bajas en toda la gira"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.losandes.com.ar/deportes/los-pumas-cerraron-el-nations-championship-una-victoria-escocia-y-terminaron-septimos-n6016003",
+       "href": "https://www.losandes.com.ar/deportes/los-pumas-cerraron-el-nations-championship-una-victoria-escocia-y-terminaron-septimos-n6016003"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 34-26 a Escocia y terminó 7° del Nations Championship. Fueron 5 tries: Ignacio Mendy, Rodrigo Isgró, Julián Montoya y Juan Martín Scelzo (su primer try con Los Pumas), entre otros. Amarilla para Rodrigo Martínez"
+      }
+     ]
     }
    ],
    "id": "de102f71eab3",
-   "version": "263089791b",
+   "version": "21532053a3",
    "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   },
   "dfbf893bf031": {
    "titulo": "REMO - CAMPEONATO ARGENTINO EN TIGRE, BUENOS AIRES",
@@ -4498,7 +4790,7 @@
    "deporte": "CLAVADOS",
    "evento": "COPA CONSADA EN JOÃO PESSOA, BRASIL",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4592,23 +4884,48 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Trampolín 3m Femenino Senior",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta confirmar si las argentinas compitieron en otras pruebas y link de resultados"
+       "t": "Azul Chiorazzo ("
+      },
+      {
+       "t": "https://www.instagram.com/azulchiorazzo/",
+       "href": "https://www.instagram.com/azulchiorazzo/"
+      },
+      {
+       "t": ") logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
       }
      ]
     }
    ],
    "refs_panel": [
     "e5b34f6a",
-    "82b660f2"
+    "82b660f2",
+    "6e9be882",
+    "d614a160"
    ],
    "id": "f3cfad5fd630",
-   "version": "310b2df88c",
+   "version": "5bc2aefd8c",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-29"
+   "visto": "2026-11-30"
   },
   "f9141d114373": {
    "titulo": "UFC - FIGHT NIGHT EN DOHA, QATAR",
@@ -4694,6 +5011,87 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-21",
    "visto": "2026-11-25"
+  },
+  "fd616fd33d8c": {
+   "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
+   "deporte": "JUDO",
+   "evento": "EUROPEAN OPEN DE ROMA, ITALIA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.ijf.org/index.php/country/arg",
+       "href": "https://www.ijf.org/index.php/country/arg"
+      },
+      {
+       "t": " (Inscriptos ARG)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió el 28 y 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina tenía 3 judokas inscriptos (2 varones y 1 mujer)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results",
+       "href": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "-70kg Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Belén Tittarelli fue 7°"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los nombres y resultados de los 2 judokas varones y los combates de Tittarelli"
+      }
+     ]
+    }
+   ],
+   "id": "fd616fd33d8c",
+   "version": "34893838a1",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-11-30",
+   "visto": "2026-11-30"
   }
  }
 }

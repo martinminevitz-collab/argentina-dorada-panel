@@ -96,38 +96,6 @@
    "tipo": "dato",
    "texto": "Compiten Nicolas Oliva, Santiago Otero, Iona Gualdi, Ailen Oliva (Fuente: https://bwfbadminton.com/tournament/5755/guatemala-international-series-2026/draws/)",
    "creado_en": "2026-11-25T00:05:06.120034+00:00"
-  },
-  {
-   "ref": "d1b5873b",
-   "evento_id": "78530b96ebb7",
-   "evento_titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN (26 al 29 de noviembre)",
-   "tipo": "dato",
-   "texto": "Finalizo 23º en la clasificaciòn final tras la semifinal",
-   "creado_en": "2026-11-29T16:39:03.239023+00:00"
-  },
-  {
-   "ref": "bd929914",
-   "evento_id": "78530b96ebb7",
-   "evento_titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN (26 al 29 de noviembre)",
-   "tipo": "correccion",
-   "texto": "[PUBLICABLE] Ya se puede publicar aunque siga en curso: en el título cambiar (EN CURSO) por PUBLICABLE y seguir actualizándolo",
-   "creado_en": "2026-11-29T16:39:05.99235+00:00"
-  },
-  {
-   "ref": "6e9be882",
-   "evento_id": "f3cfad5fd630",
-   "evento_titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
-   "tipo": "dato",
-   "texto": "Trampolín 3m Femenino Senior\nAzul Chiorazzo (@azulchiorazzo) logró la medalla **BRONCE**",
-   "creado_en": "2026-11-29T16:48:04.254659+00:00"
-  },
-  {
-   "ref": "d614a160",
-   "evento_id": "f3cfad5fd630",
-   "evento_titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
-   "tipo": "correccion",
-   "texto": "[PUBLICABLE] Ya está completo: en el título cambiar (Necesito más info) por PUBLICABLE",
-   "creado_en": "2026-11-29T16:50:32.330772+00:00"
   }
  ],
  "noticias": [
