@@ -170,6 +170,40 @@
     return caja;
   }
 
+  // Deporte + "+ Nuevo deporte" (se crea en la web con el nombre como en la lista del panel: con tilde)
+  function selectorDeporte(actual) {
+    const caja = document.createElement("span"); caja.className = "w-edicion";
+    const s = document.createElement("select"); s.name = "deporte";
+    const llenar = (v) => (s.innerHTML = `<option value="">— Elegir —</option>` + est.deportes.map((d) => `<option value="${d.id}"${String(d.id) === String(v ?? "") ? " selected" : ""}>${esc(d.name)}</option>`).join(""));
+    llenar(actual);
+    const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Nuevo deporte" });
+    const form = document.createElement("span"); form.className = "w-nueva-edicion"; form.hidden = true;
+    form.innerHTML = `<input placeholder="Deporte (ej. Pelota vasca)" list="w-deps-base"><datalist id="w-deps-base">${(typeof listaDeportes === "function" ? listaDeportes() : []).map((d) => `<option value="${esc(d)}">`).join("")}</datalist>
+      <button type="button" class="principal">Crear</button><button type="button" class="cancelar">Cancelar</button>`;
+    const inp = form.querySelector("input");
+    mas.onclick = () => { form.hidden = false; mas.hidden = true; inp.focus(); };
+    form.querySelector(".cancelar").onclick = () => { form.hidden = true; mas.hidden = false; };
+    form.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); form.querySelector(".principal").click(); } });
+    form.querySelector(".principal").onclick = async (ev) => {
+      const b = ev.currentTarget;
+      let nom = inp.value.trim(); if (!nom) return inp.focus();
+      if (typeof nombreDeporte === "function") nom = nombreDeporte(nom);
+      if (typeof noCubrimos === "function" && noCubrimos(nom)) return alert("Ese deporte no lo cubrimos");
+      const ya = est.deportes.find((d) => sinT(d.name) === sinT(nom));
+      if (ya) { llenar(ya.id); form.hidden = true; mas.hidden = false; return; } // ya estaba (con o sin tilde): lo elige
+      b.disabled = true;
+      try {
+        const { datos: d } = await api("deportes", { metodo: "POST", cuerpo: { name: nom } });
+        if (!d?.id || Array.isArray(d)) throw new Error("la web no lo creó");
+        est.deportes.push({ id: d.id, name: d.name || nom }); est.deportes.sort((a, b2) => a.name.localeCompare(b2.name, "es"));
+        llenar(d.id); form.hidden = true; mas.hidden = false;
+      } catch (err) { alert("No se pudo crear el deporte: " + err.message); }
+      b.disabled = false;
+    };
+    caja.append(s, mas, form);
+    return caja;
+  }
+
   async function cargar() {
     const s = SECCIONES[est.seccion];
     const q = new URLSearchParams({ status: est.estado, context: "edit", per_page: 20, page: est.pagina, _embed: "wp:featuredmedia" });
@@ -618,7 +652,7 @@
     for (const [k, etiqueta, tipo] of campos) {
       // El editor y los buscadores no van dentro de <label>: el navegador toma cualquier click adentro
       // como un click en su primer botón (la "N" de negrita, o la × del primer atleta).
-      const compuesto = ["cuerpo", "atletas", "nota", "otras", "edicion"].includes(tipo);
+      const compuesto = ["cuerpo", "atletas", "nota", "otras", "edicion", "deporte"].includes(tipo);
       const label = document.createElement(compuesto ? "div" : "label");
       if (compuesto) label.className = "w-campo";
       label.textContent = etiqueta;
@@ -650,7 +684,7 @@
       else if (tipo === "nota") { control = selector(k, "posts", it.meta?.[k] ? [Number(it.meta[k])] : [], false); extras[k] = control; }
       else if (tipo === "metal") control = sel("ad_metal", [["oro", "Oro"], ["plata", "Plata"], ["bronce", "Bronce"]], it.meta?.ad_metal);
       else if (tipo === "seccion") control = sel("seccion", ["notas", "entrevistas", "investigaciones"].map((c) => [est.cat[c]?.id, est.cat[c]?.name]).filter((o) => o[0]), it.categories?.[0] || est.cat[s.categoria]?.id);
-      else if (tipo === "deporte") control = sel("deporte", [["", "— Elegir —"], ...est.deportes.map((d) => [d.id, d.name])], it.deportes?.[0]);
+      else if (tipo === "deporte") control = selectorDeporte(it.deportes?.[0]);
       else if (tipo === "edicion") control = selectorEdicion(it.ediciones?.[0]); else control = Object.assign(document.createElement("input"), { name: k, type: tipo === "fecha" ? "date" : tipo === "url" ? "url" : "text", value: it.meta?.[k] ?? "" });
       label.append(control);
       form.append(label);
