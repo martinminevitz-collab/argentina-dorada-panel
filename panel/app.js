@@ -58,7 +58,7 @@ function alertaDoc(doc, corrida) {
 async function cargar() {
   $("#recargar").classList.add("girando");
   try {
-    const [doc, corrida, indice, medalleros, manuales, agregados, ba, archivo, insta, modeloAcred, clasif, refsPanel] = await Promise.all([
+    const [doc, corrida, indice, medalleros, manuales, agregados, ba, archivo, insta, modeloAcred, clasif, marcasBot, refsPanel] = await Promise.all([
       bajarJSON("doc-resultados.json").catch(() => null),
       bajarJSON("ultima-corrida.json").catch(() => ({})),
       bajarJSON("indice.json").catch(() => ({ dias: [] })),
@@ -70,12 +70,14 @@ async function cargar() {
       bajarJSON("instagram.json").catch(() => ({ cuentas: {} })),
       bajarJSON("acreditacion.json").catch(() => ({})),
       bajarJSON("clasificados.json").catch(() => ({})),
+      bajarJSON("marcas-cercanas.json").catch(() => ({})),
       bajarJSON("refs-panel.json").catch(() => ({})),
     ]);
     estado.archivo = Object.values(archivo.eventos || {});
     estado.refsVistos = refsPanel?.refs || {};
     estado.modeloAcred = modeloAcred;
     estado.clasifBot = clasif || {};
+    estado.marcasBot = marcasBot || {};
     estado.instagram = Object.entries(insta.cuentas || {}).sort((a, b) => b[0].length - a[0].length);
     estado.homonimos = Object.entries(insta.homonimos || {}).sort((a, b) => b[0].length - a[0].length);
     estado.federaciones = insta.federaciones || {};
@@ -716,7 +718,7 @@ function dibujar() {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" ? "" : eventosDe(t, false).length;
+    const n = t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
@@ -730,6 +732,7 @@ function dibujar() {
   if (estado.tab === "radar") return dibujarRadar(lista);
   if (estado.tab === "noticias") return dibujarNoticias(lista);
   if (estado.tab === "clasif") return dibujarClasif(lista);
+  if (estado.tab === "marcas") return dibujarMarcas(lista);
   if (estado.tab === "ba") return dibujarBA(lista);
   if (esMulti) return dibujarMulti(lista);
 
@@ -1726,6 +1729,111 @@ function dibujarClasif(lista) {
     }
   }
   lista.insertAdjacentHTML("beforeend", `<p class="ayuda clasif-ayuda">Se arma con lo que detecta el Doc y con lo que cargan acá («+ Agregar clasificado») o desde un resultado («+ Agregar dato» → «🎯 Clasificó a LA 2028»).</p>`);
+}
+
+// ---------- 📈 marcas cercanas (récords al alcance de argentinos) ----------
+// 'auto' = tarea semanal (data/marcas-cercanas.json) · a mano = [MARCA] en la base (y copia para siempre en el archivo) - quitadas
+function listaMarcas() {
+  const base = estado.agregadosBase ?? [];
+  const mb = estado.marcasBot || {};
+  const leer = (a) => { try { return JSON.parse(String(a.texto).replace(/^\[MARCA\]\s*/, "")); } catch { return null; } };
+  const vivos = base.filter((a) => String(a.texto || "").startsWith("[MARCA]")).map((a) => ({ ...leer(a), id: a.id, idBase: a.id, mano: true, al_dia: String(a.creado_en || "").slice(0, 10) })).filter((m) => m.deportista);
+  const quitadas = new Set([...(mb.quitados || []), ...base.filter((a) => String(a.texto || "").startsWith("[QUITAR-MARCA]")).map((a) => String(a.texto).split("]")[1].trim())]);
+  const todas = new Map();
+  for (const m of [...(mb.a_mano || []).map((m) => ({ ...m, mano: true })), ...vivos, ...(mb.auto || [])]) todas.set(m.id, m);
+  // misma persona + misma marca = una sola: manda la de fecha más nueva (la tarea semanal actualiza los números)
+  const unidas = new Map();
+  for (const m of [...todas.values()].filter((m) => !quitadas.has(m.id))) {
+    m.actual = Number(m.actual); m.record = Number(m.record);
+    const k = sinTildes(m.deportista).replace(/[^a-z0-9]/g, "") + "|" + [...palabrasClave(m.que)].slice(0, 3).join(" ");
+    const ya = unidas.get(k);
+    if (!ya) { unidas.set(k, { ...m, otros: [] }); continue; }
+    const [nueva, vieja] = String(m.al_dia || "") > String(ya.al_dia || "") ? [m, ya] : [ya, m];
+    unidas.set(k, { ...vieja, ...nueva, otros: [...(ya.otros || []), vieja] });
+  }
+  const falta = (m) => (m.record && m.actual ? m.record - m.actual : 1e9);
+  // logradas: se quedan 10 días y van primero
+  return [...unidas.values()].filter((m) => !m.logrado || (Date.now() - new Date(m.logrado)) / 864e5 <= 10)
+    .sort((a, b) => !!b.logrado - !!a.logrado || falta(a) / (a.record || 1) - falta(b) / (b.record || 1));
+}
+function fmtNum(n) { return Number.isFinite(n) ? n.toLocaleString("es-AR", { maximumFractionDigits: 2 }) : "—"; }
+
+function formMarca() {
+  const caja = document.createElement("div"); caja.className = "barra-crear";
+  if (!estado.cargandoMarca) {
+    const b = boton("+ Agregar marca", () => {
+      if (!window.Base?.activa()) return avisar("Entrá con tu mail (arriba a la izquierda) para cargar marcas");
+      estado.cargandoMarca = true; dibujar();
+    });
+    b.className = "btn-crear"; caja.append(b); return caja;
+  }
+  caja.innerHTML = `<form class="crear"><h3>Agregar marca cercana</h3>
+    <label>Deportista o equipo *<input name="deportista" required maxlength="200" placeholder="Ej: Marcos Moneta"></label>
+    <label>Deporte *<input name="deporte" list="deps-marca" required placeholder="Ej: Rugby 7s"></label><datalist id="deps-marca">${listaDeportes().map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
+    <label>Qué récord *<input name="que" required maxlength="200" placeholder="Ej: Máximo tryman argentino del Circuito Mundial"></label>
+    <div class="fila2"><label>Tiene hoy *<input name="actual" required inputmode="decimal" placeholder="Ej: 204"></label>
+      <label>Récord *<input name="record" required inputmode="decimal" placeholder="Ej: 230"></label></div>
+    <div class="fila2"><label>Unidad<input name="unidad" maxlength="30" placeholder="Ej: tries, goles, partidos"></label>
+      <label>Quién tiene el récord<input name="poseedor" maxlength="120" placeholder="Ej: Santiago Gómez Cora"></label></div>
+    <label>Próxima chance (opcional)<input name="proxima" maxlength="160" placeholder="Ej: SVNS de Ciudad del Cabo (6-7/12)"></label>
+    <label>Link de la fuente (opcional)<input name="fuente" type="url" placeholder="https://…"></label>
+    <p class="ayuda">Solo acumulados que se pueden seguir (tries, goles, partidos, medallas, títulos). La tarea semanal actualiza los números.</p>
+    <div class="pie"><button type="submit" class="principal">Guardar</button><button type="button" class="cancelar">Cancelar</button></div></form>`;
+  const f = caja.querySelector("form");
+  f.querySelector(".cancelar").onclick = () => { estado.cargandoMarca = false; dibujar(); };
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const d = Object.fromEntries(new FormData(f)); for (const k in d) d[k] = d[k].trim();
+    d.deporte = nombreDeporte(d.deporte);
+    if (noCubrimos(`${d.deporte} ${d.que}`)) return avisar("Ese deporte no lo cubrimos");
+    const ya = listaMarcas().find((m) => sinTildes(m.deportista) === sinTildes(d.deportista) && parecidos(d.que, "", [m], (x) => x.que).length);
+    if (ya && !confirm(`${d.deportista} ya tiene una marca parecida en la lista. ¿Cargarla igual?`)) return;
+    f.querySelector("[type=submit]").disabled = true;
+    try {
+      await Base.agregarDato({ evento_id: "marca-mano:" + Date.now().toString(36), evento_titulo: d.deportista.slice(0, 200), tipo: "dato", texto: "[MARCA] " + JSON.stringify(d) });
+      estado.cargandoMarca = false; avisar("Marca agregada"); dibujar();
+    } catch { f.querySelector("[type=submit]").disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
+  };
+  return caja;
+}
+
+function dibujarMarcas(lista) {
+  lista.append(formMarca());
+  const ms = listaMarcas();
+  if (!ms.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay marcas cercanas. Cargá la primera con «+ Agregar marca»."; lista.append(p); }
+  for (const m of ms) {
+    const falta = m.record - m.actual, pct = m.record ? Math.max(0, Math.min(100, (m.actual / m.record) * 100)) : 0;
+    const t = document.createElement("article"); t.className = "noticia marca-cercana";
+    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">✍️ A mano</span>` : ""}</div>
+      <h2></h2><p class="mc-que"></p>
+      <div class="mc-numeros"><b class="mc-falta"></b><span class="mc-de"></span></div>
+      <div class="mc-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct.toFixed(1)}%"></i></div>
+      <span class="meta"></span>`;
+    t.querySelector(".deporte").textContent = m.deporte || "—";
+    t.querySelector("h2").textContent = m.deportista;
+    t.querySelector(".mc-que").textContent = m.que;
+    t.querySelector(".mc-falta").textContent = m.logrado ? "Récord" : falta > 0 ? `Le ${falta === 1 ? "falta" : "faltan"} ${fmtNum(falta)}${m.unidad ? " " + m.unidad : ""}` : "Lo igualó";
+    t.querySelector(".mc-de").textContent = `${fmtNum(m.actual)} de ${fmtNum(m.record)}${m.poseedor ? ` · récord de ${m.poseedor}` : ""}`;
+    t.querySelector(".meta").textContent = [m.proxima ? "Próxima chance: " + m.proxima : "", m.al_dia ? "al " + m.al_dia.split("-").reverse().join("/") : ""].filter(Boolean).join(" · ");
+    const pie = document.createElement("div"); pie.className = "pie";
+    if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
+      const u = m.unidad || "";
+      const titulo = m.logrado || falta <= 0 ? "¡Récord histórico!" : `A ${fmtNum(falta)} ${u} de la historia`.replace(/\s+/g, " ");
+      const texto = m.logrado || falta <= 0 ? `${m.deportista} ya es ${m.que.charAt(0).toLowerCase() + m.que.slice(1)}${m.poseedor ? `: superó a ${m.poseedor}` : ""}.`
+        : `${m.deportista} tiene ${fmtNum(m.actual)} ${u}. El récord (${m.que.charAt(0).toLowerCase() + m.que.slice(1)}) es de ${m.poseedor || "—"}, con ${fmtNum(m.record)}.`;
+      Graficas.conDatos("marca", { titulo, texto: texto.replace(/\s+/g, " "), credito: "" });
+      estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
+    }));
+    if (m.fuente) { const a = document.createElement("a"); a.href = m.fuente; a.target = "_blank"; a.rel = "noopener"; a.className = "btn-link"; a.textContent = "Fuente"; pie.append(a); }
+    if (window.Base?.activa()) pie.append(boton("Quitar", async () => {
+      try {
+        for (const x of [m, ...(m.otros || [])]) await (x.idBase ? Base.borrarDato(x.idBase) : Base.agregarDato({ evento_id: "marca:" + x.id, evento_titulo: x.deportista.slice(0, 200), tipo: "dato", texto: "[QUITAR-MARCA] " + x.id }));
+        avisar("Quitada");
+      } catch { avisar("No se pudo quitar"); }
+    }));
+    t.append(pie); lista.append(t);
+  }
+  lista.insertAdjacentHTML("beforeend", `<p class="ayuda clasif-ayuda">Récords argentinos, sudamericanos o históricos de acumulados (tries, goles, partidos, medallas, títulos) que un argentino tiene a tiro (20% o menos). Los busca y actualiza una tarea cada semana; también se cargan a mano.</p>`);
 }
 
 // ---------- varios ----------

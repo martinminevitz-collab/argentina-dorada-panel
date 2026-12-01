@@ -164,6 +164,8 @@
     clasificados: { nombre: "Clasificados LA 2028", paginas: () => [
       pag("clasificados", { titulo: "Clasificados a Los Ángeles 2028", etiqueta: "plazas aseguradas", nuevo: "Hockey · Las Leonas",
         lista: "Hockey | Las Leonas\nHockey | Los Leones\nVóley | La Selección\nTiro | Nombre Apellido", credito: "COA" })] },
+    marca: { nombre: "Marca cercana / récord", paginas: () => [
+      pag("placa", { titulo: "A 26 tries de la historia", texto: "Nombre Apellido tiene 204 tries en el Circuito Mundial. El récord argentino es de Nombre Apellido, con 230.", credito: "" })] },
   };
   function pag(tipo, datos) { return { tipo, datos: { ...datos }, foto: { src: "", z: 1, x: 50, y: 50 } }; }
 

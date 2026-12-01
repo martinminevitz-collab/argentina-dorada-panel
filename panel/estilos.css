@@ -802,3 +802,13 @@ details.prox-multi summary b { text-transform: none; }
 .g-spo-cajas.con-record { height: 300px; }
 .g-spo-record { position: absolute; left: 120px; right: 120px; top: 1752px; height: 96px; display: grid; place-items: center; border-top: 4px solid var(--oro); color: var(--oro);
   font-family: "Bebas Neue", "Barlow Condensed", sans-serif; font-size: 72px; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
+
+/* 📈 Marcas cercanas */
+.marca-cercana .mc-que { margin: 2px 0 8px; color: var(--texto-2, var(--suave-texto, inherit)); opacity: .85; }
+.marca-cercana .mc-numeros { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.marca-cercana .mc-falta { font-family: "Bebas Neue", "Barlow Condensed", sans-serif; font-weight: 400; font-size: 30px; letter-spacing: .5px; color: var(--oro); }
+.marca-cercana .mc-de { font-variant-numeric: tabular-nums; opacity: .8; }
+.marca-cercana .mc-barra { height: 6px; border-radius: 3px; background: var(--suave); margin: 8px 0 10px; overflow: hidden; }
+.marca-cercana .mc-barra i { display: block; height: 100%; background: var(--oro); border-radius: 3px; }
+.chip.logrado { background: var(--oro); color: #fff; }
+.pie a.btn-link { border: 1px solid var(--borde); border-radius: 8px; padding: 6px 12px; color: inherit; text-decoration: none; display: inline-flex; align-items: center; }

@@ -76,11 +76,14 @@ def agregados(refs):
     except Exception as e:
         print(f"⚠️  No se pudieron leer los datos agregados: {e}")
         return
-    pendientes, eliminados, noticias, clasif = [], [], [], []
+    pendientes, eliminados, noticias, clasif, marcas = [], [], [], [], []
     for f in filas:
         ref = f["id"].replace("-", "")[:REF]
         if str(f.get("texto") or "").startswith(("[CLASIFICADO]", "[QUITAR-CLASIFICADO]")):  # pestaña 🎯: no va al Doc
             clasif.append(f)
+            continue
+        if str(f.get("texto") or "").startswith(("[MARCA]", "[QUITAR-MARCA]")):  # pestaña 📈 Marcas cercanas: no va al Doc
+            marcas.append(f)
             continue
         if str(f.get("texto") or "").startswith("[NOTICIA]"):  # noticia cargada a mano en 📰 Noticias: es solo para el panel, no va al Doc
             noticias.append({k: f.get(k) for k in ("id", "evento_id", "evento_titulo", "tipo", "texto", "creado_en")})
@@ -100,6 +103,7 @@ def agregados(refs):
         guardar.escribir(ruta, nuevo)
     print(f"✅ Datos agregados: {len(filas)} en la base, {len(pendientes)} pendientes de pasar al Doc")
     guardar_clasificados(clasif)
+    guardar_marcas(marcas)
     # vencidos.json lo arma el lector del Doc (corre antes); acá se le suman los eliminados desde el panel
     rv = guardar.DATA / "vencidos.json"
     v = guardar.leer(rv, {"vencidos": []})
@@ -136,6 +140,35 @@ def guardar_clasificados(filas):
     if nuevo != datos:
         guardar.escribir(ruta, nuevo)
     print(f"🎯 Clasificados a mano: {len(a_mano)} · quitados: {len(quitados)}")
+
+
+def guardar_marcas(filas):
+    """data/marcas-cercanas.json -> 'a_mano' y 'quitados' (mismo truco que clasificados: la base borra a los 30 días).
+    'auto' lo escribe la tarea semanal de marcas cercanas: acá no se toca."""
+    ruta = guardar.DATA / "marcas-cercanas.json"
+    datos = guardar.leer(ruta, {"auto": []})
+    en_base = {f["id"] for f in filas}
+    a_mano = {c["id"]: c for c in datos.get("a_mano", []) if c["id"] not in en_base and str(c.get("creado_en", "")) < _hace_29_dias()}
+    quitados = set(datos.get("quitados", []))
+    for f in filas:
+        texto = str(f.get("texto") or "")
+        if texto.startswith("[QUITAR-MARCA]"):
+            quitados.add(texto.split("]", 1)[1].strip())
+            continue
+        try:
+            d = json.loads(texto.split("]", 1)[1])
+        except ValueError:
+            continue
+        num = lambda x: float(str(x).replace(",", ".")) if str(x).replace(",", ".").replace(".", "", 1).isdigit() else None
+        a_mano[f["id"]] = {"id": f["id"], "deportista": str(d.get("deportista", ""))[:200], "deporte": d.get("deporte", ""),
+                           "que": str(d.get("que", ""))[:200], "actual": num(d.get("actual")), "record": num(d.get("record")),
+                           "unidad": str(d.get("unidad", ""))[:30], "poseedor": str(d.get("poseedor", ""))[:120],
+                           "proxima": str(d.get("proxima", ""))[:160], "fuente": str(d.get("fuente", ""))[:300],
+                           "al_dia": str(f.get("creado_en", ""))[:10], "creado_en": f.get("creado_en")}
+    nuevo = {**datos, "a_mano": sorted(a_mano.values(), key=lambda c: c["al_dia"]), "quitados": sorted(quitados)}
+    if nuevo != datos:
+        guardar.escribir(ruta, nuevo)
+    print(f"📈 Marcas a mano: {len(a_mano)} · quitadas: {len(quitados)}")
 
 
 def _hace_29_dias():
