@@ -223,7 +223,7 @@
   // ---------- Medallas "Para revisar": "Apellido Nombre" → "Nombre Apellido" en "Deportistas (texto original)" ----------
   // La web vieja cargaba "Pareto Paula"; Panamericanos ya vino bien y no se toca. Separados por coma; el nombre del equipo
   // (Las Leonas, Selección…) queda igual. Si la medalla tiene atletas vinculados se usa su nombre y apellido del perfil
-  // (apellidos dobles); si no, la última palabra pasa adelante ("González Rizzoni Luciano" → "Luciano González Rizzoni").
+  // (apellidos dobles); si no, el apellido (primera palabra) pasa al final ("Pareto Paula Belén" → "Paula Belén Pareto").
   const sinT = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
   function darVuelta(pieza, atletas) {
     const m = pieza.match(/^(\s*)(.*?)(\s*(\(.*\))?\s*)$/); const pre = m[1], nom = m[2], post = m[3];
@@ -234,8 +234,12 @@
       if (sinT(nom) === sinT(`${n} ${ap}`)) return pieza; // ya está bien
       if (sinT(nom) === sinT(`${ap} ${n}`) || sinT(nom).startsWith(sinT(ap) + " ")) return `${pre}${n} ${ap}${post}`;
     }
+    // sin perfil: el APELLIDO (primera palabra) pasa al final → "Pareto Paula Belén" = "Paula Belén Pareto".
+    // Partículas que van con el apellido: "Di María Ángel" → "Ángel Di María", "De la Fuente Juan" → "Juan De la Fuente"
     const w = nom.split(/\s+/);
-    return `${pre}${[w.at(-1), ...w.slice(0, -1)].join(" ")}${post}`;
+    let n = 1;
+    while (n < w.length - 1 && /^(de|del|la|las|los|di|da|van|von|mc|san|dos)$/i.test(w[n - 1])) n++;
+    return `${pre}${[...w.slice(n), ...w.slice(0, n)].join(" ")}${post}`;
   }
   function herramientaNombres(lista) {
     const caja = document.createElement("div"); caja.className = "w-herramienta";
