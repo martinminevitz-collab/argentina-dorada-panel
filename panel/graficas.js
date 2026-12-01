@@ -25,6 +25,21 @@
   };
   // plantillas apagadas por ahora: "medalla" (Medalla multideportivo / Portada medalla) tiene el estilo de Dakar 2026 → que no la usen sin querer. Para volver, sacarla de acá.
   const APAGADAS = new Set(["medalla"]);
+  // marca de un resultado: primero un tiempo (2:08.31, 1:02:45), si no un número con unidad después de "con/marca/tiempo/registro"
+  // o después de la posición (78,45 m · 10.23 s · 8.123 puntos · 145 kg). Nunca la prueba ("200 m espalda" va antes).
+  function marcaDe(l) {
+    l = String(l || "");
+    const t = l.match(/\b\d{1,2}:\d{2}(?::\d{2})?(?:[.,]\d{1,3})?\b/); if (t) return t[0];
+    const uni = "(?:m|mts|metros|cm|s|seg|segundos|pts|puntos|kg|km)";
+    const num = new RegExp(`(\\d+(?:[.,]\\d+)?)\\s?(${uni})\\b`, "i");
+    const tras = (re) => { const i = l.search(re); if (i < 0) return null; const r = l.slice(i);
+      for (const m of r.matchAll(new RegExp(num.source, "gi"))) if (!/\ben(\s+(los|las|el|la))?\s*$/i.test(r.slice(0, m.index))) return m; // "en los 1500 m" es la prueba
+      return null; };
+    const m = tras(/\b(con|marca|tiempo|registro|registr[oó]|lanz[oó]|salt[oó]|sum[oó]|levant[oó])\b/i) || tras(/\d+\s*[°º]/);
+    if (!m) return "";
+    const u = m[2].toLowerCase().replace(/^(mts|metros)$/, "m").replace(/^(seg|segundos)$/, "s").replace(/^puntos$/, "pts");
+    return `${m[1]} ${u}`;
+  }
   const TIPOS = {
     portada: { formato: "feed", nombre: "Portada", campos: ["deporte", "torneo", "titulo", "credito"] },
     placa: { formato: "feed", nombre: "Placa de texto", campos: ["titulo", "texto", "tam", "credito",
@@ -879,7 +894,7 @@
       const l = lineas.find((x) => /\d+\s*[°º]/.test(x)) || "";
       const nombre = (l.match(/^(.+?)\s+(fue|termin[oó]|qued[oó]|finaliz[oó]|lleg[oó])\b/i) || [])[1] || "";
       pags = [pag("s-posicion", { ...base, prueba: placas[0]?.titulo || "", nombre: nombre.replace(/\(.*?\)/g, "").trim(),
-        posicion: (l.match(/(\d+)\s*[°º]/) || [])[1] ? (l.match(/(\d+)\s*[°º]/))[1] + "°" : "", marca: "",
+        posicion: (l.match(/(\d+)\s*[°º]/) || [])[1] ? (l.match(/(\d+)\s*[°º]/))[1] + "°" : "", marca: marcaDe(l),
         // "nuevo récord argentino/sudamericano/mundial…" en el resultado → se completa solo (se puede editar o borrar)
         record: ((lineas.join(" ").match(/r[eé]cord(?:s)?\s+(argentino|nacional|sudamericano|panamericano|americano|continental|mundial|ol[ií]mpico|paral[ií]mpico|del campeonato|de los juegos|personal|juvenil|junior)(?:\s+(?:y|e)\s+(sudamericano|panamericano|americano|continental|mundial))?/i) || []).slice(1).filter(Boolean)
           .reduce((t, x, i) => (i ? `${t} y ${x.toLowerCase()}` : `Récord ${x.toLowerCase()}`), "")) })];
