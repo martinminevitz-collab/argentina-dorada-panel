@@ -208,6 +208,7 @@
       $("input:not([type=file]), .w-editor", nueva)?.focus();
     };
     cont.innerHTML = `<p class="ayuda">${est.total} ${est.estado === "draft" ? "para revisar" : "publicados"}</p>`;
+    if (est.seccion === "medallas" && est.estado === "draft") cont.prepend(herramientaNombres(lista));
     if (!est.items.length) cont.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá.</p>`);
     for (const it of est.items) cont.append(tarjeta(it, lista));
     if (est.items.length < est.total) {
@@ -217,6 +218,79 @@
       mas.onclick = () => { est.pagina++; dibujar(lista); };
       cont.append(mas);
     }
+  }
+
+  // ---------- Medallas "Para revisar": "Apellido Nombre" → "Nombre Apellido" en "Deportistas (texto original)" ----------
+  // La web vieja cargaba "Pareto Paula"; Panamericanos ya vino bien y no se toca. Separados por coma; el nombre del equipo
+  // (Las Leonas, Selección…) queda igual. Si la medalla tiene atletas vinculados se usa su nombre y apellido del perfil
+  // (apellidos dobles); si no, la última palabra pasa adelante ("González Rizzoni Luciano" → "Luciano González Rizzoni").
+  const sinT = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+  function darVuelta(pieza, atletas) {
+    const m = pieza.match(/^(\s*)(.*?)(\s*(\(.*\))?\s*)$/); const pre = m[1], nom = m[2], post = m[3];
+    if (!nom || /^(las|los|la|el|selecci[oó]n|equipo|seleccionado)\b/i.test(nom) || !/\s/.test(nom)) return pieza;
+    for (const a of atletas) {
+      const n = (a.meta?.ad_nombre || "").trim(), ap = (a.meta?.ad_apellido || "").trim();
+      if (!n || !ap) continue;
+      if (sinT(nom) === sinT(`${n} ${ap}`)) return pieza; // ya está bien
+      if (sinT(nom) === sinT(`${ap} ${n}`) || sinT(nom).startsWith(sinT(ap) + " ")) return `${pre}${n} ${ap}${post}`;
+    }
+    const w = nom.split(/\s+/);
+    return `${pre}${[w.at(-1), ...w.slice(0, -1)].join(" ")}${post}`;
+  }
+  function herramientaNombres(lista) {
+    const caja = document.createElement("div"); caja.className = "w-herramienta";
+    caja.innerHTML = `<button type="button" class="btn-crear">↔ Dar vuelta nombres (Apellido Nombre → Nombre Apellido)</button>
+      <p class="ayuda">Cambia "Deportistas (texto original)" de todas las medallas para revisar, menos Panamericanos. Primero baja una copia y te muestra cómo queda.</p><div class="w-vista"></div>`;
+    const btn = $("button", caja), vista = $(".w-vista", caja);
+    btn.onclick = async () => {
+      btn.disabled = true; vista.innerHTML = `<p class="vacio">Leyendo todas las medallas…</p>`;
+      try {
+        await apoyo();
+        const pana = new Set(est.ediciones.filter((e) => /panamericanos/i.test(e.grupo) && !/para/i.test(e.grupo)).map((e) => e.id));
+        const todas = [];
+        for (let pag = 1; ; pag++) {
+          const { datos, total } = await api(`medallas?status=draft&context=edit&per_page=100&page=${pag}&_fields=id,title,meta,ediciones`);
+          todas.push(...datos); vista.innerHTML = `<p class="vacio">Leyendo… ${todas.length} de ${total}</p>`;
+          if (todas.length >= total || !datos.length) break;
+        }
+        const aCambiar = todas.filter((m) => !(m.ediciones || []).some((id) => pana.has(id)) && String(m.meta?.ad_deportistas_txt || "").trim());
+        // atletas vinculados (para apellidos dobles)
+        const ids = [...new Set(aCambiar.flatMap((m) => [].concat(m.meta?.ad_atleta || []).map(Number).filter(Boolean)))];
+        const perfiles = new Map();
+        for (let i = 0; i < ids.length; i += 100) {
+          const { datos } = await api(`atletas?include=${ids.slice(i, i + 100).join(",")}&per_page=100&context=edit&_fields=id,meta&status=any`);
+          for (const a of datos) perfiles.set(a.id, a);
+        }
+        const cambios = [];
+        for (const m of aCambiar) {
+          const viejo = String(m.meta.ad_deportistas_txt);
+          const atl = [].concat(m.meta?.ad_atleta || []).map((id) => perfiles.get(Number(id))).filter(Boolean);
+          const nuevo = viejo.split(",").map((p) => darVuelta(p, atl)).join(",");
+          if (nuevo !== viejo) cambios.push({ id: m.id, titulo: m.title?.raw || m.title?.rendered || "", viejo, nuevo });
+        }
+        // copia de seguridad: todo lo que se va a tocar, como estaba
+        const copia = new Blob([JSON.stringify({ hecho: new Date().toISOString(), web: conexion().web, medallas: cambios.map(({ id, titulo, viejo }) => ({ id, titulo, ad_deportistas_txt: viejo })) }, null, 1)], { type: "application/json" });
+        const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(copia), download: `copia-nombres-medallas-${new Date().toISOString().slice(0, 10)}.json` });
+        document.body.append(a); a.click(); a.remove();
+        const salteadas = todas.length - aCambiar.length;
+        vista.innerHTML = `<p><b>Copia bajada.</b> Van a cambiar <b>${cambios.length}</b> medallas (${salteadas} salteadas: Panamericanos o sin texto).</p>
+          <ul class="w-cambios">${cambios.slice(0, 40).map((c) => `<li>${esc(c.viejo)} <b>→</b> ${esc(c.nuevo)}</li>`).join("")}${cambios.length > 40 ? `<li>… y ${cambios.length - 40} más</li>` : ""}</ul>
+          <div class="pie"><button type="button" class="principal w-ok">Guardar los ${cambios.length} cambios</button><button type="button" class="cancelar">Cancelar</button></div>`;
+        $(".cancelar", vista).onclick = () => { vista.innerHTML = ""; btn.disabled = false; };
+        $(".w-ok", vista).onclick = async () => {
+          $(".w-ok", vista).disabled = true;
+          let ok = 0; const fallas = [];
+          for (const c of cambios) {
+            try { await api(`medallas/${c.id}`, { metodo: "POST", cuerpo: { meta: { ad_deportistas_txt: c.nuevo } } }); ok++; }
+            catch { fallas.push(c.id); }
+            if (ok % 10 === 0) $(".w-ok", vista).textContent = `Guardando… ${ok} de ${cambios.length}`;
+          }
+          vista.innerHTML = `<p><b>Listo:</b> ${ok} medallas cambiadas${fallas.length ? `. No se pudieron guardar ${fallas.length} (ids ${fallas.join(", ")}): probá de nuevo` : ""}.</p>`;
+          est.pagina = 1; setTimeout(() => dibujar(lista), 1500);
+        };
+      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo: ${esc(e.message)}</p>`; btn.disabled = false; }
+    };
+    return caja;
   }
 
   // ---------- 💡 Ideas de investigaciones: no se publican, solo las ve el equipo (Supabase) ----------
