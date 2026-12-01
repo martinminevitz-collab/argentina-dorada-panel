@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-01T03:22-03:00",
- "actualizado_doc": "01/12/2026 03:06",
+ "leido": "2026-12-01T11:31-03:00",
+ "actualizado_doc": "01/12/2026 11:15",
  "eventos": [
   {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
@@ -2791,6 +2791,42 @@
      "tipo": "espacio"
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html",
+       "href": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle 3 Posiciones 50m por Equipos Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alexis Eberhardt, Marcelo Julián Gutiérrez y Marcelo Zoccali lograron la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -2800,7 +2836,7 @@
     }
    ],
    "id": "daca2fda8556",
-   "version": "a32be06955",
+   "version": "1a68f4200c",
    "publicado_en_doc": false
   },
   {
@@ -3078,10 +3114,108 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://informativohoy.com.ar/integrantes-de-la-escuela-municipal-de-salvamento-de-sao-se-subieron-al-podio-en-el-mundial/",
+       "href": "https://informativohoy.com.ar/integrantes-de-la-escuela-municipal-de-salvamento-de-sao-se-subieron-al-podio-en-el-mundial/"
+      },
+      {
+       "t": " (Resultados pileta)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Pileta (domingo 29/11)",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan resultados"
+       "t": "Mariela Aliborton logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en lanzamiento de soga"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariela Aliborton logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en 100m socorrista (100m lifesaver)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Guillermo Pérez logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con su equipo en la posta 4x50m con obstáculos. Además fue 7° en lanzamiento de soga, 14° en 100m con obstáculos y 8° en 100m socorrista"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mauro Scalesa fue 4° en lanzamiento de soga y 5° con su equipo en la posta 4x50m con obstáculos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Carlos Bustos debutó en un Mundial en 100m socorrista"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Son integrantes de la Escuela Municipal de Salvamento de San Antonio Oeste; falta confirmar en qué categoría compitieron (Creo: Máster)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Desde el 1/12 se compite en la playa (King's Beach). Los juveniles debutan el 2/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados de la Selección Open"
       }
      ]
     }
@@ -3090,7 +3224,7 @@
     "8466d36a"
    ],
    "id": "7749c05218ce",
-   "version": "4e17bfdd8a",
+   "version": "446218857d",
    "publicado_en_doc": false
   },
   {
@@ -3391,11 +3525,83 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/natacion/agostina-hein-termino-cuarta-en-los-400-metros-libre-del-mundial-de-pileta-corta-de-pekin-y-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/natacion/agostina-hein-termino-cuarta-en-los-400-metros-libre-del-mundial-de-pileta-corta-de-pekin-y-nid01122026/"
+      },
+      {
+       "t": " (Resultado final)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Final de 400m libre el martes 1/12 a las 8hs",
+       "t": "Final de 400m libre (martes 1/12)",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein fue 4° con 3:56.47, nuevo récord sudamericano (bajó el 3:56.66 que había hecho en las eliminatorias). Quedó a 1.39 del podio. Oro para Lani Pallister (AUS) con récord mundial (3:49.35), plata para Jenna Forrester (AUS) y bronce para Li Bingjie (CHN)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://lapostadiario.com/agostina-hein-rompe-records-sudamericanos-y-queda-a-un-suspiro-del-podio-mundial-en-beijing/",
+       "href": "https://lapostadiario.com/agostina-hein-rompe-records-sudamericanos-y-queda-a-un-suspiro-del-podio-mundial-en-beijing/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "200m combinado Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein fue 14° con 2:06.83, nuevo récord sudamericano (el anterior era suyo, 2:08.70), y no clasificó a la final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "100m espalda Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cecilia Dieleke fue 22° con 58.73 (marca personal) y no clasificó a semis"
       }
      ]
     },
@@ -3476,7 +3682,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "efa14155a5",
+   "version": "466ea91981",
    "publicado_en_doc": false
   },
   {
@@ -3512,8 +3718,28 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "8vos: del 2 al 5/12",
+       "t": "8vos: del 2 al 6/12",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/11/30/ssl-gold-cup-2026-championship-1-16-finals-completed-in-rio",
+       "href": "https://www.sailweb.co.uk/2026/11/30/ssl-gold-cup-2026-championship-1-16-finals-completed-in-rio"
+      },
+      {
+       "t": " (Cuadro)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En 8vos entran Nueva Zelanda, Suiza, Polonia, Brasil, Canadá, Suecia, Argentina y Francia, más los 8 que pasaron los 16avos (Hungría, Ecuador, Portugal, Malasia, Tailandia, Lituania, Ucrania y Uruguay)"
       }
      ]
     },
@@ -3712,7 +3938,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "d36e702a46",
+   "version": "0eae5719a3",
    "publicado_en_doc": false
   },
   {
@@ -4208,16 +4434,60 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015",
+       "href": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015"
+      },
+      {
+       "t": " (Sede y horarios)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Sede: Córdoba (según El Marplatense, 26/11)"
+       "t": "Sede: Estadio Provincial Soledad García, en el Polo Deportivo Kempes de Córdoba. Entradas solo por Ticketek"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 9/12: Leones vs Francia a las 19hs y Leonas vs China a las 21:30hs"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 10/12: Leones vs Gran Bretaña a las 19hs y Leonas vs Gran Bretaña a las 21:30hs"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 12/12: Leones vs Francia a las 19hs y Leonas vs China a las 21:30hs"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Domingo 13/12: Leones vs Gran Bretaña a las 19hs y Leonas vs Gran Bretaña a las 21:30hs"
       }
      ]
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "eee46abd94",
+   "version": "0c809cff94",
    "publicado_en_doc": false
   },
   {
