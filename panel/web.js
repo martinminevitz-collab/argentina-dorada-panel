@@ -155,9 +155,12 @@
       try {
         if (comp.value === "nueva") {
           const { datos: c } = await api("ediciones", { metodo: "POST", cuerpo: { name: grupo } });
+          if (!c?.id || Array.isArray(c)) throw new Error("la web no creó la competencia (respondió una lista). Revisá que la dirección de la web en el panel empiece con https:// y no termine en /");
           padre = c.id; est.competencias.push({ id: c.id, nombre: c.name || grupo });
         }
         const { datos: e } = await api("ediciones", { metodo: "POST", cuerpo: { name: nom, parent: padre } });
+        // si la web redirige (http→https, barra final) el navegador repite el pedido como lectura y no crea nada: avisar
+        if (!e?.id || Array.isArray(e)) throw new Error("la web no la creó (respondió una lista). Revisá que la dirección de la web en el panel empiece con https:// y no termine en /");
         est.ediciones.push({ id: e.id, nombre: e.name || nom, padre, grupo });
         llenar(e.id); form.hidden = true; mas.hidden = false;
       } catch (err) { alert("No se pudo crear la edición: " + err.message); }
