@@ -1,5 +1,33 @@
 [
  {
+  "id": "28bad23b5e21",
+  "titulo": "¡Otra vez Argentina! echa a México del Sub 17",
+  "resumen": "¡Otra vez Argentina! echa a México del Sub 17 Diario Basta!",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaVFJOUl2bnN4T1RpVE9tYWVTdW1MSkpZaDNRYlNnSFdmZHpRNUdURkplbTJfQm5RRk85Mk9XUFB2cXZQQU1oSkFqdnQ2RThqc0hhSXBZa2RXYXI5WVd4MWJFakpxb216dXZZSXZSaFppUXc0UkZUVk8xemxJV3NobDJMZnlndw?oc=5",
+  "fuente": "Diario Basta!",
+  "deporte": "Atletismo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-01T07:07+00:00",
+  "encontrado": "2026-12-01T05:47-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "c4a193e19b9c",
+  "titulo": "Darderi: el argentino que se “coló” como campeón de la Copa Davis",
+  "resumen": "Darderi: el argentino que se “coló” como campeón de la Copa Davis Diario El Día de La Plata",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnpIQXA4dF9jaFVwRWNPbHNCLUtwMEFwNkdlOG1DSzhSb3A5Z3FpZ3U0WDZuUktVcXB0U0s5Z1VVZm56VnU4RkRKUFVhSTdtZjBkOHVPaGFvenFUZmp5SlZsMDRWZ242UEFYM1dfWU9uYXVLVTNsUG5fWEtXY1dwZGJnOGZUcWp6cWxLaXd2MGpfU2ltdFRBWXpSTW1FSnBvY0FQdUxJTjNxVXhITHoweHBRQQ?oc=5",
+  "fuente": "Diario El Día de La Plata",
+  "deporte": "Tenis",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-01T05:45+00:00",
+  "encontrado": "2026-12-01T05:50-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "d801c5a156d7",
   "titulo": "Cumbre Mundial de Comunicación Política concluye en México con más de 2,500 participantes y anuncia edición en Argentina",
   "resumen": "Cumbre Mundial de Comunicación Política concluye en México con más de 2,500 participantes y anuncia edición en Argentina De Último Minuto",
@@ -308,6 +336,20 @@
   "noticia": false
  },
  {
+  "id": "48d1bfc85721",
+  "titulo": "Quirno advirtió que la Argentina “no se va a quedar de brazos cruzados” por la explotación petrolera en Malvinas - FM del Sol",
+  "resumen": "Quirno advirtió que la Argentina “no se va a quedar de brazos cruzados” por la explotación petrolera en Malvinas FM del Sol - 100.5",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeENVdm9yV09PSjJpV0FjaEl3MTA4NzN2WTJHYXlFSVR2YVVIRV9GVG1yZ2NLdjlSbGtYRXpzeGZZQ3RvNFVYXzVjUW9nMjJHSlp0THNzTjMxS2VRTEtXRFcxaFZZQmpoMFBqRzBrdnkzdzFCTkZ0Tk52ODJmOXBOTW1ZLS0yc1IzQk0wekpmY1l6dk54NzBtX1JFNGtRLU9CZXd0LUl5cS1PaWdRZFc4UjhUS25yUUx6UjFkUkN2MnRzaEZHczBTTjN6VWQxRGpwbnZQdUFfWDJONnVOSzVEcGYxejJUNW9RdTkwY25EcHAwSFJIb3FRZQ?oc=5",
+  "fuente": "FM del Sol - 100.5",
+  "deporte": "Dardos",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T20:04+00:00",
+  "encontrado": "2026-12-01T05:48-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "aefec6e40714",
   "titulo": "De chilena y del otro lado: milagrosa salvada en el vóley argentino",
   "resumen": "De chilena y del otro lado: milagrosa salvada en el vóley argentino TyC Sports",
@@ -318,6 +360,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-30T20:01+00:00",
   "encontrado": "2026-12-01T02:22-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "9a1d4a412794",
+  "titulo": "Bravos barrió a Magallanes y los Leones vencieron a La Guaira",
+  "resumen": "Bravos barrió a Magallanes y los Leones vencieron a La Guaira Soy Nueva Prensa Digital",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTNHZHhNWjFTTmEzVzBqQjR1bDRvOVFqTDFjN2liSVh3dTRUTzc1bHZJRkZ3YlRsSE9CUVh2bC01MnhVd19CRUZGbDNEMzNhV3dqUHd3TzJIMjZWSm9BRnVwNXJrUndaRnlMaGVKa01kZEJDZjhuWHhJX3pVcTNHV0ducnJkQkFMZlh6QjNsZUIyNENxS3dXdGkyWlUyUGFYa2c?oc=5",
+  "fuente": "Soy Nueva Prensa Digital",
+  "deporte": "Hockey",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T19:29+00:00",
+  "encontrado": "2026-12-01T05:48-03:00",
   "bot": "resultados",
   "noticia": false
  },
