@@ -127,6 +127,46 @@
     return Object.entries(grupos).map(([g, eds]) => `<optgroup label="${esc(g)}">${eds.map((e) => `<option value="${e.id}"${String(e.id) === String(actual ?? "") ? " selected" : ""}>${esc(e.nombre)}</option>`).join("")}</optgroup>`).join("");
   }
 
+  // Edición de la medalla + "+ Nueva edición" (ej. Juegos Panamericanos › Lima 2027). Si la competencia no existe, también se crea.
+  function selectorEdicion(actual) {
+    const caja = document.createElement("span"); caja.className = "w-edicion";
+    const sel = document.createElement("select"); sel.name = "edicion";
+    const llenar = (v) => (sel.innerHTML = `<option value="">— Elegir —</option>` + opcionesEdiciones(v));
+    llenar(actual);
+    const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Nueva edición" });
+    const form = document.createElement("span"); form.className = "w-nueva-edicion"; form.hidden = true;
+    form.innerHTML = `<select aria-label="Competencia"><option value="">Competencia…</option>${est.competencias.map((c) => `<option value="${c.id}">${esc(c.nombre)}</option>`).join("")}<option value="nueva">+ Otra competencia…</option></select>
+      <input class="w-comp-nueva" placeholder="Nombre de la competencia (ej. Juegos Suramericanos de Playa)" hidden>
+      <input class="w-ed-nombre" placeholder="Edición (ej. Lima 2027)"><button type="button" class="principal">Crear</button><button type="button" class="cancelar">Cancelar</button>`;
+    const [comp, compNueva, nombre] = [form.querySelector("select"), form.querySelector(".w-comp-nueva"), form.querySelector(".w-ed-nombre")];
+    comp.onchange = () => { compNueva.hidden = comp.value !== "nueva"; };
+    form.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); form.querySelector(".principal").click(); } }); // no guardar la medalla sin querer
+    mas.onclick = () => { form.hidden = false; mas.hidden = true; comp.focus(); };
+    form.querySelector(".cancelar").onclick = () => { form.hidden = true; mas.hidden = false; };
+    form.querySelector(".principal").onclick = async (ev) => {
+      const b = ev.currentTarget, nom = nombre.value.trim();
+      if (!comp.value || (comp.value === "nueva" && !compNueva.value.trim())) return comp.focus();
+      if (!/\b(18|19|20)\d\d\b/.test(nom)) return alert('Poné la sede y el año, ej. "Lima 2027"');
+      let padre = Number(comp.value);
+      const grupo = comp.value === "nueva" ? compNueva.value.trim() : est.competencias.find((c) => c.id === padre)?.nombre;
+      const ya = est.ediciones.find((e) => sinT(e.nombre) === sinT(nom) && sinT(e.grupo) === sinT(grupo));
+      if (ya) { llenar(ya.id); form.hidden = true; mas.hidden = false; return; } // ya existía: la elige
+      b.disabled = true;
+      try {
+        if (comp.value === "nueva") {
+          const { datos: c } = await api("ediciones", { metodo: "POST", cuerpo: { name: grupo } });
+          padre = c.id; est.competencias.push({ id: c.id, nombre: c.name || grupo });
+        }
+        const { datos: e } = await api("ediciones", { metodo: "POST", cuerpo: { name: nom, parent: padre } });
+        est.ediciones.push({ id: e.id, nombre: e.name || nom, padre, grupo });
+        llenar(e.id); form.hidden = true; mas.hidden = false;
+      } catch (err) { alert("No se pudo crear la edición: " + err.message); }
+      b.disabled = false;
+    };
+    caja.append(sel, mas, form);
+    return caja;
+  }
+
   async function cargar() {
     const s = SECCIONES[est.seccion];
     const q = new URLSearchParams({ status: est.estado, context: "edit", per_page: 20, page: est.pagina, _embed: "wp:featuredmedia" });
@@ -575,7 +615,7 @@
     for (const [k, etiqueta, tipo] of campos) {
       // El editor y los buscadores no van dentro de <label>: el navegador toma cualquier click adentro
       // como un click en su primer botón (la "N" de negrita, o la × del primer atleta).
-      const compuesto = ["cuerpo", "atletas", "nota", "otras"].includes(tipo);
+      const compuesto = ["cuerpo", "atletas", "nota", "otras", "edicion"].includes(tipo);
       const label = document.createElement(compuesto ? "div" : "label");
       if (compuesto) label.className = "w-campo";
       label.textContent = etiqueta;
@@ -608,10 +648,7 @@
       else if (tipo === "metal") control = sel("ad_metal", [["oro", "Oro"], ["plata", "Plata"], ["bronce", "Bronce"]], it.meta?.ad_metal);
       else if (tipo === "seccion") control = sel("seccion", ["notas", "entrevistas", "investigaciones"].map((c) => [est.cat[c]?.id, est.cat[c]?.name]).filter((o) => o[0]), it.categories?.[0] || est.cat[s.categoria]?.id);
       else if (tipo === "deporte") control = sel("deporte", [["", "— Elegir —"], ...est.deportes.map((d) => [d.id, d.name])], it.deportes?.[0]);
-      else if (tipo === "edicion") {
-        control = document.createElement("select"); control.name = "edicion";
-        control.innerHTML = `<option value="">— Elegir —</option>` + opcionesEdiciones(it.ediciones?.[0]);
-      } else control = Object.assign(document.createElement("input"), { name: k, type: tipo === "fecha" ? "date" : tipo === "url" ? "url" : "text", value: it.meta?.[k] ?? "" });
+      else if (tipo === "edicion") control = selectorEdicion(it.ediciones?.[0]); else control = Object.assign(document.createElement("input"), { name: k, type: tipo === "fecha" ? "date" : tipo === "url" ? "url" : "text", value: it.meta?.[k] ?? "" });
       label.append(control);
       form.append(label);
     }

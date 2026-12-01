@@ -815,3 +815,8 @@ details.prox-multi summary b { text-transform: none; }
 
 .w-herramienta { border: 1px dashed var(--borde); border-radius: 12px; padding: 12px; margin: 8px 0 12px; display: grid; gap: 8px; }
 .w-herramienta .w-cambios { max-height: 320px; overflow: auto; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
+
+.w-edicion { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.w-edicion > select { flex: 1 1 200px; }
+.w-nueva-edicion { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; padding: 8px; border: 1px dashed var(--borde); border-radius: 8px; }
+.w-nueva-edicion input, .w-nueva-edicion select { flex: 1 1 180px; }
