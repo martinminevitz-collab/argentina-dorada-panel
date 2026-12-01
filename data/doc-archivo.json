@@ -249,6 +249,403 @@
    "terminado_desde": "2026-11-25",
    "visto": "2026-11-29"
   },
+  "0acb5e93acfa": {
+   "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
+   "deporte": "GIMNASIA ARTÍSTICA",
+   "evento": "SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 26 al 29/11 (GAM y GAF)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina terminó con 17 medallas: 6 "
+      },
+      {
+       "t": "DORADAS",
+       "b": true
+      },
+      {
+       "t": ", 7 "
+      },
+      {
+       "t": "PLATEADAS",
+       "b": true
+      },
+      {
+       "t": " y 4 de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": ". Los equipos subieron al podio en las cuatro ramas que tuvieron competencia por equipos y hubo dos campeones del all around"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Junior Masculino (3 oros, 1 plata, 2 bronces)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Fernández de Landa ganó el all around con 75.736 y logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Fernández de Landa logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en arzones (12.350)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Fernández de Landa logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en paralelas (13.450)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Fernández de Landa logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en anillas (11.900)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Fernández de Landa logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en salto (13.125). Además fue 4° en barra y 7° en suelo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " con 284.374, a 2 puntos de Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Demarco fue 4° en paralelas y 5° en anillas y barra. Joaquín Britos fue 6° en arzones y en suelo, y 6° en el all around"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Infantil Masculino (2 oros, 2 platas, 1 bronce)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentino Taurozzi ganó el all around con 67.969 (apenas 0.034 por encima del brasileño Pinheiro) y logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentino Taurozzi logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en arzones (11.550)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentino Taurozzi logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en anillas (11.300). Además fue 4° en suelo, 5° en salto y 5° en paralelas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santino Martos logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en salto (11.975). Fue 7° en suelo y 7° en el all around"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": ", detrás de Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Junior Femenino (1 oro, 2 platas, 1 bronce)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María Luz Navarro logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en viga (12.467) y fue 5° en el all around, la mejor argentina"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Eugenia García Berbel logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en salto (12.817)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sofía Chimenti logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en salto (12.651)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " con 185.571, detrás de Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Micaela Marchesi Usai fue 4° en asimétricas, 6° en suelo y 9° en el all around"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Infantil Femenino (2 platas)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": ", detrás de Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Raffaella Bullorini logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en viga (11.700) y fue 5° en asimétricas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La mejor argentina en el all around fue Catalina Morán, 6°. Delfina Mónaco fue 4° en salto, Camila Gubetti 4° en suelo y Camila Sara 4° en viga y 5° en suelo"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Pre-infantil Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "No hubo finales por aparato. El equipo terminó 4° y Marlia Guillermina fue la mejor argentina en el all around (6° con 42.735); además ganó la viga dentro del all around"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "bd709d06"
+   ],
+   "id": "0acb5e93acfa",
+   "version": "566ca02b52",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-01",
+   "visto": "2026-12-01"
+  },
   "1683acdc480f": {
    "titulo": "PICKLEBALL - CAMPEONATO SUDAMERICANO EN CARMELO, URUGUAY",
    "deporte": "PICKLEBALL",
@@ -2472,13 +2869,148 @@
        "t": ")"
       }
      ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "SH6",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jonatan Mattos ("
+      },
+      {
+       "t": "https://www.instagram.com/jonatanmattos9/",
+       "href": "https://www.instagram.com/jonatanmattos9/"
+      },
+      {
+       "t": ") se consagró "
+      },
+      {
+       "t": "CAMPEÓN",
+       "b": true
+      },
+      {
+       "t": " del singles y también del dobles con Martín Casini ("
+      },
+      {
+       "t": "https://www.instagram.com/martincasini20/",
+       "href": "https://www.instagram.com/martincasini20/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Individual Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") avanzó a semis tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Ruth Vicente ("
+      },
+      {
+       "t": "https://www.instagram.com/ruthvicente.arg/",
+       "href": "https://www.instagram.com/ruthvicente.arg/"
+      },
+      {
+       "t": ") clasificaron a semis al derrotar a una dupla de Brasil por 21-19 y 21-12"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Sebastián Robledo ("
+      },
+      {
+       "t": "https://www.instagram.com/sebastianroble2/",
+       "href": "https://www.instagram.com/sebastianroble2/"
+      },
+      {
+       "t": ") pasaron a semis tras superar a Denis Lara (PER) y Ruth Vicente"
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "eb07ac63"
+    "eb07ac63",
+    "08685880",
+    "20036d83"
    ],
    "id": "78b397fb3996",
-   "version": "6ed9074ae5",
+   "version": "c5c9a66c4d",
    "publicado_en_doc": false,
    "visto": "2026-12-01"
   },
@@ -2487,7 +3019,7 @@
    "deporte": "ESQUÍ ALPINO",
    "evento": "COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -2545,17 +3077,14 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Compitió Francesca Baruzzi Farriol ("
+       "t": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=194678",
+       "href": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=194678"
       },
       {
-       "t": "https://www.instagram.com/franbaruzzi/",
-       "href": "https://www.instagram.com/franbaruzzi/"
-      },
-      {
-       "t": ") el domingo 29/11"
+       "t": " (Resultados FIS)"
       }
      ]
     },
@@ -2563,7 +3092,14 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta el resultado del Slalom"
+       "t": "Francesca Baruzzi Farriol ("
+      },
+      {
+       "t": "https://www.instagram.com/franbaruzzi/",
+       "href": "https://www.instagram.com/franbaruzzi/"
+      },
+      {
+       "t": ") no clasificó a la 2° manga del Slalom del domingo 29/11 (DNQ)"
       }
      ]
     }
@@ -2572,9 +3108,87 @@
     "5e6cd624"
    ],
    "id": "8404f3a7d334",
-   "version": "cbce47b182",
+   "version": "5a93ffe54a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
+   "visto": "2026-12-01"
+  },
+  "85460b79514f": {
+   "titulo": "POOL - MUNDIAL JUVENIL DE BOLA 9 EN SAN ANTONIO, ESTADOS UNIDOS",
+   "deporte": "POOL",
+   "evento": "MUNDIAL JUVENIL DE BOLA 9 EN SAN ANTONIO, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 23 al 25/11"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U19",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mateo Bucella ("
+      },
+      {
+       "t": "https://www.instagram.com/_bucce.pool/",
+       "href": "https://www.instagram.com/_bucce.pool/"
+      },
+      {
+       "t": ") quedó eliminado al perder vs Harrison Leinen (USA) por 7-3 en la ronda previa a 4tos de final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U17",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago López ("
+      },
+      {
+       "t": "https://www.instagram.com/santiago_l10_/",
+       "href": "https://www.instagram.com/santiago_l10_/"
+      },
+      {
+       "t": ") quedó eliminado en 1ra ronda al perder vs Kaito Okumura (USA) por 7-3"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "cf088772"
+   ],
+   "id": "85460b79514f",
+   "version": "c4eea6a46c",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-01",
    "visto": "2026-12-01"
   },
   "8732aea1ca0a": {
@@ -3989,14 +4603,47 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "16avos vs México (lunes 30/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.vavel.com/ar/futbol-argentino/2026/11/30/seleccion-argentina/1281562-la-albiceleste-le-gano-a-mexico-4-1-y-avanza-en-el-mundial-sub-17.html",
+       "href": "https://www.vavel.com/ar/futbol-argentino/2026/11/30/seleccion-argentina/1281562-la-albiceleste-le-gano-a-mexico-4-1-y-avanza-en-el-mundial-sub-17.html"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "16avos vs México el lunes 30/11 a las 12hs",
+       "t": "Le ganó 4-1 a México (Giovanni Baroni de tiro libre, Alan Alcaraz, Simón Escobar y Tobías Goytía; para México descontó Adán Sánchez a los 42' del 1° tiempo). Valentín Reigia le atajó un penal a Adán Sánchez a los 11' y "
+      },
+      {
+       "t": "CLASIFICÓ A 8VOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "8vos vs Croacia el jueves 3/12",
        "b": true
       },
       {
-       "t": " en el Aspire Zone (cancha 2)"
+       "t": " (Croacia le ganó por penales a Uruguay tras empatar 2-2)"
       }
      ]
     },
@@ -4043,7 +4690,7 @@
     }
    ],
    "id": "da9041c32bff",
-   "version": "3699a273f0",
+   "version": "dafd7f1484",
    "publicado_en_doc": false,
    "visto": "2026-12-01"
   },
@@ -4193,16 +4840,169 @@
      "tipo": "espacio"
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle 3 Posiciones 50m Masculino (24/11)",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan el resto de los tiradores argentinos y sus resultados"
+       "t": "Alexis Eberhardt logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con 341.4 en la final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Pistola de aire 10m Femenino (23/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Josefina Mella fue 5° en la final con 174.3 (había sido 9° en la clasificación con 565)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Victoria Luna Avellaneda fue 42° en la clasificación con 538"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle de aire 10m (clasificación)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Morena De La Fuente fue 20° con 615.5 y Lola Sánchez 28° con 611.4"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Marcelo Zoccali fue 6° con 621.0, Marcelo Julián Gutiérrez 10° con 619.3 y Bruno Álvarez 35° con 607.9"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Pistola de aire 10m Masculino (27/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Germán Koukas fue 14° en la clasificación con 565, Luciano Quinteros 44° con 550 y Matías Martinho 51° con 543"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle Tendido 50m Masculino (28/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Marcelo Zoccali logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": ": fue 2° con 619.5"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alexis Eberhardt logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": ": fue 3° con 616.7"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Gogorza fue 9° con 604.0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan las pruebas por equipos y mixtas, y fosa y skeet femenino"
       }
      ]
     }
    ],
    "id": "daca2fda8556",
-   "version": "e9fb6cf850",
+   "version": "a32be06955",
    "publicado_en_doc": false,
    "visto": "2026-12-01"
   },
@@ -4597,6 +5397,193 @@
    "terminado_desde": "2026-11-29",
    "visto": "2026-12-01"
   },
+  "f6c6acb70e43": {
+   "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA (1 al 6 de diciembre)",
+   "deporte": "NATACIÓN",
+   "evento": "MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
+   "fechas": "1 al 6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "http://www.lanueva.com/nota/2026-10-2-7-48-0-vuelve-hein-como-parte-de-un-equipazo-asi-ira-argentina-al-mundial-de-pileta-corta",
+       "href": "http://www.lanueva.com/nota/2026-10-2-7-48-0-vuelve-hein-como-parte-de-un-equipazo-asi-ira-argentina-al-mundial-de-pileta-corta"
+      },
+      {
+       "t": " (Equipo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo confirmado por la CADDA:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein: 400m libre, 800m libre, 200m combinado y 400m combinado"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Macarena Ceballos: 100m pecho"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Malena Santillán: 200m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cecilia Dieleke: 100m y 200m espalda"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.newsdigitales.com/deportes/351389-mundial-de-natacion-en-beijing-agostina-hein-clasifico-segunda-y-va-por-la-final/",
+       "href": "https://www.newsdigitales.com/deportes/351389-mundial-de-natacion-en-beijing-agostina-hein-clasifico-segunda-y-va-por-la-final/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "400m libre Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein fue 2° en las eliminatorias con 3:56.66, nuevo récord argentino y sudamericano (el anterior era 3:59.33 de María Fernanda Costa), y "
+      },
+      {
+       "t": "CLASIFICÓ A LA FINAL",
+       "b": true
+      },
+      {
+       "t": " con el 2° mejor tiempo"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final de 400m libre el martes 1/12 a las 8hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233",
+       "href": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233"
+      },
+      {
+       "t": " (Agenda, hora argentina)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lunes 30/11 desde las 23hs: Hein en 400m libre y 200m combinado; Ceballos y Dieleke en 100m espalda"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martes 1/12 desde las 23hs: Ceballos en 100m pecho"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 2/12 desde las 23hs: Hein en 800m libre; Ceballos y Dieleke en 50m espalda"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 3/12 desde las 23hs: Ceballos en 200m pecho"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 4/12 desde las 23hs: Hein en 400m combinado; Ceballos en 50m pecho"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 5/12 (desde las 8hs y las 23hs): Dieleke y Santillán en 200m espalda; posta 4x100m combinado con Hein, Ceballos, Dieleke y Santillán"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: DirecTV "
+      },
+      {
+       "t": "https://www.newsdigitales.com/deportes/351389-mundial-de-natacion-en-beijing-agostina-hein-clasifico-segunda-y-va-por-la-final/",
+       "href": "https://www.newsdigitales.com/deportes/351389-mundial-de-natacion-en-beijing-agostina-hein-clasifico-segunda-y-va-por-la-final/"
+      }
+     ]
+    }
+   ],
+   "id": "f6c6acb70e43",
+   "version": "efa14155a5",
+   "publicado_en_doc": false,
+   "visto": "2026-12-01"
+  },
   "fd616fd33d8c": {
    "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
    "deporte": "JUDO",
@@ -4667,13 +5654,21 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan los nombres y resultados de los 2 judokas varones y los combates de Tittarelli"
+       "t": "En los resultados de JudoInside solo figura Belén Tittarelli (7° compartida con Lien Meeuwssen, BEL): no aparecen los 2 judokas varones inscriptos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los combates de Tittarelli y confirmar si los varones compitieron"
       }
      ]
     }
    ],
    "id": "fd616fd33d8c",
-   "version": "34893838a1",
+   "version": "751156aafb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-01"
