@@ -720,7 +720,7 @@
    "version": "7b9b49e7e1",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "350ac4239230": {
    "titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
@@ -1093,7 +1093,7 @@
    "id": "37884a6ee621",
    "version": "ca183e7615",
    "publicado_en_doc": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "3f83ee1c3780": {
    "titulo": "FÓRMULA 1 - CIERRE DE TEMPORADA CON FRANCO COLAPINTO (6 de noviembre al 6 de diciembre)",
@@ -1456,7 +1456,7 @@
    "version": "dee2c7f29b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "52871f18efdc": {
    "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS",
@@ -1686,7 +1686,7 @@
    "version": "fe921e1c57",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "55fa6f0b3b60": {
    "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
@@ -1825,98 +1825,7 @@
    "version": "5e3102482a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-30"
-  },
-  "5dc4078d3657": {
-   "titulo": "TENIS ADAPTADO - WHEELCHAIR SINGLES FINALS (MASTERS) EN BARCELONA, ESPAÑA",
-   "deporte": "TENIS ADAPTADO",
-   "evento": "WHEELCHAIR SINGLES FINALS (MASTERS) EN BARCELONA, ESPAÑA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó en el Centre Internacional de Tennis de Cornellà (Barcelona), con final el domingo 15/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://herqles.com/2026/11/15/gustavo-fernandez-gana-masters-tenis-silla-ruedas/",
-       "href": "https://herqles.com/2026/11/15/gustavo-fernandez-gana-masters-tenis-silla-ruedas/"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://hoydiario.es/noticias/deporte/tenis-en-silla-de-ruedas/gustavo-fernandez-masters-silla-ruedas-barcelona-2026.html",
-       "href": "https://hoydiario.es/noticias/deporte/tenis-en-silla-de-ruedas/gustavo-fernandez-masters-silla-ruedas-barcelona-2026.html"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gustavo Fernández le ganó la final a Alfie Hewett (GBR) por 2-6, 6-4 y 6-1 y se consagró "
-      },
-      {
-       "t": "CAMPEÓN DEL MASTERS",
-       "b": true
-      },
-      {
-       "t": " por primera vez: es el primer argentino en ganarlo"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fase de grupos: 6-1 y 6-0 vs Tom Egberink (NED), 7-6 (2) y 6-0 vs Ji Zhenxu (CHN) y derrota 6-3 y 6-4 vs Alfie Hewett (GBR)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Semis: le ganó 6-1 y 6-2 a Martín de la Puente (ESP)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "5b02889f"
-   ],
-   "id": "5dc4078d3657",
-   "version": "7993f9546e",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-19",
-   "visto": "2026-11-25"
+   "visto": "2026-12-01"
   },
   "62a1f09b395b": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN GURGL, AUSTRIA",
@@ -2211,7 +2120,7 @@
    "version": "d678efaa94",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "7749c05218ce": {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
@@ -2469,7 +2378,7 @@
    "id": "7749c05218ce",
    "version": "4e17bfdd8a",
    "publicado_en_doc": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "78530b96ebb7": {
    "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
@@ -2538,7 +2447,7 @@
    "version": "55e68a627a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "78b397fb3996": {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
@@ -2571,7 +2480,7 @@
    "id": "78b397fb3996",
    "version": "6ed9074ae5",
    "publicado_en_doc": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "8404f3a7d334": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
@@ -2666,7 +2575,7 @@
    "version": "cbce47b182",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "8732aea1ca0a": {
    "titulo": "FLAG FOOTBALL - PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
@@ -2700,7 +2609,7 @@
    "id": "8732aea1ca0a",
    "version": "aeaa6e6544",
    "publicado_en_doc": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "9aac4f5ebb84": {
    "titulo": "TENIS - BILLIE JEAN KING CUP PLAY-OFFS: JAPÓN VS ARGENTINA EN TOKIO, JAPÓN",
@@ -3013,7 +2922,7 @@
    "version": "68a0f0c8b4",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "a4a04cccb1b7": {
    "titulo": "BÁDMINTON - GUATEMALA INTERNATIONAL SERIES EN CIUDAD DE GUATEMALA, GUATEMALA",
@@ -3339,7 +3248,7 @@
    "version": "123b2211c1",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "b533ebd242c4": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
@@ -3387,7 +3296,7 @@
    "version": "bae836f2d0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "b650cbbb9356": {
    "titulo": "SURF ADAPTADO - ISA WORLD PARA SURFING CHAMPIONSHIP EN PALM DESERT, ESTADOS UNIDOS",
@@ -3810,86 +3719,6 @@
    "terminado_desde": "2026-11-25",
    "visto": "2026-11-29"
   },
-  "cde49e99022c": {
-   "titulo": "JUDO - CAMPEONATO MUNDIAL JUNIOR EN TASHKENT, UZBEKISTÁN",
-   "deporte": "JUDO",
-   "evento": "CAMPEONATO MUNDIAL JUNIOR EN TASHKENT, UZBEKISTÁN",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ijf.org/competition/3207",
-       "href": "https://www.ijf.org/competition/3207"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ijf.org/index.php/country/arg",
-       "href": "https://www.ijf.org/index.php/country/arg"
-      },
-      {
-       "t": " (Inscriptos ARG)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Arrancó el jueves 19/11. Individual del 19 al 21/11 y equipos mixtos el 22/11. Argentina tuvo 1 judoka: Ignacio Landolfi"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "-81kg Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ignacio Landolfi perdió en primera ronda vs Szymon Szulik (POL) por ippon"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://ijf.org/judoka/100377/contests",
-       "href": "https://ijf.org/judoka/100377/contests"
-      },
-      {
-       "t": " (Fuente)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "7e614ed6"
-   ],
-   "id": "cde49e99022c",
-   "version": "88520f38ca",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-21",
-   "visto": "2026-11-25"
-  },
   "d686a7382d49": {
    "titulo": "BMX FREESTYLE - CAMPEONATO PANAMERICANO EN SANTIAGO, CHILE",
    "deporte": "BMX FREESTYLE",
@@ -4216,7 +4045,7 @@
    "id": "da9041c32bff",
    "version": "3699a273f0",
    "publicado_en_doc": false,
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "daca2fda8556": {
    "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ (21 de noviembre al 1 de diciembre)",
@@ -4375,90 +4204,7 @@
    "id": "daca2fda8556",
    "version": "e9fb6cf850",
    "publicado_en_doc": false,
-   "visto": "2026-11-30"
-  },
-  "dafa7a05a13b": {
-   "titulo": "OCEANMAN - FINAL MUNDIAL EN REPÚBLICA DOMINICANA",
-   "deporte": "OCEANMAN",
-   "evento": "FINAL MUNDIAL EN REPÚBLICA DOMINICANA",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se nadó del 11 al 15/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://results.oceanmanswim.com/eventos/dominican-republic-wfc/clasificacion",
-       "href": "https://results.oceanmanswim.com/eventos/dominican-republic-wfc/clasificacion"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/oceanman_argentina/",
-       "href": "https://www.instagram.com/oceanman_argentina/"
-      },
-      {
-       "t": " (Oceanman Argentina, para etiquetar)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ayelen Milenka Trcka (@ayelenmilenkatrcka) fue campeona en la categoría 30-39 años en el Half Oceanman"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Gregorat Krebs (@alexis.gregorat.krebs) fue 4° en los 2km y "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en la posta 3x500 con Agos y Santi"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan el resto de los argentinos y sus resultados"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "478d58aa",
-    "6dc4877c"
-   ],
-   "id": "dafa7a05a13b",
-   "version": "289e2455ec",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-20",
-   "visto": "2026-11-25"
+   "visto": "2026-12-01"
   },
   "de102f71eab3": {
    "titulo": "RUGBY - NATIONS CHAMPIONSHIP",
@@ -4627,7 +4373,7 @@
    "version": "21532053a3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   },
   "dfbf893bf031": {
    "titulo": "REMO - CAMPEONATO ARGENTINO EN TIGRE, BUENOS AIRES",
@@ -4708,82 +4454,6 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-25",
    "visto": "2026-11-29"
-  },
-  "eb926937b172": {
-   "titulo": "BOXEO - BETO PALMETTA VS WILLY GILHEANEY (GBR) EN CARDIFF, GALES",
-   "deporte": "BOXEO",
-   "evento": "BETO PALMETTA VS WILLY GILHEANEY (GBR) EN CARDIFF, GALES",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.bbbofc.com/results",
-       "href": "https://www.bbbofc.com/results"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fightmag.com/boxing-lauren-price-vs-michaela-kotaskova-live-results/",
-       "href": "https://www.fightmag.com/boxing-lauren-price-vs-michaela-kotaskova-live-results/"
-      },
-      {
-       "t": " (Previa)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Peso Welter",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Beto Palmetta le ganó por decisión unánime en 10 rounds (96-95, 97-93 y 97-93) al galés Willy Gilheaney (invicto, 7-0) en el Utilita Arena de Cardiff"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Con este triunfo ganó el "
-      },
-      {
-       "t": "TÍTULO CONTINENTAL GOLD DE LA AMB",
-       "b": true
-      },
-      {
-       "t": " del peso Welter"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "a86ca35a",
-    "8c841a02"
-   ],
-   "id": "eb926937b172",
-   "version": "9289ca4cab",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-20",
-   "visto": "2026-11-25"
   },
   "f3cfad5fd630": {
    "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
@@ -4925,92 +4595,7 @@
    "version": "5bc2aefd8c",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
-   "visto": "2026-11-30"
-  },
-  "f9141d114373": {
-   "titulo": "UFC - FIGHT NIGHT EN DOHA, QATAR",
-   "deporte": "UFC",
-   "evento": "FIGHT NIGHT EN DOHA, QATAR",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://agentmma.com/news/90837-aljamain-sterling-to-face-kevin-vallejos-at-ufc-qatar-on-nov-21",
-       "href": "https://agentmma.com/news/90837-aljamain-sterling-to-face-kevin-vallejos-at-ufc-qatar-on-nov-21"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Peso Pluma",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Kevin \"Chino\" Vallejos (récord 18-1) vs Aljamain Sterling (USA) en la cartelera principal, es la co-estelar (3 rounds)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ufcalendar.com/events/ufc-fight-night-2026-11-21",
-       "href": "https://www.ufcalendar.com/events/ufc-fight-night-2026-11-21"
-      },
-      {
-       "t": " (Horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/deportes/2026/11/21/el-argentino-kevin-chino-vallejos-gano-la-pelea-mas-importante-de-su-carrera-en-ufc-en-las-tarjetas-rompio-en-llanto-y-pidio-pelear-por-el-titulo/",
-       "href": "https://www.infobae.com/deportes/2026/11/21/el-argentino-kevin-chino-vallejos-gano-la-pelea-mas-importante-de-su-carrera-en-ufc-en-las-tarjetas-rompio-en-llanto-y-pidio-pelear-por-el-titulo/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Kevin \"Chino\" Vallejos le ganó por decisión unánime al ex campeón de peso gallo Aljamain Sterling (USA), 4° del ranking pluma (30-27, 30-27 y 29-28). Es su 5° victoria seguida en UFC"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Después de la pelea pidió ir por el título: \"Quedo a las órdenes de Volkanovski\""
-      }
-     ]
-    }
-   ],
-   "id": "f9141d114373",
-   "version": "977bfa2dbb",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-21",
-   "visto": "2026-11-25"
+   "visto": "2026-12-01"
   },
   "fd616fd33d8c": {
    "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
@@ -5091,7 +4676,7 @@
    "version": "34893838a1",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
-   "visto": "2026-11-30"
+   "visto": "2026-12-01"
   }
  }
 }
