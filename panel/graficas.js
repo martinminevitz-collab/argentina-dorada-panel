@@ -47,7 +47,8 @@
       { k: "goleadores", label: "Goleadores / detalle", ej: "Nombre · 00' | Nombre · 00'" }, "credito"] },
     "s-posicion": { formato: "story", nombre: "Historia posición y marca", campos: ["deporte", "torneo", "instancia",
       { k: "prueba", label: "Prueba", ej: "Lanzamiento de jabalina" }, { k: "nombre", label: "Deportista", ej: "Nombre Apellido" },
-      { k: "posicion", label: "Posición", ej: "3°" }, { k: "marca", label: "Marca", ej: "78,45 m" }, "credito"] },
+      { k: "posicion", label: "Posición", ej: "3°" }, { k: "marca", label: "Marca", ej: "78,45 m" },
+      { k: "record", label: "Récord (opcional, si hizo uno)", ej: "Récord argentino" }, "credito"] },
     convocados: { formato: "feed", nombre: "Convocados", campos: ["deporte", "torneo",
       { k: "titulo", label: "Título", ej: "Convocadas" },
       { k: "lista", label: "Lista (una persona por línea: número de camiseta, nombre y, con \" - \", club o puesto. El número es opcional)", ej: "10 Nombre Apellido - Club", area: true, filas: 10 },
@@ -118,7 +119,7 @@
     partido: { nombre: "Historia partido", paginas: () => [
       pag("s-partido", { deporte: "Fútbol", torneo: "Torneo 2026", instancia: "Final", gl: "3", gv: "1", rival_pais: "BRA", frase: "Victoria clave", goleadores: "Nombre · 00' | Nombre · 00'", credito: "Nombre Apellido / Agencia" })] },
     posicion: { nombre: "Historia posición", paginas: () => [
-      pag("s-posicion", { deporte: "Atletismo", torneo: "Grand Prix 2026", instancia: "Final", prueba: "Lanzamiento de jabalina", nombre: "Nombre Apellido", posicion: "3°", marca: "78,45 m", credito: "Nombre Apellido / Agencia" })] },
+      pag("s-posicion", { deporte: "Atletismo", torneo: "Grand Prix 2026", instancia: "Final", prueba: "Lanzamiento de jabalina", nombre: "Nombre Apellido", posicion: "3°", marca: "78,45 m", record: "", credito: "Nombre Apellido / Agencia" })] },
     convocados: { nombre: "Convocados", paginas: () => [
       pag("convocados", { deporte: "Hockey", torneo: "Pro League 2026", titulo: "Convocadas", dt: "Fernando Ferrara",
         lista: "1 Cristina Cosentino - Arquera\n4 Agustina Gorzelany\n7 Valentina Raposo\n9 Victoria Sauze\n11 Agustina Albertarrio\n12 María José Granatto\n14 Julieta Jankunas\n15 Rocío Sánchez Moccia\n17 Sofía Toccalino\n20 Eugenia Trinchinetti", credito: "CAH" })] },
@@ -217,7 +218,8 @@
     "s-posicion": (p) => { const d = p.datos; return `${marcaAD("g-s-head")}<div class="g-spo-cab">${d.deporte ? `<span class="g-pill celeste">${esc(d.deporte)}</span>` : ""}
       <div><b data-lineas="2">${esc(d.torneo)}</b><span>${esc(d.instancia)}</span></div></div>${foto(p, "g-spo-foto")}${credito(d, "g-spo-cred")}
       <h2 class="g-spo-prueba" data-ancho>${esc(d.prueba)}</h2><div class="g-spo-nombre">${esc(d.nombre)}</div>
-      <div class="g-spo-cajas"><div class="pos"><span>Posición</span><b>${esc(d.posicion)}</b></div><div class="mar"><span>Marca</span><b>${esc(d.marca)}</b></div></div>`; },
+      <div class="g-spo-cajas${d.record ? " con-record" : ""}"><div class="pos"><span>Posición</span><b>${esc(d.posicion)}</b></div><div class="mar"><span>Marca</span><b>${esc(d.marca)}</b></div></div>
+      ${d.record ? `<div class="g-spo-record" data-ancho>${esc(d.record)}</div>` : ""}`; },
     convocados: (p) => { const d = p.datos; const gente = lineas(d.lista);
       return `${foto(p, "g-cv-foto")}<div class="g-cv-degrade"></div>
       <div class="g-pt-arriba">${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}<div class="g-pt-torneo" data-lineas="2">${esc(d.torneo)}</div></div>
@@ -877,7 +879,10 @@
       const l = lineas.find((x) => /\d+\s*[°º]/.test(x)) || "";
       const nombre = (l.match(/^(.+?)\s+(fue|termin[oó]|qued[oó]|finaliz[oó]|lleg[oó])\b/i) || [])[1] || "";
       pags = [pag("s-posicion", { ...base, prueba: placas[0]?.titulo || "", nombre: nombre.replace(/\(.*?\)/g, "").trim(),
-        posicion: (l.match(/(\d+)\s*[°º]/) || [])[1] ? (l.match(/(\d+)\s*[°º]/))[1] + "°" : "", marca: "" })];
+        posicion: (l.match(/(\d+)\s*[°º]/) || [])[1] ? (l.match(/(\d+)\s*[°º]/))[1] + "°" : "", marca: "",
+        // "nuevo récord argentino/sudamericano/mundial…" en el resultado → se completa solo (se puede editar o borrar)
+        record: ((lineas.join(" ").match(/r[eé]cord(?:s)?\s+(argentino|nacional|sudamericano|panamericano|americano|continental|mundial|ol[ií]mpico|paral[ií]mpico|del campeonato|de los juegos|personal|juvenil|junior)(?:\s+(?:y|e)\s+(sudamericano|panamericano|americano|continental|mundial))?/i) || []).slice(1).filter(Boolean)
+          .reduce((t, x, i) => (i ? `${t} y ${x.toLowerCase()}` : `Récord ${x.toLowerCase()}`), "")) })];
     } else if (["convocados", "grupos", "s-convocados", "s-grupos", "fixture", "agenda", "clasificados", "clasificado", "s-clasificado", "sede", "s-sede"].includes(plantilla)) {
       const ej = PLANTILLAS[plantilla].paginas()[0];
       const vacio = Object.fromEntries(Object.keys(ej.datos).map((k) => [k, ""]));

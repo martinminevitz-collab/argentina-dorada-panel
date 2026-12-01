@@ -797,3 +797,8 @@ details.prox-multi summary b { text-transform: none; }
   .pestanas button { padding: 0 10px; font-size: 15px; }
   .pestanas { gap: 5px; }
 }
+
+/* Historia posición: récord (opcional) abajo de las cajas, en dorado */
+.g-spo-cajas.con-record { height: 300px; }
+.g-spo-record { position: absolute; left: 120px; right: 120px; top: 1752px; height: 96px; display: grid; place-items: center; border-top: 4px solid var(--oro); color: var(--oro);
+  font-family: "Bebas Neue", "Barlow Condensed", sans-serif; font-size: 72px; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
