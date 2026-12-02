@@ -27,16 +27,6 @@
  ],
  "eventos": [
   {
-   "deporte": "Básquet",
-   "evento": "Clasificatorios FIBA al Mundial Qatar 2027 (5ta ventana): Argentina vs Canadá",
-   "inicio": "30/11",
-   "fin": "30/11",
-   "lugar": "Espacio DAM, Zárate (Prov. de Buenos Aires)",
-   "fuente": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/",
-   "nota": "Fecha y horario a confirmar",
-   "orden": "2026-11-30"
-  },
-  {
    "deporte": "Boccia",
    "evento": "Copa de Campeones",
    "inicio": "11/12",

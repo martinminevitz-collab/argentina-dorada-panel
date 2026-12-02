@@ -1,7 +1,363 @@
 {
- "leido": "2026-12-01T11:31-03:00",
- "actualizado_doc": "01/12/2026 11:15",
+ "leido": "2026-12-01T23:06-03:00",
+ "actualizado_doc": "01/12/2026 23:00",
  "eventos": [
+  {
+   "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
+   "deporte": "TIRO",
+   "evento": "CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 21/11 al 1/12"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://issf-sports.org/competitions/3524",
+       "href": "https://issf-sports.org/competitions/3524"
+      },
+      {
+       "t": " (Web oficial ISSF)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://issf-sports.org/competitions/3524/results",
+       "href": "https://issf-sports.org/competitions/3524/results"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/",
+       "href": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/"
+      },
+      {
+       "t": " (Nota)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es el 15° Campeonato de las Américas, en el Polígono Las Palmas: 359 tiradores de 22 países, 12 cupos directos a Los Ángeles 2028 y 208 plazas para Lima 2027. Pruebas de rifle, pistola y escopeta (fosa y skeet)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle de aire 10m Femenino (25/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/",
+       "href": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Russo logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con 226.1 en la final (había sido 5° en la clasificación con 625). Oro para Sagen Maddalena (USA) y plata para Alison Weisz (USA)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle de aire 10m Masculino (26/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227",
+       "href": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alexis Eberhardt ganó la final con 247.5 y se consagró "
+      },
+      {
+       "t": "CAMPEÓN DE LAS AMÉRICAS",
+       "b": true
+      },
+      {
+       "t": " con la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": ". Además "
+      },
+      {
+       "t": "CLASIFICÓ A LOS JUEGOS OLÍMPICOS DE LOS ÁNGELES 2028",
+       "b": true
+      },
+      {
+       "t": ": es el primer argentino clasificado. Estaba 3°/4° y pasó adelante en las últimas series (10.7, 10.8 y 10.9). Plata para Edson Ramírez (MEX) con 246.2 y bronce para Carlos Quezada (MEX)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle 3 Posiciones 50m Masculino (24/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alexis Eberhardt logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con 341.4 en la final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Pistola de aire 10m Femenino (23/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Josefina Mella fue 5° en la final con 174.3 (había sido 9° en la clasificación con 565)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Victoria Luna Avellaneda fue 42° en la clasificación con 538"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle de aire 10m (clasificación)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Morena De La Fuente fue 20° con 615.5 y Lola Sánchez 28° con 611.4"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Marcelo Zoccali fue 6° con 621.0, Marcelo Julián Gutiérrez 10° con 619.3 y Bruno Álvarez 35° con 607.9"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Pistola de aire 10m Masculino (27/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Germán Koukas fue 14° en la clasificación con 565, Luciano Quinteros 44° con 550 y Matías Martinho 51° con 543"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle Tendido 50m Masculino (28/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Marcelo Zoccali logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": ": fue 2° con 619.5"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alexis Eberhardt logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": ": fue 3° con 616.7"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Gogorza fue 9° con 604.0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html",
+       "href": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rifle 3 Posiciones 50m por Equipos Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alexis Eberhardt, Marcelo Julián Gutiérrez y Marcelo Zoccali lograron la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan las pruebas por equipos y mixtas, y fosa y skeet femenino"
+      }
+     ]
+    }
+   ],
+   "id": "daca2fda8556",
+   "version": "1c62f803bc",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-01"
+  },
   {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "deporte": "RUGBY 7",
@@ -237,174 +593,6 @@
    ],
    "id": "6e4c0acfdf32",
    "version": "d678efaa94",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
-  },
-  {
-   "titulo": "RUGBY - NATIONS CHAMPIONSHIP",
-   "deporte": "RUGBY",
-   "evento": "NATIONS CHAMPIONSHIP",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Torneo de 12 equipos divididos en 2 zonas, donde ARG integra la zona SUR (la de los equipos no europeos) y juega 6 partidos contra los de la zona NORTE (los europeos del 6 Naciones)."
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "De visitante:"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://442.perfil.com/noticias/rugby/los-pumas-perdieron-42-12-ante-irlanda-en-dublin-por-el-nations-championship.phtml",
-       "href": "https://442.perfil.com/noticias/rugby/los-pumas-perdieron-42-12-ante-irlanda-en-dublin-por-el-nations-championship.phtml"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "06-11 Vs Irlanda: perdió 42-12 en Dublín (Mateo Carreras x2)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.0223.com.ar/nota/2026-11-14-10-46-0-los-pumas-sobrevivieron-a-un-final-increible-en-italia-y-se-llevaron-un-triunfazo",
-       "href": "https://www.0223.com.ar/nota/2026-11-14-10-46-0-los-pumas-sobrevivieron-a-un-final-increible-en-italia-y-se-llevaron-un-triunfazo"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "14-11 Vs Italia: ganó 19-14 en Génova (tries de Bautista Bernasconi, Rodrigo Isgró y Mateo Carreras; 2 conversiones de Tomás Albornoz)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.adnsur.com.ar/deportes/los-pumas-se-derrumbaron-ante-francia--45-17-y-jugaran-por-el-septimo-puesto-del-nations-championship_a6b02382bfd7203bb626680aa",
-       "href": "https://www.adnsur.com.ar/deportes/los-pumas-se-derrumbaron-ante-francia--45-17-y-jugaran-por-el-septimo-puesto-del-nations-championship_a6b02382bfd7203bb626680aa"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "21-11 Vs Francia: perdió 45-17 en el Stade de France (tries de Justo Piccardo y Pablo Matera, 2 conversiones de Tomás Albornoz). Iba 14-10 abajo al descanso. Roja para Mayco Vivas y amarilla para Julián Montoya"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina cerró 4° de la conferencia Sur con 11 pts y juega por el 7° puesto"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://lapostadiario.com/los-pumas-plagados-de-bajas-se-aferran-a-escocia-para-cerrar-un-ano-gris-en-el-nations-championship/",
-       "href": "https://lapostadiario.com/los-pumas-plagados-de-bajas-se-aferran-a-escocia-para-cerrar-un-ano-gris-en-el-nations-championship/"
-      },
-      {
-       "t": " (Previa)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cba24n.com.ar/deportes/los-pumas-cierran-el-ano-ante-escocia--equipo-confirmado-y-hora-del-partido_a6b098012ac9a07069d072832",
-       "href": "https://www.cba24n.com.ar/deportes/los-pumas-cierran-el-ano-ante-escocia--equipo-confirmado-y-hora-del-partido_a6b098012ac9a07069d072832"
-      },
-      {
-       "t": " (Equipo y horario)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "7° puesto vs Escocia en Twickenham (Londres) (domingo 29/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Titulares: Rodrigo Martínez, Julián Montoya (C), Francisco Moreno, Guido Petti, Pedro Rubiolo, Juan Martín González, Joaquín Moro, Juan Martín Scelzo, Gonzalo García, Tomás Albornoz, Ignacio Mendy, Faustino Sánchez Valarolo, Lucio Cinti, Rodrigo Isgró y Gerónimo Prisciantelli"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Bajas: Mayco Vivas (suspendido por la roja), Pablo Matera (motivos personales), Boris Wenger, Mateo Carreras, Santiago Chocobares y Bautista Delguy (lesionados). Julián Montoya en protocolo de conmoción. 14 bajas en toda la gira"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.losandes.com.ar/deportes/los-pumas-cerraron-el-nations-championship-una-victoria-escocia-y-terminaron-septimos-n6016003",
-       "href": "https://www.losandes.com.ar/deportes/los-pumas-cerraron-el-nations-championship-una-victoria-escocia-y-terminaron-septimos-n6016003"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 34-26 a Escocia y terminó 7° del Nations Championship. Fueron 5 tries: Ignacio Mendy, Rodrigo Isgró, Julián Montoya y Juan Martín Scelzo (su primer try con Los Pumas), entre otros. Amarilla para Rodrigo Martínez"
-      }
-     ]
-    }
-   ],
-   "id": "de102f71eab3",
-   "version": "21532053a3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30"
   },
@@ -1510,144 +1698,6 @@
    "terminado_desde": "2026-11-30"
   },
   {
-   "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
-   "deporte": "HANDBALL",
-   "evento": "TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 27 al 29/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://deportv.gob.ar/polideportivo/cuando-hora-juega-la-garra-torneo-internacional-espana-handball-nid:19205",
-       "href": "https://deportv.gob.ar/polideportivo/cuando-hora-juega-la-garra-torneo-internacional-espana-handball-nid:19205"
-      },
-      {
-       "t": " (Horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La Garra lo juega como preparación para el Sur-Centro de Brasil de diciembre. El plantel se concentró en Puertollano. Luciana Codesal se sumó por la lesión de Valentina Menucci"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://handballargentina.org/cah/2026/11/la-garra-le-gano-a-tunez-en-el-debut-del-torneo-internacional-de-espana/",
-       "href": "https://handballargentina.org/cah/2026/11/la-garra-le-gano-a-tunez-en-el-debut-del-torneo-internacional-de-espana/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Túnez (viernes 27/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 28-26 a Túnez (Malena Cavo 7, Micaela Casasola 4, Macarena Sans 3, Yamila Baggio 3, Mora Carballo 2, Luciana Martinelli 2, Rosario Urban 2, Carolina Bono 2, Lucía Dalle Crode 1, Antonela Mena 1 y Sol Azcune 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://handballargentina.org/cah/2026/11/la-garra-no-pudo-con-espana-en-su-segundo-partido-del-tie/",
-       "href": "https://handballargentina.org/cah/2026/11/la-garra-no-pudo-con-espana-en-su-segundo-partido-del-tie/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs España (sábado 28/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 23-17 vs España (Martina Romero 3, Macarena Sans 3, Giuliana Gavilán 2, Micaela Casasola 2, Martina Lang, Antonela Mena, Sol Azcune, Carolina Bono, Malena Cavo, Carolina Luque y Martina Mazza 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/",
-       "href": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Portugal (domingo 29/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 29-18 vs Portugal (Giuliana Gavilán 3, Mora Carballo 3, Luciana Martinelli 3, Martina Lang 2, Macarena Sans 2, Martina Romero 1, Micaela Casasola 1, Malena Cavo 1, Carolina Luque 1 y Yamila Baggio 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La Garra cerró el torneo con 1 triunfo y 2 derrotas. Ahora juega el Sur-Centro en Mariana (Brasil) del 7 al 12/12"
-      }
-     ]
-    }
-   ],
-   "id": "55fa6f0b3b60",
-   "version": "5e3102482a",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29"
-  },
-  {
    "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ",
    "deporte": "GOLF",
    "evento": "COPA LOS ANDES EN LIMA, PERÚ",
@@ -1874,56 +1924,6 @@
    "version": "7b9b49e7e1",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29"
-  },
-  {
-   "titulo": "BOXEO - ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
-   "deporte": "BOXEO",
-   "evento": "ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se peleó el sábado 28/11"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Peso Mínimo",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Florencia \"La Avispa\" López ("
-      },
-      {
-       "t": "https://www.instagram.com/florencia_aldana_lopez/",
-       "href": "https://www.instagram.com/florencia_aldana_lopez/"
-      },
-      {
-       "t": ") le ganó a Sibulele Soboois por decisión unánime y subió su récord a 17-0. Con este resultado se acerca a un combate por el título mundial"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "6c1daca5"
-   ],
-   "id": "a819ccc2468a",
-   "version": "123b2211c1",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
   },
   {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
@@ -2490,353 +2490,6 @@
    ],
    "id": "da9041c32bff",
    "version": "dafd7f1484",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ (21 de noviembre al 1 de diciembre)",
-   "deporte": "TIRO",
-   "evento": "CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
-   "fechas": "21 de noviembre al 1 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://issf-sports.org/competitions/3524",
-       "href": "https://issf-sports.org/competitions/3524"
-      },
-      {
-       "t": " (Web oficial ISSF)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://issf-sports.org/competitions/3524/results",
-       "href": "https://issf-sports.org/competitions/3524/results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/",
-       "href": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el 15° Campeonato de las Américas, en el Polígono Las Palmas: 359 tiradores de 22 países, 12 cupos directos a Los Ángeles 2028 y 208 plazas para Lima 2027. Pruebas de rifle, pistola y escopeta (fosa y skeet)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m Femenino (25/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/",
-       "href": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fernanda Russo logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 226.1 en la final (había sido 5° en la clasificación con 625). Oro para Sagen Maddalena (USA) y plata para Alison Weisz (USA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m Masculino (26/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227",
-       "href": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt ganó la final con 247.5 y se consagró "
-      },
-      {
-       "t": "CAMPEÓN DE LAS AMÉRICAS",
-       "b": true
-      },
-      {
-       "t": " con la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": ". Además "
-      },
-      {
-       "t": "CLASIFICÓ A LOS JUEGOS OLÍMPICOS DE LOS ÁNGELES 2028",
-       "b": true
-      },
-      {
-       "t": ": es el primer argentino clasificado. Estaba 3°/4° y pasó adelante en las últimas series (10.7, 10.8 y 10.9). Plata para Edson Ramírez (MEX) con 246.2 y bronce para Carlos Quezada (MEX)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle 3 Posiciones 50m Masculino (24/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 341.4 en la final"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pistola de aire 10m Femenino (23/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Mella fue 5° en la final con 174.3 (había sido 9° en la clasificación con 565)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Victoria Luna Avellaneda fue 42° en la clasificación con 538"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m (clasificación)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Morena De La Fuente fue 20° con 615.5 y Lola Sánchez 28° con 611.4"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Marcelo Zoccali fue 6° con 621.0, Marcelo Julián Gutiérrez 10° con 619.3 y Bruno Álvarez 35° con 607.9"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pistola de aire 10m Masculino (27/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Germán Koukas fue 14° en la clasificación con 565, Luciano Quinteros 44° con 550 y Matías Martinho 51° con 543"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle Tendido 50m Masculino (28/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Marcelo Zoccali logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": ": fue 2° con 619.5"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": ": fue 3° con 616.7"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Gogorza fue 9° con 604.0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html",
-       "href": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle 3 Posiciones 50m por Equipos Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt, Marcelo Julián Gutiérrez y Marcelo Zoccali lograron la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan las pruebas por equipos y mixtas, y fosa y skeet femenino"
-      }
-     ]
-    }
-   ],
-   "id": "daca2fda8556",
-   "version": "1a68f4200c",
    "publicado_en_doc": false
   },
   {
@@ -3598,10 +3251,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://aadeporte.com.ar/2026/12/01/mundial-pileta-corta-2026/",
+       "href": "https://aadeporte.com.ar/2026/12/01/mundial-pileta-corta-2026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Cecilia Dieleke fue 22° con 58.73 (marca personal) y no clasificó a semis"
+       "t": "Cecilia Dieleke fue 22° con 58.73, nuevo récord argentino juvenil, y no clasificó a semis"
       }
      ]
     },
@@ -3682,7 +3347,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "466ea91981",
+   "version": "c994f499fa",
    "publicado_en_doc": false
   },
   {
@@ -4065,6 +3730,72 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
+   "deporte": "SKATEBOARDING",
+   "evento": "STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
+   "fechas": "4 al 6 de diciembre",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://stuskateboard.com/",
+       "href": "https://stuskateboard.com/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Park",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Valentino Damico"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Street",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Mauro Iglesias"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "4ce14279"
+   ],
+   "id": "d7a34971c3d9",
+   "version": "020059219e",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
    "deporte": "RACQUETBALL",
    "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
@@ -4262,10 +3993,49 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
+      },
+      {
+       "t": " (Fixture y horarios)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Plantel (el mismo de Dubái)",
+       "t": "Grupo B con España, Sudáfrica y Australia (sábado 5/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs España el sábado 5/12 a las 7:52hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Sudáfrica el sábado 5/12 a las 11:35hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Australia el sábado 5/12 a las 14:54hs",
        "b": true
       }
      ]
@@ -4274,13 +4044,53 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Luca Juliano, Santiago Mare, Marcos Moneta, Joaquín Pellandini, Gregorio Pérez Pardo, Santiago Vera Feld y Santino Zangara. DT: Santiago Gómez Cora"
+       "t": "Semis y finales el domingo 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Plantel",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Santiago Mare, Marcos Moneta, Gregorio Pérez Pardo, Santiago Vera Feld, Santino Zangara y Santiago Castro. DT: Santiago Gómez Cora"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Castro (vuelve al Circuito después de 2022) reemplaza a Joaquín Pellandini y Luca Juliano, que tienen lesiones musculares"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: Fox Sports, Flow, DGO, Telecentro Play y Disney+ Premium "
+      },
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
       }
      ]
     }
    ],
    "id": "42f3e9688119",
-   "version": "b0ba38573c",
+   "version": "139d216c40",
    "publicado_en_doc": false
   },
   {
@@ -4402,6 +4212,40 @@
    ],
    "id": "13756cd98568",
    "version": "d2d389f934",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL (7 al 12 de diciembre)",
+   "deporte": "HANDBALL",
+   "evento": "SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
+   "fechas": "7 al 12 de diciembre",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/",
+       "href": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Garra llega después del Torneo Internacional de España (1 triunfo y 2 derrotas)"
+      }
+     ]
+    }
+   ],
+   "id": "80d2e8d9badb",
+   "version": "492cd48382",
    "publicado_en_doc": false
   },
   {
@@ -4992,19 +4836,350 @@
    "ya_publicado": false,
    "bloques": [
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Ternados",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Todavía no están los nominados"
+       "t": "Artes Marciales Mixtas: Kevin Vallejos, Ailín Pérez y Esteban Ribovics"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Atletismo: Micaela Levaggi, Belén Casetta y Nélida Peñaflor"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Básquet: Leandro Bolmaro, Melisa Gretter y Nicolás Laprovittola"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Béisbol: Agustín Tissera, Juan Ignacio Borras y Agustín Figueras"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Billar: Gustavo Torregiani, Mateo Buccella y Santiago López"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bochas: Renzo Farías, Pascual Ramírez y Daniel Bogado"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Boxeo: Nicolás Peralta, Nahuel Espíndola y Karim Crucce"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Canotaje: Agustín Vernice, Brenda Rojas y Manuel Tripano"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cestoball: Juliana Zolezzi, Paula Bianchi e Ignacio Morales Ibarra"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ciclismo: Julieta Benedetti, Fernando Contreras y Lucas Vilar"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Deportes de Invierno: Nicole Begue, Owen Haiek y Enrique Plantey"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equitación: Juan Benítez Gallardo, José María Larocca (h) y Tomás Galilea"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esgrima: Jesús Lugones Ruggeri, Isabel Di Tella y María Alicia Perroni"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esquí Náutico: Eugenia De Armas, Tobías Giorgis y Ulf Ditsch"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fútbol: Lionel Messi, Leandro Paredes y Enzo Fernández"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Futsal: Facundo Fontanella, Bautista Caso y Lorenzo Sampedro"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gimnasia: Julieta Lucas, Emilia Acosta y Celeste D’Arcángelo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Golf: Mateo Pulcini, Ana Giuliano y Emiliano Grillo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Handball: Pedro Martínez, Diego Simonet y Rosario Urban"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hockey sobre Césped: Sofía Cairó, Tomás Dómene, Cristina Cosentino y Zoe Díaz"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Judo: Joaquín Tovagliari, Agustín Gil y Paula Gómez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Karate: Diego Ojeda, Kevin Molina Santillán y María Ichiki"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucha: Agustín Destribats, Arsen Julfalakyan y Benjamín Casas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Motociclismo: Luciano Benavides, Leandro Mercado y Marco Morelli"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natación: Cecilia Dieleke, Agostina Hein y Macarena Ceballos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pádel: Agustín Tapia, Federico Chingotto y Delfina Brea"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Patín: Facundo Nieva Biza, Julieta Fernández y Lucas Martínez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pelota: Lucía Lumini, Federico Fernández y Mateo Billorou"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Polo: Poroto Cambiaso, Camilo Castagnola y Bartolomé Castagnola (h)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Racquetball: María José Vargas, Natalia Méndez y Diego García"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Remo: Santino Menín, Rodrigo Enríquez y Sonia Baluzzo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Rugby: Mateo Carreras, Gonzalo Gutiérrez Taboada y Justo Piccardo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Softbol: Violeta Figueroa, Matías Etchevers y Khalil Luna"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Surf: Juliette DuHaime, Santino Basaldella e Isabella Assmann"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Taekwondo: José Luis Acuña, Brenda Ruiz Díaz y Santino Policelli"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tenis: Gustavo Fernández, Horacio Zeballos y Francisco Cerúndolo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tenis de Mesa: Horacio Cifuentes, Santiago Lorenzo y Giselle Muñoz"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tiro: Julián Gutiérrez, Fernanda Russo y Alexis Eberhardt"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Turf: William Pereyra, Gonzalo Borda y Martín Valle"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Vóleibol: Agustín Loser, Bianca Cugno y Luciano De Cecco"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Yachting: Julián Somodi, Catalina Turienzo y Lucía Falasca"
       }
      ]
     }
    ],
    "refs_panel": [
-    "5e117001"
+    "5e117001",
+    "1c78607f",
+    "1aecf6e2"
    ],
    "id": "051702656cd1",
-   "version": "ccf486824b",
+   "version": "5f9421c8b3",
    "publicado_en_doc": false
   },
   {

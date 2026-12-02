@@ -4793,14 +4793,22 @@
    "visto": "2026-12-01"
   },
   "daca2fda8556": {
-   "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ (21 de noviembre al 1 de diciembre)",
+   "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
    "deporte": "TIRO",
    "evento": "CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
-   "fechas": "21 de noviembre al 1 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 21/11 al 1/12"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -5136,8 +5144,9 @@
     }
    ],
    "id": "daca2fda8556",
-   "version": "1a68f4200c",
+   "version": "1c62f803bc",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-01",
    "visto": "2026-12-01"
   },
   "de102f71eab3": {
@@ -5702,10 +5711,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://aadeporte.com.ar/2026/12/01/mundial-pileta-corta-2026/",
+       "href": "https://aadeporte.com.ar/2026/12/01/mundial-pileta-corta-2026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Cecilia Dieleke fue 22° con 58.73 (marca personal) y no clasificó a semis"
+       "t": "Cecilia Dieleke fue 22° con 58.73, nuevo récord argentino juvenil, y no clasificó a semis"
       }
      ]
     },
@@ -5786,7 +5807,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "466ea91981",
+   "version": "c994f499fa",
    "publicado_en_doc": false,
    "visto": "2026-12-01"
   },
