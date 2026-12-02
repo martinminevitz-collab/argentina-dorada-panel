@@ -1,7 +1,45 @@
 {
- "leido": "2026-12-01T23:06-03:00",
- "actualizado_doc": "01/12/2026 23:00",
+ "leido": "2026-12-02T11:40-03:00",
+ "actualizado_doc": "02/12/2026 10:57",
  "eventos": [
+  {
+   "titulo": "MANU X GINÓBILI - ESTRENO DE LA DOCUSERIE EN DISNEY+",
+   "deporte": "MANU X GINÓBILI",
+   "evento": "ESTRENO DE LA DOCUSERIE EN DISNEY+",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanueva.com/nota/2026-12-1-9-35-0-se-viene-manu-x-ginobili-la-produccion-sobre-la-vida-y-trayectoria-de-emanuel-ginobili",
+       "href": "https://www.lanueva.com/nota/2026-12-1-9-35-0-se-viene-manu-x-ginobili-la-produccion-sobre-la-vida-y-trayectoria-de-emanuel-ginobili"
+      },
+      {
+       "t": " (Nota)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El 16 de diciembre se estrena en Disney+ Manu por Ginobili, la docuserie del astro del básquet argentino"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "7ef1139c"
+   ],
+   "id": "3e8f2296794a",
+   "version": "318fcca2fe",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-02"
+  },
   {
    "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
    "deporte": "TIRO",
@@ -2435,14 +2473,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/"
+      },
+      {
+       "t": " (Horario y TV)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "8vos vs Croacia el jueves 3/12",
+       "t": "8vos vs Croacia el jueves 3/12 a las 11hs",
        "b": true
       },
       {
-       "t": " (Croacia le ganó por penales a Uruguay tras empatar 2-2)"
+       "t": " en la cancha 5 del Aspire Zone (Croacia le ganó por penales a Uruguay tras empatar 2-2). Si gana, en 4tos juega vs el ganador de España vs Irlanda"
       }
      ]
     },
@@ -2479,17 +2529,17 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: TyC Sports y DirecTV "
+       "t": "Transmisión: TyC Sports, TV Pública, DSports y TyC Sports Play "
       },
       {
-       "t": "https://www.afa.com.ar/es/posts/mundial-sub-17-desde-las-12.30-argentina-se-mide-ante-dinamarca-en-busca-de-la-clasificacion-a-16avos-de-final",
-       "href": "https://www.afa.com.ar/es/posts/mundial-sub-17-desde-las-12.30-argentina-se-mide-ante-dinamarca-en-busca-de-la-clasificacion-a-16avos-de-final"
+       "t": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/"
       }
      ]
     }
    ],
    "id": "da9041c32bff",
-   "version": "dafd7f1484",
+   "version": "39b033ff95",
    "publicado_en_doc": false
   },
   {
@@ -2881,39 +2931,6 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "FLAG FOOTBALL - PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
-   "deporte": "FLAG FOOTBALL",
-   "evento": "PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agustina Torres participará del Combine de Ciudad de México, el proceso de evaluación de talento de Premier Flag, la nueva liga profesional de flag football impulsada por la NFL y TMRW Sports"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es una oportunidad para medirse con atletas de todo el mundo y dar un paso más hacia la posibilidad de integrar la liga, que comenzará en el verano de 2027"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "9f6b994b"
-   ],
-   "id": "8732aea1ca0a",
-   "version": "aeaa6e6544",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
    "deporte": "PARA BÁDMINTON",
    "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
@@ -3277,6 +3294,70 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://www.infobae.com/america/agencias/2026/12/02/la-argentina-agostina-hein-vuelve-a-quedarse-a-las-puertas-del-podio/",
+       "href": "https://www.infobae.com/america/agencias/2026/12/02/la-argentina-agostina-hein-vuelve-a-quedarse-a-las-puertas-del-podio/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "800m libre Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein fue 4° con 8:06.49, nuevo récord sudamericano. Quedó a 1.33 del podio. Oro para Lani Pallister (AUS) con récord mundial (7:51.70), plata para Li Bingjie (CHN) con 8:03.25 y bronce para Simona Quadarella (ITA) con 8:05.16"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanueva.com/nota/2026-12-2-8-45-0-agostina-hein-no-para-de-batir-records-en-el-inicio-del-mundial-de-natacion-de-beijing",
+       "href": "https://www.lanueva.com/nota/2026-12-2-8-45-0-agostina-hein-no-para-de-batir-records-en-el-inicio-del-mundial-de-natacion-de-beijing"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "100m pecho Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Macarena Ceballos fue 8° en su serie con 1:05.47 y no clasificó a semis (quedó como segunda reserva)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233",
        "href": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233"
       },
@@ -3305,7 +3386,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 2/12 desde las 23hs: Hein en 800m libre; Ceballos y Dieleke en 50m espalda"
+       "t": "Miércoles 2/12 desde las 23hs: Ceballos y Dieleke en 50m espalda (Dieleke a las 23:10hs)"
       }
      ]
     },
@@ -3313,7 +3394,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 3/12 desde las 23hs: Ceballos en 200m pecho"
+       "t": "Jueves 3/12 a las 23:22hs: Ceballos en 200m pecho"
       }
      ]
     },
@@ -3321,7 +3402,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Viernes 4/12 desde las 23hs: Hein en 400m combinado; Ceballos en 50m pecho"
+       "t": "Viernes 4/12 a las 23:15hs: Hein en 400m combinado; Ceballos en 50m pecho"
       }
      ]
     },
@@ -3347,7 +3428,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "c994f499fa",
+   "version": "87b5afc398",
    "publicado_en_doc": false
   },
   {
@@ -3355,8 +3436,8 @@
    "deporte": "VELA",
    "evento": "SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
    "fechas": "2 al 13 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -3611,8 +3692,8 @@
    "deporte": "BEACH HANDBALL",
    "evento": "SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
    "fechas": "2 al 5 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
