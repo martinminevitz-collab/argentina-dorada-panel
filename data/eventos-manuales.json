@@ -218,6 +218,18 @@
    "creado_en": "2026-11-23T15:46:19.034017+00:00"
   },
   {
+   "ref": "9f6b994b",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "FLAG FUTBOL",
+   "titulo": "PREEMIER FLAG COMBINE",
+   "fechas": null,
+   "lugar": null,
+   "detalle": "AGUSTINA TORRES, RUMBO AL PREMIER FLAG COMBINE! 🏈🇦🇷\n\nLa jugadora argentina participará del Combine de Ciudad de México, el proceso de evaluación de talento de Premier Flag, la nueva liga profesional de flag football impulsada por la NFL y TMRW Sports.\n\nUna oportunidad para demostrar su talento, medirse con atletas de todo el mundo y dar un paso más hacia la posibilidad de integrar la liga que comenzará en el verano de 2027.",
+   "link": null,
+   "creado_en": "2026-11-23T15:51:30.297866+00:00"
+  },
+  {
    "ref": "6c1daca5",
    "seccion": "resultados",
    "estado": "publicable",
@@ -240,19 +252,6 @@
    "detalle": "El equipo masculino se consagró **CAMPEÓN** por primera vez en la historia al ganarle a Brasil en la final por 2-0. El femenino logró la medalla **PLATEADA** tras caer con Brasil en la final.",
    "link": "https://www.faustballarg.org.ar/2026/11/campeon-panamericano/",
    "creado_en": "2026-12-01T01:57:55.407001+00:00"
-  },
-  {
-   "ref": "7ef1139c",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": null,
-   "titulo": "ManuxGinobili",
-   "fechas": null,
-   "lugar": null,
-   "detalle": "El 16 de diciembre se estrena en Disney+ Manu por Ginobili, la docuserie del astro del básquet argentino",
-   "link": "https://www.lanueva.com/nota/2026-12-1-9-35-0-se-viene-manu-x-ginobili-la-produccion-sobre-la-vida-y-trayectoria-de-emanuel-ginobili",
-   "creado_en": "2026-12-02T03:22:17.865484+00:00",
-   "multideportivo": true
   }
  ]
 }
