@@ -646,7 +646,10 @@ function fechaInicio(e) {
 function eventosDe(tab, conFiltros = true) {
   const seccion = tab === "agenda" ? "agenda" : "resultados";
   const lista = estado.eventos.map((e, i) => ({ e, i }));
-  if (seccion === "resultados") lista.sort((a, b) => (ORDEN[a.e.etiqueta] ?? 9) - (ORDEN[b.e.etiqueta] ?? 9) || a.i - b.i);
+  // publicables: primero los que terminaron hace más tiempo (son los primeros que hay que publicar)
+  const termino = (e) => { const d = e.terminado_desde ? new Date(e.terminado_desde) : fechaFin(e.fechas || (String(e.titulo || "").match(/\(([^)]*\d[^)]*)\)\s*$/) || [])[1]); return d && !isNaN(d) ? +d : Infinity; };
+  if (seccion === "resultados") lista.sort((a, b) => (ORDEN[a.e.etiqueta] ?? 9) - (ORDEN[b.e.etiqueta] ?? 9)
+    || (a.e.etiqueta === "publicable" ? termino(a.e) - termino(b.e) : 0) || a.i - b.i);
   else lista.sort((a, b) => fechaInicio(a.e) - fechaInicio(b.e) || a.i - b.i); // agenda: por fecha de inicio (los cargados a mano también)
   return lista.map((x) => x.e).filter((e) => {
     if (e.seccion !== seccion) return false;
@@ -1558,6 +1561,12 @@ function tarjetaNoticia(n, tpl, iguales = []) {
     if (corto.length > 52) corto = corto.slice(0, 52).replace(/\s+\S*$/, "") + "…";
     // noticia de convocados → arranca directo en la plantilla Convocados (la lista la completan ustedes)
     const esConv = /convoca|n[oó]mina|lista de (jugador|buena fe)|citad[oa]s/i.test(n.titulo + " " + (n.resumen || ""));
+    // noticia de sede (Argentina organiza un Mundial, Panamericano…) → plantilla Sede confirmada
+    const txtN = n.titulo + " " + (n.resumen || "");
+    if (!esConv && /\b(sede|ser[aá] sede|organizar[aá]|albergar[aá]|anfitri[oó]n|will host|awarded)\b/i.test(txtN)) {
+      Graficas.conDatos("sede", { deporte: n.deporte || "", etiqueta: "¡Es oficial!", evento: corto, ciudad: "", fechas: "", detalle: "", credito: "" });
+      estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); return;
+    }
     Graficas.desdeEvento({ deporte: n.deporte, evento: esConv ? corto : "", bloques: esConv ? [] : bloques },
       { titulo: corto, plantilla: esConv ? "convocados" : undefined, textoIG: `${n.titulo}${n.link ? "\n" + n.link : ""}` });
     estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });

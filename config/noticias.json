@@ -46,14 +46,26 @@
     "baja por",
     "quedo afuera",
     "sera operad*",
-    "fue operad*"
+    "fue operad*",
+    "organizara",
+    "albergara",
+    "anfitriona",
+    "sera sede",
+    "sede del mundial",
+    "sede del campeonato mundial",
+    "sede de la copa del mundo",
+    "sede del panamericano",
+    "sede del sudamericano",
+    "will host"
   ],
   "busquedas": [
     "(\"Las Leonas\" OR \"Los Leones\" OR \"Los Pumas\" OR \"Las Pumas\" OR \"Los Gladiadores\" OR \"La Garra\" OR \"Las Panteras\" OR \"Los Murciélagos\" OR \"Las Murciélagas\" OR \"Las Guerreras\" OR \"Los Pumas 7s\") (nominada OR nominado OR nominadas OR premio OR terna OR convocatoria OR convocados OR convocadas OR récord OR \"del año\" OR capitana OR entrenador)",
     "(deportista OR atleta OR nadadora OR nadador OR tenista OR judoca OR remero OR ciclista) argentina (nominada OR nominado OR premio OR terna OR récord OR abanderado OR abanderada OR \"mejor del mundo\" OR \"ranking mundial\")",
     "(\"Premios Olimpia\" OR \"Olimpia de Plata\" OR \"Olimpia de Oro\" OR \"Premios Jorge Newbery\" OR \"Premio Konex\")",
     "(ENARD OR \"Comité Olímpico Argentino\" OR \"Equipo Argentino\") (becas OR abanderado OR abanderada OR delegación OR anuncio)",
-    "(\"Las Leonas\" OR \"Los Leones\" OR \"Los Pumas\" OR \"Las Pumas\" OR \"Los Gladiadores\" OR \"La Garra\" OR \"Las Panteras\" OR selección OR deportista OR atleta) argentina (lesión OR lesionada OR lesionado OR \"se pierde\" OR baja OR operada OR operado OR desgarro OR ligamentos)"
+    "(\"Las Leonas\" OR \"Los Leones\" OR \"Los Pumas\" OR \"Las Pumas\" OR \"Los Gladiadores\" OR \"La Garra\" OR \"Las Panteras\" OR selección OR deportista OR atleta) argentina (lesión OR lesionada OR lesionado OR \"se pierde\" OR baja OR operada OR operado OR desgarro OR ligamentos)",
+    "Argentina (sede OR \"será sede\" OR \"sera sede\" OR organizará OR \"albergará\" OR anfitriona OR \"confirmó la sede\" OR \"elegida como sede\") (Mundial OR \"Campeonato Mundial\" OR \"Copa del Mundo\" OR Panamericano OR Sudamericano OR \"World Cup\" OR \"World Championship\" OR Grand Prix OR \"Juegos\")",
+    "(\"Argentina will host\" OR \"awarded to Argentina\" OR \"hosted in Argentina\" OR \"Buenos Aires will host\" OR \"Córdoba will host\" OR \"Rosario will host\") (World Championship OR World Cup OR Championship OR Games)"
   ],
   "excluir": [
     "gran premio",

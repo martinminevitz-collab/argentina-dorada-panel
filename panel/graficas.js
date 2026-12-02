@@ -9,6 +9,12 @@
     .replace(/\b(DORAD[AO]S?|ORO)\b/g, '<span class="g-med-oro">$1</span>')
     .replace(/\b(PLATEAD[AO]S?|PLATA)\b/g, '<span class="g-med-plata">$1</span>').replace(/\b(BRONCES?)\b/g, '<span class="g-med-bronce">$1</span>');
   const br = (s) => colorMed(esc(s)).replace(/\n/g, "<br>");
+  // títulos: también con minúsculas ("¡Medalla dorada!", "Oro para Argentina") y CAMPEÓN/CAMPEONA, en el color de su medalla
+  const colorMedTit = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(campe(?:ó|o)n(?:es|as|a)?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
+    .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(dorad[ao]s?|oro)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
+    .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(platead[ao]s?|plata)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-plata">$2</span>')
+    .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(bronces?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-bronce">$2</span>');
+  const tit = (s) => colorMedTit(esc(s)).replace(/\n/g, "<br>");
   const TAM = { feed: [1080, 1350], story: [1080, 1920] };
   const LIBRERIA = "https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js";
   const FUENTES = "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap";
@@ -199,11 +205,11 @@
     portada: (p) => { const d = p.datos; return `${foto(p, "g-full")}<div class="g-degrade"></div>
       <div class="g-pt-arriba">${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}<div class="g-pt-torneo" data-lineas="2">${esc(d.torneo)}</div></div>
       ${logoAD()}
-      <div class="g-pt-titulo" data-fit><div class="g-linea"></div><h1 data-fs="titulo" data-ancho>${br(d.titulo)}</h1></div>
+      <div class="g-pt-titulo" data-fit><div class="g-linea"></div><h1 data-fs="titulo" data-ancho>${tit(d.titulo)}</h1></div>
       ${credito(d, "caja")}<div class="g-desliza">Deslizá <span>⟶</span></div>`; },
     placa: (p, i) => { const d = p.datos; return `<div class="g-placa ${d.fondo === "claro" ? "claro" : ""}">
       ${foto(p, "g-pl-foto")}${credito(d, "g-pl-cred")}
-      <div class="g-pl-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${br(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
+      <div class="g-pl-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
       ${marcaAD("g-pl-ad")}<div class="g-pl-num ${d.acento || "celeste"}">${num(i)}</div></div>`; },
     medalla: (p) => { const d = p.datos; const [txt, cls] = MEDALLAS[d.medalla] || MEDALLAS.oro; return `${foto(p, "g-full")}<div class="g-degrade suave"></div>
       <div class="g-md-prueba">${esc(d.prueba)}</div><div class="g-md-nombre">${esc(d.nombre)}</div>
@@ -216,7 +222,7 @@
     "s-texto": (p) => { const d = p.datos; return `${marcaAD("g-s-head")}<div class="g-s-linea-top"></div>
       ${d.deporte ? `<span class="g-pill celeste g-st-pill">${esc(d.deporte)}</span>` : ""}${foto(p, "g-st-foto")}${credito(d, "g-st-cred")}
       <div class="g-st-caja"><b data-lineas="2">${esc(d.torneo)}</b><span>${esc(d.instancia)}</span></div>
-      <div class="g-st-abajo" data-fit><h1 class="g-st-titulo" data-fs="titulo" data-ancho>${br(d.titulo)}</h1><div class="g-st-texto"><div class="g-linea"></div><p data-fs="texto">${br(d.texto)}</p></div></div>`; },
+      <div class="g-st-abajo" data-fit><h1 class="g-st-titulo" data-fs="titulo" data-ancho>${tit(d.titulo)}</h1><div class="g-st-texto"><div class="g-linea"></div><p data-fs="texto">${br(d.texto)}</p></div></div>`; },
     "s-sets": (p) => { const d = p.datos;
       const sets = String(d.sets || "").split(",").map((s) => s.split("-").map((n) => n.trim())).filter((s) => s.length === 2 && s[0] !== "");
       const cols = sets.map((_, i) => `<th>Set ${i + 1}</th>`).join("");
@@ -241,7 +247,7 @@
       return `${foto(p, "g-cv-foto")}<div class="g-cv-degrade"></div>
       <div class="g-pt-arriba">${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}<div class="g-pt-torneo" data-lineas="2">${esc(d.torneo)}</div></div>
       ${logoAD()}
-      <div class="g-cv-cuerpo" data-fit><h1 data-fs="titulo" data-ancho>${esc(d.titulo)}</h1><div class="g-linea"></div>
+      <div class="g-cv-cuerpo" data-fit><h1 data-fs="titulo" data-ancho>${tit(d.titulo)}</h1><div class="g-linea"></div>
         <ol class="g-cv-lista ${gente.length > 9 ? "dos" : ""}" data-fs="texto">${gente.map((g) => {
           // "10 Nombre - Club", "#10 Nombre", "10. Nombre" → número de camiseta aparte
           const m = g.match(/^#?(\d{1,3})[.)\-–]?\s+(.+)$/); const resto = m ? m[2] : g; const [n, x] = resto.split(/\s+-\s+/);
@@ -264,7 +270,7 @@
     agenda: (p) => { const d = p.datos;
       const its = lineas(d.items).map((l) => l.split("|").map((x) => x.trim()));
       return `${marcaAD("g-s-head")}<div class="g-ag-cab">${d.fecha ? `<span class="g-pill oro">${esc(d.fecha)}</span>` : ""}${d.torneo ? `<div class="g-ag-torneo" data-lineas="2">${esc(d.torneo)}</div>` : ""}</div>
-      <h1 class="g-ag-titulo" data-ancho>${esc(d.titulo)}</h1>
+      <h1 class="g-ag-titulo" data-ancho>${tit(d.titulo)}</h1>
       <div class="g-ag-zona" data-fit><div class="g-ag-lista" data-fs="texto">${its.map(([ho, dep, det]) => `<div class="g-ag-fila"><div class="ho">${esc(ho || "")}</div>
         <div class="tx"><b>${esc(det === undefined ? "" : dep || "")}</b><span>${esc(det === undefined ? dep || "" : det)}</span></div></div>`).join("")}</div>
         ${d.nota ? `<p class="g-fx-nota" data-fs="texto">${esc(d.nota)}</p>` : ""}</div>`; },
@@ -272,7 +278,7 @@
       const total = String(d.total || "").trim() || String(cl.length);
       return `${foto(p, "g-full")}<div class="g-cl-velo"></div>${logoEvento()}${logoAD()}
       <div class="g-cv-cuerpo g-cl-cuerpo" data-fit><div class="g-cl-top"><div class="g-cl-numero"><b>${esc(total)}</b><span>${esc(d.etiqueta || "")}</span></div>
-        <h1 data-fs="titulo" data-ancho>${esc(d.titulo)}</h1></div><div class="g-linea"></div>
+        <h1 data-fs="titulo" data-ancho>${tit(d.titulo)}</h1></div><div class="g-linea"></div>
         ${d.nuevo ? `<p class="g-cl-nuevo" data-fs="texto"><span>Se sumó</span> ${esc(d.nuevo)}</p>` : ""}
         <ul class="g-cl-lista ${cl.length > 8 ? "dos" : ""}" data-fs="texto">${cl.map(([a, b]) => `<li>${b !== undefined ? `<span>${esc(a)}</span><b>${esc(b)}</b>` : `<b>${esc(a)}</b>`}</li>`).join("")}</ul></div>
       ${credito(d, "g-cv-cred")}`; },
@@ -280,7 +286,7 @@
   DIBUJO.clasificado = (p) => { const d = p.datos;
     return `${foto(p, "g-c1-foto")}<div class="g-c1-degrade"></div>${logoEvento()}${logoAD()}
       <div class="g-c1-abajo" data-fit>${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}
-        <div class="g-linea"></div><h1 data-fs="titulo" data-ancho>${esc(d.titulo)}</h1>
+        <div class="g-linea"></div><h1 data-fs="titulo" data-ancho>${tit(d.titulo)}</h1>
         <h2 class="g-c1-nombre" data-ancho>${esc(d.nombre)}</h2>
         ${d.detalle ? `<p class="g-c1-detalle" data-fs="texto">${esc(d.detalle)}</p>` : ""}
         ${d.plaza ? `<div class="g-c1-plaza"><b>${esc(d.plaza)}</b><span>${/^\d+$/.test(String(d.plaza).trim()) ? "plaza para Argentina" : ""}</span></div>` : ""}</div>
@@ -292,7 +298,7 @@
   DIBUJO["s-grupos"] = DIBUJO.grupos;
   // placa con la foto vertical a la izquierda y el texto a la derecha
   DIBUJO.lateral = (p, i) => { const d = p.datos; return `<div class="g-placa g-lat">${foto(p, "g-lat-foto")}${credito(d, "g-lat-cred")}
-      <div class="g-lat-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${br(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
+      <div class="g-lat-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
       ${marcaAD("g-lat-ad")}<div class="g-pl-num ${d.acento || "celeste"}">${num(i)}</div></div>`; };
   // sede confirmada: foto de la ciudad/estadio, "¡Es oficial!", evento y la sede con un pin
   const sedeHTML = (d, story) => `<div class="${story ? "g-sd-abajo story" : "g-sd-abajo"}" data-fit>
