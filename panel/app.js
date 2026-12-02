@@ -58,7 +58,7 @@ function alertaDoc(doc, corrida) {
 async function cargar() {
   $("#recargar").classList.add("girando");
   try {
-    const [doc, corrida, indice, medalleros, manuales, agregados, ba, archivo, insta, modeloAcred, clasif, marcasBot, refsPanel] = await Promise.all([
+    const [doc, corrida, indice, medalleros, manuales, agregados, ba, archivo, insta, modeloAcred, clasif, marcasBot, diasBot, refsPanel] = await Promise.all([
       bajarJSON("doc-resultados.json").catch(() => null),
       bajarJSON("ultima-corrida.json").catch(() => ({})),
       bajarJSON("indice.json").catch(() => ({ dias: [] })),
@@ -71,6 +71,7 @@ async function cargar() {
       bajarJSON("acreditacion.json").catch(() => ({})),
       bajarJSON("clasificados.json").catch(() => ({})),
       bajarJSON("marcas-cercanas.json").catch(() => ({})),
+      bajarJSON("dias.json").catch(() => ({})),
       bajarJSON("refs-panel.json").catch(() => ({})),
     ]);
     estado.archivo = Object.values(archivo.eventos || {});
@@ -78,6 +79,7 @@ async function cargar() {
     estado.modeloAcred = modeloAcred;
     estado.clasifBot = clasif || {};
     estado.marcasBot = marcasBot || {};
+    estado.diasBot = diasBot || {};
     estado.instagram = Object.entries(insta.cuentas || {}).sort((a, b) => b[0].length - a[0].length);
     estado.homonimos = Object.entries(insta.homonimos || {}).sort((a, b) => b[0].length - a[0].length);
     estado.federaciones = insta.federaciones || {};
@@ -721,7 +723,7 @@ function dibujar() {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" ? "" : eventosDe(t, false).length;
+    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
@@ -736,6 +738,7 @@ function dibujar() {
   if (estado.tab === "noticias") return dibujarNoticias(lista);
   if (estado.tab === "clasif") return dibujarClasif(lista);
   if (estado.tab === "marcas") return dibujarMarcas(lista);
+  if (estado.tab === "dias") return dibujarDias(lista);
   if (estado.tab === "ba") return dibujarBA(lista);
   if (esMulti) return dibujarMulti(lista);
 
@@ -1843,6 +1846,88 @@ function dibujarMarcas(lista) {
     t.append(pie); lista.append(t);
   }
   lista.insertAdjacentHTML("beforeend", `<p class="ayuda clasif-ayuda">Récords argentinos, sudamericanos o históricos de acumulados (tries, goles, partidos, medallas, títulos) que un argentino tiene a tiro (20% o menos). Los busca y actualiza una tarea cada semana; también se cargan a mano.</p>`);
+}
+
+// ---------- 📅 Días del (efemérides para posteos + aniversarios redondos de doradas olímpicas y paralímpicas) ----------
+const REDONDOS = [5, 10, 15, 20, 25, 30];
+function listaDias(horizonte = 60) {
+  const db = estado.diasBot || {}, base = estado.agregadosBase ?? [];
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  const leer = (a) => { try { return JSON.parse(String(a.texto).replace(/^\[DIA\]\s*/, "")); } catch { return null; } };
+  const vivos = base.filter((a) => String(a.texto || "").startsWith("[DIA]")).map((a) => ({ ...leer(a), id: a.id, idBase: a.id, mano: true })).filter((d) => d.cuando);
+  const quitados = new Set([...(db.quitados || []), ...base.filter((a) => String(a.texto || "").startsWith("[QUITAR-DIA]")).map((a) => String(a.texto).split("]")[1].trim())]);
+  const proxima = (mm, dd) => { let f = new Date(hoy.getFullYear(), mm - 1, dd); if (f < hoy) f = new Date(hoy.getFullYear() + 1, mm - 1, dd); return f; };
+  const nDomingo = (anio, mm, n) => { const f = new Date(anio, mm - 1, 1); f.setDate(1 + ((7 - f.getDay()) % 7) + 7 * (n - 1)); return f; };
+  const items = [];
+  const porId = new Map();
+  for (const d of [...(db.fijos || []), ...(db.a_mano || []).map((x) => ({ ...x, mano: true })), ...vivos]) {
+    const id = d.id || "fijo-" + d.cuando + "-" + sinTildes(d.nombre).slice(0, 20);
+    if (quitados.has(id)) continue;
+    const [mm, dd] = d.cuando.split("-").map(Number);
+    porId.set(id, { ...d, id, fecha: proxima(mm, dd), tipo: "dia" });
+  }
+  items.push(...porId.values());
+  for (const v of db.variables || []) {
+    const [n, , mm] = v.cuando.split("-"); let f = nDomingo(hoy.getFullYear(), +mm, +n);
+    if (f < hoy) f = nDomingo(hoy.getFullYear() + 1, +mm, +n);
+    items.push({ ...v, id: "var-" + v.cuando, fecha: f, tipo: "dia" });
+  }
+  for (const o of db.oros || []) {
+    const [a, mm, dd] = o.fecha.split("-").map(Number);
+    const f = proxima(mm, dd), anios = f.getFullYear() - a;
+    if (!REDONDOS.includes(anios)) continue;
+    items.push({ id: "oro-" + o.fecha + "-" + sinTildes(o.quien).slice(0, 12), fecha: f, tipo: "oro", anios, nombre: `${anios} años del oro de ${o.quien}`, nota: `${o.prueba} · ${o.juegos}${o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}`, o });
+  }
+  return items.map((d) => ({ ...d, falta: Math.round((d.fecha - hoy) / 864e5) })).filter((d) => d.falta <= horizonte).sort((a, b) => a.falta - b.falta);
+}
+function formDia() {
+  const caja = document.createElement("div"); caja.className = "barra-crear";
+  if (!estado.cargandoDia) {
+    const b = boton("+ Agregar día", () => { if (!window.Base?.activa()) return avisar("Entrá con tu mail (arriba a la izquierda) para cargar días"); estado.cargandoDia = true; dibujar(); });
+    b.className = "btn-crear"; caja.append(b); return caja;
+  }
+  caja.innerHTML = `<form class="crear"><h3>Agregar día</h3>
+    <label>Fecha (se repite todos los años) *<input name="fecha" type="date" required></label>
+    <label>Nombre *<input name="nombre" required maxlength="160" placeholder="Ej: Día del Hockey"></label>
+    <label>Nota (opcional)<input name="nota" maxlength="300" placeholder="Ej: idea de posteo, de dónde sale la fecha"></label>
+    <div class="pie"><button type="submit" class="principal">Guardar</button><button type="button" class="cancelar">Cancelar</button></div></form>`;
+  const f = caja.querySelector("form");
+  f.querySelector(".cancelar").onclick = () => { estado.cargandoDia = false; dibujar(); };
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const d = Object.fromEntries(new FormData(f)); const cuando = d.fecha.slice(5);
+    if (listaDias(400).some((x) => x.tipo === "dia" && x.cuando === cuando && sinTildes(x.nombre) === sinTildes(d.nombre.trim()))) return avisar("Ese día ya está");
+    f.querySelector("[type=submit]").disabled = true;
+    try {
+      await Base.agregarDato({ evento_id: "dia-mano:" + Date.now().toString(36), evento_titulo: d.nombre.trim().slice(0, 200), tipo: "dato", texto: "[DIA] " + JSON.stringify({ cuando, nombre: d.nombre.trim(), nota: d.nota.trim() }) });
+      estado.cargandoDia = false; avisar("Día agregado"); dibujar();
+    } catch { f.querySelector("[type=submit]").disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
+  };
+  return caja;
+}
+function dibujarDias(lista) {
+  lista.append(formDia());
+  const ds = listaDias();
+  const fmt = (f) => f.toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long" });
+  for (const d of ds) {
+    const t = document.createElement("article"); t.className = "noticia dia-del" + (d.tipo === "oro" ? " dia-oro" : "");
+    t.innerHTML = `<div class="chips"><span class="chip falta"></span>${d.tipo === "oro" ? `<span class="chip logrado">Aniversario</span>` : ""}${d.mano ? `<span class="chip manual">✍️ A mano</span>` : ""}</div><h2></h2><p class="mc-que"></p><span class="meta"></span>`;
+    t.querySelector(".falta").textContent = d.falta === 0 ? "Hoy" : d.falta === 1 ? "Mañana" : `En ${d.falta} días`;
+    t.querySelector("h2").textContent = d.nombre;
+    t.querySelector(".mc-que").textContent = d.nota || "";
+    t.querySelector(".meta").textContent = fmt(d.fecha);
+    const pie = document.createElement("div"); pie.className = "pie";
+    if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
+      if (d.tipo === "oro") Graficas.conDatos("marca", { titulo: `Hace ${d.anios} años`, texto: `${d.o.quien} ganaba la medalla DORADA en ${d.o.juegos}${d.o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}: ${d.o.prueba}.`, credito: "" });
+      else Graficas.conDatos("marca", { titulo: d.nombre, texto: d.nota || "", credito: "" });
+      estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
+    }));
+    if (d.tipo === "dia" && window.Base?.activa()) pie.append(boton("Quitar", async () => {
+      try { await (d.idBase ? Base.borrarDato(d.idBase) : Base.agregarDato({ evento_id: "dia:" + d.id, evento_titulo: d.nombre.slice(0, 200), tipo: "dato", texto: "[QUITAR-DIA] " + d.id })); avisar("Quitado"); } catch { avisar("No se pudo quitar"); }
+    }));
+    t.append(pie); lista.append(t);
+  }
+  lista.insertAdjacentHTML("beforeend", `<p class="ayuda clasif-ayuda">Próximos 60 días. Aniversarios: solo doradas olímpicas y paralímpicas, a los 5, 10, 15, 20, 25 y 30 años. Revisá la fecha antes de publicar.</p>`);
 }
 
 // ---------- varios ----------

@@ -374,6 +374,44 @@
     return caja;
   }
 
+  // ---------- perfil nuevo → medallas con su nombre (en cualquier orden) para vincular de un toque ----------
+  async function sugerirMedallas(atl, lista) {
+    const nom = (atl.meta?.ad_nombre || "").trim(), ap = (atl.meta?.ad_apellido || "").trim();
+    const palabras = sinT(nom && ap ? `${nom} ${ap}` : atl.title?.raw || "").split(" ").filter((w) => w.length > 1);
+    if (palabras.length < 2) return;
+    const caja = document.createElement("div"); caja.className = "w-herramienta";
+    caja.innerHTML = `<p class="vacio">Buscando medallas de ${esc(atl.title?.raw || "")}…</p>`;
+    lista.prepend(caja);
+    try {
+      const todas = [];
+      for (let pag = 1; ; pag++) {
+        const { datos, total } = await api(`medallas?status=any&context=edit&per_page=100&page=${pag}&_fields=id,title,status,meta`);
+        todas.push(...datos); if (todas.length >= total || !datos.length) break;
+      }
+      const tiene = (m) => [].concat(m.meta?.ad_atleta || []).map(Number);
+      const hallazgos = todas.filter((m) => !tiene(m).includes(atl.id) && String(m.meta?.ad_deportistas_txt || "").split(",").some((p) => {
+        const w = new Set(sinT(p.replace(/\(.*?\)/g, "")).split(" "));
+        return palabras.every((x) => w.has(x));
+      }));
+      if (!hallazgos.length) { caja.remove(); return; }
+      caja.innerHTML = `<p><b>Encontré ${hallazgos.length} medalla${hallazgos.length > 1 ? "s" : ""} con el nombre de ${esc(atl.title?.raw || "")}.</b> ¿Las vinculo a su perfil?</p>
+        <ul class="w-cambios">${hallazgos.map((m) => `<li><label><input type="checkbox" checked value="${m.id}"> ${esc(m.title?.raw || "")} <span class="w-meta">${esc(String(m.meta.ad_deportistas_txt).slice(0, 120))}${m.status === "draft" ? " · para revisar" : ""}</span></label></li>`).join("")}</ul>
+        <div class="pie"><button type="button" class="principal">Vincular las elegidas</button><button type="button" class="cancelar">Ahora no</button></div>`;
+      $(".cancelar", caja).onclick = () => caja.remove();
+      $(".principal", caja).onclick = async (ev) => {
+        ev.currentTarget.disabled = true;
+        const ids = [...caja.querySelectorAll("input:checked")].map((i) => Number(i.value));
+        let ok = 0;
+        for (const id of ids) {
+          const m = hallazgos.find((x) => x.id === id);
+          try { await api(`medallas/${id}`, { metodo: "POST", cuerpo: { meta: { ad_atleta: [...new Set([...tiene(m), atl.id])] } } }); ok++; } catch { /* sigue con las otras */ }
+        }
+        caja.innerHTML = `<p class="w-hecho">Listo: ${ok} de ${ids.length} medallas vinculadas a ${esc(atl.title?.raw || "")}.</p>`;
+        setTimeout(() => caja.remove(), 4000);
+      };
+    } catch (e) { caja.innerHTML = `<p class="vacio">No pude buscar sus medallas: ${esc(e.message)}</p>`; }
+  }
+
   // ---------- 💡 Ideas de investigaciones: no se publican, solo las ve el equipo (Supabase) ----------
   const ESTADOS_IDEA = [["idea", "💡 Idea"], ["investigando", "🔎 Investigando"], ["lista", "✅ Lista para nota"], ["hecha", "📰 Hecha"]];
   async function dibujarIdeas(lista) {
@@ -775,6 +813,7 @@
           msj.textContent = "Guardado." + (aviso ? " " + aviso : "");
         }
         if (aviso && (accion === "publish" || accion === "draft" || !it.id || cuerpo.featured_media)) alert(aviso); // la tarjeta se recarga: que se vea igual
+        if (!it.id && est.seccion === "atletas") setTimeout(() => sugerirMedallas(datos, lista), 600); // perfil nuevo: ¿tiene medallas cargadas con su nombre?
       } catch (e) {
         msj.textContent = "No se pudo guardar: " + e.message;
       } finally {

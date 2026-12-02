@@ -1,0 +1,198 @@
+{
+ "_nota": "Pestaña 📅 Días del. 'fijos' (MM-DD), 'variables' (n-dom-MM = n-ésimo domingo del mes), 'oros' = doradas olímpicas y paralímpicas para aniversarios REDONDOS (5, 10, 15, 20, 25, 30 años). Revisar fechas antes de publicar. Falta sumar el oro de Iñaki Basiloff (París 2024, 200 m combinados SM7) con su fecha exacta. 'a_mano' lo copia el bot desde la base ([DIA]).",
+ "fijos": [
+  {
+   "cuando": "03-08",
+   "nombre": "Día Internacional de la Mujer",
+   "nota": ""
+  },
+  {
+   "cuando": "04-02",
+   "nombre": "Día del Veterano y de los Caídos en Malvinas",
+   "nota": ""
+  },
+  {
+   "cuando": "04-06",
+   "nombre": "Día Internacional del Deporte para el Desarrollo y la Paz",
+   "nota": "ONU"
+  },
+  {
+   "cuando": "05-07",
+   "nombre": "Día Mundial del Atletismo",
+   "nota": ""
+  },
+  {
+   "cuando": "05-25",
+   "nombre": "Día Mundial del Fútbol y Revolución de Mayo",
+   "nota": "ONU (fútbol) / feriado"
+  },
+  {
+   "cuando": "06-03",
+   "nombre": "Día Mundial de la Bicicleta",
+   "nota": "ONU"
+  },
+  {
+   "cuando": "06-07",
+   "nombre": "Día del Periodista",
+   "nota": ""
+  },
+  {
+   "cuando": "06-20",
+   "nombre": "Día de la Bandera",
+   "nota": ""
+  },
+  {
+   "cuando": "06-23",
+   "nombre": "Día Olímpico",
+   "nota": "COI"
+  },
+  {
+   "cuando": "07-09",
+   "nombre": "Día de la Independencia",
+   "nota": ""
+  },
+  {
+   "cuando": "07-20",
+   "nombre": "Día del Amigo",
+   "nota": ""
+  },
+  {
+   "cuando": "09-11",
+   "nombre": "Día del Maestro",
+   "nota": ""
+  },
+  {
+   "cuando": "10-28",
+   "nombre": "Día Mundial del Judo",
+   "nota": "nacimiento de Jigoro Kano"
+  },
+  {
+   "cuando": "11-10",
+   "nombre": "Día de la Tradición",
+   "nota": ""
+  },
+  {
+   "cuando": "11-30",
+   "nombre": "Día del Mate",
+   "nota": ""
+  },
+  {
+   "cuando": "12-03",
+   "nombre": "Día Internacional de las Personas con Discapacidad",
+   "nota": "ONU"
+  },
+  {
+   "cuando": "12-21",
+   "nombre": "Día Mundial del Básquetbol",
+   "nota": "ONU"
+  },
+  {
+   "cuando": "12-24",
+   "nombre": "Nochebuena",
+   "nota": ""
+  },
+  {
+   "cuando": "12-31",
+   "nombre": "Fin de año",
+   "nota": ""
+  }
+ ],
+ "variables": [
+  {
+   "cuando": "3-dom-06",
+   "nombre": "Día del Padre",
+   "nota": ""
+  },
+  {
+   "cuando": "3-dom-08",
+   "nombre": "Día de las Infancias",
+   "nota": ""
+  },
+  {
+   "cuando": "3-dom-10",
+   "nombre": "Día de la Madre",
+   "nota": ""
+  }
+ ],
+ "oros": [
+  {
+   "fecha": "2004-08-28",
+   "quien": "Selección de fútbol",
+   "prueba": "Fútbol masculino",
+   "juegos": "Atenas 2004",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2004-08-28",
+   "quien": "Selección de básquet (Generación Dorada)",
+   "prueba": "Básquet masculino",
+   "juegos": "Atenas 2004",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2008-08-19",
+   "quien": "Juan Curuchet y Walter Pérez",
+   "prueba": "Ciclismo de pista – Madison",
+   "juegos": "Pekín 2008",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2008-08-23",
+   "quien": "Selección de fútbol",
+   "prueba": "Fútbol masculino",
+   "juegos": "Pekín 2008",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2012-08-10",
+   "quien": "Sebastián Crismanich",
+   "prueba": "Taekwondo -80 kg",
+   "juegos": "Londres 2012",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2016-08-06",
+   "quien": "Paula Pareto",
+   "prueba": "Judo -48 kg",
+   "juegos": "Río 2016",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2016-08-16",
+   "quien": "Santiago Lange y Cecilia Carranza",
+   "prueba": "Vela – Nacra 17",
+   "juegos": "Río 2016",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2016-08-18",
+   "quien": "Los Leones",
+   "prueba": "Hockey masculino",
+   "juegos": "Río 2016",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2016-09-09",
+   "quien": "Yanina Martínez",
+   "prueba": "Atletismo 100 m T36",
+   "juegos": "Río 2016",
+   "tipo": "paralimpico"
+  },
+  {
+   "fecha": "2024-07-31",
+   "quien": "José “Maligno” Torres",
+   "prueba": "BMX freestyle",
+   "juegos": "París 2024",
+   "tipo": "olimpico"
+  },
+  {
+   "fecha": "2024-09-03",
+   "quien": "Brian Impellizzeri",
+   "prueba": "Salto en largo T37",
+   "juegos": "París 2024",
+   "tipo": "paralimpico"
+  }
+ ],
+ "a_mano": [],
+ "quitados": []
+}

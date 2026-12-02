@@ -820,3 +820,5 @@ details.prox-multi summary b { text-transform: none; }
 .w-edicion > select { flex: 1 1 200px; }
 .w-nueva-edicion { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; padding: 8px; border: 1px dashed var(--borde); border-radius: 8px; }
 .w-nueva-edicion input, .w-nueva-edicion select { flex: 1 1 180px; }
+.dia-oro { border-color: var(--oro); }
+.chip.falta { background: var(--suave); }
