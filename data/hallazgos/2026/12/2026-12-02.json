@@ -1,5 +1,19 @@
 [
  {
+  "id": "afe782d14d82",
+  "titulo": "Anunciaron las ternas de los Premios Olimpia 2026, qué argentinos están en la lista",
+  "resumen": "Anunciaron las ternas de los Premios Olimpia 2026, qué argentinos están en la lista Diario del Oeste",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZm9rTGRzb19xbjA1bkh1Q1FSM3QzM2Y1cFQ2TU0wVERMNHJlSFNHMjRHRExuUWR3VUtnME1HQ1lfRUJ1cW5ZQjlSMHpXck9VUE1VejNyOU0yU1BCa29Rd1dfWXdZN3Qtb2RqX3ZrTnlKRzBUZldJSHFSaUF3Q0tCcDZ5QldGa2Y1a1gtTGhOd1JaYWxPWWxMVUU5bFQ1ZW0wTmxxdWVHemdNVjlCNzVsUXY5NjkwN1Rm?oc=5",
+  "fuente": "Diario del Oeste",
+  "deporte": "Beisbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-02T07:03+00:00",
+  "encontrado": "2026-12-02T05:48-03:00",
+  "bot": "resultados",
+  "noticia": true
+ },
+ {
   "id": "99fa13a0b33f",
   "titulo": "Caso Benicio: la fiscal pidió llevar a juicio al presidente de Argentino de Quilmes y a otros 4 imputados por “homicidio culposo”",
   "resumen": "Caso Benicio: la fiscal pidió llevar a juicio al presidente de Argentino de Quilmes y a otros 4 imputados por “homicidio culposo” diario5dias.com.ar",
@@ -24,6 +38,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-02T03:13+00:00",
   "encontrado": "2026-12-02T02:27-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "04b9ceb1a421",
+  "titulo": "José Rosa vs Fabián Maidana: choque argentino por la supremacía del peso wélter y todo lo que debes saber",
+  "resumen": "José Rosa vs Fabián Maidana: choque argentino por la supremacía del peso wélter y todo lo que debes saber NotiFight",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM04ycERYdzduWmoxOVQ3bno2dWYtS3VzR2ZIVUdCcUdzY0p6NUlNZy1fU2ItTHFvVU43SkJTX3dvbXdBSmVrdGRRb1dKd0VxREZZRjRsZUlNeG9sYnJfb01Cd3pEa1EtNFZuTDF1N3NBcm5sbjM4SkZ4Rm5qR2JjNVR2U0tNM243QmstdlRlZ2dpcjZXY2gwUTV6ZVZYLUZGOWVSNk5mX3AyTjFvQ3FiMG5WY01BYU5WUHc?oc=5",
+  "fuente": "NotiFight",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-02T03:07+00:00",
+  "encontrado": "2026-12-02T05:49-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -210,6 +238,20 @@
   "noticia": false
  },
  {
+  "id": "c11b67c554ab",
+  "titulo": "\"Volvieron a su esencia\": el análisis de la prensa sobre Los Pumas en el final del Nations Championship",
+  "resumen": "\"Volvieron a su esencia\": el análisis de la prensa sobre Los Pumas en el final del Nations Championship ESPN Deportes",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSF9XeVVUMm9MbTJacHNrdmNGaWRaMG5qR3F6dmcwQ2NtLV9nRDFHVkplU1I3WjNPX3duVGVoX09HMEhUclAxTFpubU5GOXo2aGdUMkhCTWNwUF94QWVIN3dFbXg3TWZxXzgtMXNQblMwb3hVUzhtQW5fcFpnN2dYS3doRnhpRzdBVjkwdjJoWGJfVVFRUDJsN1hmYTg3LWZIWFQ5VjF5c1I5YWhLTXl2YTdvbHQtT1JscWV6ZDZYRUlLT3hYNG0wRTZpSmZuWEQ5LUN0TFlXMk13czdUYzdscF83RnhJUGlT?oc=5",
+  "fuente": "ESPN Deportes",
+  "deporte": "Rugby",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-01T17:18+00:00",
+  "encontrado": "2026-12-02T05:51-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "5babe827d1b4",
   "titulo": "Elogios de la prensa internacional a Los Pumas luego del triunfo ante Escocia en el Nations Championship",
   "resumen": "Elogios de la prensa internacional a Los Pumas luego del triunfo ante Escocia en el Nations Championship ESPN Deportes",
@@ -350,6 +392,20 @@
   "noticia": false
  },
  {
+  "id": "86dec7bcc639",
+  "titulo": "Noche histórica: lo que dejó el triunfazo de la Selección Argentina ante Alemania en La Plata",
+  "resumen": "Noche histórica: lo que dejó el triunfazo de la Selección Argentina ante Alemania en La Plata Doble Amarilla",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVFdoSlVYZzBCTTVQOVhOSmZ6MnNRaE5KdEFqSlQ1N0hrclFfSEl6MnhYcFhzMnVSUWg3VEhOOGg4TEJSMXRUVy1SX19ZTGE5Q3dFcmFlcEVGNUxKLWVoU2VTTU5xVWhNd090YV93WmhBeGdYTjZqMWVhajVWcEc3Uk5sN1owdnI2TjA5V003SkVFdXM5RjJpUmJlQ1JkZ2Z0R1hESzRMcmZwU2N3cnRYbmw2cm9RODlKZU01bm1tYkJZOVRtR3lpNWJDUi1lTWdidXhqWnd0VEVmaXFLZnJzeEJkb0hwWVA4R2NfdndXZVR1NV9xMXlHbGJrSS1NLXhkb3lZMkVn0gGGAkFVX3lxTFBUV2hKVVhnMEJNNVA5WE5KZnoyc1FoTkp0QWpKVDU3SGtyUV9ISXoyeFhwWHMydVJRaDdUSE44aDhMQlIxdFRXLVJfX1lMYTlDd0VyYWVwRUY1TEotZWhTZVNNTnFVaE13T3RhX3daaEF4Z1hONmoxZWFqNVZwRzdSTmw3WjB2cjZOMDlXTTdKRUV1czlGMmlSYmVDUmRnZnRHWERLNExyZnBTY3dydFhubDZyb1E4OUplTTVubW1iQlk5VG1HeWk1YkNSLWVNZ2J1eGpad3RURWZpcUtmcnN4QmRvSHBZUDhHY192d1dlVHU1X3ExeUdsYmtJLU0teGRveVkyRWc?oc=5",
+  "fuente": "Doble Amarilla",
+  "deporte": "Futbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T21:00+00:00",
+  "encontrado": "2026-12-02T05:49-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "9dffc5972d6c",
   "titulo": "Argentina golea 4-1 a México y acaba con el sueño del Mundial Sub-17",
   "resumen": "Argentina golea 4-1 a México y acaba con el sueño del Mundial Sub-17 Sports Illustrated",
@@ -378,6 +434,20 @@
   "noticia": false
  },
  {
+  "id": "78fde2c8d16a",
+  "titulo": "Mundial Sub-17: Argentina le propina paliza a México en 16vos de final",
+  "resumen": "Mundial Sub-17: Argentina le propina paliza a México en 16vos de final Deportes TVC",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejlfRDg1TWEyNVBRRkp5SWtTZGdLS3NKS014UEVGd05ZRjNDcUxsYXFIeFNUM3ozcXhGZE4xU0kwTkVVMXptcnJIVzkzNUNEZEpwR2F0QnVtLWNnckhrU1h0YndqNW5QaWlMelNKODZmOTViajlpcjFJWGVHZVM1RnByU0d5SEo5NWpFN2VGN0cyZWlDaTVPRkE3QjVJRGtwdmVYSjJwOWRQVFY3RTJLU2VmNlM2aVg3ZWFoZDM5b19tUXh6UkIwdVM5NTlMTTV0?oc=5",
+  "fuente": "Deportes TVC",
+  "deporte": "Futbol",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T17:17+00:00",
+  "encontrado": "2026-12-02T05:49-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "f3f4b5cf501d",
   "titulo": "Argentina derrotó por primera vez a Alemania en la reinauguración del estadio de La Plata",
   "resumen": "Argentina derrotó por primera vez a Alemania en la reinauguración del estadio de La Plata Diario San Rafael",
@@ -402,6 +472,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-11-30T14:11+00:00",
   "encontrado": "2026-12-02T02:30-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "26e8844385b8",
+  "titulo": "Semana 12 NFL: De la A a la Z, según el Gurú de las Diagonales",
+  "resumen": "Semana 12 NFL: De la A a la Z, según el Gurú de las Diagonales ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzI1X081b1ZkV0EwRUI4OFlxRFVldThnVEYya0ZHVWZtNW53VkkyeWNzeW84ZjVoc1JuVkM5TnF1SWpkMW51R2JHUUU4Z3JxWm1sUlB5NmhDSTR2NHU5bmItY2FtUkl3N0c1X0JqUzVzOWpBd3lNRHgxMjR6cTlyVnh3dU05OThqQVltQzdEVkZab01FaW10Qmx6SFNWdF9MNi1KVXUyaVdzU3p3LVE?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-11-30T12:30+00:00",
+  "encontrado": "2026-12-02T05:49-03:00",
   "bot": "resultados",
   "noticia": false
  },
