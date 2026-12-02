@@ -1145,7 +1145,7 @@
   "publicado": "2026-11-18T23:57+00:00",
   "encontrado": "2026-11-19T19:06-03:00",
   "bot": "resultados",
-  "noticia": false
+  "noticia": true
  },
  {
   "id": "d7ee7cc49b5b",
@@ -1495,7 +1495,7 @@
   "publicado": "2026-11-18T13:35+00:00",
   "encontrado": "2026-11-19T10:38-03:00",
   "bot": "resultados",
-  "noticia": false
+  "noticia": true
  },
  {
   "id": "42fd17b9a557",
