@@ -825,3 +825,4 @@ details.prox-multi summary b { text-transform: none; }
 .g-ig-cuenta { display: block; font-size: 12px; opacity: .7; text-align: right; font-variant-numeric: tabular-nums; }
 .g-ig-cuenta.lleno { color: #d9534f; opacity: 1; }
 .g-record { font-weight: 800; }
+.sel-estado { border: 1px solid var(--borde); border-radius: 8px; padding: 6px 8px; background: var(--tarjeta); color: inherit; font: inherit; }

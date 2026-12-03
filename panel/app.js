@@ -242,7 +242,7 @@ function combinar() {
   const todos = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => !refs.has(refDe(a)));
   // marcas especiales (se guardan como "correccion" con [ELIMINAR] / [PUBLICABLE] adelante: no hace falta tocar la base)
   const esMarca = (a, m) => a.tipo === m.toLowerCase() || String(a.texto || "").startsWith(`[${m}]`);
-  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "NOTICIA") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
+  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTICIA") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
   // noticias cargadas a mano en la pestaña 📰 Noticias (se guardan como dato con [NOTICIA] adelante)
   estado.noticiasMano = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => esMarca(a, "NOTICIA")).map((a) => {
     let d = {}; try { d = JSON.parse(String(a.texto).replace(/^\[NOTICIA\]\s*/, "")); } catch {}
@@ -252,6 +252,7 @@ function combinar() {
   }).filter((n) => n.titulo);
   const bajas = todos.filter((a) => esMarca(a, "ELIMINAR")); // "🗑 Eliminar": se oculta para todos y el agente lo saca del Doc
   const listos = todos.filter((a) => esMarca(a, "PUBLICABLE")); // "Falta info" que ya completaron: pasa a Publicable
+  const cambios = todos.filter((a) => esMarca(a, "ESTADO")); // "Estado ▾": Publicable / Falta info / En curso (el último manda)
   // lo que el agente ya sacó del Doc por publicado: queda 5 días para "Mostrar los que ya publiqué"
   const enDoc = new Set(doc.map((e) => e.id));
   const archivados = (estado.archivo || []).filter((e) => !enDoc.has(e.id)).map((e) => ({ ...e, publicado_en_doc: true, archivado: true }));
@@ -261,6 +262,9 @@ function combinar() {
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
     const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e));
     if (listo) e = { ...e, etiqueta: "publicable", pasadoAPublicable: { antes: e.etiqueta, idBase: String(listo.id || "").includes("-") ? listo.id : null } };
+    const cambio = cambios.filter((a) => esDe(a, e)).sort((a, b) => String(a.creado_en).localeCompare(String(b.creado_en))).at(-1);
+    const nuevaEt = cambio && (String(cambio.texto).match(/^\[ESTADO\]\s*(publicable|mas_info|en_curso)/) || [])[1];
+    if (nuevaEt && nuevaEt !== e.etiqueta) e = { ...e, etiqueta: nuevaEt, cambioEstado: { antes: e.etiqueta, idBase: String(cambio.id || "").includes("-") ? cambio.id : null } };
     const mios = ags.filter((a) => esDe(a, e));
     if (!mios.length) return e;
     return { ...e, version: e.version + ":" + huella(mios.map((a) => a.texto).join("|")),
@@ -304,12 +308,14 @@ function cajaAgregarDato(e, t) {
     let texto = ta.value.trim();
     let link = li.value.trim();
     if (sel.value === "transmision" && texto.length < 2 && link) texto = "en vivo"; // con pegar el link alcanza
-    if (texto.length < 2) return ta.focus();
+    const soloLink = texto.length < 2 && !!link && sel.value !== "clasificado"; // solo el link de resultados: el agente lo lee y completa
+    if (texto.length < 2 && !soloLink) return ta.focus();
     if (link && !/^https?:\/\//i.test(link)) link = "https://" + link;
     if (link && !/^https?:\/\/[^\s.]+\.[^\s]+$/i.test(link)) { avisar("Ese link no parece válido"); return li.focus(); }
     if (sel.value === "transmision") { // "Transmisión: YouTube de la federación https://..." (el agente lo pasa al Doc y el botón 📺 lo abre)
       texto = "Transmisión: " + texto.replace(/^transmisi[oó]n:?\s*/i, "") + (link ? " " + link : "");
-    } else if (link) texto += ` (Fuente: ${link})`;
+    } else if (soloLink) texto = `Resultados: ${link} (cargar los resultados de los argentinos desde este link)`;
+    else if (link) texto += ` (Fuente: ${link})`;
     ev.target.disabled = true;
     try {
       estado.agregandoEn = null;
@@ -792,7 +798,7 @@ function tarjetaEvento(e, tpl) {
     t.querySelector(".pie").insertBefore(w, t.querySelector(".pie .publicado") || null);
   }
   if (!e.manual && !e.archivado && !e.id.startsWith("ba:")) botonEliminar(e, t);
-  if (!e.archivado && (e.etiqueta === "mas_info" || e.etiqueta === "en_curso" || e.pasadoAPublicable)) botonPublicable(e, t);
+  if (!e.archivado && e.etiqueta !== "agenda") selectorEstado(e, t);
   if (e.seccion === "agenda" || e.etiqueta === "en_curso") botonTransmision(e, t);
   if (e.manual) {
     const chip = document.createElement("span"); chip.className = "chip manual"; chip.textContent = "✍️ A mano";
@@ -838,6 +844,30 @@ function botonTransmision(e, t) {
   });
   if (link) b.classList.add("con-tv");
   t.querySelector(".pie")?.insertBefore(b, t.querySelector(".pie .publicado") || null);
+}
+
+// "Estado ▾": pasar entre Publicable / Falta info / En curso (ej. se cargó como Publicable y faltaba info).
+// Se guarda como marca [ESTADO] en la base; el panel lo muestra al toque y el agente cambia la etiqueta en el Doc.
+const TXT_ESTADO = {
+  publicable: "en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+  mas_info: "en el título poner (Necesito más info) en vez de PUBLICABLE: faltan datos, buscalos vos",
+  en_curso: "en el título sacar PUBLICABLE / (Necesito más info) y poner las fechas entre paréntesis: sigue en curso",
+};
+function selectorEstado(e, t) {
+  if (!window.Base?.activa()) return;
+  const sel = document.createElement("select"); sel.className = "sel-estado"; sel.setAttribute("aria-label", "Cambiar estado");
+  sel.innerHTML = ["publicable", "mas_info", "en_curso"].map((k) => `<option value="${k}"${k === e.etiqueta ? " selected" : ""}>${k === e.etiqueta ? "Estado: " : "Pasar a "}${ETIQUETAS[k]}</option>`).join("");
+  sel.onchange = async () => {
+    const nuevo = sel.value; sel.disabled = true;
+    try {
+      const vieja = e.cambioEstado || e.pasadoAPublicable;
+      if (vieja && vieja.antes === nuevo && vieja.idBase) await Base.borrarDato(vieja.idBase); // volver a como estaba: se borra el cambio
+      else await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: `[ESTADO] ${nuevo} — ${TXT_ESTADO[nuevo]}` });
+      avisar(`Pasó a ${ETIQUETAS[nuevo]}`);
+    } catch { sel.disabled = false; sel.value = e.etiqueta; avisar("No se pudo guardar. Probá de nuevo"); }
+  };
+  const pie = t.querySelector(".pie");
+  pie.insertBefore(sel, pie.firstChild);
 }
 
 function botonPublicable(e, t) {
@@ -1080,12 +1110,6 @@ function limiteIG(txt) {
     if (largo <= TOPE_IG - 60) break;
   }
   let out = vivos.map((x) => x.l).join("\n").replace(/\n{3,}/g, "\n\n");
-  if (sacados) {
-    const nota = `(+${sacados} resultado${sacados > 1 ? "s" : ""} más en el link de la bio)`;
-    const ls = out.split("\n"); let t = ls.length;
-    while (t > 0 && (!ls[t - 1].trim() || /^[#@]/.test(ls[t - 1].trim()))) t--; // menciones y hashtags del final
-    out = [...ls.slice(0, t), nota, ...ls.slice(t)].join("\n");
-  }
   return out.length > TOPE_IG ? out.slice(0, TOPE_IG - 1).replace(/\s+\S*$/, "") + "…" : out;
 }
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
