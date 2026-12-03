@@ -887,7 +887,14 @@ function botonEliminar(e, t) {
 }
 
 const MESES = /\(Creo\)/g;
+// "récord/records" siempre en MAYÚSCULA y negrita (Martín, 3/12)
+const RE_RECORD = /(r[eé]cords?)/gi;
+const recordMayus = (t) => String(t || "").replace(RE_RECORD, (w) => (/s$/i.test(w) ? "RÉCORDS" : "RÉCORD"));
+function partirRecords(partes) {
+  return partes.flatMap((p) => p.href || !RE_RECORD.test(p.t || "") ? [p] : String(p.t).split(RE_RECORD).filter(Boolean).map((t) => (/^r[eé]cords?$/i.test(t) ? { ...p, t: recordMayus(t), b: true } : { ...p, t })));
+}
 function renderPartes(partes, destino) {
+  partes = partirRecords(partes);
   for (const p of partes) {
     let nodo;
     if (p.href) {
@@ -1051,6 +1058,20 @@ function lineaIG(partes, incluirGris) {
 }
 // incluirGris: en los eventos comunes se postea el torneo completo al final, así que va todo.
 // En los multideportivos (posteo diario) lo gris ya se publicó y no se repite.
+// Instagram corta en 2200 caracteres: se recortan párrafos del final (nunca la cabecera ni los hashtags) y se avisa
+const TOPE_IG = 2200;
+function limiteIG(txt) {
+  if (txt.length <= TOPE_IG) return txt;
+  const partes = txt.split("\n\n");
+  const cola = partes.length > 2 && /^[#@]/.test(partes.at(-1)) ? [partes.pop()] : [];
+  if (cola.length && partes.length > 2 && /^[#@]/.test(partes.at(-1))) cola.unshift(partes.pop());
+  const fin = cola.length ? "\n\n" + cola.join("\n\n") : "";
+  let cuerpo = partes.join("\n\n");
+  const nota = "\n(…)";
+  while (cuerpo.length + fin.length + nota.length > TOPE_IG && cuerpo.includes("\n")) cuerpo = cuerpo.slice(0, cuerpo.lastIndexOf("\n"));
+  if (cuerpo.length + fin.length + nota.length > TOPE_IG) cuerpo = cuerpo.slice(0, TOPE_IG - fin.length - nota.length - 1).replace(/\s+\S*$/, "");
+  return cuerpo + nota + fin;
+}
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
   const lineas = [];
   lineas.push(cabecera || `🇦🇷 ${e.deporte ? e.deporte.toUpperCase() + " | " : ""}${(e.evento || e.titulo).toUpperCase()}`);
@@ -1073,9 +1094,10 @@ function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
   if (feds.length) lineas.push("", feds.map((u) => "@" + u).join(" "));
   const tags = hashtags || hashtagsEvento(e);
   if (tags.length) lineas.push("", tags.join(" "));
-  return lineas.join("\n");
+  return limiteIG(recordMayus(lineas.join("\n")));
 }
 async function copiarTexto(texto, aviso = "Copiado para Instagram") {
+  if (/instagram|IG/i.test(aviso) && texto.length > TOPE_IG) { texto = limiteIG(texto); aviso += " (recortado a 2200 caracteres, el máximo de IG)"; }
   try { await navigator.clipboard.writeText(texto); avisar(aviso); } catch { avisar("No se pudo copiar"); }
 }
 function copiarEvento(e, opciones) { return copiarTexto(textoIG(e, opciones)); }
@@ -1610,9 +1632,9 @@ function barraNoticia() {
     });
     b.className = "btn-crear"; barra.append(b); return barra;
   }
-  const deps = listaDeportes();
+  const deps = ["Multideporte", ...listaDeportes()]; // noticia de varios deportes (ej. becas ENARD, premios Olimpia)
   barra.innerHTML = `<form id="form-noticia" class="crear"><h3>Agregar noticia</h3>
-    <label>Deporte<input name="deporte" list="deps-noticia" required placeholder="Ej: Hockey"></label><datalist id="deps-noticia">${deps.map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
+    <label>Deporte<input name="deporte" list="deps-noticia" required placeholder="Ej: Hockey (o Multideporte si es de varios)"></label><datalist id="deps-noticia">${deps.map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
     <label>Título<input name="titulo" required minlength="5" maxlength="200" placeholder="Ej: Las Leonas, nominadas a mejor equipo del año"></label>
     <label>Link (opcional)<input name="link" type="url" placeholder="https://..."></label>
     <label>Resumen (opcional)<textarea name="resumen" rows="2" maxlength="600"></textarea></label>

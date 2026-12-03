@@ -1,6 +1,6 @@
 {
   "_nota": "Pestaña 📈 Marcas cercanas. 'auto' lo escribe la tarea semanal (trig marcas cercanas): solo récords argentinos, sudamericanos o históricos de acumulados (tries, goles, partidos, medallas, títulos, presencias) con el deportista a 20% o menos del récord. 'a_mano' y 'quitados' los copia el bot de eventos a mano desde la base ([MARCA] / [QUITAR-MARCA]).",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-03",
   "auto": [
     {
       "id": "auto-moneta-tries-svns",
@@ -11,10 +11,11 @@
       "record": 230,
       "unidad": "tries",
       "poseedor": "Santiago Gómez Cora",
-      "proxima": "HSBC SVNS 2026-27",
+      "proxima": "HSBC SVNS Ciudad del Cabo (sábado 6 y domingo 7 de diciembre)",
       "fuente": "https://espndeportes.espn.com/rugby/nota/_/id/16807883/rugby-los-pumas-7s-marcos-moneta-tryman-historico-200-tries-santiago-gomez-cora",
       "al_dia": "2026-11-30",
-      "logrado": ""
+      "logrado": "",
+      "nota": "Números al 30/11 según ESPN; falta confirmar cuántos tries sumó en Dubái (28-29/11). La tarea semanal los actualiza el lunes 7/12."
     },
     {
       "id": "auto-gonzalez-tries-svns",
@@ -25,10 +26,11 @@
       "record": 230,
       "unidad": "tries",
       "poseedor": "Santiago Gómez Cora",
-      "proxima": "HSBC SVNS 2026-27",
+      "proxima": "HSBC SVNS Ciudad del Cabo (sábado 6 y domingo 7 de diciembre)",
       "fuente": "https://espndeportes.espn.com/rugby/nota/_/id/16807883/rugby-los-pumas-7s-marcos-moneta-tryman-historico-200-tries-santiago-gomez-cora",
       "al_dia": "2026-11-30",
-      "logrado": ""
+      "logrado": "",
+      "nota": "Números al 30/11 según ESPN; falta confirmar cuántos tries sumó en Dubái (28-29/11). La tarea semanal los actualiza el lunes 7/12."
     }
   ],
   "a_mano": [],

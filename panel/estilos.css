@@ -822,3 +822,6 @@ details.prox-multi summary b { text-transform: none; }
 .w-nueva-edicion input, .w-nueva-edicion select { flex: 1 1 180px; }
 .dia-oro { border-color: var(--oro); }
 .chip.falta { background: var(--suave); }
+.g-ig-cuenta { display: block; font-size: 12px; opacity: .7; text-align: right; font-variant-numeric: tabular-nums; }
+.g-ig-cuenta.lleno { color: #d9534f; opacity: 1; }
+.g-record { font-weight: 800; }

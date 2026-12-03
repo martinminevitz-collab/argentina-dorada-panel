@@ -8,13 +8,14 @@
   const colorMed = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(CAMPE(?:Ó|O)N(?:ES|AS|A)?)(?![\wÁÉÍÓÚÑáéíóúñ])/g, '$1<span class="g-med-oro">$2</span>') // CAMPEÓN/CAMPEONA = dorado
     .replace(/\b(DORAD[AO]S?|ORO)\b/g, '<span class="g-med-oro">$1</span>')
     .replace(/\b(PLATEAD[AO]S?|PLATA)\b/g, '<span class="g-med-plata">$1</span>').replace(/\b(BRONCES?)\b/g, '<span class="g-med-bronce">$1</span>');
-  const br = (s) => colorMed(esc(s)).replace(/\n/g, "<br>");
+  const conRecord = (h) => h.replace(/(r[eé]cords?)/gi, (w) => `<b class="g-record">${/s$/i.test(w) ? "RÉCORDS" : "RÉCORD"}</b>`);
+  const br = (s) => conRecord(colorMed(esc(s))).replace(/\n/g, "<br>");
   // títulos: también con minúsculas ("¡Medalla dorada!", "Oro para Argentina") y CAMPEÓN/CAMPEONA, en el color de su medalla
   const colorMedTit = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(campe(?:ó|o)n(?:es|as|a)?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
     .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(dorad[ao]s?|oro)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
     .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(platead[ao]s?|plata)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-plata">$2</span>')
     .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(bronces?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-bronce">$2</span>');
-  const tit = (s) => colorMedTit(esc(s)).replace(/\n/g, "<br>");
+  const tit = (s) => conRecord(colorMedTit(esc(s))).replace(/\n/g, "<br>");
   const TAM = { feed: [1080, 1350], story: [1080, 1920] };
   const LIBRERIA = "https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js";
   const FUENTES = "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap";
@@ -382,7 +383,7 @@
       <div class="g-tira">${G.paginas.map((p, i) => `<button class="g-mini ${i === G.sel ? "activo" : ""}" data-i="${i}">${escalada(p, i, 92)}<span>${num(i)}</span></button>`).join("")}
         <div class="g-agregar"><select aria-label="Agregar página">${otros.map(([k, t]) => `<option value="${k}">${esc(t.nombre)}</option>`).join("")}</select><button class="g-mas">+ Página</button></div></div>
       ${G.origen ? `<details class="g-ref" open><summary>📄 Referencia: texto del posteo y datos del resultado</summary>
-        <div class="g-ref-cajas">${G.origen.textoIG ? `<label>Texto del posteo (lo podés editar; se copia con "📋 Copiar texto para IG")<textarea class="g-ref-ig" rows="8">${esc(G.origen.textoIG)}</textarea></label>` : ""}
+        <div class="g-ref-cajas">${G.origen.textoIG ? `<label>Texto del posteo (lo podés editar; se copia con "📋 Copiar texto para IG")<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.origen.textoIG.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
         <div><b>Datos del resultado</b><div class="g-ref-datos">${(G.origen.bloques || []).map((b) => { const t = limpio(b.partes || []); return !t ? "" : b.tipo === "sub" ? `<h4>${esc(t)}</h4>` : `<p>${br(t)}</p>`; }).join("") || "<p>—</p>"}</div></div></div></details>` : ""}
       <div class="g-trabajo"><div class="g-vista"></div><div class="g-campos"></div></div>
       <div class="g-acciones">${navigator.canShare ? `<button class="g-compartir principal">📲 Publicar (Instagram, X, WhatsApp…)</button>` : ""}
@@ -422,7 +423,9 @@
     raiz.querySelector(".g-entrada").onchange = (ev) => { ENTRADA = ev.target.value; try { localStorage.setItem("ad-entrada", ENTRADA); } catch {} };
     // el texto del posteo: se copia desde acá mismo (si lo editaron abajo, va el editado)
     const areaIG = raiz.querySelector(".g-ref-ig");
-    areaIG?.addEventListener("input", () => { G.origen.textoIG = areaIG.value; guardar(); });
+    const cuentaIG = () => { const c = areaIG?.parentElement.querySelector(".g-ig-cuenta"); if (c && areaIG) { c.textContent = `${areaIG.value.length} / 2200 (máximo de Instagram)`; c.classList.toggle("lleno", areaIG.value.length >= 2100); } };
+    cuentaIG();
+    areaIG?.addEventListener("input", () => { G.origen.textoIG = areaIG.value; guardar(); cuentaIG(); });
     raiz.querySelector(".g-copiar-ig")?.addEventListener("click", async () => {
       try { await navigator.clipboard.writeText(G.origen.textoIG); alertar("Texto copiado para Instagram"); } catch { alertar("No se pudo copiar"); }
     });
