@@ -1,5 +1,47 @@
 [
  {
+  "id": "596cfe0046b8",
+  "titulo": "En qué canal pasan Argentina vs. Croacia hoy, por el Mundial Sub 17 de Qatar 2026",
+  "resumen": "En qué canal pasan Argentina vs. Croacia hoy, por el Mundial Sub 17 de Qatar 2026 La Nación",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLWJRTmtiZFN6TldTdmwtR2Fpd0VhTllzc19ld1J0Wk1tWUlpTDhhYjMyMGd3MkNLSUxibHczVTk0V25GVHJTd3E1NzhwMkZDSzBEX0FXbnpGMERtdXdCenRzVWN4a1IxS0d1bkxTLTRWSmtUTkVhWThxUnhGZG9rOXNCQUsxTnk0bDFzMHVxaVByekRneDVqaWF2NEJzUDZYcXViOExWV1Fmcklfd2s0bG5QQm1kWml1VE5NbFlmNHphOXZiQXFpYmJDeWQzUF9OZnc?oc=5",
+  "fuente": "La Nación",
+  "deporte": "Futbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T11:00+00:00",
+  "encontrado": "2026-12-03T08:42-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "2f1f9f1c4189",
+  "titulo": "Cecilia Dieleke volvió a hacer historia: récord argentino juvenil en el Mundial de pileta corta",
+  "resumen": "Cecilia Dieleke volvió a hacer historia: récord argentino juvenil en el Mundial de pileta corta DeporTV",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWHllVld1UVNVb3BkWldmV2doMzhEdllhbHdndFRvM184VmNKa05pT1dwYlAzRnhaa3RJNS0zbzAtSjVELVVyQW05QjUxZVVmZkF2WUE2ODVETHRTcWdJc0VTdkJUZnNMMktfWkYtbld2d05jY2VyRmJ1OFhTNmNJUHN1YVJkVTRJdmM4OWY3NzJOWW5GeHNaT1FaWEZjZ3h4dTRtRVlGbGhreWFha01IOXJQdmprTm1TdFRjV3lHZVM1QQ?oc=5",
+  "fuente": "DeporTV",
+  "deporte": "Natacion",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T10:40+00:00",
+  "encontrado": "2026-12-03T08:44-03:00",
+  "bot": "resultados",
+  "noticia": true
+ },
+ {
+  "id": "52e4733b0f6f",
+  "titulo": "Pronóstico para el partido Croacia Sub-17 vs Argentina Sub-17, 3 de diciembre: Una batalla crucial por un puesto en cuartos de final.",
+  "resumen": "Pronóstico para el partido Croacia Sub-17 vs Argentina Sub-17, 3 de diciembre: Una batalla crucial por un puesto en cuartos de final. Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3ZhUG92SjFmMVIzLTNyMUFLbmhoeGd1OEFWUGdQeVltZ05CVnJ1eGU2TjE4NkNSUmMyMDlXZmFRT0l2dHZEcWRyQ3cyNWViYk1xVTlFOVV0QVJvSXFvc1hON19abFBOSGJtU0lSYUlvaDBmdkwzWm9za21XRVBuQmZRdmhtSWZpRFlCNTFzOFRnbTdpZDFlVHc3VGJDMDNkdWc?oc=5",
+  "fuente": "Vietnam.vn",
+  "deporte": "Futbol",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T09:36+00:00",
+  "encontrado": "2026-12-03T08:42-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "ea6414002a4a",
   "titulo": "Este super El Niño provoca muertes masivas de animales. También en la costa argentina",
   "resumen": "Este super El Niño provoca muertes masivas de animales. También en la costa argentina agendarweb.com.ar",
@@ -178,6 +220,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-03T02:21+00:00",
   "encontrado": "2026-12-03T02:37-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "7aeeb6a649f9",
+  "titulo": "Argentina ganó 46 medallas de oro en el debut americano del International Wine Challenge",
+  "resumen": "Argentina ganó 46 medallas de oro en el debut americano del International Wine Challenge Diario El Día de La Plata",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX0d1Y1JQcy1rMVBhbHhGcHkyZ0lpbGM4blZBOFBGRTkyeHBaWm16WmJsTDZ4YzVSblNTcXJSVXlRVk9xS2FTZGRYd0ZWeHh5MmlHRm85a3RzM2tVU3QwOEZDaVk5aV9jNE1iU0JQWHVJRDRDZUlhOHp2bXYzX2RRYUhCa1JxNlU3SFZwdGxCSXpVazYtRGRwdHFJTGZPOFdsSlgxWVN2ZGVMWmpOaW5vWlg2Wmxvd0hkSkFNZlc2aUNkRHQ0Z2dQRDBDaVpSNGprTXpr?oc=5",
+  "fuente": "Diario El Día de La Plata",
+  "deporte": "Futbol americano",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T02:05+00:00",
+  "encontrado": "2026-12-03T08:42-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -420,6 +476,20 @@
   "noticia": true
  },
  {
+  "id": "454c7f1d24fd",
+  "titulo": "¡Superman, Enner Valencia! volvió a convertirse en la figura decisiva del conjunto argentino",
+  "resumen": "¡Superman, Enner Valencia! volvió a convertirse en la figura decisiva del conjunto argentino www.aldia.com.ec",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGcyRFc1TXdRT3h3VHZRczd2X3Btdzd1YkY1Nm4xV2U0aEVNV19sV3RWb3p0ZWxncDNQN0xEQ2ExVDduUVdWRjA5VGRLcTZVMV9xbmllVTN6YVpDT2ZqOERpM2RKM1pCYkFXWW9DamtXbndxa3ZuRVBIRFJMb0tLS0RYc05LYk0wc2lkVVpYVXdackViczZpUDJUWjRJb1VJV1FDNnRfOFp3RHJQcnE1M3FUQnVvdw?oc=5",
+  "fuente": "www.aldia.com.ec",
+  "deporte": "Esgrima",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-02T15:58+00:00",
+  "encontrado": "2026-12-03T08:42-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "ccb2a9d6a53d",
   "titulo": "Con novedades, se presentó el Argentina Open 2027",
   "resumen": "Con novedades, se presentó el Argentina Open 2027 ESPN Argentina",
@@ -640,6 +710,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-01T14:53+00:00",
   "encontrado": "2026-12-03T02:36-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "8a16dfb8ac1d",
+  "titulo": "Betano registrarse e iniciar sesión: ¿Cómo crear tu cuenta en Argentina en 2026?",
+  "resumen": "Betano registrarse e iniciar sesión: ¿Cómo crear tu cuenta en Argentina en 2026? La Página Millonaria",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xZFN4QTVRbkxteGJpTGtsSzM1Rk82QkxlMFdVdHNrcElkX0N1R0RSUVdrWFlLVmRlMUhIakZOVXdkMEduRzNLVFlaeUMyN0JzbXp2cGVBZWVWXzhLS3NOVWZoN05UaG9fM0doV2l3?oc=5",
+  "fuente": "La Página Millonaria",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-01T14:49+00:00",
+  "encontrado": "2026-12-03T08:42-03:00",
   "bot": "resultados",
   "noticia": false
  },
