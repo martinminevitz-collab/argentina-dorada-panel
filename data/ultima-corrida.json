@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-12-02T20:07-03:00",
-  "nuevos": 12,
+  "cuando": "2026-12-02T23:53-03:00",
+  "nuevos": 19,
   "resultado": 3,
-  "agenda": 0,
-  "otro": 9,
-  "noticias": 0,
-  "en_buenos_aires": 1,
-  "revisadas": 3046,
-  "viejas": 330,
-  "no_argentinas": 900,
-  "excluidas": 74,
-  "repetidas": 284,
+  "agenda": 1,
+  "otro": 15,
+  "noticias": 2,
+  "en_buenos_aires": 0,
+  "revisadas": 3096,
+  "viejas": 245,
+  "no_argentinas": 1003,
+  "excluidas": 78,
+  "repetidas": 292,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -36,10 +36,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 296
+  "segundos": 302
  },
  "doc": {
-  "cuando": "2026-12-02T23:22-03:00",
+  "cuando": "2026-12-02T23:53-03:00",
   "ok": true,
   "eventos": 49,
   "publicable": 12,
