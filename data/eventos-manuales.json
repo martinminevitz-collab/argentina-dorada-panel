@@ -252,6 +252,54 @@
    "detalle": "El equipo masculino se consagró **CAMPEÓN** por primera vez en la historia al ganarle a Brasil en la final por 2-0. El femenino logró la medalla **PLATEADA** tras caer con Brasil en la final.",
    "link": "https://www.faustballarg.org.ar/2026/11/campeon-panamericano/",
    "creado_en": "2026-12-01T01:57:55.407001+00:00"
+  },
+  {
+   "ref": "135cf3ac",
+   "seccion": "resultados",
+   "estado": "publicable",
+   "deporte": "Rafting",
+   "titulo": "Copa del Mundo y Panamericano",
+   "fechas": "27 al 29/11",
+   "lugar": "Piracicaba, Brazil",
+   "detalle": "Buscar resultados en el link",
+   "link": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
+   "creado_en": "2026-12-03T20:20:30.420855+00:00"
+  },
+  {
+   "ref": "2920abb2",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Racquetball",
+   "titulo": "Christmas Classic",
+   "fechas": "03 al 06/12",
+   "lugar": "Maryland, Estados Unidos",
+   "detalle": "Compiten: \n**SINGLES**\nMaria Jose Vargas, Natalia Mendez y Valeria Centellas\n**DOBLES**\nMaria Jose Vargas con Valeria Centellas y Natalia Mendez con Brenda Laime (COL)",
+   "link": "https://www.r2sports.com/website/event-results.asp?TID=54416",
+   "creado_en": "2026-12-03T20:42:12.681243+00:00"
+  },
+  {
+   "ref": "8cebb25d",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Tenis de mesa",
+   "titulo": "Abierto de la República",
+   "fechas": "05 al 08/12",
+   "lugar": "CeNARD, Buenos Aires",
+   "detalle": "También hay competencia en el Romero Brest",
+   "link": null,
+   "creado_en": "2026-12-03T20:45:01.570262+00:00"
+  },
+  {
+   "ref": "978192e2",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Judo",
+   "titulo": "Grand Slam",
+   "fechas": "05 al 06/12",
+   "lugar": "Tokio, Japón",
+   "detalle": "Compiten:\n- Iván Ferreyra en -81kg\n- Karim Adarvez en -73kg",
+   "link": "https://ijf.org/events/gs_jpn2026",
+   "creado_en": "2026-12-03T20:47:16.789147+00:00"
   }
  ]
 }
