@@ -1062,15 +1062,31 @@ function lineaIG(partes, incluirGris) {
 const TOPE_IG = 2200;
 function limiteIG(txt) {
   if (txt.length <= TOPE_IG) return txt;
-  const partes = txt.split("\n\n");
-  const cola = partes.length > 2 && /^[#@]/.test(partes.at(-1)) ? [partes.pop()] : [];
-  if (cola.length && partes.length > 2 && /^[#@]/.test(partes.at(-1))) cola.unshift(partes.pop());
-  const fin = cola.length ? "\n\n" + cola.join("\n\n") : "";
-  let cuerpo = partes.join("\n\n");
-  const nota = "\n(…)";
-  while (cuerpo.length + fin.length + nota.length > TOPE_IG && cuerpo.includes("\n")) cuerpo = cuerpo.slice(0, cuerpo.lastIndexOf("\n"));
-  if (cuerpo.length + fin.length + nota.length > TOPE_IG) cuerpo = cuerpo.slice(0, TOPE_IG - fin.length - nota.length - 1).replace(/\s+\S*$/, "");
-  return cuerpo + nota + fin;
+  // se arma de entrada por debajo de 2200: primero salen los renglones menos importantes (de abajo hacia arriba),
+  // nunca medallas, campeones, récords, clasificaciones ni finales; tampoco la cabecera, menciones o hashtags.
+  const lineas = txt.split("\n");
+  const peso = (l, i) => {
+    if (i < 2 || /^[#@]/.test(l.trim()) || !l.trim()) return 9;
+    if (/🥇|🥈|🥉|DORAD|PLATEAD|BRONCE|CAMPE[OÓ]N|R[EÉ]CORD|CLASIFIC|FINAL|PODIO|SUBCAMPE/i.test(l)) return 8;
+    if (/\b[1-8]\s*[°º]|\b(semi|4tos|cuartos|8vos|octavos)\b/i.test(l)) return 5;
+    return 2;
+  };
+  const vivos = lineas.map((l, i) => ({ l, i, p: peso(l, i) }));
+  let largo = txt.length, sacados = 0;
+  for (const nivel of [2, 5, 8]) {
+    for (let k = vivos.length - 1; k >= 0 && largo > TOPE_IG - 60; k--) {
+      if (vivos[k].p === nivel) { largo -= vivos[k].l.length + 1; vivos.splice(k, 1); sacados++; }
+    }
+    if (largo <= TOPE_IG - 60) break;
+  }
+  let out = vivos.map((x) => x.l).join("\n").replace(/\n{3,}/g, "\n\n");
+  if (sacados) {
+    const nota = `(+${sacados} resultado${sacados > 1 ? "s" : ""} más en el link de la bio)`;
+    const ls = out.split("\n"); let t = ls.length;
+    while (t > 0 && (!ls[t - 1].trim() || /^[#@]/.test(ls[t - 1].trim()))) t--; // menciones y hashtags del final
+    out = [...ls.slice(0, t), nota, ...ls.slice(t)].join("\n");
+  }
+  return out.length > TOPE_IG ? out.slice(0, TOPE_IG - 1).replace(/\s+\S*$/, "") + "…" : out;
 }
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
   const lineas = [];
