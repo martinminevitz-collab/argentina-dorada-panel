@@ -2576,6 +2576,114 @@
    "terminado_desde": "2026-11-25",
    "visto": "2026-11-29"
   },
+  "6be24051b46d": {
+   "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
+   "deporte": "BÁDMINTON",
+   "evento": "EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 25 al 29/11 en el Complejo Deportivo El Polvorín"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/",
+       "href": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Oliva y Santiago Otero ganaron la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " tras vencer en la final a Javier Alas y Melvin Calzadilla (ESA)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Iona Gualdi logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Otero e Iona Gualdi lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "id": "6be24051b46d",
+   "version": "4031d48576",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-03",
+   "visto": "2026-12-03"
+  },
   "6e4c0acfdf32": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "deporte": "RUGBY 7",
@@ -3241,14 +3349,34 @@
    "visto": "2026-12-03"
   },
   "78b397fb3996": {
-   "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
+   "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
    "deporte": "PARA BÁDMINTON",
    "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "fechas": "27 de noviembre al 2 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 27/11 al 2/12"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/",
+       "href": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/"
+      },
+      {
+       "t": " (Resultados de Natalia Caro)"
+      }
+     ]
+    },
     {
      "tipo": "texto",
      "partes": [
@@ -3309,7 +3437,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Individual Femenino",
+       "t": "Singles Femenino WH1",
        "b": true
       }
      ]
@@ -3326,6 +3454,28 @@
       },
       {
        "t": ") avanzó a semis tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " tras caer en semis"
       }
      ]
     },
@@ -3364,6 +3514,35 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Ruth Vicente ("
+      },
+      {
+       "t": "https://www.instagram.com/ruthvicente.arg/",
+       "href": "https://www.instagram.com/ruthvicente.arg/"
+      },
+      {
+       "t": ") lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " tras caer en semis"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -3396,6 +3575,35 @@
        "t": ") pasaron a semis tras superar a Denis Lara (PER) y Ruth Vicente"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Sebastián Robledo ("
+      },
+      {
+       "t": "https://www.instagram.com/sebastianroble2/",
+       "href": "https://www.instagram.com/sebastianroble2/"
+      },
+      {
+       "t": ") lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " tras caer en semis"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -3404,8 +3612,9 @@
     "20036d83"
    ],
    "id": "78b397fb3996",
-   "version": "c5c9a66c4d",
+   "version": "dbd183fd3d",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-03",
    "visto": "2026-12-03"
   },
   "8404f3a7d334": {
@@ -6181,6 +6390,38 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://marcapersonalweb.com.ar/2026/12/03/cecilia-dieleke-marco-un-record-argentino-juvenil-en-el-mundial-de-pileta-corta/",
+       "href": "https://marcapersonalweb.com.ar/2026/12/03/cecilia-dieleke-marco-un-record-argentino-juvenil-en-el-mundial-de-pileta-corta/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "50m espalda Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cecilia Dieleke fue 24° con 27.42, nuevo récord argentino juvenil, y no clasificó a semis por 35 centésimas (fue 2° en su serie y la 2° mejor sudamericana)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233",
        "href": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233"
       },
@@ -6251,7 +6492,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "87b5afc398",
+   "version": "4abaafa685",
    "publicado_en_doc": false,
    "visto": "2026-12-03"
   },

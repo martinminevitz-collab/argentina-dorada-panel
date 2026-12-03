@@ -1,7 +1,382 @@
 {
- "leido": "2026-12-02T23:22-03:00",
- "actualizado_doc": "02/12/2026 23:00",
+ "leido": "2026-12-03T11:15-03:00",
+ "actualizado_doc": "03/12/2026 11:10",
  "eventos": [
+  {
+   "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
+   "deporte": "PARA BÁDMINTON",
+   "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 27/11 al 2/12"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/",
+       "href": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/"
+      },
+      {
+       "t": " (Resultados de Natalia Caro)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Jonatan Mattos ("
+      },
+      {
+       "t": "https://www.instagram.com/jonatanmattos9/",
+       "href": "https://www.instagram.com/jonatanmattos9/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "SH6",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jonatan Mattos ("
+      },
+      {
+       "t": "https://www.instagram.com/jonatanmattos9/",
+       "href": "https://www.instagram.com/jonatanmattos9/"
+      },
+      {
+       "t": ") se consagró "
+      },
+      {
+       "t": "CAMPEÓN",
+       "b": true
+      },
+      {
+       "t": " del singles y también del dobles con Martín Casini ("
+      },
+      {
+       "t": "https://www.instagram.com/martincasini20/",
+       "href": "https://www.instagram.com/martincasini20/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles Femenino WH1",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") avanzó a semis tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " tras caer en semis"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Ruth Vicente ("
+      },
+      {
+       "t": "https://www.instagram.com/ruthvicente.arg/",
+       "href": "https://www.instagram.com/ruthvicente.arg/"
+      },
+      {
+       "t": ") clasificaron a semis al derrotar a una dupla de Brasil por 21-19 y 21-12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Ruth Vicente ("
+      },
+      {
+       "t": "https://www.instagram.com/ruthvicente.arg/",
+       "href": "https://www.instagram.com/ruthvicente.arg/"
+      },
+      {
+       "t": ") lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " tras caer en semis"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Sebastián Robledo ("
+      },
+      {
+       "t": "https://www.instagram.com/sebastianroble2/",
+       "href": "https://www.instagram.com/sebastianroble2/"
+      },
+      {
+       "t": ") pasaron a semis tras superar a Denis Lara (PER) y Ruth Vicente"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Caro ("
+      },
+      {
+       "t": "https://www.instagram.com/natycaro13/",
+       "href": "https://www.instagram.com/natycaro13/"
+      },
+      {
+       "t": ") y Sebastián Robledo ("
+      },
+      {
+       "t": "https://www.instagram.com/sebastianroble2/",
+       "href": "https://www.instagram.com/sebastianroble2/"
+      },
+      {
+       "t": ") lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " tras caer en semis"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "eb07ac63",
+    "08685880",
+    "20036d83"
+   ],
+   "id": "78b397fb3996",
+   "version": "dbd183fd3d",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-03"
+  },
+  {
+   "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
+   "deporte": "BÁDMINTON",
+   "evento": "EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 25 al 29/11 en el Complejo Deportivo El Polvorín"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/",
+       "href": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Oliva y Santiago Otero ganaron la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " tras vencer en la final a Javier Alas y Melvin Calzadilla (ESA)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Iona Gualdi logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Otero e Iona Gualdi lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "id": "6be24051b46d",
+   "version": "4031d48576",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-03"
+  },
   {
    "titulo": "MANU X GINÓBILI - ESTRENO DE LA DOCUSERIE EN DISNEY+",
    "deporte": "MANU X GINÓBILI",
@@ -2931,173 +3306,6 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
-   "deporte": "PARA BÁDMINTON",
-   "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "fechas": "27 de noviembre al 2 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Jonatan Mattos ("
-      },
-      {
-       "t": "https://www.instagram.com/jonatanmattos9/",
-       "href": "https://www.instagram.com/jonatanmattos9/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "SH6",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jonatan Mattos ("
-      },
-      {
-       "t": "https://www.instagram.com/jonatanmattos9/",
-       "href": "https://www.instagram.com/jonatanmattos9/"
-      },
-      {
-       "t": ") se consagró "
-      },
-      {
-       "t": "CAMPEÓN",
-       "b": true
-      },
-      {
-       "t": " del singles y también del dobles con Martín Casini ("
-      },
-      {
-       "t": "https://www.instagram.com/martincasini20/",
-       "href": "https://www.instagram.com/martincasini20/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Individual Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") avanzó a semis tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Ruth Vicente ("
-      },
-      {
-       "t": "https://www.instagram.com/ruthvicente.arg/",
-       "href": "https://www.instagram.com/ruthvicente.arg/"
-      },
-      {
-       "t": ") clasificaron a semis al derrotar a una dupla de Brasil por 21-19 y 21-12"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Sebastián Robledo ("
-      },
-      {
-       "t": "https://www.instagram.com/sebastianroble2/",
-       "href": "https://www.instagram.com/sebastianroble2/"
-      },
-      {
-       "t": ") pasaron a semis tras superar a Denis Lara (PER) y Ruth Vicente"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "eb07ac63",
-    "08685880",
-    "20036d83"
-   ],
-   "id": "78b397fb3996",
-   "version": "c5c9a66c4d",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA (1 al 6 de diciembre)",
    "deporte": "NATACIÓN",
    "evento": "MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
@@ -3358,6 +3566,38 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://marcapersonalweb.com.ar/2026/12/03/cecilia-dieleke-marco-un-record-argentino-juvenil-en-el-mundial-de-pileta-corta/",
+       "href": "https://marcapersonalweb.com.ar/2026/12/03/cecilia-dieleke-marco-un-record-argentino-juvenil-en-el-mundial-de-pileta-corta/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "50m espalda Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cecilia Dieleke fue 24° con 27.42, nuevo récord argentino juvenil, y no clasificó a semis por 35 centésimas (fue 2° en su serie y la 2° mejor sudamericana)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233",
        "href": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233"
       },
@@ -3428,7 +3668,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "87b5afc398",
+   "version": "4abaafa685",
    "publicado_en_doc": false
   },
   {
@@ -3899,6 +4139,73 @@
    ],
    "id": "af6e0389ce6c",
    "version": "6f75fc154a",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS (4 al 6 de diciembre)",
+   "deporte": "FÓRMULA 1",
+   "evento": "GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
+   "fechas": "4 al 6 de diciembre",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi",
+       "href": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi"
+      },
+      {
+       "t": " (Horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Última fecha de la temporada para Franco Colapinto (Alpine), que viene de terminar 13° en Qatar"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 4/12: prácticas libres a las 6:30hs y a las 10hs"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 5/12: práctica libre a las 7:30hs y clasificación a las 11hs"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Carrera el domingo 6/12 a las 10hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Para cerrar 11° en el Campeonato de Pilotos tiene que terminar al menos 8° y que Arvid Lindblad no sume puntos"
+      }
+     ]
+    }
+   ],
+   "id": "9038d47b7240",
+   "version": "1b54ca5ad0",
    "publicado_en_doc": false
   },
   {
