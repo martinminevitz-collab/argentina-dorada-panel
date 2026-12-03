@@ -176,6 +176,14 @@
    "tipo": "dato",
    "texto": "La delegación argentina estará integrada por Germán Vega, Natacha Castaño, Valentina Velárdez, Julio Ledesma, Agustín Bandiera y Zoé Gorski.",
    "creado_en": "2026-12-03T20:27:08.507901+00:00"
+  },
+  {
+   "ref": "3cd28f37",
+   "evento_id": "manual:135cf3ac",
+   "evento_titulo": "Copa del Mundo y Panamericano",
+   "tipo": "correccion",
+   "texto": "[ESTADO] mas_info — en el título poner (Necesito más info) en vez de PUBLICABLE: faltan datos, buscalos vos",
+   "creado_en": "2026-12-03T21:28:54.396047+00:00"
   }
  ],
  "noticias": [
