@@ -1,5 +1,75 @@
 [
  {
+  "id": "6aff8189c8a1",
+  "titulo": "Una leyenda del boxeo mundial visitó la Federación Argentina de Box",
+  "resumen": "Una leyenda del boxeo mundial visitó la Federación Argentina de Box Hecho en Quilmes",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWM5NlBRTk1Gd2p2LW5tbVc1Wnd1eW01RkRnRVc1QmdQWW5qUFhfT3U1RDRWeHlwNkpqejR0YnByZ0RYYXdMS0hNQUNPdmRmWmpVbFhXN3FPei1SRzJxdWlsTzZnR2tyQkJsbFRzVjVPcm41Szl5TnQ3QUdKM3hjM2M5dnp1SmlFUUZvT0hCcW9iMzJGZHhqcEtCNGpFVFp0T0t4cmtoSHd3QQ?oc=5",
+  "fuente": "Hecho en Quilmes",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T19:31+00:00",
+  "encontrado": "2026-12-03T17:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "86e34aba9844",
+  "titulo": "Pierre Gasly sentenció el choque con Colapinto en Bakú como el peor momento del año para Alpine: “Nos dolió”",
+  "resumen": "Pierre Gasly sentenció el choque con Colapinto en Bakú como el peor momento del año para Alpine: “Nos dolió” Bolavip Argentina",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPME1XejdOYVFiWGkxWHJFeHVrbDdUQkx5MkswOVIyMWRxVVJ0b3lCZmJ5aWkwTkpidmItWmxKWUhsdmVmZVpkX1o5X19QOUZNY1dOOWhCeTBEYjFNR3FFQUhBOEloaTdIblVTdU9YOHBhTks2SzhfRlVyN1NVd1RnSldvUzBpcDFqVFh5d2s3TTBpZUJHTGhlSUdOSWY1b19sNnp2aFJHZzg1bXRwR1JsV1hraFJ0X01PUXdoQU5ZU3lyTWJYS1dUTlZ2emFxQnVBdXpvZNIB2gFBVV95cUxPZkFRWFJ3VThyUWt2N1l5dnA0cjhFZVhGdWxZd0FheVJvREJvR283M3ZQUWxoTGhQU2pmdFRLb2N2MWxQUTAxNXQ0Zy00cHNLTFlLY05hNlJtQkFJVi1BTVI3TmRXc2hDRmZNVjlKcEhpX2tTUkRFNjRNaEJJZFdxRXNISWZRUzJ4WXlWM2dWc1dLWDNaWFFsaWFaTVdXc3JSaFlZZ3JMV0JoR0RFaTVSaUQzOWJLSWxhV21wcG1pcU8xOUlJSlpSZVhnaHBNY0dPWWk2QW5ERzh6dw?oc=5",
+  "fuente": "Bolavip Argentina",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T19:29+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "09df4223b456",
+  "titulo": "El Directorio del FMI se reunirá a mediados de diciembre para aprobar el giro de US$ 900 millones a la Argentina",
+  "resumen": "El Directorio del FMI se reunirá a mediados de diciembre para aprobar el giro de US$ 900 millones a la Argentina Telefe Rosario",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQmVzQjcwS3JxWXpZYk9OOWtFQVFyZDRaRUVFZktpdElYQThQTE5JbEY3X1duamVvZFF0Ukc1VHRUSkVHeVdXOU1LM1M3bDJFQmxWMTVCSzJlQUNWMXdrZEZhYkNNUWN0Z0FHVms1cFVfZmtPZVJERllrQXYtVFhXU1NZbm1DdWVQRUNuS0FidzdOX1VfcDhqUzMtQnBYSXNCMmZ6Y19nMVdMeUIwbkp0eGszaFVZUTJYM2l3LS1LNWZjdVRmSGJGUkpKTF9xOFU0QkF0Z2w5NUlIcmJqNFRYZWE2MDVIaEJyTkhpOHhEVE9fN1ZURWs3R0RBc3Azd01R?oc=5",
+  "fuente": "Telefe Rosario",
+  "deporte": "Beach voley",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T18:57+00:00",
+  "encontrado": "2026-12-03T17:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a1006fbb5294",
+  "titulo": "¡Cruce picante! Día, hora y rival de Argentina para los cuartos de final del Mundial Sub 17",
+  "resumen": "¡Cruce picante! Día, hora y rival de Argentina para los cuartos de final del Mundial Sub 17 MDZ Online",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNemNEV3JTRnFiN0lFTTFlbElRTWdpbzRVTGR3YVc2WldVbi1yMHBVbzVKVHllRk9mLWVIWGJtZnpTeHVKT29JVUdCN3ZhR3JsNnNfOURNdkVCem5tdlpFalgxSXF0bGdPNTBZSUpTVXdLbFJzMnVOeG9ZT0oyZHE3SXptVFAyNjM1b0c2YmRCYkl3UVZfOFhGQzM5b2hkWWF1WDB1WDM1NUtqS1g4N3VVSjJaT0JHZXUwX3RLYWc2cVItZXlfanVNMldOX1phcGZuWG0wa3lneTJfUQ?oc=5",
+  "fuente": "MDZ Online",
+  "deporte": "Futbol",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T18:35+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "4459e1f0195d",
+  "titulo": "Colapinto destacó la mejora de Alpine en 2026 y no se conforma: “Estoy muy lejos de mi potencial”",
+  "resumen": "Colapinto destacó la mejora de Alpine en 2026 y no se conforma: “Estoy muy lejos de mi potencial” Bolavip Argentina",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0tZREY3Yjg0cU1EYnBRem5oSGRrbS16RjRKVDZWYnFOTVFJSlYzRjBrdmdYRzVrcElNOVo0YzFWNTJMVHNwbkJLOTdoU0hYR3Budy1SMmp3NU5jZmptWndBM2twSnY2RnNkeHRyYTlKbFFhYnJjcWNWU3JYNzIxX296YWVmNWpJRGVNVllGS1FDM2JKVW9uMWx0TWNnVmVaLXFmUjI2bHFMSFBhdG5uWXI4UlFnMkpRT3pKWEQ4OWpSRE1idFHSAcsBQVVfeXFMTWNkWEtkU0FnYmFKem1xeHZ4TTQ1UlhZdFJtbVJQb1QxUmpFbFFXRnFXMThpN3NMTHkyRjBGREMtbldzLUZSWVF2VzlUMXZtU2xaVjduWE0ycnVxYlpkeEFfbU1XRXl3akZrbzVwY3BRUzByWnFQWll4ckJxSDZjVHpWcjl2WTdzbzk0VFd3eU4tTmtKT1V1SXQ5aS1EMVVNUkpWWVpBa2ZUdmtWenlWd2VNMGhnb093aEhrS3Zld2Vmcl9TV2VYOUMxZTg?oc=5",
+  "fuente": "Bolavip Argentina",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T17:57+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "f7b99f727692",
   "titulo": "El FMI le puso fecha a la aprobación de los US$900 millones para la Argentina",
   "resumen": "El FMI le puso fecha a la aprobación de los US$900 millones para la Argentina Perfil",
@@ -14,6 +84,20 @@
   "noticia": false
  },
  {
+  "id": "4d902fb3cab1",
+  "titulo": "Termina la temporada de la Fórmula 1 en Abu Dhabi: una oportunidad para Colapinto de cerrar con una nota alta",
+  "resumen": "Termina la temporada de la Fórmula 1 en Abu Dhabi: una oportunidad para Colapinto de cerrar con una nota alta Bolavip Argentina",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWmFJN1BpbWtMcThEcHVkaXpSbWpOeFBORzNkZjE1R1JaWE5wREpOTWtoaFNsZFVfMkpRVUNGQVBKVUZlVDhXR2phR0tkWFlKNzlzWFdyVVZJUVd5Vjl1TmJOVWd6bmRnWXVOZGppUVo4dVVvVE5JZnFLSU9GbElvb0FBd0NvWDNSVU5XMk9wQzRyVl8wWm9zVE1WM0JBQ1hPM0l3ZG5DbnFKN2pVeENZLWhIdjZXWkR2aEpqUHNtSE9Fd29TY21mNXZwOFM2di1LMURTeXRLZ2bSAd4BQVVfeXFMTi1BMWdWQV9CVS1iY0ttczltTEV6bm9CMjQ1WkhVcTg5ZGRwVnhHVnd5NVUxRGRSVnhudTNlLXFwWUFDTUVjVzVfX25adFE2NEdPZ2RRTk1GTC1VYUQ0R1VjNGI0RmtGS0laTkZELWR5ekFScFdYU3VUQThHUV9wazRuWFZ6c09qYTBNekRCYVJkUXJRVUZ6enlBdkFZWkQ5LVpJV1c4ZGpSR2FVcXU5RVF4N1Nlb21qeGFiWHNfVHV0VGJ1Mk9hUW9DR1VCZ2h2VWQzTUxEWjJTdloxaHh3?oc=5",
+  "fuente": "Bolavip Argentina",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T17:06+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "ffff808d7db0",
   "titulo": "Estafa millonaria: 430 atletas podrían perder el Cruce de los Andes por una agencia de viajes",
   "resumen": "Estafa millonaria: 430 atletas podrían perder el Cruce de los Andes por una agencia de viajes Cadena 3 Argentina",
@@ -24,6 +108,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-03T17:01+00:00",
   "encontrado": "2026-12-03T14:21-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "adf01af235f7",
+  "titulo": "El Futsal quedó a un paso de ingresar al programa olímpico para Brisbane 2032",
+  "resumen": "El Futsal quedó a un paso de ingresar al programa olímpico para Brisbane 2032 ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnY1eFBKdy1nUXBPM0lJWVNxX2dvV0JpRVY5QnFjcHFwOGJ5ajc5U3VEdExMX2lTaUVSSndENC1MaC1NNmZhT1c3dHZzMDFudXBFNml0bTdtbUI1VTlFYi1UZ3F3M0FQYWpZTHJwQlBMZk9hM2plQ2stTHBDQjVXaEJ4T0pVYXRwYlFmeWVjazM1QjRyVDZaQ0Y4SXVTRFhJcEMwZDd0eFRaMzBMMDBjWnVweGJZSUd0X0QteDN5bVR5c0hpVEVjM05R?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Futsal",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T16:39+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -112,6 +210,20 @@
   "noticia": false
  },
  {
+  "id": "9118095b4355",
+  "titulo": "La Selección argentina Sub 17 se lo dio vuelta a Croacia, ganó 4-2 y se clasificó a los cuartos de final",
+  "resumen": "La Selección argentina Sub 17 se lo dio vuelta a Croacia, ganó 4-2 y se clasificó a los cuartos de final MDZ Online",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzEyWUMwTVNhV2lWdU56bU9jdjVGQVNia0U0N3M1Q2xTMmtybGVYZ1gzQ21DcDBKaXdhTDExUXJwVXdkeXNyMS01bUd5OFkza0dqUmw2Z1YwMlpiOWdVeFN5d3dxR2F0TWU4VVdBdkREQmRnM0pMZzh3MkJfZ1RCM0drWDh3QXZQeHctMDlqbUtZMFFZbkxwbEt4d21xMk5MbUNzQ19pbmNJQ3A1WG1EZDlFa2dReTVjYUc0WHBRX1lEYURELXc?oc=5",
+  "fuente": "MDZ Online",
+  "deporte": "Futbol",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T15:54+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "83cd681c6612",
   "titulo": "Se levanta a las 5.20, trabaja 14 horas y entrena: la rutina de una argentina que clasificó al Mundial de HYROX",
   "resumen": "Se levanta a las 5.20, trabaja 14 horas y entrena: la rutina de una argentina que clasificó al Mundial de HYROX TN",
@@ -154,6 +266,20 @@
   "noticia": false
  },
  {
+  "id": "3b415133cc95",
+  "titulo": "El caso de Lucio en Argentina: un hecho escalofriante de psicopatía y sadismo",
+  "resumen": "El caso de Lucio en Argentina: un hecho escalofriante de psicopatía y sadismo 970 Universal",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPck1uY3M3b0ZVT1YtaUY5U3FjRzIxZTFBN3NNMXRxMVFZVkhwR280ejZPOWVzamgxYXl6cUlpaDlVcG1fUGRBZ250N2pPbUV1YXhOeFh1M01zZWhtNk5xbzhXSTgydko2OVpRS3Z5MXZQN2RpUnA5OGxXaWhqMFZDNTVvSnRMWEYxMVFNMGl0Q1lBLXRVaE9ZdXh1OVg1N2xUdHdjZkZfeVFtNDJtanNIN0RSZmowaWpEUlhxSEVxNjlsSFNk?oc=5",
+  "fuente": "970 Universal",
+  "deporte": "Basquet",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T15:37+00:00",
+  "encontrado": "2026-12-03T17:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "ca910bee918b",
   "titulo": "Zunino y Astrada, rumbo a Río de Janeiro con la Selección Argentina",
   "resumen": "Zunino y Astrada, rumbo a Río de Janeiro con la Selección Argentina La Verdad Junín",
@@ -178,6 +304,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-03T14:04+00:00",
   "encontrado": "2026-12-03T14:21-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "1fadb84979cf",
+  "titulo": "El auge del pádel en Argentina y su nueva era",
+  "resumen": "El auge del pádel en Argentina y su nueva era El Diario de la República",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnh3SlM1aGZqSmpWbTU4ZWhwWE5ISE9ITFQ2cDdhRVVtazhYeFZQOTFXUjJaNEZNbzRWWGtKdTNFaU1GenViMG1kYXE2UVpfcUcyYnY4VGJHcDNxQTdaaDh5c0lRMUU4cVRPM05sQnQ0NkJ1NTN3UTdhTG54Qk9pekFYTjFoOGZ5OGNXV1NtM3BoZWdwRU40YU51Z2JEYzRPdWQyY3paMlJ6UQ?oc=5",
+  "fuente": "El Diario de la República",
+  "deporte": "Padel",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T13:45+00:00",
+  "encontrado": "2026-12-03T17:19-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -224,6 +364,20 @@
   "noticia": false
  },
  {
+  "id": "82740e2a36bb",
+  "titulo": "A 25 años del corralito: qué pasaba con los ahorros de los argentinos",
+  "resumen": "A 25 años del corralito: qué pasaba con los ahorros de los argentinos Diario Huarpe",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd2h2blJxN0tTMmRObXJmXzZsV0dIZHVyYzhnOHdBMHJTWm1EbDBLaFZ5Zmc0cjdoNkNnbzlPSkZlR1pwQnZkTEtkOGc1R2loTXgwT3hvVmpjaFVaQjl2bnBJejIxNEE5MGJsSkYzajJOMTE2VHl0dUpxTzFHeENTNUtPRjlUc1AxYmJyTW9SMmhjUFhiak1sR3VRdFJPSzUxTm9WRGFyYkpGUUpsaEZqVjFpcWJtTmJnTXhsZmo4M3dLUkJ6?oc=5",
+  "fuente": "Diario Huarpe",
+  "deporte": "Hockey sobre patines",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T13:15+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "150e0048cbf6",
   "titulo": "Furor en Mendoza: Level Gym abrió el gimnasio más grande de la Argentina con una convocatoria récord de inscriptos",
   "resumen": "Furor en Mendoza: Level Gym abrió el gimnasio más grande de la Argentina con una convocatoria récord de inscriptos Mnews",
@@ -250,6 +404,20 @@
   "encontrado": "2026-12-03T14:22-03:00",
   "bot": "resultados",
   "noticia": false
+ },
+ {
+  "id": "ea6042222986",
+  "titulo": "Argentina será sede de la ceremonia mundial de los Best Tourism Villages 2026",
+  "resumen": "Argentina será sede de la ceremonia mundial de los Best Tourism Villages 2026 Pilar a Diario",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEotelJBQktDczloaHdXdUtzT2pCdVBfaWQ4RkctendYSl9XODhvSGZzRjNpaUQtLTJOM3pNNGZQa3ZEY0V3RDR1TllGUUYzNGcxUlliRUthWDdyWUZNRVAzMFViVUpxQ0J6bGNid180SjFNTlFLNkdkcTdQVWJiMGZGOHZ1R3RheXlLbEc1WksxaEJFLWlRNGZHOFc1N1VlSklPVHlWVkEwVWdUYlJfWlpHUHhvMnhmRVVr0gHAAUFVX3lxTFBEZDBSZjNfSENZSGU2X1hnRzhkT1BURVVSdnJER2JjazVFRlluTUJveElDVmd2NWdabFh3TVRYaU1UcXF1TWlLVHVPUDFIRmkwSWlrYldUSlBhb2RISjIxNUhncXlHX3czSTEweXJsaVRMcW9ZV2hGSE1VWlRJN0syVEJtYmhkbzY0cmt5YkFCQkRLQ1lSUGNHX2pFU05WUmZlUFpnMThza1VhMWxGR3NuVFlveVdBbU1LUUZyVTlpbQ?oc=5",
+  "fuente": "Pilar a Diario",
+  "deporte": "Natacion",
+  "tipo": "agenda",
+  "en_buenos_aires": true,
+  "publicado": "2026-12-03T12:47+00:00",
+  "encontrado": "2026-12-03T17:20-03:00",
+  "bot": "resultados",
+  "noticia": true
  },
  {
   "id": "f363a49d1740",
@@ -360,6 +528,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-03T12:06+00:00",
   "encontrado": "2026-12-03T11:41-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "4685956a10a9",
+  "titulo": "Argentina va por otro triunfo ante Uruguay tras su histórica victoria frente a Alemania",
+  "resumen": "Argentina va por otro triunfo ante Uruguay tras su histórica victoria frente a Alemania Radio Rafaela",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXo0WFlYTkRwbkVTX3pmejB6QzVTdVpzUUFVVURpdHdBSW1qbDl4V1ltenFQMlYwRFJsSHVJcUdZcmthWFNfeEczX2ZiN3pSM2F0OVFNX3RiVGg3Ml8xcUZPU2pUdkFfOHM5RTBoXzVIY2xvQVJGdFV6Z2NqcXcxYTdndDhFcC1NVUNnMVR5Nzl5SEFMUjljNzVEWnlqSzhHX2lUX0hIZVl1eEIzRkFza2NPTFJPakpMeUtlYlpwNmltdw?oc=5",
+  "fuente": "Radio Rafaela",
+  "deporte": "Futsal",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-03T12:00+00:00",
+  "encontrado": "2026-12-03T17:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -1144,6 +1326,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-01T22:33+00:00",
   "encontrado": "2026-12-03T11:42-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "dd764d3e3718",
+  "titulo": "Chile negó haber violado el espacio aéreo argentino en un vuelo hacia las Islas Malvinas",
+  "resumen": "Chile negó haber violado el espacio aéreo argentino en un vuelo hacia las Islas Malvinas AgenciaFe",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkdSYXlxNEluOWhfTUZwWDI2ZzUtU1V3MUNVYVlvT0dBM1RuQlZzOURrOGkzUGw5dWFsR0o1YlpEX1dTaUZvWlRTZzU5bkJEVFVneHVzaDdCNmd6cEw2b3czblM4dGN1MWlCNHJpUXViUTY4OFBDX2owT29RdXJqekxhNG56dl9ZYkI1MzdPV0VsbmlHRVVHV0FNU0diTW5QU2JwMll5Vl84X3ZpdXFzTHBwSnhvUmFTak9hc1ZJWQ?oc=5",
+  "fuente": "AgenciaFe",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-01T22:08+00:00",
+  "encontrado": "2026-12-03T17:19-03:00",
   "bot": "resultados",
   "noticia": false
  },
