@@ -1,1 +1,361 @@
-{"_nota":"Pestaña 🎯 LA 2028. Lo actualiza la tarea mensual \"LA 2028: cupos y clasificatorios\". cupos: [{deporte, cupos, argentina?, nota?}] (argentina vacío = lo cuenta el panel con los clasificados); clasificatorios: [{deporte, evento, sede, desde (AAAA-MM-DD), hasta, fechas (texto), reparte (qué plazas da)}].","actualizado":"","cupos":[],"clasificatorios":[]}
+{
+ "_nota": "Pestaña 🎯 LA 2028. Lo actualiza la tarea mensual \"LA 2028: cupos y clasificatorios\". cupos: [{deporte, cupos, argentina?, nota?}] (argentina vacío = lo cuenta el panel con los clasificados); clasificatorios: [{deporte, evento, sede, desde (AAAA-MM-DD), hasta, fechas (texto), reparte (qué plazas da)}].",
+ "actualizado": "2026-12-04",
+ "cupos": [
+  {
+   "deporte": "Tiro",
+   "cupos": 340,
+   "nota": "170 por género; 2 por país por prueba"
+  },
+  {
+   "deporte": "Hockey",
+   "cupos": 384,
+   "nota": "12 equipos por género (16 jugadores)"
+  },
+  {
+   "deporte": "Rugby 7s",
+   "cupos": 288,
+   "nota": "12 equipos por género (12 jugadores)"
+  },
+  {
+   "deporte": "Vóley",
+   "cupos": 288,
+   "nota": "12 equipos por género"
+  },
+  {
+   "deporte": "Básquet",
+   "cupos": 288,
+   "nota": "12 equipos por género"
+  },
+  {
+   "deporte": "Handball",
+   "cupos": 336,
+   "nota": "12 equipos por género (14 jugadores)"
+  },
+  {
+   "deporte": "Fútbol",
+   "cupos": 504,
+   "nota": "216 varones, 288 mujeres"
+  },
+  {
+   "deporte": "Atletismo",
+   "cupos": 1810,
+   "nota": "905 por género"
+  },
+  {
+   "deporte": "Natación",
+   "cupos": 830
+  },
+  {
+   "deporte": "Judo",
+   "cupos": 372,
+   "nota": "ranking IJF hasta junio 2028"
+  },
+  {
+   "deporte": "Vela",
+   "cupos": 330
+  },
+  {
+   "deporte": "Remo",
+   "cupos": 438
+  },
+  {
+   "deporte": "Canotaje",
+   "cupos": 236,
+   "nota": "sprint; slalom aparte: 82"
+  },
+  {
+   "deporte": "Ciclismo",
+   "cupos": 514,
+   "nota": "ruta 180, pista 190, MTB 72, BMX 72"
+  },
+  {
+   "deporte": "Boxeo",
+   "cupos": 248
+  },
+  {
+   "deporte": "Esgrima",
+   "cupos": 212
+  },
+  {
+   "deporte": "Tenis",
+   "cupos": 172,
+   "nota": "máx. 6 por género por país"
+  },
+  {
+   "deporte": "Golf",
+   "cupos": 120,
+   "nota": "60 por género; ranking olímpico"
+  },
+  {
+   "deporte": "Gimnasia",
+   "cupos": 318,
+   "nota": "artística 192, rítmica 94, trampolín 32"
+  },
+  {
+   "deporte": "Triatlón",
+   "cupos": 110
+  },
+  {
+   "deporte": "Tenis de mesa",
+   "cupos": 172
+  },
+  {
+   "deporte": "Taekwondo",
+   "cupos": 128
+  },
+  {
+   "deporte": "Levantamiento de pesas",
+   "cupos": 120
+  },
+  {
+   "deporte": "Lucha",
+   "cupos": 288
+  },
+  {
+   "deporte": "Tiro con arco",
+   "cupos": 128
+  },
+  {
+   "deporte": "Bádminton",
+   "cupos": 172
+  },
+  {
+   "deporte": "Básquet 3x3",
+   "cupos": 96
+  },
+  {
+   "deporte": "Beach vóley",
+   "cupos": 96
+  },
+  {
+   "deporte": "Clavados",
+   "cupos": 136
+  },
+  {
+   "deporte": "Natación artística",
+   "cupos": 96
+  },
+  {
+   "deporte": "Aguas abiertas",
+   "cupos": 44
+  },
+  {
+   "deporte": "Escalada",
+   "cupos": 80,
+   "nota": "boulder 24, lead 24, velocidad 28"
+  },
+  {
+   "deporte": "Skate",
+   "cupos": 88,
+   "nota": "ranking mundial a junio 2028"
+  },
+  {
+   "deporte": "Surf",
+   "cupos": 48
+  },
+  {
+   "deporte": "Equitación",
+   "cupos": 200,
+   "nota": "adiestramiento 60, completo 65, salto 75"
+  },
+  {
+   "deporte": "Pentatlón moderno",
+   "cupos": 64
+  },
+  {
+   "deporte": "Remo costero",
+   "cupos": 64
+  },
+  {
+   "deporte": "Softbol",
+   "cupos": 90
+  },
+  {
+   "deporte": "Squash",
+   "cupos": 32
+  },
+  {
+   "deporte": "Flag football",
+   "cupos": 120,
+   "nota": "60 por género"
+  },
+  {
+   "deporte": "Lacrosse",
+   "cupos": 132,
+   "nota": "66 por género"
+  },
+  {
+   "deporte": "Cricket",
+   "cupos": 180,
+   "nota": "90 por género"
+  },
+  {
+   "deporte": "Para atletismo",
+   "cupos": 1079
+  },
+  {
+   "deporte": "Para natación",
+   "cupos": 605
+  },
+  {
+   "deporte": "Para tenis de mesa",
+   "cupos": 280
+  },
+  {
+   "deporte": "Para ciclismo",
+   "cupos": 220
+  },
+  {
+   "deporte": "Para powerlifting",
+   "cupos": 180
+  },
+  {
+   "deporte": "Básquet en silla",
+   "cupos": 192
+  },
+  {
+   "deporte": "Vóley sentado",
+   "cupos": 192
+  },
+  {
+   "deporte": "Para tiro",
+   "cupos": 150
+  },
+  {
+   "deporte": "Para judo",
+   "cupos": 144
+  },
+  {
+   "deporte": "Para tiro con arco",
+   "cupos": 140
+  },
+  {
+   "deporte": "Boccia",
+   "cupos": 128
+  },
+  {
+   "deporte": "Para bádminton",
+   "cupos": 120
+  },
+  {
+   "deporte": "Para taekwondo",
+   "cupos": 120
+  },
+  {
+   "deporte": "Para triatlón",
+   "cupos": 120
+  },
+  {
+   "deporte": "Para remo",
+   "cupos": 104
+  },
+  {
+   "deporte": "Para canotaje",
+   "cupos": 100
+  },
+  {
+   "deporte": "Goalball",
+   "cupos": 96
+  },
+  {
+   "deporte": "Esgrima en silla",
+   "cupos": 96
+  },
+  {
+   "deporte": "Rugby en silla",
+   "cupos": 96
+  },
+  {
+   "deporte": "Tenis en silla",
+   "cupos": 96
+  },
+  {
+   "deporte": "Para ecuestre",
+   "cupos": 78
+  },
+  {
+   "deporte": "Fútbol para ciegos",
+   "cupos": 64
+  },
+  {
+   "deporte": "Para escalada",
+   "cupos": 80,
+   "nota": "propuesto, a confirmar"
+  }
+ ],
+ "clasificatorios": [
+  {
+   "deporte": "Hockey",
+   "evento": "FIH Pro League, temporada 8 (Leonas y Leones)",
+   "sede": "Varias sedes",
+   "desde": "2026-12-08",
+   "hasta": "2027-06-27",
+   "fechas": "8 de diciembre de 2026 al 27 de junio de 2027",
+   "reparte": "1 plaza por género al mejor de la tabla"
+  },
+  {
+   "deporte": "Handball",
+   "evento": "Mundial masculino 2027 (Gladiadores)",
+   "sede": "Alemania",
+   "desde": "2027-01-13",
+   "hasta": "2027-01-31",
+   "fechas": "13 al 31 de enero de 2027",
+   "reparte": "1 plaza al campeón"
+  },
+  {
+   "deporte": "Vela",
+   "evento": "Mundial de Vela 2027 (clases individuales)",
+   "sede": "Fortaleza, Brasil",
+   "desde": "2027-01-20",
+   "hasta": "2027-01-30",
+   "fechas": "enero de 2027 (20 al 30, a confirmar)",
+   "reparte": "68 botes: 34 varones y 34 mujeres"
+  },
+  {
+   "deporte": "Tiro",
+   "evento": "Copa del Mundo ISSF de escopeta",
+   "sede": "Acapulco, México",
+   "desde": "2027-03-11",
+   "hasta": "2027-03-20",
+   "fechas": "11 al 20 de marzo de 2027",
+   "reparte": "4 plazas: trap y skeet, varones y mujeres"
+  },
+  {
+   "deporte": "Rugby 7s",
+   "evento": "SVNS World Championship 2027 – etapa 1",
+   "sede": "Hong Kong",
+   "desde": "2027-04-09",
+   "hasta": "2027-04-11",
+   "fechas": "9 al 11 de abril de 2027",
+   "reparte": "Suma para el top 4 (4 plazas por género)"
+  },
+  {
+   "deporte": "Rugby 7s",
+   "evento": "SVNS World Championship 2027 – etapa 2",
+   "sede": "Valladolid, España",
+   "desde": "2027-05-21",
+   "hasta": "2027-05-23",
+   "fechas": "21 al 23 de mayo de 2027",
+   "reparte": "Suma para el top 4 (4 plazas por género)"
+  },
+  {
+   "deporte": "Rugby 7s",
+   "evento": "SVNS World Championship 2027 – etapa 3 (final)",
+   "sede": "Burdeos, Francia",
+   "desde": "2027-05-28",
+   "hasta": "2027-05-30",
+   "fechas": "28 al 30 de mayo de 2027",
+   "reparte": "Define el top 4 (4 plazas por género)"
+  },
+  {
+   "deporte": "Fútbol",
+   "evento": "Preolímpico Sudamericano Sub-23",
+   "sede": "Ecuador",
+   "desde": "2027-06-05",
+   "hasta": "2027-06-27",
+   "fechas": "5 al 27 de junio de 2027",
+   "reparte": "2 plazas para Sudamérica"
+  }
+ ]
+}
