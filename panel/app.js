@@ -712,13 +712,14 @@ function multiProximo() { return multiProximos()[0]; }
 function pestanasMulti() {
   const caja = $("#tabs-multi");
   const activos = multiActivos();
+  // durante la competencia, cada multideportivo tiene su pestaña propia arriba; los que vienen están en Eventos → Multideportivos
   const tabs = activos.map((e) => ({ tab: "m:" + e.id, txt: e.multi.nombre, en_vivo: true }));
-  if (multiProximo()) tabs.push({ tab: "m:prox", txt: "Próximos" });
+  const bProx = document.querySelector('.menu-lista [data-tab="m:prox"]'); if (bProx) bProx.hidden = !multiProximo();
   caja.innerHTML = tabs.map((t) =>
     `<button role="tab" data-tab="${t.tab}" class="multi">${t.en_vivo ? '<span class="vivo">●</span> ' : ""}${escapar(t.txt)} <span class="n"></span></button>`).join("");
   caja.querySelectorAll("button[data-tab]").forEach((b) => (b.onclick = () => { estado.tab = b.dataset.tab; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); }));
   // si la pestaña elegida ya no existe (terminó el evento), volvemos a Resultados
-  if (estado.tab.startsWith("m:") && !tabs.some((t) => t.tab === estado.tab)) estado.tab = "resultados";
+  if (estado.tab.startsWith("m:") && !tabs.some((t) => t.tab === estado.tab) && !(estado.tab === "m:prox" && multiProximo())) estado.tab = "resultados";
   if (!estado.eligioTab && tabs[0]?.en_vivo) { estado.tab = tabs[0].tab; estado.eligioTab = true; }
 }
 
@@ -1543,6 +1544,8 @@ function huella(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 +
 
 // ---------- radar ----------
 function dibujarRadar(lista) {
+  const v = document.createElement("button"); v.type = "button"; v.className = "link-chico"; v.textContent = "← Volver a Noticias";
+  v.onclick = () => { estado.tab = "noticias"; dibujar(); }; lista.append(v);
   const items = noticiasFiltradas();
   if (!items.length) { lista.innerHTML = `<p class="vacio">Nada por acá.</p>`; return; }
   const tpl = $("#tpl-noticia");
@@ -1596,6 +1599,9 @@ function dibujarNoticias(lista) {
     if (titulo) lista.insertAdjacentHTML("beforeend", `<h3 class="grupo-noticias">${titulo} <small>(se van solas a la semana)</small></h3>`);
     for (const g of agruparNoticias(grupo)) lista.append(tarjetaNoticia(g[0], tpl, g.slice(1)));
   }
+  const r = document.createElement("button"); r.type = "button"; r.className = "link-chico"; r.textContent = "Ver el radar del bot (todo lo que encontró)";
+  r.onclick = () => { estado.tab = "radar"; dibujar(); window.scrollTo({ top: 0 }); };
+  lista.append(r);
 }
 
 // La misma noticia en varios medios (o el mismo tema: "Premios Olimpia") va en UNA tarjeta, con las otras notas adentro
@@ -1819,7 +1825,41 @@ function formClasif(lista) {
   return caja;
 }
 
+// arriba de LA 2028: cuenta regresiva + cupos por deporte + clasificatorios que vienen (data/la2028.json, lo actualiza una tarea mensual)
+const LA28 = { olimpicos: new Date(2028, 6, 14), paralimpicos: new Date(2028, 7, 15) };
+function cabeceraLA28() {
+  const caja = document.createElement("section"); caja.className = "la28";
+  if (estado.la28 === undefined) { estado.la28 = null; bajarJSON("la2028.json").then((d) => { estado.la28 = d || {}; if (estado.tab === "clasif") dibujar(); }).catch(() => { estado.la28 = {}; }); }
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  const dias = (f) => Math.max(0, Math.round((f - hoy) / 864e5));
+  caja.innerHTML = `<div class="la28-cuenta">
+      <div><b>${dias(LA28.olimpicos).toLocaleString("es-AR")}</b><span>días para los Juegos Olímpicos<br><small>14 de julio de 2028</small></span></div>
+      <div><b>${dias(LA28.paralimpicos).toLocaleString("es-AR")}</b><span>días para los Paralímpicos<br><small>15 de agosto de 2028</small></span></div>
+    </div>`;
+  const d = estado.la28 || {};
+  const cs = listaClasif();
+  if ((d.cupos || []).length) {
+    const tiene = (dep) => cs.filter((c) => sinTildes(nombreDeporte(c.deporte)) === sinTildes(nombreDeporte(dep))).length;
+    const filas = d.cupos.map((c) => ({ ...c, arg: c.argentina ?? tiene(c.deporte) })).sort((a, b) => b.arg - a.arg || a.deporte.localeCompare(b.deporte, "es"));
+    const det = document.createElement("details"); det.className = "la28-bloque";
+    det.innerHTML = `<summary>Cupos por deporte <small>(${filas.filter((f) => f.arg).length} deportes con argentinos)</small></summary>
+      <table class="la28-tabla"><thead><tr><th>Deporte</th><th>Cupos totales</th><th>Argentina</th></tr></thead><tbody>${filas.map((f) =>
+        `<tr${f.arg ? ' class="con-arg"' : ""}><td>${escapar(f.deporte)}${f.nota ? `<small> · ${escapar(f.nota)}</small>` : ""}</td><td>${escapar(String(f.cupos ?? "—"))}</td><td>${f.arg || "—"}</td></tr>`).join("")}</tbody></table>`;
+    caja.append(det);
+  }
+  const prox = (d.clasificatorios || []).filter((c) => !c.hasta || new Date(c.hasta) >= hoy).sort((a, b) => String(a.desde).localeCompare(String(b.desde)));
+  if (prox.length) {
+    const det = document.createElement("details"); det.className = "la28-bloque"; det.open = true;
+    det.innerHTML = `<summary>Clasificatorios que vienen <small>(${prox.length})</small></summary><ul class="la28-lista">${prox.slice(0, 12).map((c) =>
+      `<li><b>${escapar(c.fechas || c.desde)}</b> · ${escapar(c.deporte)} — ${escapar(c.evento)}${c.sede ? ` <small>(${escapar(c.sede)})</small>` : ""}${c.reparte ? `<br><small>${escapar(c.reparte)}</small>` : ""}</li>`).join("")}</ul>`;
+    caja.append(det);
+  }
+  if (d.actualizado) caja.insertAdjacentHTML("beforeend", `<p class="ayuda">Cupos y clasificatorios al ${escapar(d.actualizado.split("-").reverse().join("/"))} (se actualizan solos cada mes).</p>`);
+  return caja;
+}
+
 function dibujarClasif(lista) {
+  lista.append(cabeceraLA28());
   lista.append(formClasif(lista));
   const cs = listaClasif();
   if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay clasificados. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → 🎯 en un evento)."; lista.append(p); }

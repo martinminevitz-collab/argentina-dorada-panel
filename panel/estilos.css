@@ -861,3 +861,21 @@ details.prox-multi summary b { text-transform: none; }
 .noticia.plegada .meta { opacity: .7; }
 .link-noticia { display: inline-flex; margin: 6px 0; border: 1px solid var(--borde); border-radius: 8px; padding: 6px 12px; color: inherit; text-decoration: none; }
 .extra-noticia { border-left: 0; padding-top: 4px; border-top: 1px dashed var(--borde); }
+/* menú: pestañas directas (Gráficas, LA 2028, Números) con el mismo formato que los menús */
+.pestanas .pestana-directa { flex: none; }
+.link-chico { all: unset; cursor: pointer; display: block; margin: 16px auto 8px; font-size: 13px; opacity: .65; text-decoration: underline; }
+.link-chico:hover, .link-chico:focus-visible { opacity: 1; }
+/* LA 2028 */
+.la28 { display: grid; gap: 10px; margin-bottom: 14px; }
+.la28-cuenta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.la28-cuenta > div { border: 1px solid var(--borde); border-top: 3px solid var(--oro); border-radius: 12px; padding: 12px; display: flex; gap: 10px; align-items: center; }
+.la28-cuenta b { font-family: "Bebas Neue", "Barlow Condensed", sans-serif; font-size: 40px; color: var(--oro); font-weight: 400; font-variant-numeric: tabular-nums; line-height: 1; }
+.la28-cuenta span { font-size: 13px; line-height: 1.3; }
+.la28-bloque { border: 1px solid var(--borde); border-radius: 12px; padding: 10px 12px; }
+.la28-bloque summary { cursor: pointer; font-weight: 600; }
+.la28-tabla { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+.la28-tabla th, .la28-tabla td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--borde); }
+.la28-tabla td:nth-child(n+2), .la28-tabla th:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+.la28-tabla tr.con-arg td { font-weight: 600; }
+.la28-lista { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }
+@media (max-width: 480px) { .la28-cuenta { grid-template-columns: 1fr; } }
