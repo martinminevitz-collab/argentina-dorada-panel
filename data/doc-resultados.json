@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-03T11:15-03:00",
- "actualizado_doc": "03/12/2026 11:10",
+ "leido": "2026-12-03T23:19-03:00",
+ "actualizado_doc": "03/12/2026 22:55",
  "eventos": [
   {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
@@ -414,362 +414,6 @@
    "version": "318fcca2fe",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-02"
-  },
-  {
-   "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
-   "deporte": "TIRO",
-   "evento": "CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 21/11 al 1/12"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://issf-sports.org/competitions/3524",
-       "href": "https://issf-sports.org/competitions/3524"
-      },
-      {
-       "t": " (Web oficial ISSF)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://issf-sports.org/competitions/3524/results",
-       "href": "https://issf-sports.org/competitions/3524/results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/",
-       "href": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el 15° Campeonato de las Américas, en el Polígono Las Palmas: 359 tiradores de 22 países, 12 cupos directos a Los Ángeles 2028 y 208 plazas para Lima 2027. Pruebas de rifle, pistola y escopeta (fosa y skeet)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m Femenino (25/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/",
-       "href": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fernanda Russo logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 226.1 en la final (había sido 5° en la clasificación con 625). Oro para Sagen Maddalena (USA) y plata para Alison Weisz (USA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m Masculino (26/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227",
-       "href": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt ganó la final con 247.5 y se consagró "
-      },
-      {
-       "t": "CAMPEÓN DE LAS AMÉRICAS",
-       "b": true
-      },
-      {
-       "t": " con la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": ". Además "
-      },
-      {
-       "t": "CLASIFICÓ A LOS JUEGOS OLÍMPICOS DE LOS ÁNGELES 2028",
-       "b": true
-      },
-      {
-       "t": ": es el primer argentino clasificado. Estaba 3°/4° y pasó adelante en las últimas series (10.7, 10.8 y 10.9). Plata para Edson Ramírez (MEX) con 246.2 y bronce para Carlos Quezada (MEX)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle 3 Posiciones 50m Masculino (24/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 341.4 en la final"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pistola de aire 10m Femenino (23/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Mella fue 5° en la final con 174.3 (había sido 9° en la clasificación con 565)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Victoria Luna Avellaneda fue 42° en la clasificación con 538"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m (clasificación)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Morena De La Fuente fue 20° con 615.5 y Lola Sánchez 28° con 611.4"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Marcelo Zoccali fue 6° con 621.0, Marcelo Julián Gutiérrez 10° con 619.3 y Bruno Álvarez 35° con 607.9"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pistola de aire 10m Masculino (27/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Germán Koukas fue 14° en la clasificación con 565, Luciano Quinteros 44° con 550 y Matías Martinho 51° con 543"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle Tendido 50m Masculino (28/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Marcelo Zoccali logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": ": fue 2° con 619.5"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": ": fue 3° con 616.7"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Gogorza fue 9° con 604.0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html",
-       "href": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle 3 Posiciones 50m por Equipos Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt, Marcelo Julián Gutiérrez y Marcelo Zoccali lograron la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan las pruebas por equipos y mixtas, y fosa y skeet femenino"
-      }
-     ]
-    }
-   ],
-   "id": "daca2fda8556",
-   "version": "1c62f803bc",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-01"
   },
   {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
@@ -1581,6 +1225,53 @@
    "terminado_desde": "2026-11-30"
   },
   {
+   "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
+   "deporte": "RAFTING",
+   "evento": "COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 27 al 29/11"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
+       "href": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados de los argentinos (la página de resultados no se pudo leer desde acá)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "135cf3ac",
+    "3cd28f37"
+   ],
+   "id": "ed73ab76c383",
+   "version": "3e00998d9b",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-03"
+  },
+  {
    "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS",
    "deporte": "FÚTBOL TALLA BAJA",
    "evento": "MUNDIAL EN MARRUECOS",
@@ -2019,94 +1710,6 @@
    ],
    "id": "8404f3a7d334",
    "version": "5a93ffe54a",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
-  },
-  {
-   "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
-   "deporte": "JUDO",
-   "evento": "EUROPEAN OPEN DE ROMA, ITALIA",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ijf.org/index.php/country/arg",
-       "href": "https://www.ijf.org/index.php/country/arg"
-      },
-      {
-       "t": " (Inscriptos ARG)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió el 28 y 29/11"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina tenía 3 judokas inscriptos (2 varones y 1 mujer)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results",
-       "href": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "-70kg Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Belén Tittarelli fue 7°"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En los resultados de JudoInside solo figura Belén Tittarelli (7° compartida con Lien Meeuwssen, BEL): no aparecen los 2 judokas varones inscriptos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan los combates de Tittarelli y confirmar si los varones compitieron"
-      }
-     ]
-    }
-   ],
-   "id": "fd616fd33d8c",
-   "version": "751156aafb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30"
   },
@@ -2860,14 +2463,44 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "8vos vs Croacia (jueves 3/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/como-salio-argentina-sub-17-vs-croacia-sub-17-por-los-octavos-de-final-del-mundial-2026-nid03122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/como-salio-argentina-sub-17-vs-croacia-sub-17-por-los-octavos-de-final-del-mundial-2026-nid03122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "8vos vs Croacia el jueves 3/12 a las 11hs",
-       "b": true
+       "t": "Le ganó 4-2 a Croacia y lo dio vuelta (Giovanni Baroni de penal a los 3' y Facundo Salinas x3 a los 50', 74' y 79'; para Croacia, Juraj Frigan a los 11' y Marin Modric a los 29'). Salinas entró en el 2° tiempo e hizo un hat-trick. "
       },
       {
-       "t": " en la cancha 5 del Aspire Zone (Croacia le ganó por penales a Uruguay tras empatar 2-2). Si gana, en 4tos juega vs el ganador de España vs Irlanda"
+       "t": "CLASIFICÓ A 4TOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos vs España (día y horario a confirmar)",
+       "b": true
       }
      ]
     },
@@ -2914,40 +2547,7 @@
     }
    ],
    "id": "da9041c32bff",
-   "version": "39b033ff95",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "SKATEBOARDING - COPA DEL MUNDO EN UTSUNOMIYA, JAPÓN (fechas a confirmar)",
-   "deporte": "SKATEBOARDING",
-   "evento": "COPA DEL MUNDO EN UTSUNOMIYA, JAPÓN (fechas a confirmar)",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mauro Iglesias y Matías Dell Olio se clasificaron a los 4tos de final de Street"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan link de resultados y cómo siguieron"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "0c319bec"
-   ],
-   "id": "37884a6ee621",
-   "version": "ca183e7615",
+   "version": "62f7d50b71",
    "publicado_en_doc": false
   },
   {
@@ -3296,13 +2896,71 @@
        "t": "Faltan los resultados de la Selección Open"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.noticiasnet.com.ar/noticias/2026/12/03/237962-santiago-leon-ruiz-se-consagro-campeon-del-mundo-master-en-sudafrica",
+       "href": "https://www.noticiasnet.com.ar/noticias/2026/12/03/237962-santiago-leon-ruiz-se-consagro-campeon-del-mundo-master-en-sudafrica"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Playa - Máster",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago León Ruiz ("
+      },
+      {
+       "t": "https://www.instagram.com/santileonruiz/",
+       "href": "https://www.instagram.com/santileonruiz/"
+      },
+      {
+       "t": ") ganó el Beach Sprint en la categoría Máster 30-35 y se consagró "
+      },
+      {
+       "t": "CAMPEÓN DEL MUNDO",
+       "b": true
+      },
+      {
+       "t": " con la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nolan Seal fue 4° en el Beach Sprint Máster 30-35"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "8466d36a"
    ],
    "id": "7749c05218ce",
-   "version": "446218857d",
+   "version": "e839f220b8",
    "publicado_en_doc": false
   },
   {
@@ -3741,6 +3399,14 @@
      "tipo": "texto",
      "partes": [
       {
+       "t": "Tras las 2 primeras regatas de 8vos, Argentina suma 4 puntos (2 y 2) y es 3° del Grupo D, empatada con Tailandia; lidera Francia con 8 y Uruguay tiene 1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
        "t": "Equipo (",
        "b": true
       },
@@ -3924,7 +3590,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "aff20eb9a5",
+   "version": "c91f92a657",
    "publicado_en_doc": false
   },
   {
@@ -3936,6 +3602,114 @@
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/12/sur-centro-juvenil-de-beach-handball-lima-peru-2026/",
+       "href": "https://handballargentina.org/cah/2026/12/sur-centro-juvenil-de-beach-handball-lima-peru-2026/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-1 vs Uruguay (miércoles 2/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-1 a Brasil (jueves 3/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Perú (jueves 3/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Va 2° con 4 puntos. "
+      },
+      {
+       "t": "vs Chile el viernes 4/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Perú (miércoles 2/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Uruguay (jueves 3/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Va 1° con 4 puntos. "
+      },
+      {
+       "t": "vs Chile y vs Brasil el viernes 4/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Semis y final el sábado 5/12"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
     {
      "tipo": "texto",
      "partes": [
@@ -3992,10 +3766,11 @@
    ],
    "refs_panel": [
     "9685d5ce",
-    "6abf4e6c"
+    "6abf4e6c",
+    "8111ebf9"
    ],
    "id": "c5e59897c0ef",
-   "version": "f9d9d87f9a",
+   "version": "97a3039789",
    "publicado_en_doc": false
   },
   {
@@ -4003,21 +3778,151 @@
    "deporte": "SURF",
    "evento": "SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
    "fechas": "03 al 06 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/",
+       "href": "https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/"
+      },
+      {
+       "t": " (Series y cronograma)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Masculino",
+       "b": true
+      }
+     ]
+    },
     {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan surfistas argentinos"
+       "t": "Compiten Thaiel Sosa (también en Sub 18 y Sub 16), Facundo Ruggiero (también en Sub 18 y Sub 16), Martín Passeri, Thiago Passeri (también en Sub 18) y Joaquín Muñoz"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Victoria Muñoz (también en Sub 18)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Longboard",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Maturano (masculino) y Juliette Duhaime (femenino) arrancan en semis"
       }
      ]
     }
    ],
+   "refs_panel": [
+    "8552104b"
+   ],
    "id": "b7d50d18f33c",
-   "version": "b678ca096b",
+   "version": "8fca6f1cc3",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "deporte": "RACQUETBALL",
+   "evento": "CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS",
+   "fechas": "3 al 6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/event-results.asp?TID=54416",
+       "href": "https://www.r2sports.com/website/event-results.asp?TID=54416"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten María José Vargas, Natalia Méndez y Valeria Centellas"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María José Vargas con Valeria Centellas y Natalia Méndez con Brenda Laime (COL)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2920abb2"
+   ],
+   "id": "8cb13c0060f3",
+   "version": "9d0cbe1598",
    "publicado_en_doc": false
   },
   {
@@ -4126,19 +4031,32 @@
    "ya_publicado": false,
    "bloques": [
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder",
+       "href": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan los convocados argentinos"
+       "t": "Compiten Lautaro Cufré (Singles 16 and Under A, Singles 14 and Under Gold y Dobles Mixto 14 and Under con Rafaela Páez Bejarano) y Rafaela Páez Bejarano (Singles 14 and Under, Singles 12 and Under y el Dobles Mixto 14 and Under)"
       }
      ]
     }
    ],
    "refs_panel": [
-    "ff30977a"
+    "ff30977a",
+    "3d034047"
    ],
    "id": "af6e0389ce6c",
-   "version": "6f75fc154a",
+   "version": "a9c325b196",
    "publicado_en_doc": false
   },
   {
@@ -4482,6 +4400,68 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN (5 al 6 de diciembre)",
+   "deporte": "JUDO",
+   "evento": "GRAND SLAM DE TOKIO, JAPÓN",
+   "fechas": "5 al 6 de diciembre",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ijf.org/events/gs_jpn2026",
+       "href": "https://ijf.org/events/gs_jpn2026"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Karim Adarvez en -73kg e Iván Ferreyra en -81kg"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "978192e2"
+   ],
+   "id": "552ebfde46a3",
+   "version": "4c2ada4001",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
+   "deporte": "TENIS DE MESA",
+   "evento": "ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES",
+   "fechas": "5 al 8 de diciembre",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "También hay competencia en el Romero Brest"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8cebb25d"
+   ],
+   "id": "bf77771022ad",
+   "version": "8399e6a799",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ (6 al 12 de diciembre) - CLASIFICATORIO A LIMA 2027",
    "deporte": "PELOTA VASCA",
    "evento": "CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
@@ -4506,13 +4486,97 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Modalidades: Frontball, Paleta Frontón, Paleta Goma Trinquete, Paleta Goma 30 Metros y Frontenis. Todavía no están los convocados argentinos"
+       "t": "Modalidades: Frontball, Paleta Frontón, Paleta Goma Trinquete, Paleta Goma 30 Metros y Frontenis"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontenis",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Helena Pedretti, Melina Spahn y Mora Grafh"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Emiliano García, Patricio Peloni y Lorenzo Cardozo"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Goma Individual",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Sabrina Andrade y Lucía Lumini"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Nicolás Berruezo y Federico Fernández"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontball",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Micaela Cortez y Milagros Corrales"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Adrián Astorga e Ignacio Mernes"
       }
      ]
     }
    ],
+   "refs_panel": [
+    "778b1f3f"
+   ],
    "id": "26199b37b342",
-   "version": "b1b4a10589",
+   "version": "523ffa2858",
    "publicado_en_doc": false
   },
   {
@@ -4556,13 +4620,22 @@
        "t": "Categorías Mayores, U20 y U18"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Delegación: Germán Vega, Natacha Castaño, Valentina Velárdez, Julio Ledesma, Agustín Bandiera y Zoé Gorski"
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "15c3fda3"
+    "15c3fda3",
+    "4cc0d8f3"
    ],
    "id": "b606a38a8d28",
-   "version": "7160b14a7f",
+   "version": "b47372f1a4",
    "publicado_en_doc": false
   },
   {

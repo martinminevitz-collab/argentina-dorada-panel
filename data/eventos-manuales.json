@@ -182,6 +182,18 @@
    "creado_en": "2026-11-23T15:26:09.398106+00:00"
   },
   {
+   "ref": "0c319bec",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "SKATEBORDING",
+   "titulo": "Copa Mundial de Utsomiya",
+   "fechas": null,
+   "lugar": "Utsomiya, Japón",
+   "detalle": "Mauro Iglesias y Matias Dell Olio se clasificaron a los Cuartos de final de Street",
+   "link": null,
+   "creado_en": "2026-11-23T15:34:55.733706+00:00"
+  },
+  {
    "ref": "ff8a5211",
    "seccion": "agenda",
    "estado": "agenda",
@@ -254,52 +266,40 @@
    "creado_en": "2026-12-01T01:57:55.407001+00:00"
   },
   {
-   "ref": "135cf3ac",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "Rafting",
-   "titulo": "Copa del Mundo y Panamericano",
-   "fechas": "27 al 29/11",
-   "lugar": "Piracicaba, Brazil",
-   "detalle": "Buscar resultados en el link",
-   "link": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
-   "creado_en": "2026-12-03T20:20:30.420855+00:00"
-  },
-  {
-   "ref": "2920abb2",
+   "ref": "8c4e975b",
    "seccion": "agenda",
    "estado": "agenda",
-   "deporte": "Racquetball",
-   "titulo": "Christmas Classic",
-   "fechas": "03 al 06/12",
-   "lugar": "Maryland, Estados Unidos",
-   "detalle": "Compiten: \n**SINGLES**\nMaria Jose Vargas, Natalia Mendez y Valeria Centellas\n**DOBLES**\nMaria Jose Vargas con Valeria Centellas y Natalia Mendez con Brenda Laime (COL)",
-   "link": "https://www.r2sports.com/website/event-results.asp?TID=54416",
-   "creado_en": "2026-12-03T20:42:12.681243+00:00"
-  },
-  {
-   "ref": "8cebb25d",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Tenis de mesa",
-   "titulo": "Abierto de la República",
-   "fechas": "05 al 08/12",
-   "lugar": "CeNARD, Buenos Aires",
-   "detalle": "También hay competencia en el Romero Brest",
+   "deporte": "Padel",
+   "titulo": "Final - America Padel Cup",
+   "fechas": "17 al 19/12",
+   "lugar": "Premium APA Center, Buenos Aires",
+   "detalle": "La final es vs Brasil",
    "link": null,
-   "creado_en": "2026-12-03T20:45:01.570262+00:00"
+   "creado_en": "2026-12-04T02:13:15.376235+00:00"
   },
   {
-   "ref": "978192e2",
+   "ref": "4329b034",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "Esquí alpino",
+   "titulo": "Copa del Mundo",
+   "fechas": "01 al 06/12",
+   "lugar": "Beaver Creek, Estados Unidos",
+   "detalle": "Compiten: Nicolás Quintero en Giant Slalom y Tiziano Gravier en Downhill, Super-G y Giant Slalom",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
+   "creado_en": "2026-12-04T02:15:49.113587+00:00"
+  },
+  {
+   "ref": "6ec31c5c",
    "seccion": "agenda",
    "estado": "agenda",
-   "deporte": "Judo",
-   "titulo": "Grand Slam",
+   "deporte": "Esquí alpino",
+   "titulo": "Copa Europea",
    "fechas": "05 al 06/12",
-   "lugar": "Tokio, Japón",
-   "detalle": "Compiten:\n- Iván Ferreyra en -81kg\n- Karim Adarvez en -73kg",
-   "link": "https://ijf.org/events/gs_jpn2026",
-   "creado_en": "2026-12-03T20:47:16.789147+00:00"
+   "lugar": "Mayrhofer / Hippach, Austria",
+   "detalle": "Compite: Francesca baruzzi en Slalom y Giant Slalom",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
+   "creado_en": "2026-12-04T02:18:03.300466+00:00"
   }
  ]
 }
