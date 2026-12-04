@@ -80,6 +80,12 @@ def main():
                             pass
             except RuntimeError as e:
                 print("debug_token →", e)
+            for ruta, f in (("me", "id"), ("me", "username"), ("me", "user_id"), ("me/permissions", None)):
+                try:
+                    d = pedir(ruta, token, **({"fields": f} if f else {}))
+                    print("Diag", ruta, f, "→", "OK" if ruta == "me" else [x.get("permission") + ":" + x.get("status", "") for x in d.get("data", [])])
+                except RuntimeError as e:
+                    print("Diag", ruta, f, "→", e)
         caminos = [] if cuenta else [
             ("me", "instagram_business_account{id}", lambda d: [d.get("instagram_business_account", {}).get("id")]),
             ("me/accounts", "instagram_business_account{id}", lambda d: [x.get("instagram_business_account", {}).get("id") for x in d.get("data", [])]),
