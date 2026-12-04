@@ -53,10 +53,10 @@
 
   function ideas(ps, formatos, temas, franjas, deps, hist) {
     const out = [];
-    const f0 = formatos[0], t0 = temas[0], h0 = franjas[0], d0 = deps[0];
+    const f0 = formatos[0], t0 = temas.filter((t) => t.k !== "Otros")[0], h0 = franjas[0], d0 = deps[0];
     if (f0 && f0.dif >= 15) out.push(`Los <b>${f0.k.toLowerCase()}</b> rinden ${f0.dif}% más que el promedio. Hagan más de esos.`);
     if (t0 && t0.dif >= 15) out.push(`Los posteos de <b>${t0.k.toLowerCase()}</b> son los que más mueven (+${t0.dif}%).`);
-    const peor = temas[temas.length - 1];
+    const peor = temas.filter((t) => t.k !== "Otros").at(-1);
     if (peor && peor !== t0 && peor.dif <= -30) out.push(`<b>${peor.k}</b> rinde poco (${peor.dif}%). Probá cambiarle el formato (por ejemplo, pasarlo a reel o carrusel).`);
     if (h0) out.push(`El mejor horario hasta ahora: <b>${h0.k}</b> (hora argentina).`);
     if (d0 && d0.dif >= 15) out.push(`<b>${d0.k}</b> es el deporte que más mueve: priorizalo cuando haya resultados.`);
