@@ -62,7 +62,11 @@ def main():
         cuenta = pedir("me", token, fields="user_id," + campos)
     else:  # llave de Facebook ("Unified login"): buscar la cuenta de Instagram a la que da acceso
         API = HOSTS[1]
-        caminos = [
+        try:  # si se entró con la cuenta de Instagram, "me" ya es la cuenta
+            cuenta = pedir("me", token, fields=campos)
+        except RuntimeError as e:
+            print("me (Instagram) →", e)
+        caminos = [] if cuenta else [
             ("me", "instagram_business_account{id}", lambda d: [d.get("instagram_business_account", {}).get("id")]),
             ("me/accounts", "instagram_business_account{id}", lambda d: [x.get("instagram_business_account", {}).get("id") for x in d.get("data", [])]),
             ("me/businesses", "instagram_business_accounts{id},owned_instagram_accounts{id}", lambda d: [y.get("id") for x in d.get("data", []) for k in ("instagram_business_accounts", "owned_instagram_accounts") for y in x.get(k, {}).get("data", [])]),
@@ -76,10 +80,11 @@ def main():
                     break
             except RuntimeError as e:
                 print(ruta, "→", e)
-        try:
-            cuenta = pedir(ig, token, fields=campos)
-        except RuntimeError as e:
-            raise RuntimeError(f"No encontré la cuenta de Instagram con esta llave: {e}")
+        if not cuenta:
+            try:
+                cuenta = pedir(ig, token, fields=campos)
+            except RuntimeError as e:
+                raise RuntimeError(f"La llave es de Facebook y no da acceso a Instagram. Generala de nuevo entrando con la cuenta de Instagram de AD ({e})")
     print("Conectado:", API)
 
     # posteos con sus números
