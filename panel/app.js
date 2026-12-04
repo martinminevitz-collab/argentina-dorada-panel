@@ -243,7 +243,7 @@ function combinar() {
   const todos = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => !refs.has(refDe(a)));
   // marcas especiales (se guardan como "correccion" con [ELIMINAR] / [PUBLICABLE] adelante: no hace falta tocar la base)
   const esMarca = (a, m) => a.tipo === m.toLowerCase() || String(a.texto || "").startsWith(`[${m}]`);
-  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTICIA") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
+  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTICIA") && !esMarca(a, "NOTICIA-EDIT") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
   // noticias cargadas a mano en la pestaña 📰 Noticias (se guardan como dato con [NOTICIA] adelante)
   estado.noticiasMano = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => esMarca(a, "NOTICIA")).map((a) => {
     let d = {}; try { d = JSON.parse(String(a.texto).replace(/^\[NOTICIA\]\s*/, "")); } catch {}
@@ -920,10 +920,14 @@ function botonEliminar(e, t) {
 
 const MESES = /\(Creo\)/g;
 // "récord/records" siempre en MAYÚSCULA y negrita (Martín, 3/12)
-const RE_RECORD = /(r[eé]cords?)/gi;
-const recordMayus = (t) => String(t || "").replace(RE_RECORD, (w) => (/s$/i.test(w) ? "RÉCORDS" : "RÉCORD"));
+// solo récords de verdad (argentino, nacional, sudamericano, mundial, olímpico, personal… o "nuevo/batió/rompió el récord"),
+// no el "récord" de esgrima (victorias-derrotas en la fase de grupos)
+const RE_RECORD = /((?:(?:nuevo|nueva|bati[oó]|rompi[oó]|super[oó]|igual[oó]|estableci[oó]|marc[oó])\s+(?:el\s+|un\s+|su\s+)?)r[eé]cords?|r[eé]cords?(?=\s+(?:argentin|nacional|sudamerican|panamerican|american|continental|mundial|ol[ií]mpic|paral[ií]mpic|personal|juvenil|junior|del campeonato|de los juegos|hist[oó]ric|de la competencia|del torneo|de pista|de campeonato)))/gi;
+const recordMayus = (t) => String(t || "").replace(RE_RECORD, (w) => w.replace(/r[eé]cords?/i, (r) => (/s$/i.test(r) ? "RÉCORDS" : "RÉCORD")));
 function partirRecords(partes) {
-  return partes.flatMap((p) => p.href || !RE_RECORD.test(p.t || "") ? [p] : String(p.t).split(RE_RECORD).filter(Boolean).map((t) => (/^r[eé]cords?$/i.test(t) ? { ...p, t: recordMayus(t), b: true } : { ...p, t })));
+  return partes.flatMap((p) => p.href || !RE_RECORD.test(p.t || "") ? [p] : String(p.t).split(RE_RECORD).filter(Boolean).flatMap((t) => (new RegExp(`^${RE_RECORD.source}$`, "i").test(t)
+    ? [{ ...p, t: t.replace(/r[eé]cords?$/i, "") }, { ...p, t: /s$/i.test(t) ? "RÉCORDS" : "RÉCORD", b: true }].filter((x) => x.t)
+    : [{ ...p, t }])));
 }
 function renderPartes(partes, destino) {
   partes = partirRecords(partes);
@@ -1559,7 +1563,22 @@ function dibujarRadar(lista) {
 function miniNoticia(n) { return { id: "n:" + n.id, titulo: n.titulo, bloques: [], version: "1" }; }
 // "✓ Publicada" guarda la versión "1"; "✕ Descartar" guarda "descartada". Las dos salen de la lista (se ven 7 días tildando "Mostrar publicados y eliminados")
 function estadoNoticia(n) { const m = estado.publicados["n:" + n.id]; return !m ? "" : m.v === "descartada" ? "descartada" : "publicada"; }
+// "✏️ Editar" en una noticia (del bot o a mano): se guarda como [NOTICIA-EDIT] {id, ...} y se aplica encima;
+// como va por id, sobrevive a cada pasada del bot. La última edición manda.
+function edicionesNoticias() {
+  const m = new Map();
+  for (const a of (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => String(a.texto || "").startsWith("[NOTICIA-EDIT]")).sort((x, y) => String(x.creado_en).localeCompare(String(y.creado_en)))) {
+    try { const d = JSON.parse(String(a.texto).replace(/^\[NOTICIA-EDIT\]\s*/, "")); if (d.id) m.set(d.id, { ...(m.get(d.id) || {}), ...d, editado: a.creado_en }); } catch { /* ignorar */ }
+  }
+  return m;
+}
+function conEdicion(n, ed) { const e = ed.get(n.id); return e ? { ...n, ...Object.fromEntries(Object.entries(e).filter(([k, v]) => k !== "id" && v !== "")), editada: true } : n; }
+
 function noticiasParaPublicar(conFiltros = true) {
+  const ed = edicionesNoticias();
+  return noticiasParaPublicar0(conFiltros).map((n) => conEdicion(n, ed));
+}
+function noticiasParaPublicar0(conFiltros = true) {
   const dep = conFiltros ? $("#deporte").value : "", q = conFiltros ? sinTildes($("#buscar").value) : "";
   const mano = (estado.noticiasMano || []).filter((n) => dentroDelRango(n) && (!dep || sinTildes(n.deporte) === dep) && (!q || sinTildes(n.titulo + " " + n.resumen).includes(q)));
   const verViejas = $("#ver-publicados").checked && conFiltros;
@@ -1614,10 +1633,22 @@ function tarjetaNoticia(n, tpl, iguales = []) {
   t.querySelector(".deporte").textContent = n.deporte || "—";
   const tipo = t.querySelector(".tipo"); tipo.textContent = n.manual ? "✍️ A mano" : "📰 Noticia"; tipo.classList.add(n.manual ? "manual" : "otro");
   t.querySelector(".ba").hidden = !n.en_buenos_aires;
-  const a = t.querySelector("h2 a"); a.textContent = n.titulo; if (n.link) a.href = n.link; else a.removeAttribute("href");
-  t.querySelector(".meta").textContent = `${n.fuente || ""} · ${haceCuanto(n.publicado || n.encontrado)}`;
-  if (n.resumen && !n.resumen.startsWith(n.titulo.slice(0, 30))) { const r = document.createElement("p"); r.className = "resumen-noticia"; r.textContent = n.resumen.slice(0, 220); t.append(r); }
+  // plegada como los resultados: solo el título; al tocarlo se abre el detalle y el link va abajo
+  const clave = "n:" + n.id, abierta = estado.abiertos.has(clave);
+  const h2 = t.querySelector("h2"); h2.innerHTML = "";
+  const bt = document.createElement("button"); bt.type = "button"; bt.className = "titulo-noticia"; bt.setAttribute("aria-expanded", abierta);
+  bt.innerHTML = `<span></span><span class="flecha" aria-hidden="true">${abierta ? "▴" : "▾"}</span>`; bt.firstChild.textContent = n.titulo;
+  bt.onclick = () => { abierta ? estado.abiertos.delete(clave) : estado.abiertos.add(clave); dibujar(); };
+  h2.append(bt);
+  t.querySelector(".meta").textContent = `${n.fuente || ""} · ${haceCuanto(n.publicado || n.encontrado)}${n.editada ? " · ✏️ editada" : ""}`;
+  t.classList.toggle("plegada", !abierta);
+  if (!abierta) return t;
+  if (n.resumen && !n.resumen.startsWith(n.titulo.slice(0, 30))) { const r = document.createElement("p"); r.className = "resumen-noticia"; r.textContent = n.resumen; t.append(r); }
+  if (n.extra) { const r = document.createElement("p"); r.className = "resumen-noticia extra-noticia"; r.textContent = n.extra; t.append(r); }
+  if (n.link) { const l = document.createElement("a"); l.href = n.link; l.target = "_blank"; l.rel = "noopener"; l.className = "btn-link link-noticia"; l.textContent = "Abrir la nota ↗"; t.append(l); }
+  if (estado.editandoNoticia === n.id) t.append(formEditarNoticia(n));
   const pie = document.createElement("div"); pie.className = "pie";
+  if (window.Base?.activa() && estado.editandoNoticia !== n.id) pie.append(boton("✏️ Editar / agregar info", () => { estado.editandoNoticia = n.id; dibujar(); }));
   pie.append(boton("Copiar", () => copiarTexto(`${n.titulo}${n.link ? "\n" + n.link : ""}`, "Copiado")));
   if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
     // portada con el deporte + el título de la noticia; placa con el resumen (si trae algo más que el título)
@@ -1662,6 +1693,31 @@ function tarjetaNoticia(n, tpl, iguales = []) {
   }));
   t.append(pie);
   return t;
+}
+
+function formEditarNoticia(n) {
+  const f = document.createElement("form"); f.className = "crear editar-noticia";
+  f.innerHTML = `<label>Título<input name="titulo" maxlength="300"></label>
+    <label>Deporte<input name="deporte" list="deps-ed-noticia"></label><datalist id="deps-ed-noticia">${["Multideporte", ...listaDeportes()].map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
+    <label>Más información (se suma abajo del resumen)<textarea name="extra" rows="4" maxlength="2000" placeholder="Ej: la delegación viaja el lunes; transmite DeporTV"></textarea></label>
+    <label>Link<input name="link" type="url" placeholder="https://…"></label>
+    <div class="pie"><button type="submit" class="principal">Guardar</button><button type="button" class="cancelar">Cancelar</button></div>`;
+  for (const k of ["titulo", "deporte", "extra", "link"]) f.elements[k].value = n[k] || "";
+  f.querySelector(".cancelar").onclick = () => { estado.editandoNoticia = null; dibujar(); };
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const d = Object.fromEntries(new FormData(f)); for (const k in d) d[k] = d[k].trim();
+    if (!d.titulo) return f.elements.titulo.focus();
+    d.deporte = d.deporte ? nombreDeporte(d.deporte) : "";
+    const cambios = { id: n.id }; for (const k of ["titulo", "deporte", "extra", "link"]) if (d[k] !== (n[k] || "")) cambios[k] = d[k];
+    if (Object.keys(cambios).length === 1) { estado.editandoNoticia = null; return dibujar(); }
+    f.querySelector("[type=submit]").disabled = true;
+    try {
+      await Base.agregarDato({ evento_id: "noticia-edit:" + String(n.id).slice(0, 80), evento_titulo: d.titulo.slice(0, 200), tipo: "dato", texto: "[NOTICIA-EDIT] " + JSON.stringify(cambios) });
+      estado.editandoNoticia = null; avisar("Noticia actualizada"); dibujar();
+    } catch { f.querySelector("[type=submit]").disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
+  };
+  return f;
 }
 
 // "+ Agregar noticia": se guarda en la base compartida (como dato con [NOTICIA] adelante) y la ven todos

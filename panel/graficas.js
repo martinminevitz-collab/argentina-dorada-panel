@@ -8,7 +8,9 @@
   const colorMed = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(CAMPE(?:Ó|O)N(?:ES|AS|A)?)(?![\wÁÉÍÓÚÑáéíóúñ])/g, '$1<span class="g-med-oro">$2</span>') // CAMPEÓN/CAMPEONA = dorado
     .replace(/\b(DORAD[AO]S?|ORO)\b/g, '<span class="g-med-oro">$1</span>')
     .replace(/\b(PLATEAD[AO]S?|PLATA)\b/g, '<span class="g-med-plata">$1</span>').replace(/\b(BRONCES?)\b/g, '<span class="g-med-bronce">$1</span>');
-  const conRecord = (h) => h.replace(/(r[eé]cords?)/gi, (w) => `<b class="g-record">${/s$/i.test(w) ? "RÉCORDS" : "RÉCORD"}</b>`);
+  // solo récords de verdad (argentino, mundial, "nuevo récord"…), no el récord de grupos de esgrima
+  const RE_REC = /((?:(?:nuevo|nueva|bati[oó]|rompi[oó]|super[oó]|igual[oó]|estableci[oó]|marc[oó])\s+(?:el\s+|un\s+|su\s+)?)r[eé]cords?|r[eé]cords?(?=\s+(?:argentin|nacional|sudamerican|panamerican|american|continental|mundial|ol[ií]mpic|paral[ií]mpic|personal|juvenil|junior|del campeonato|de los juegos|hist[oó]ric|de la competencia|del torneo|de pista|de campeonato)))/gi;
+  const conRecord = (h) => h.replace(RE_REC, (w) => w.replace(/r[eé]cords?/i, (r) => `<b class="g-record">${/s$/i.test(r) ? "RÉCORDS" : "RÉCORD"}</b>`));
   const br = (s) => conRecord(colorMed(esc(s))).replace(/\n/g, "<br>");
   // títulos: también con minúsculas ("¡Medalla dorada!", "Oro para Argentina") y CAMPEÓN/CAMPEONA, en el color de su medalla
   const colorMedTit = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(campe(?:ó|o)n(?:es|as|a)?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
