@@ -1,3 +1,3 @@
 {
- "error_llave": "2026-12-04: No encontré la cuenta de Instagram con esta llave: (#100) Tried accessing nonexisting field (followers_count)"
+ "error_llave": "2026-12-04: La llave es de Facebook y no da acceso a Instagram. Generala de nuevo entrando con la cuenta de Instagram de AD ((#100) Tried accessing nonexisting field (followers_count))"
 }
