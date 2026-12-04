@@ -1,20 +1,19 @@
 {
  "resultados": {
-  "cuando": "2026-12-04T16:32-03:00",
+  "cuando": "2026-12-04T19:14-03:00",
   "nuevos": 26,
-  "resultado": 7,
-  "agenda": 2,
-  "otro": 17,
-  "noticias": 3,
+  "resultado": 6,
+  "agenda": 0,
+  "otro": 20,
+  "noticias": 4,
   "en_buenos_aires": 0,
-  "revisadas": 3112,
-  "viejas": 316,
-  "no_argentinas": 946,
-  "excluidas": 57,
-  "repetidas": 303,
+  "revisadas": 3428,
+  "viejas": 356,
+  "no_argentinas": 1044,
+  "excluidas": 55,
+  "repetidas": 323,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
-   "Totallympics (Argentina)",
    "AllSportDB (calendario)",
    "Olé – Polideportivo",
    "bwfbadminton.com",
@@ -28,7 +27,6 @@
    "fifa.com",
    "olympics.com",
    "allsportdb.com",
-   "totallympics.com",
    "infinity.worldskate.org",
    "hyroxargentina.com",
    "uww.org",
@@ -40,10 +38,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 290
+  "segundos": 297
  },
  "doc": {
-  "cuando": "2026-12-04T17:56-03:00",
+  "cuando": "2026-12-04T19:14-03:00",
   "ok": true,
   "eventos": 57,
   "publicable": 10,
