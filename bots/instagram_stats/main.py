@@ -66,6 +66,20 @@ def main():
             cuenta = pedir("me", token, fields=campos)
         except RuntimeError as e:
             print("me (Instagram) →", e)
+        if not cuenta:  # la llave dice a qué cuentas da permiso (granular_scopes → target_ids)
+            try:
+                dbg = pedir("debug_token", token, input_token=token).get("data", {})
+                print("Permisos:", ", ".join(x.get("scope", "") + ("(" + str(len(x.get("target_ids") or [])) + ")" if x.get("target_ids") else "") for x in dbg.get("granular_scopes", [])))
+                for x in dbg.get("granular_scopes", []):
+                    for t in x.get("target_ids") or []:
+                        if cuenta:
+                            break
+                        try:
+                            cuenta = pedir(t, token, fields=campos); ig = t
+                        except RuntimeError:
+                            pass
+            except RuntimeError as e:
+                print("debug_token →", e)
         caminos = [] if cuenta else [
             ("me", "instagram_business_account{id}", lambda d: [d.get("instagram_business_account", {}).get("id")]),
             ("me/accounts", "instagram_business_account{id}", lambda d: [x.get("instagram_business_account", {}).get("id") for x in d.get("data", [])]),
