@@ -336,6 +336,18 @@
    "detalle": "Compiten: Agustina Groetzner, Nahiara Díaz González y Mateo Sauma",
    "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
    "creado_en": "2026-12-04T02:22:54.360047+00:00"
+  },
+  {
+   "ref": "de6eeb9d",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Baseball 5",
+   "titulo": "Mundial",
+   "fechas": "08 al 13/12",
+   "lugar": "San Juan, Puerto Rico",
+   "detalle": "Primera vez que Argentina compité y es la tercera edición.\nEstará en el Grupo B con Francia, Kenia y Tailandia.\nEl equipo está conformado por: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodriguez y Luca Annovazzi.",
+   "link": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
+   "creado_en": "2026-12-04T11:58:44.153727+00:00"
   }
  ]
 }
