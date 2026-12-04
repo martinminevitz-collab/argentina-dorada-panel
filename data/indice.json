@@ -1,6 +1,11 @@
 {
- "actualizado": "2026-12-03T23:45-03:00",
+ "actualizado": "2026-12-04T01:42-03:00",
  "dias": [
+  {
+   "fecha": "2026-12-04",
+   "archivo": "hallazgos/2026/12/2026-12-04.json",
+   "cantidad": 33
+  },
   {
    "fecha": "2026-12-03",
    "archivo": "hallazgos/2026/12/2026-12-03.json",
@@ -75,11 +80,6 @@
    "fecha": "2026-11-19",
    "archivo": "hallazgos/2026/11/2026-11-19.json",
    "cantidad": 123
-  },
-  {
-   "fecha": "2026-11-18",
-   "archivo": "hallazgos/2026/11/2026-11-18.json",
-   "cantidad": 129
   }
  ]
 }
