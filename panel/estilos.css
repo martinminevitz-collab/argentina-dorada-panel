@@ -826,3 +826,32 @@ details.prox-multi summary b { text-transform: none; }
 .g-ig-cuenta.lleno { color: #d9534f; opacity: 1; }
 .g-record { font-weight: 800; }
 .sel-estado { border: 1px solid var(--borde); border-radius: 8px; padding: 6px 8px; background: var(--tarjeta); color: inherit; font: inherit; }
+
+/* ---------- 📊 Números (estadísticas de Instagram) ---------- */
+.numeros { display: grid; gap: 14px; }
+.nu-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.nu-kpi, .nu-caja { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 14px 16px; }
+.nu-kpi b { display: block; font-size: 30px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.nu-kpi span { display: block; font-weight: 600; margin-top: 2px; }
+.nu-kpi small, .nu-pie, .nu-fila small { color: var(--texto-2); font-size: 12.5px; }
+.nu-kpi small { display: block; margin-top: 4px; }
+.sube { color: var(--verde) !important; } .baja { color: var(--rojo) !important; }
+.nu-caja h3 { margin: 0 0 8px; font-size: 16px; }
+.nu-caja .ayuda { margin: 0 0 10px; }
+.nu-grilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.nu-fila { display: grid; grid-template-columns: minmax(90px, 38%) 1fr auto; align-items: center; gap: 10px; padding: 5px 0; }
+.nu-et { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nu-barra { height: 10px; background: var(--suave); border-radius: 99px; overflow: hidden; }
+.nu-barra i { display: block; height: 100%; background: var(--celeste); border-radius: 99px; }
+.nu-val { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 14px; text-align: right; min-width: 64px; }
+.nu-pie { margin: 8px 0 0; }
+.nu-ideas ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.nu-ideas b { color: var(--oro); }
+.nu-mejor { display: grid; gap: 3px; padding: 10px 0; color: inherit; text-decoration: none; border-top: 1px solid var(--borde); }
+.nu-mejor:first-of-type { border-top: 0; padding-top: 0; }
+.nu-mejor:hover span { text-decoration: underline; }
+.nu-mejor small { color: var(--texto-2); }
+.nu-alerta { background: var(--ambar-fondo); color: var(--ambar); border-radius: var(--radio); padding: 10px 14px; margin: 0; }
+.nu-spark { display: flex; align-items: flex-end; gap: 3px; height: 54px; padding: 0 2px; }
+.nu-spark i { flex: 1; background: var(--celeste); opacity: .55; border-radius: 3px 3px 0 0; min-width: 3px; }
+.nu-spark i:last-child { opacity: 1; }

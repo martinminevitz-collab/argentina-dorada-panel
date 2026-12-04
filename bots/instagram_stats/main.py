@@ -1,0 +1,114 @@
+"""NÚMEROS DE INSTAGRAM – Argentina Dorada
+Una vez por día baja las estadísticas de la cuenta de Instagram de AD (API oficial con login de Instagram, gratis)
+y las guarda en data/ig-stats.json. El panel las muestra en la pestaña "📊 Números".
+Sin IA, cero tokens. La llave va en el secreto IG_TOKEN de GitHub (nunca en el código).
+
+Para probarlo:  IG_TOKEN=... python -m bots.instagram_stats.main
+"""
+import os
+import sys
+
+import requests
+
+from bots.comun import guardar
+
+API = "https://graph.instagram.com"
+ARCHIVO = guardar.DATA / "ig-stats.json"
+MAX_POSTEOS = 100          # últimos posteos que se miran
+DIAS_HISTORIAL = 400       # cuántos días de seguidores se guardan
+METRICAS = ["reach", "views", "saved", "shares", "total_interactions", "likes", "comments"]
+
+
+def pedir(ruta, token, **params):
+    r = requests.get(f"{API}/{ruta}", params={**params, "access_token": token}, timeout=30)
+    datos = r.json() if r.content else {}
+    if r.status_code != 200:
+        raise RuntimeError(datos.get("error", {}).get("message", f"HTTP {r.status_code}"))
+    return datos
+
+
+def insights_posteo(mid, token, errores):
+    """Pide todas las métricas juntas; si Instagram rechaza alguna (según el tipo de posteo), las pide de a una."""
+    def leer(d):
+        return {x["name"]: (x.get("values") or [{}])[0].get("value") for x in d.get("data", [])}
+    try:
+        return leer(pedir(f"{mid}/insights", token, metric=",".join(METRICAS)))
+    except RuntimeError:
+        out = {}
+        for m in METRICAS:
+            try:
+                out.update(leer(pedir(f"{mid}/insights", token, metric=m)))
+            except RuntimeError as e:
+                if len(errores) < 5:
+                    errores.append(f"{m}: {e}")
+        return out
+
+
+def main():
+    token = os.environ.get("IG_TOKEN", "").strip()
+    if not token:
+        print("Falta el secreto IG_TOKEN: no hago nada.")
+        return 0
+    previo = guardar.leer(ARCHIVO, {})
+    errores = []
+    hoy = guardar.ahora().strftime("%Y-%m-%d")
+
+    cuenta = pedir("me", token, fields="user_id,username,name,followers_count,follows_count,media_count")
+
+    # posteos con sus números
+    posteos = []
+    d = pedir("me/media", token, fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=50)
+    while True:
+        posteos += d.get("data", [])
+        sig = d.get("paging", {}).get("next")  # el link "next" ya trae la llave
+        if not sig or len(posteos) >= MAX_POSTEOS:
+            break
+        d = requests.get(sig, timeout=30).json()
+    posteos = posteos[:MAX_POSTEOS]
+    for p in posteos:
+        p.update({k: v for k, v in insights_posteo(p["id"], token, errores).items() if v is not None})
+        p["caption"] = (p.get("caption") or "")[:600]
+
+    # alcance de la cuenta de ayer y horario de los seguidores (si Instagram lo da)
+    extra = {}
+    try:
+        d = pedir("me/insights", token, metric="reach,views,profile_views,accounts_engaged", period="day", metric_type="total_value")
+        extra = {x["name"]: x.get("total_value", {}).get("value") for x in d.get("data", [])}
+    except RuntimeError as e:
+        errores.append(f"cuenta: {e}")
+    online = previo.get("online_seguidores")
+    try:
+        d = pedir("me/insights", token, metric="online_followers", period="lifetime")
+        vals = (d.get("data") or [{}])[0].get("values") or []
+        if vals and vals[-1].get("value"):
+            online = vals[-1]["value"]
+    except RuntimeError as e:
+        errores.append(f"online_followers: {e}")
+
+    historial = [h for h in previo.get("historial", []) if h.get("fecha") != hoy]
+    historial.append({"fecha": hoy, "seguidores": cuenta.get("followers_count"), "siguiendo": cuenta.get("follows_count"),
+                      "posteos": cuenta.get("media_count"), **{k: v for k, v in extra.items() if v is not None}})
+    historial = sorted(historial, key=lambda h: h["fecha"])[-DIAS_HISTORIAL:]
+
+    guardar.escribir(ARCHIVO, {
+        "actualizado": guardar.ahora().isoformat(timespec="minutes"),
+        "token_desde": previo.get("token_desde") or hoy,
+        "cuenta": {k: cuenta.get(k) for k in ("username", "name", "followers_count", "follows_count", "media_count")},
+        "historial": historial,
+        "posteos": posteos,
+        "online_seguidores": online,
+        "errores": errores,
+    })
+    print(f"@{cuenta.get('username')}: {cuenta.get('followers_count')} seguidores, {len(posteos)} posteos. Avisos: {len(errores)}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as e:  # que el panel se entere si la llave venció
+        previo = guardar.leer(ARCHIVO, {})
+        previo["error_llave"] = f"{guardar.ahora():%Y-%m-%d}: {e}"
+        guardar.escribir(ARCHIVO, previo)
+        print("ERROR:", e)
+        sys.exit(0)

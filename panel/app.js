@@ -87,6 +87,7 @@ async function cargar() {
     estado.ba = ba;
     estado.manualesBot = manuales.pendientes || [];
     // multideportivos que suma solo la tarea mensual (data/multideportivos-auto.json): aparecen como cargados a mano
+    estado.igStats = await bajarJSON("ig-stats.json").catch(() => null);
     estado.multiAuto = (await bajarJSON("multideportivos-auto.json").catch(() => ({}))).pendientes || [];
     estado.medalleros = medalleros;
     estado.doc = doc; estado.corrida = corrida;
@@ -729,17 +730,18 @@ function dibujar() {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" ? "" : eventosDe(t, false).length;
+    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" || t === "numeros" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
-  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "web";
+  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "web" || estado.tab === "numeros";
 
   const lista = $("#lista");
   lista.innerHTML = "";
-  lista.classList.remove("modo-multi", "modo-graficas", "modo-web");
+  lista.classList.remove("modo-multi", "modo-graficas", "modo-web", "modo-numeros");
   if (estado.tab === "graficas") return window.Graficas?.dibujar(lista);
   if (estado.tab === "web") return window.Web?.dibujar(lista);
+  if (estado.tab === "numeros") return window.Numeros?.dibujar(lista, estado.igStats);
   if (estado.tab === "radar") return dibujarRadar(lista);
   if (estado.tab === "noticias") return dibujarNoticias(lista);
   if (estado.tab === "clasif") return dibujarClasif(lista);
