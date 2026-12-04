@@ -957,10 +957,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/12/04/keelboat-ssl-gold-cup-1-8-finals-back-on-schedule-in-the-rio-rain",
+       "href": "https://www.sailweb.co.uk/2026/12/04/keelboat-ssl-gold-cup-1-8-finals-back-on-schedule-in-the-rio-rain"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Tras las 2 primeras regatas de 8vos, Argentina suma 4 puntos (2 y 2) y es 3° del Grupo D, empatada con Tailandia; lidera Francia con 8 y Uruguay tiene 1"
+       "t": "Tras las 2 primeras regatas de 8vos (jueves 3/12), Argentina fue 3° en las dos y suma 4 puntos; lidera Francia con 8 (ganó las dos)"
       }
      ]
     },
@@ -1151,7 +1163,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "c91f92a657",
+   "version": "01827a75ca",
    "publicado_en_doc": false,
    "visto": "2026-12-04"
   },
@@ -2528,6 +2540,44 @@
    "terminado_desde": "2026-11-29",
    "visto": "2026-12-01"
   },
+  "5a857672acf5": {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS (1 al 6 de diciembre)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
+   "fechas": "1 al 6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Nicolás Quintero en Slalom Gigante y Tiziano Gravier en Descenso, Super-G y Slalom Gigante"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "4329b034"
+   ],
+   "id": "5a857672acf5",
+   "version": "f473964ba6",
+   "publicado_en_doc": false,
+   "visto": "2026-12-04"
+  },
   "62a1f09b395b": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN GURGL, AUSTRIA",
    "deporte": "ESQUÍ ALPINO",
@@ -3335,13 +3385,45 @@
        "t": "Nolan Seal fue 4° en el Beach Sprint Máster 30-35"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.noticiasnet.com.ar/noticias/2026/12/04/238163-es-de-viedma-y-se-metio-en-el-top-10-en-el-mundial-de-salvamento-deportivo",
+       "href": "https://www.noticiasnet.com.ar/noticias/2026/12/04/238163-es-de-viedma-y-se-metio-en-el-top-10-en-el-mundial-de-salvamento-deportivo"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Juveniles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo juvenil (con Juan Cabello) fue 9° en el SERC (Simulated Emergency Response Competition) con 227.70 puntos"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "8466d36a"
    ],
    "id": "7749c05218ce",
-   "version": "e839f220b8",
+   "version": "9ce6e7a0d8",
    "publicado_en_doc": false,
    "visto": "2026-12-04"
   },
@@ -3419,7 +3501,7 @@
    "deporte": "PARA BÁDMINTON",
    "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
    "fechas": null,
-   "etiqueta": "publicable",
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -3670,15 +3752,105 @@
        "t": " tras caer en semis"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://prensamercosur.org/2026/12/03/paraguay-aluno-da-escola-paralimpica-conquista-duas-medalhas-em-sul-americano-de-badminton-no-paraguai/",
+       "href": "https://prensamercosur.org/2026/12/03/paraguay-aluno-da-escola-paralimpica-conquista-duas-medalhas-em-sul-americano-de-badminton-no-paraguai/"
+      },
+      {
+       "t": " (Resultados SH6)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Más resultados",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Casini ("
+      },
+      {
+       "t": "https://www.instagram.com/martincasini20/",
+       "href": "https://www.instagram.com/martincasini20/"
+      },
+      {
+       "t": ") logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en el dobles mixto SH6 junto a Andrea Montoya (PER), tras perder la final vs Gabriel Batista da Costa y Kauyne Luz (BRA) por 22-20 y 21-19"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pablo Cinti logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en el dobles SL3-SU5 junto a André Luiz Vieira (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El dobles masculino SH6 de Jonatan Mattos y Martín Casini fue de exhibición (le ganaron a Gabriel Batista da Costa y Faltino Saraiva Damasceno por 2-1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jonatan Mattos y Micaela Delgado Rivero perdieron en el dobles mixto SH6 vs Batista da Costa y Kauyne Luz (BRA) por 21-15 y 21-15. Mauro Juárez perdió en singles SH6 vs Batista da Costa por 21-7 y 21-6"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar el singles de Jonatan Mattos: Prensa Mercosur lo da como campeón y Intermix FM como \"doble subcampeón sudamericano\" "
+      },
+      {
+       "t": "https://intermixfm.com.ar/parabadminton-jonatan-mattos-se-corono-doble-subcampeon-sudamericano/",
+       "href": "https://intermixfm.com.ar/parabadminton-jonatan-mattos-se-corono-doble-subcampeon-sudamericano/"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "eb07ac63",
     "08685880",
-    "20036d83"
+    "20036d83",
+    "96bb3dba"
    ],
    "id": "78b397fb3996",
-   "version": "dbd183fd3d",
+   "version": "93e75f136e",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
    "visto": "2026-12-04"
@@ -5685,10 +5857,31 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml",
+       "href": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml"
+      },
+      {
+       "t": " (Día y horario)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos vs España (día y horario a confirmar)",
+       "t": "4tos vs España",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos vs España el lunes 7/12 a las 9:30hs",
        "b": true
       }
      ]
@@ -5736,7 +5929,7 @@
     }
    ],
    "id": "da9041c32bff",
-   "version": "62f7d50b71",
+   "version": "e0f804c947",
    "publicado_en_doc": false,
    "visto": "2026-12-04"
   },
@@ -6376,10 +6569,70 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.neuquenalinstante.com.ar/noticias/2026/12/03/149672-medalla-de-bronce-para-equipo-neuquino-de-rafting-en-brasil",
+       "href": "https://www.neuquenalinstante.com.ar/noticias/2026/12/03/149672-medalla-de-bronce-para-equipo-neuquino-de-rafting-en-brasil"
+      },
+      {
+       "t": " (Resultados Patagonia Team)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Patagonia Team (Aluminé, Neuquén)",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan los resultados de los argentinos (la página de resultados no se pudo leer desde acá)"
+       "t": "Matías Cordero, Denis Gelves, Mauro Solano y Sebastián Contreras lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en RX (Head to head), tras ganarle a Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue 4° en Sprint. En Slalom tuvo una penalización que lo dejó afuera de la pelea por el podio"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Terminó 4° en la clasificación general y fue el 2° país, detrás de tres equipos de Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Próximo objetivo: Mundial de Rafting en Turquía, del 25 al 28 de agosto de 2027"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar la categoría y si compitieron otros equipos argentinos"
       }
      ]
     }
@@ -6389,7 +6642,7 @@
     "3cd28f37"
    ],
    "id": "ed73ab76c383",
-   "version": "3e00998d9b",
+   "version": "e99db9479a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
    "visto": "2026-12-04"

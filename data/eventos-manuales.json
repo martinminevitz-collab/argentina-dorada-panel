@@ -242,6 +242,30 @@
    "creado_en": "2026-11-23T15:51:30.297866+00:00"
   },
   {
+   "ref": "e5b34f6a",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "Clavados",
+   "titulo": "Copa CONSADA",
+   "fechas": "23 al 28/11",
+   "lugar": "Joao Pessoa, Brasil",
+   "detalle": "Trampolin 1m Femenino Senior:\nAzul Chiorazzo (@azulchiorazzo) logró la medalla **PLATEADA** con un puntaje de 221.50",
+   "link": "https://www.instagram.com/consadaoficial/",
+   "creado_en": "2026-11-27T14:52:52.739389+00:00"
+  },
+  {
+   "ref": "fd34bcf0",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "Patinaje artístico sobre hielo",
+   "titulo": "Copa de México y Open de México",
+   "fechas": "22 al 28/11",
+   "lugar": "México",
+   "detalle": "Luana Beltran (@luanatheartist) logró la medalla **DORADA** en el Solo Ice Dance del Open\n\nEn la copa compiten Stefaniia Soloveva (@soloveva_s__) y Lola Ocampo (@lolaocampoo). Están compitiendo en el programa corto y el 28 compiten en el programa largo",
+   "link": "https://femepashidi.com.mx/resultados/mexcu2026/",
+   "creado_en": "2026-11-28T00:35:02.891039+00:00"
+  },
+  {
    "ref": "6c1daca5",
    "seccion": "resultados",
    "estado": "publicable",
@@ -266,88 +290,16 @@
    "creado_en": "2026-12-01T01:57:55.407001+00:00"
   },
   {
-   "ref": "8c4e975b",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Padel",
-   "titulo": "Final - America Padel Cup",
-   "fechas": "17 al 19/12",
-   "lugar": "Premium APA Center, Buenos Aires",
-   "detalle": "La final es vs Brasil",
-   "link": null,
-   "creado_en": "2026-12-04T02:13:15.376235+00:00"
-  },
-  {
-   "ref": "4329b034",
+   "ref": "5e2d5ab6",
    "seccion": "resultados",
    "estado": "en_curso",
-   "deporte": "Esquí alpino",
-   "titulo": "Copa del Mundo",
-   "fechas": "01 al 06/12",
-   "lugar": "Beaver Creek, Estados Unidos",
-   "detalle": "Compiten: Nicolás Quintero en Giant Slalom y Tiziano Gravier en Downhill, Super-G y Giant Slalom",
-   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
-   "creado_en": "2026-12-04T02:15:49.113587+00:00"
-  },
-  {
-   "ref": "6ec31c5c",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Esquí alpino",
-   "titulo": "Copa Europea",
-   "fechas": "05 al 06/12",
-   "lugar": "Mayrhofer / Hippach, Austria",
-   "detalle": "Compite: Francesca baruzzi en Slalom y Giant Slalom",
-   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
-   "creado_en": "2026-12-04T02:18:03.300466+00:00"
-  },
-  {
-   "ref": "8d28cda9",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Esquí alpino",
-   "titulo": "Nor-AM",
-   "fechas": "07 al 10/12",
-   "lugar": "Copper Mountain Resort, Estados Unidos",
-   "detalle": "Compiten: Tiziano Gravier en Downhill y Super-G, Nicole Begue en Downhill y Super-G y Nicolás Quintero en Downhill y Super-G",
-   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027",
-   "creado_en": "2026-12-04T02:20:02.470911+00:00"
-  },
-  {
-   "ref": "9681f15d",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Esquí cross country",
-   "titulo": "Copa del Mundo",
-   "fechas": "04 al 06/12",
-   "lugar": "Trondheim, Noruega",
-   "detalle": "Compite: Franco Dal Farra",
-   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
-   "creado_en": "2026-12-04T02:21:32.634896+00:00"
-  },
-  {
-   "ref": "a1a7b41c",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Esquí cross country",
-   "titulo": "FESA - CUP",
-   "fechas": "04 al 06/12",
-   "lugar": "Goms, Suiza",
-   "detalle": "Compiten: Agustina Groetzner, Nahiara Díaz González y Mateo Sauma",
-   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
-   "creado_en": "2026-12-04T02:22:54.360047+00:00"
-  },
-  {
-   "ref": "de6eeb9d",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Baseball 5",
-   "titulo": "Mundial",
-   "fechas": "08 al 13/12",
-   "lugar": "San Juan, Puerto Rico",
-   "detalle": "Primera vez que Argentina compité y es la tercera edición.\nEstará en el Grupo B con Francia, Kenia y Tailandia.\nEl equipo está conformado por: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodriguez y Luca Annovazzi.",
-   "link": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
-   "creado_en": "2026-12-04T11:58:44.153727+00:00"
+   "deporte": "Esgrima",
+   "titulo": "Grand Prix de Sable",
+   "fechas": "03 al 05/12",
+   "lugar": "Orleans, Francia",
+   "detalle": "Femenino:\nCandela Belen Espinosa Veloso terminó con récord 2-4 en la fase de grupos\nCatalina Borrelli terminó con récord 3-3 en la fase de grupos, despues en los cruces le ganó a Louise Klein (FRA) por 15-13, despues a Jolien Corteyn (BEL) por 15-11  y está en Tabla de 64\nAlicia Perroni terminó con récord 3-3 en la fase de grupos y perdió en Tabla de 128 vs Jiayi Wei (CHN) por 15-11\n\nMasculino:\nPietro Jose Di Martino terminó la fase de grupos con récord de 3-3\nJuan Bacha está compitiendo ahora.",
+   "link": "https://www.fencingtimelive.com/tournaments/eventSchedule/30D42C98A88346069A5DD33634E5A4D6#today",
+   "creado_en": "2026-12-04T12:17:57.455734+00:00"
   }
  ]
 }
