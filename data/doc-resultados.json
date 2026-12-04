@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-03T23:19-03:00",
+ "leido": "2026-12-04T01:20-03:00",
  "actualizado_doc": "03/12/2026 22:55",
  "eventos": [
   {
@@ -1939,7 +1939,8 @@
    "id": "2c66086da0a9",
    "version": "7b9b49e7e1",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29"
+   "terminado_desde": "2026-11-29",
+   "vencido": true
   },
   {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
@@ -2060,7 +2061,8 @@
    "id": "4fbf664ae03e",
    "version": "dee2c7f29b",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29"
+   "terminado_desde": "2026-11-29",
+   "vencido": true
   },
   {
    "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
@@ -2201,7 +2203,8 @@
    "id": "f3cfad5fd630",
    "version": "5bc2aefd8c",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29"
+   "terminado_desde": "2026-11-29",
+   "vencido": true
   },
   {
    "titulo": "POOL - MUNDIAL JUVENIL DE BOLA 9 EN SAN ANTONIO, ESTADOS UNIDOS",

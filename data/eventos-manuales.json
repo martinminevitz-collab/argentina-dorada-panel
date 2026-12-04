@@ -300,6 +300,42 @@
    "detalle": "Compite: Francesca baruzzi en Slalom y Giant Slalom",
    "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
    "creado_en": "2026-12-04T02:18:03.300466+00:00"
+  },
+  {
+   "ref": "8d28cda9",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí alpino",
+   "titulo": "Nor-AM",
+   "fechas": "07 al 10/12",
+   "lugar": "Copper Mountain Resort, Estados Unidos",
+   "detalle": "Compiten: Tiziano Gravier en Downhill y Super-G, Nicole Begue en Downhill y Super-G y Nicolás Quintero en Downhill y Super-G",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027",
+   "creado_en": "2026-12-04T02:20:02.470911+00:00"
+  },
+  {
+   "ref": "9681f15d",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "Copa del Mundo",
+   "fechas": "04 al 06/12",
+   "lugar": "Trondheim, Noruega",
+   "detalle": "Compite: Franco Dal Farra",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
+   "creado_en": "2026-12-04T02:21:32.634896+00:00"
+  },
+  {
+   "ref": "a1a7b41c",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "FESA - CUP",
+   "fechas": "04 al 06/12",
+   "lugar": "Goms, Suiza",
+   "detalle": "Compiten: Agustina Groetzner, Nahiara Díaz González y Mateo Sauma",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
+   "creado_en": "2026-12-04T02:22:54.360047+00:00"
   }
  ]
 }

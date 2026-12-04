@@ -162,6 +162,14 @@
    "tipo": "dato",
    "texto": "[NOTICIA] {\"deporte\":\"Karate\",\"titulo\":\"Nuevos deportes para Lima 2027\",\"link\":\"https://www.instagram.com/p/DgfF8arhA4Z/?fqnt=dzA3bTFmdGpwemNv\",\"resumen\":\"Se suman el Poomsae, el Kata y la Paleta Fronton\"}",
    "creado_en": "2026-12-03T20:36:51.524263+00:00"
+  },
+  {
+   "id": "74108c69-cc71-43d2-ae2d-dd5fe6bd024c",
+   "evento_id": "noticia:mx8d7yi2",
+   "evento_titulo": "Americas Para Sports Awards",
+   "tipo": "dato",
+   "texto": "[NOTICIA] {\"deporte\":\"Multideporte\",\"titulo\":\"Americas Para Sports Awards\",\"link\":\"https://www.instagram.com/paralympicsapc/\",\"resumen\":\"Argentinos nominados:\\n**BEST SOLO PERFORMANCE en Valledupar 2026**\\nLeandro Ambrossi - Ciclismo \\nElizabeth Noriega - Natacion\\n\\n**BEST TEAM PERFORMANCE en Valledupar 2026**\\nLos Murcielagos\\nSeleccion femenina de voley sentado \\n\\n**BEST SOLO PERFORMANCE en Chile 2025**\\nMateo Sepulveda - Atletismo\\nSofía Mendina - Boccia\\n\\n**BEST TEAM PERFORMANCE en Chile 2025**\\nEquipo femenino de basquet en silla de ruedas 3x3\\nSeleccion de fútbol CP\"}",
+   "creado_en": "2026-12-04T02:29:24.31966+00:00"
   }
  ]
 }
