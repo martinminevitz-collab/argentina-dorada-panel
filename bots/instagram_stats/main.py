@@ -56,22 +56,35 @@ def main():
     errores = []
     hoy = guardar.ahora().strftime("%Y-%m-%d")
 
-    cuenta, ultimo = None, None
-    for host in HOSTS:
-        API = host
+    cuenta, ig = None, "me"
+    campos = "username,name,followers_count,follows_count,media_count"
+    if not token.startswith("EAA"):  # llave de Instagram
+        cuenta = pedir("me", token, fields="user_id," + campos)
+    else:  # llave de Facebook ("Unified login"): buscar la cuenta de Instagram a la que da acceso
+        API = HOSTS[1]
+        caminos = [
+            ("me", "instagram_business_account{id}", lambda d: [d.get("instagram_business_account", {}).get("id")]),
+            ("me/accounts", "instagram_business_account{id}", lambda d: [x.get("instagram_business_account", {}).get("id") for x in d.get("data", [])]),
+            ("me/businesses", "instagram_business_accounts{id},owned_instagram_accounts{id}", lambda d: [y.get("id") for x in d.get("data", []) for k in ("instagram_business_accounts", "owned_instagram_accounts") for y in x.get(k, {}).get("data", [])]),
+        ]
+        for ruta, f, sacar in caminos:
+            try:
+                ids = [i for i in sacar(pedir(ruta, token, fields=f)) if i]
+                print(ruta, "→", len(ids), "cuentas de Instagram")
+                if ids:
+                    ig = ids[0]
+                    break
+            except RuntimeError as e:
+                print(ruta, "→", e)
         try:
-            cuenta = pedir("me", token, fields="user_id,username,name,followers_count,follows_count,media_count")
-            print("Conectado con", host)
-            break
+            cuenta = pedir(ig, token, fields=campos)
         except RuntimeError as e:
-            ultimo = e
-            print(host, "→", e)
-    if cuenta is None:
-        raise RuntimeError(f"{ultimo} (llave que empieza con {token[:3]!r}, {len(token)} letras)")
+            raise RuntimeError(f"No encontré la cuenta de Instagram con esta llave: {e}")
+    print("Conectado:", API)
 
     # posteos con sus números
     posteos = []
-    d = pedir("me/media", token, fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=50)
+    d = pedir(f"{ig}/media", token, fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count", limit=50)
     while True:
         posteos += d.get("data", [])
         sig = d.get("paging", {}).get("next")  # el link "next" ya trae la llave
@@ -86,13 +99,13 @@ def main():
     # alcance de la cuenta de ayer y horario de los seguidores (si Instagram lo da)
     extra = {}
     try:
-        d = pedir("me/insights", token, metric="reach,views,profile_views,accounts_engaged", period="day", metric_type="total_value")
+        d = pedir(f"{ig}/insights", token, metric="reach,views,profile_views,accounts_engaged", period="day", metric_type="total_value")
         extra = {x["name"]: x.get("total_value", {}).get("value") for x in d.get("data", [])}
     except RuntimeError as e:
         errores.append(f"cuenta: {e}")
     online = previo.get("online_seguidores")
     try:
-        d = pedir("me/insights", token, metric="online_followers", period="lifetime")
+        d = pedir(f"{ig}/insights", token, metric="online_followers", period="lifetime")
         vals = (d.get("data") or [{}])[0].get("values") or []
         if vals and vals[-1].get("value"):
             online = vals[-1]["value"]
