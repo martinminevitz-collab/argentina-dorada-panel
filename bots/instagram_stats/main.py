@@ -13,6 +13,7 @@ import requests
 from bots.comun import guardar
 
 API = "https://graph.instagram.com"
+HOSTS = ["https://graph.instagram.com", "https://graph.facebook.com/v24.0"]  # la llave nueva ("Unified login") puede ser de uno u otro
 ARCHIVO = guardar.DATA / "ig-stats.json"
 MAX_POSTEOS = 100          # últimos posteos que se miran
 DIAS_HISTORIAL = 400       # cuántos días de seguidores se guardan
@@ -45,7 +46,9 @@ def insights_posteo(mid, token, errores):
 
 
 def main():
-    token = os.environ.get("IG_TOKEN", "").strip()
+    global API
+    token = os.environ.get("IG_TOKEN", "").strip().strip('"').strip("'").replace(" ", "").replace("\n", "")
+    print(f"Llave: empieza con {token[:3]!r}, {len(token)} letras")  # solo para diagnóstico, no muestra la llave
     if not token:
         print("Falta el secreto IG_TOKEN: no hago nada.")
         return 0
@@ -53,7 +56,18 @@ def main():
     errores = []
     hoy = guardar.ahora().strftime("%Y-%m-%d")
 
-    cuenta = pedir("me", token, fields="user_id,username,name,followers_count,follows_count,media_count")
+    cuenta, ultimo = None, None
+    for host in HOSTS:
+        API = host
+        try:
+            cuenta = pedir("me", token, fields="user_id,username,name,followers_count,follows_count,media_count")
+            print("Conectado con", host)
+            break
+        except RuntimeError as e:
+            ultimo = e
+            print(host, "→", e)
+    if cuenta is None:
+        raise RuntimeError(f"{ultimo} (llave que empieza con {token[:3]!r}, {len(token)} letras)")
 
     # posteos con sus números
     posteos = []
