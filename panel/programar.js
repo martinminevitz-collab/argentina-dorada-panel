@@ -18,6 +18,16 @@
     const man = new Date(hoy16); man.setDate(man.getDate() + 1); return man;
   }
 
+  // Instagram solo acepta imágenes en JPG (máx. 8 MB): las PNG del panel se pasan a JPG antes de subir
+  async function aJPG(f) {
+    if (!f.type.startsWith("image") || f.type === "image/jpeg") return f;
+    const bmp = await createImageBitmap(f);
+    const c = document.createElement("canvas"); c.width = bmp.width; c.height = bmp.height;
+    const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(bmp, 0, 0);
+    const blob = await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.92));
+    return new File([blob], f.name.replace(/\.\w+$/, "") + ".jpg", { type: "image/jpeg" });
+  }
+
   function abrir({ archivos, formato = "feed", texto = "" }) {
     const hayVideo = archivos.some((f) => f.type.startsWith("video"));
     const tipoInicial = formato === "story" ? "historia" : archivos.length === 1 && hayVideo ? "reel" : "feed";
@@ -55,8 +65,9 @@
       const boton = ev.submitter; boton.disabled = true;
       const id = crypto.randomUUID(), subidos = [];
       try {
-        for (const [i, a] of archivos.entries()) {
+        for (const [i, original] of archivos.entries()) {
           msj.textContent = `Subiendo ${i + 1} de ${archivos.length}…`;
+          const a = await aJPG(original);
           const ext = (a.name.split(".").pop() || (a.type.includes("png") ? "png" : "mp4")).toLowerCase();
           const ruta = `${id}/${dos(i + 1)}.${ext}`;
           await Base.subirProgramado(ruta, a);
