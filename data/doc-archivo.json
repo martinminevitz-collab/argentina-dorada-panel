@@ -1,254 +1,6 @@
 {
  "_nota": "Resultados vistos en el Doc en los últimos 5 días (incluye los ya publicados que el agente sacó).",
  "eventos": {
-  "088209cc961e": {
-   "titulo": "TENIS DE MESA ADAPTADO - CAMPEONATO MUNDIAL EN PATTAYA, TAILANDIA",
-   "deporte": "TENIS DE MESA ADAPTADO",
-   "evento": "CAMPEONATO MUNDIAL EN PATTAYA, TAILANDIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ittf.com/tournament/3258/WorldParaChampionships_Pattaya2026",
-       "href": "https://www.ittf.com/tournament/3258/WorldParaChampionships_Pattaya2026"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://paradeportes.com/tenis-de-mesa-adaptado-argentina-se-despidio-del-campeonato-mundial-en-tailandia/",
-       "href": "https://paradeportes.com/tenis-de-mesa-adaptado-argentina-se-despidio-del-campeonato-mundial-en-tailandia/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina terminó su participación el 19/11. Constanza Garrone y Giselle Muñoz llegaron a 4tos de final"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Individual",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Constanza Garrone (C2) le ganó a María Fernanda Chávez (VEN) y perdió en 4tos vs Su Yeon Seo (KOR)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Giselle Muñoz (C7) le ganó a Shan Jiang (CHN) y perdió en 4tos vs Kelly van Zon (NED)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gabriel Copola (C3) le ganó en 16avos a Thomas Brüchle (GER) y perdió en la ronda siguiente vs Florian Merrien (FRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Eithan Skliarsky (C9) perdió en su debut vs Lucas Didier (FRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gabriel Copola y Constanza Garrone le ganaron a Junjian Chen / Lisa Di Toro (AUS) y después perdieron vs Welder Camargo / Marliane Amaral (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Giselle Muñoz y Eithan Skliarsky perdieron en su primer partido vs Piotr Grudzień / Karolina Pęk (POL)"
-      }
-     ]
-    }
-   ],
-   "id": "088209cc961e",
-   "version": "a2d0a97f1b",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
-  },
-  "08cc43ed292e": {
-   "titulo": "RACQUETBALL - MILE HIGH OPEN EN DENVER, ESTADOS UNIDOS",
-   "deporte": "RACQUETBALL",
-   "evento": "MILE HIGH OPEN EN DENVER, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 19 al 21/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://enard.org.ar/agenda_noviembre_2026-2-2-2-2-2-2-2-2/",
-       "href": "https://enard.org.ar/agenda_noviembre_2026-2-2-2-2-2-2-2-2/"
-      },
-      {
-       "t": " (Agenda ENARD)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.r2sports.com/website/event-website.asp?TID=54381",
-       "href": "https://www.r2sports.com/website/event-website.asp?TID=54381"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María José Vargas le ganó la final a Valeria Centellas por 15-7 y 15-6 y se consagró "
-      },
-      {
-       "t": "CAMPEONA",
-       "b": true
-      },
-      {
-       "t": " del Mile High Open. Centellas fue "
-      },
-      {
-       "t": "SUBCAMPEONA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María José Vargas y Valeria Centellas le ganaron en 4tos a Reyes Pérez / Aldana (GUA) por 15-9 y 15-4 y llegaron a la final vs Herrera / Martínez (MEX/GUA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Méndez y Brenda Laime (COL) perdieron en 4tos vs Manilla / Andersen (USA) por 15-4, 11-15 y 11-3"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DgI6dxtIBHl/",
-       "href": "https://www.instagram.com/p/DgI6dxtIBHl/"
-      },
-      {
-       "t": " (Resultado final, ENARD)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María José Vargas y Valeria Centellas lograron la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " tras perder la final vs Herrera / Martínez (MEX/GUA)"
-      }
-     ]
-    }
-   ],
-   "id": "08cc43ed292e",
-   "version": "c5cbfdef85",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
-  },
   "0acb5e93acfa": {
    "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
    "deporte": "GIMNASIA ARTÍSTICA",
@@ -644,43 +396,23 @@
    "version": "566ca02b52",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-01",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
-  "1683acdc480f": {
-   "titulo": "PICKLEBALL - CAMPEONATO SUDAMERICANO EN CARMELO, URUGUAY",
-   "deporte": "PICKLEBALL",
-   "evento": "CAMPEONATO SUDAMERICANO EN CARMELO, URUGUAY",
-   "fechas": null,
-   "etiqueta": "publicable",
+  "18966b3a208e": {
+   "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA (3 al 5 de diciembre)",
+   "deporte": "ESGRIMA",
+   "evento": "GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+   "fechas": "3 al 5 de diciembre",
+   "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 17 al 22/11. Fue el 1° Sudamericano de Pickleball"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.sudamericanodepickleball.com/cronograma",
-       "href": "https://www.sudamericanodepickleball.com/cronograma"
-      },
-      {
-       "t": " (Cronograma)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lagaceta.com.ar/nota/1163739/deportes/argentina-hizo-podio-todas-categorias-primer-sudamericano-selecciones-pickleball.html",
-       "href": "https://www.lagaceta.com.ar/nota/1163739/deportes/argentina-hizo-podio-todas-categorias-primer-sudamericano-selecciones-pickleball.html"
+       "t": "https://www.fencingtimelive.com/tournaments/eventSchedule/30D42C98A88346069A5DD33634E5A4D6#today",
+       "href": "https://www.fencingtimelive.com/tournaments/eventSchedule/30D42C98A88346069A5DD33634E5A4D6#today"
       },
       {
        "t": " (Resultados)"
@@ -688,18 +420,10 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina hizo podio en las tres categorías de la Copa de Países"
-      }
-     ]
-    },
-    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "OPEN",
+       "t": "Sable Femenino",
        "b": true
       }
      ]
@@ -708,7 +432,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Mariela Coien, Sofia Andino, Lupe Ubeda, Jesica Orseli, Nicolas Yannuzzi, Fernando Zurita, Tomás Alaimo y Martín Petagna"
+       "t": "Candela Belén Espinosa Veloso terminó con récord 2-4 en la fase de grupos"
       }
      ]
     },
@@ -716,11 +440,15 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "La Selección logró la medalla de "
-      },
+       "t": "Catalina Borrelli terminó con récord 3-3 en la fase de grupos, después en los cruces le ganó a Louise Klein (FRA) por 15-13 y a Jolien Corteyn (BEL) por 15-11 y está en Tabla de 64"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
       {
-       "t": "BRONCE",
-       "b": true
+       "t": "Alicia Perroni terminó con récord 3-3 en la fase de grupos y perdió en Tabla de 128 vs Jiayi Wei (CHN) por 15-11"
       }
      ]
     },
@@ -731,7 +459,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "SENIOR",
+       "t": "Sable Masculino",
        "b": true
       }
      ]
@@ -740,7 +468,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Romina Rosales, Karina Rossi, Gonzalo Valdez, Patricio Bertero, Marcelo Galati y Mariano Garcia Malbrán"
+       "t": "Pietro José Di Martino terminó la fase de grupos con récord de 3-3"
       }
      ]
     },
@@ -748,130 +476,37 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "La Selección logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " tras perder una final muy ajustada vs Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "JUNIOR",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ana Lombardo, Sara Marcos, Luana Galati, Joaquin Bertainam Thiago Balmaceda y Martino De Santis"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La Selección logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras superar a Colombia"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Abierto Sudamericano (individual y parejas, del 18 al 20/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lagaceta.com.ar/nota/1163578/deportes/ocho-tucumanos-participaron-primer-abierto-sudamericano-pickleball-argentina-termino-segunda-medallero.html",
-       "href": "https://www.lagaceta.com.ar/nota/1163578/deportes/ocho-tucumanos-participaron-primer-abierto-sudamericano-pickleball-argentina-termino-segunda-medallero.html"
-      },
-      {
-       "t": " (Medallero)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina terminó 2° en el medallero con 22 medallas: 10 "
-      },
-      {
-       "t": "DORADAS",
-       "b": true
-      },
-      {
-       "t": ", 7 "
-      },
-      {
-       "t": "PLATEADAS",
-       "b": true
-      },
-      {
-       "t": " y 5 de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " (Brasil fue 1° con 34)"
+       "t": "Compite también Juan Bacha"
       }
      ]
     }
    ],
    "refs_panel": [
-    "fe2c6321",
-    "0f07c2d0"
+    "5e2d5ab6"
    ],
-   "id": "1683acdc480f",
-   "version": "8e48d816b2",
+   "id": "18966b3a208e",
+   "version": "894820cb56",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
-  "221c34045158": {
-   "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (2DA FECHA) EN PUNTA ROCAS, PERU",
-   "deporte": "SURF",
-   "evento": "SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (2DA FECHA) EN PUNTA ROCAS, PERU",
-   "fechas": null,
-   "etiqueta": "mas_info",
+  "208855783ac0": {
+   "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA (4 al 6 de diciembre)",
+   "deporte": "ESQUÍ CROSS COUNTRY",
+   "evento": "COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
+   "fechas": "4 al 6 de diciembre",
+   "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Se corrió del 19 al 22/11"
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
       }
      ]
     },
@@ -879,16 +514,56 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan surfistas argentinos y resultados"
+       "t": "Compite Franco Dal Farra"
       }
      ]
     }
    ],
-   "id": "221c34045158",
-   "version": "a19ab65b4f",
+   "refs_panel": [
+    "9681f15d"
+   ],
+   "id": "208855783ac0",
+   "version": "9c9d91a62a",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
+  },
+  "23e04b456646": {
+   "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
+   "deporte": "PENTATLÓN MODERNO",
+   "evento": "CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
+   "fechas": "3 al 5 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.uipmworld.org/event/2026-panamerican-norceca-championships-u13-u15-u17-u19-junior",
+       "href": "https://www.uipmworld.org/event/2026-panamerican-norceca-championships-u13-u15-u17-u19-junior"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Catalina Serio y Valdir Fernández"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "38925d18"
+   ],
+   "id": "23e04b456646",
+   "version": "e305aaac3d",
+   "publicado_en_doc": false,
+   "visto": "2026-12-05"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL (2 al 13 de diciembre)",
@@ -973,6 +648,26 @@
      "partes": [
       {
        "t": "Tras las 2 primeras regatas de 8vos (jueves 3/12), Argentina fue 3° en las dos y suma 4 puntos; lidera Francia con 8 (ganó las dos)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultados actualizados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras 3 regatas de 8vos, Argentina va 2° del Grupo D con 8 puntos (Francia 9, Tailandia 6 y Uruguay 4)"
       }
      ]
     },
@@ -1163,9 +858,9 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "01827a75ca",
+   "version": "efcded18fe",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "2c66086da0a9": {
    "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ",
@@ -1396,345 +1091,6 @@
    "terminado_desde": "2026-11-29",
    "visto": "2026-12-03"
   },
-  "350ac4239230": {
-   "titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
-   "deporte": "GIMNASIA ARTÍSTICA",
-   "evento": "CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 17 al 23/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://consugi.consugisoft.com/Artistica/151?subdivision=1&categoria=SENIOR&ver=resultados&concurso=I&modalidad=SUELO&genero=MASCULINO",
-       "href": "https://consugi.consugisoft.com/Artistica/151?subdivision=1&categoria=SENIOR&ver=resultados&concurso=I&modalidad=SUELO&genero=MASCULINO"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://consugi.com/",
-       "href": "https://consugi.com/"
-      },
-      {
-       "t": " (CONSUGI)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el Sudamericano Senior y Prejuvenil GAM y GAF, junto con la Copa Abierta Senior"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://lanotasj.com.ar/tres-representantes-sanjuaninos-llegan-a-la-seleccion-argentina-de-gimnasia-artistica-y-competiran-en-el-sudamericano-de-lima/",
-       "href": "https://lanotasj.com.ar/tres-representantes-sanjuaninos-llegan-a-la-seleccion-argentina-de-gimnasia-artistica-y-competiran-en-el-sudamericano-de-lima/"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentinos confirmados: Nahuel Martínez y Mariano Cornejo (Selección Mayor), Felipe Bruni y Yasmín Aispitarte"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.0223.com.ar/nota/2026-11-24-8-44-0-gimnasta-de-quilmes-se-consagro-campeona-sudamericana-con-la-seleccion-argent",
-       "href": "https://www.0223.com.ar/nota/2026-11-24-8-44-0-gimnasta-de-quilmes-se-consagro-campeona-sudamericana-con-la-seleccion-argent"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Yasmín Aizpitarte formó parte del equipo argentino que logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " por equipos y fue 4° en la final de Suelo con 12.250 (Creo que en categoría prejuvenil)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Senior Femenino (GAF)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.facebook.com/gimnasialatina/posts/-argentina-se-consagr%C3%B3-campeona-sudamericana-en-lima-2026-la-gimnasia-art%C3%ADstica-/1684112716417691/",
-       "href": "https://www.facebook.com/gimnasialatina/posts/-argentina-se-consagr%C3%B3-campeona-sudamericana-en-lima-2026-la-gimnasia-art%C3%ADstica-/1684112716417691/"
-      },
-      {
-       "t": " (Fuente)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo argentino (Rocío Saucedo, Delfina Estoco, Sira Macías, Meline Mesropian, Yasmín Aizpitarte Saravia y Fila Dalinger) logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " por equipos y se consagró "
-      },
-      {
-       "t": "CAMPEÓN SUDAMERICANO",
-       "b": true
-      },
-      {
-       "t": " (2° Brasil y 3° Perú)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Rocío Saucedo logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en el All Around con 51.050 puntos (Salto 13.000, Barras 12.700, Viga 12.700 y Suelo 12.650) y se consagró "
-      },
-      {
-       "t": "CAMPEONA SUDAMERICANA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María Delfina Estoco logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en el All Around con 50.650, empatada con Julia Coutinho (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fila Dalinger fue 4° en el All Around"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sira Macías logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en la final de Barras asimétricas"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Meline Mesropian logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en la final de Barras asimétricas"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Prejuvenil Femenino (GAF)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo argentino (Alma Viñas, Delfina Lucas, Luna Cesana, Ámbar Rial y Clara Biancotto) logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " por equipos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alma Viñas logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en el All Around y se consagró "
-      },
-      {
-       "t": "CAMPEONA SUDAMERICANA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alma Viñas logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en la final de Viga"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Clara Biancotto logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en la final de Suelo"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Senior Masculino (GAM)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo masculino logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " por equipos con 296.400 puntos, detrás de Brasil y Chile"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan los resultados individuales del equipo masculino (Nahuel Martínez, Mariano Cornejo, Felipe Bruni)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "407a3c54",
-    "f1940aaf",
-    "0f01d38c",
-    "405999e3",
-    "86741d90"
-   ],
-   "id": "350ac4239230",
-   "version": "e37793dcf2",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
-  },
   "37884a6ee621": {
    "titulo": "SKATEBOARDING - COPA DEL MUNDO EN UTSUNOMIYA, JAPÓN (fechas a confirmar)",
    "deporte": "SKATEBOARDING",
@@ -1806,248 +1162,7 @@
    "version": "318fcca2fe",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-02",
-   "visto": "2026-12-04"
-  },
-  "3f83ee1c3780": {
-   "titulo": "FÓRMULA 1 - CIERRE DE TEMPORADA CON FRANCO COLAPINTO (6 de noviembre al 6 de diciembre)",
-   "deporte": "FÓRMULA 1",
-   "evento": "CIERRE DE TEMPORADA CON FRANCO COLAPINTO",
-   "fechas": "6 de noviembre al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.formula1.com/en/racing/2026",
-       "href": "https://www.formula1.com/en/racing/2026"
-      },
-      {
-       "t": " (Calendario)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "GP de San Pablo (BRA): 6 al 8/11 (sin sprint)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.airedesantafe.com.ar/deportes/franco-colapinto-termino-13-el-gran-premio-brasil-la-formula-1-n676067",
-       "href": "https://www.airedesantafe.com.ar/deportes/franco-colapinto-termino-13-el-gran-premio-brasil-la-formula-1-n676067"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Domingo 8/11: Colapinto terminó 13° (Gasly 14°) y Alpine se quedó sin puntos. Ganó Lando Norris"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "GP de Las Vegas (USA): 19 al 21/11",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariocronica.com.ar/noticias/2026/11/20/178962-franco-colapinto-finalizo-noveno-en-la-segunda-practica-del-gran-premio-de-las-vegas",
-       "href": "https://www.diariocronica.com.ar/noticias/2026/11/20/178962-franco-colapinto-finalizo-noveno-en-la-segunda-practica-del-gran-premio-de-las-vegas"
-      },
-      {
-       "t": " (FP2)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Prácticas: sin tiempo en la FP1 (lluvia), 9° en la FP2 con 1:49.229 y 5° en la FP3 con 1:35.198"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cadena3.com/noticia/las-vegas-2026/colapinto-tuvo-una-buena-clasificacion-y-largara-noveno-en-el-gp-de-las-vegas_615350",
-       "href": "https://www.cadena3.com/noticia/las-vegas-2026/colapinto-tuvo-una-buena-clasificacion-y-largara-noveno-en-el-gp-de-las-vegas_615350"
-      },
-      {
-       "t": " (Clasificación)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sábado 21/11: Colapinto pasó la Q1 15°, fue 7° en la Q2 con 1:34.982 y terminó 10° en la Q3. Por la sanción a Oscar Piastri larga 9° (Gasly 8°). Pole para Max Verstappen"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-la-carrera-del-gran-premio-de-las-vegas-de-formula-1-en-vivo-nid22112026/",
-       "href": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-la-carrera-del-gran-premio-de-las-vegas-de-formula-1-en-vivo-nid22112026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Domingo 22/11: Colapinto terminó 6° e igualó su mejor resultado en la F1. Largó 8° (Liam Lawson no pudo largar) y llegó a estar 11° antes de recuperarse. Sumó 8 puntos: tiene 35 y es 12° del campeonato"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gasly fue 5° y Alpine sumó 18 puntos. Ganó Max Verstappen, 2° Lando Norris y 3° Oscar Piastri"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "GP de Qatar: 27 al 29/11",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://noticiasargentinas.com/deportes/colapinto-en-la-formula-1--el-cronograma-y-horarios-del-gp-de-qatar_a6b070700790b0872f313bd3f",
-       "href": "https://noticiasargentinas.com/deportes/colapinto-en-la-formula-1--el-cronograma-y-horarios-del-gp-de-qatar_a6b070700790b0872f313bd3f"
-      },
-      {
-       "t": " (Horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 27/11: FP1 a las 10:30hs y FP2 a las 14hs. Sábado 28/11: FP3 a las 11:30hs y "
-      },
-      {
-       "t": "clasificación a las 15hs",
-       "b": true
-      },
-      {
-       "t": ". "
-      },
-      {
-       "t": "Carrera el domingo 29/11 a las 13hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://noticiasargentinas.com/deportes/colapinto-en-la-formula-1--se-pone-en-marcha-la-actividad-en-el-gp-de-qatar_a6b0819d0272556b8ed75ff4f",
-       "href": "https://noticiasargentinas.com/deportes/colapinto-en-la-formula-1--se-pone-en-marcha-la-actividad-en-el-gp-de-qatar_a6b0819d0272556b8ed75ff4f"
-      },
-      {
-       "t": " (Prácticas)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 27/11: Colapinto fue 12° en la FP1 con 1:25.409 (a 2.192 de Kimi Antonelli) y 15° en la FP2 con 1:25.733. Antonelli fue el más rápido en las dos"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.analisisdigital.com.ar/deportes/2026/11/28/colapinto-clasifico-14deg-y-debera-remontar-en-qatar",
-       "href": "https://www.analisisdigital.com.ar/deportes/2026/11/28/colapinto-clasifico-14deg-y-debera-remontar-en-qatar"
-      },
-      {
-       "t": " (Clasificación)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sábado 28/11: Colapinto fue 16° en la FP3 con 1:24.300. En la clasificación pasó la Q1 16° con 1:24.274 y quedó eliminado en la Q2, 14° con 1:23.659 (a cinco décimas del 10°). Gasly larga 12°. Pole para George Russell con 1:21.695 (2° Antonelli y 3° Norris)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Carrera el domingo 29/11 a las 13hs: Colapinto larga 14°",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "GP de Abu Dabi (UAE): 4 al 6/12"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: Fox Sports, Disney+ y F1 TV "
-      },
-      {
-       "t": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-el-gran-premio-de-las-vegas-en-vivo-el-minuto-a-minuto-de-la-tercera-practica-nid20112026/",
-       "href": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-el-gran-premio-de-las-vegas-en-vivo-el-minuto-a-minuto-de-la-tercera-practica-nid20112026/"
-      }
-     ]
-    }
-   ],
-   "id": "3f83ee1c3780",
-   "version": "9e3fba6091",
-   "publicado_en_doc": false,
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
   "4fbf664ae03e": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
@@ -2576,63 +1691,7 @@
    "id": "5a857672acf5",
    "version": "f473964ba6",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
-  },
-  "62a1f09b395b": {
-   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN GURGL, AUSTRIA",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "COPA DEL MUNDO EN GURGL, AUSTRIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se corrió el sábado 21/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131581",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131581"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Slalom Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Francesca Baruzzi fue 39° en la primera manga con 53.94 y no se clasificó a la segunda (pasan las 30 mejores). Ganó Lara Colturi (ALB)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "92863303"
-   ],
-   "id": "62a1f09b395b",
-   "version": "04e935d202",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
   "6be24051b46d": {
    "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
@@ -2740,7 +1799,7 @@
    "version": "4031d48576",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "6e4c0acfdf32": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
@@ -3425,7 +2484,7 @@
    "id": "7749c05218ce",
    "version": "9ce6e7a0d8",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "78530b96ebb7": {
    "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
@@ -3501,7 +2560,7 @@
    "deporte": "PARA BÁDMINTON",
    "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -3829,31 +2888,21 @@
        "t": "Jonatan Mattos y Micaela Delgado Rivero perdieron en el dobles mixto SH6 vs Batista da Costa y Kauyne Luz (BRA) por 21-15 y 21-15. Mauro Juárez perdió en singles SH6 vs Batista da Costa por 21-7 y 21-6"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Falta confirmar el singles de Jonatan Mattos: Prensa Mercosur lo da como campeón y Intermix FM como \"doble subcampeón sudamericano\" "
-      },
-      {
-       "t": "https://intermixfm.com.ar/parabadminton-jonatan-mattos-se-corono-doble-subcampeon-sudamericano/",
-       "href": "https://intermixfm.com.ar/parabadminton-jonatan-mattos-se-corono-doble-subcampeon-sudamericano/"
-      }
-     ]
     }
    ],
    "refs_panel": [
     "eb07ac63",
     "08685880",
     "20036d83",
-    "96bb3dba"
+    "96bb3dba",
+    "834a2429",
+    "d13d8516"
    ],
    "id": "78b397fb3996",
-   "version": "93e75f136e",
+   "version": "b555b6f9a5",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "8404f3a7d334": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
@@ -4030,7 +3079,82 @@
    "version": "c4eea6a46c",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-01",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
+  },
+  "86a834f665cb": {
+   "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
+   "deporte": "FÚTBOL",
+   "evento": "AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://canalshowsport.com.ar/la-seleccion-argentina-femenina-cerro-el-ano-con-un-triunfo-en-el-clasico-rioplatense/",
+       "href": "https://canalshowsport.com.ar/la-seleccion-argentina-femenina-cerro-el-ano-con-un-triunfo-en-el-clasico-rioplatense/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Selección femenina le ganó 2-1 a Uruguay el viernes 4/12 en el Estadio Claudio Chiqui Tapia de Barracas Central (Agostina Holzheier x2, a los 18' y 25'). El gol de Uruguay llegó en el rebote de un penal de Karol Bermúdez que le atajó Solana Pereyra: la pelota pegó en Sophia Braun y entró"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue el último amistoso del año y de la gira de preparación para el Mundial Brasil 2027, después del histórico triunfo ante Alemania"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "vs Uruguay el viernes 4/12 a las 20:15hs",
+       "b": true
+      },
+      {
+       "t": " en el Estadio de Barracas Central"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Según la AFA el partido es a las 19hs "
+      },
+      {
+       "t": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central",
+       "href": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "3e10a17f",
+    "3156086f"
+   ],
+   "id": "86a834f665cb",
+   "version": "e724a9e6c2",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-05",
+   "visto": "2026-12-05"
   },
   "8732aea1ca0a": {
    "titulo": "FLAG FOOTBALL - PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
@@ -4131,34 +3255,26 @@
    "id": "8cb13c0060f3",
    "version": "9d0cbe1598",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
-  "9aac4f5ebb84": {
-   "titulo": "TENIS - BILLIE JEAN KING CUP PLAY-OFFS: JAPÓN VS ARGENTINA EN TOKIO, JAPÓN",
-   "deporte": "TENIS",
-   "evento": "BILLIE JEAN KING CUP PLAY-OFFS: JAPÓN VS ARGENTINA EN TOKIO, JAPÓN",
-   "fechas": null,
-   "etiqueta": "publicable",
+  "9038d47b7240": {
+   "titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS (4 al 6 de diciembre)",
+   "deporte": "FÓRMULA 1",
+   "evento": "GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
+   "fechas": "4 al 6 de diciembre",
+   "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó el 21 y 22/11 (hora de Japón) en el Ariake Colosseum de Tokio, superficie rápida bajo techo"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.lagaceta.com.ar/nota/1163257/deportes/billie-jean-king-cup-argentina-ultima-detalles-tokio-para-enfrentar-japon-playoffs.html",
-       "href": "https://www.lagaceta.com.ar/nota/1163257/deportes/billie-jean-king-cup-argentina-ultima-detalles-tokio-para-enfrentar-japon-playoffs.html"
+       "t": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi",
+       "href": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi"
       },
       {
-       "t": " (Equipo)"
+       "t": " (Horarios)"
       }
      ]
     },
@@ -4166,7 +3282,15 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Equipo: Justina González Daniele, Florencia Urrutia, Luciana Moyano y Sol Larraya Guidi, las cuatro debutantes. Capitana: Paola Suárez; entrenador: Mariano Hood"
+       "t": "Última fecha de la temporada para Franco Colapinto (Alpine), que viene de terminar 13° en Qatar"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 4/12: prácticas libres a las 6:30hs y a las 10hs"
       }
      ]
     },
@@ -4174,11 +3298,47 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.infobae.com/deportes/2026/11/21/japon-se-adelanto-2-0-y-argentina-esta-obligada-a-ganar-los-tres-puntos-para-clasificarse-al-grupo-mundial-i/",
-       "href": "https://www.infobae.com/deportes/2026/11/21/japon-se-adelanto-2-0-y-argentina-esta-obligada-a-ganar-los-tres-puntos-para-clasificarse-al-grupo-mundial-i/"
+       "t": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730",
+       "href": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730"
       },
       {
-       "t": " (Resultados viernes)"
+       "t": " (Práctica 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 15° en la primera práctica libre (llegó a estar 8° con 1:30.179)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html",
+       "href": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html"
+      },
+      {
+       "t": " (Práctica 2)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 12° en la segunda práctica libre"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 5/12: práctica libre a las 7:30hs y clasificación a las 11hs"
       }
      ]
     },
@@ -4186,7 +3346,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Viernes 20/11: Japón 2 - Argentina 0",
+       "t": "Carrera el domingo 6/12 a las 10hs",
        "b": true
       }
      ]
@@ -4195,80 +3355,15 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Justina González Daniele perdió vs Mai Hontama (JPN) por 7-6 (4) y 6-3"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Florencia Urrutia perdió vs Himeno Sakatsume (JPN) por 6-0 y 6-4"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/tenis/argentina-cayo-ante-japon-y-perdio-la-sexta-chance-seguida-de-ascender-a-la-elite-de-la-billie-jean-nid22112026/",
-       "href": "https://www.lanacion.com.ar/deportes/tenis/argentina-cayo-ante-japon-y-perdio-la-sexta-chance-seguida-de-ascender-a-la-elite-de-la-billie-jean-nid22112026/"
-      },
-      {
-       "t": " (Resultado final)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Sábado 21/11: Japón 4 - Argentina 0",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Justina González Daniele y Luciana Moyano perdieron el dobles vs Shuko Aoyama / Eri Hozumi (JPN) por 6-2 y 6-1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Luciana Moyano perdió vs Ena Shibahara (JPN) por 6-1 y 6-1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina no ganó ningún set en la serie. Japón se clasificó a los Qualifiers 2027 y Argentina perdió su sexta chance seguida de volver a la élite (no está ahí desde 2015)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En abril de 2027 Argentina juega la Zona Americana vs Perú, Ecuador, Chile, México, Paraguay, Guatemala y Canadá"
+       "t": "Para cerrar 11° en el Campeonato de Pilotos tiene que terminar al menos 8° y que Arvid Lindblad no sume puntos"
       }
      ]
     }
    ],
-   "id": "9aac4f5ebb84",
-   "version": "d79ffed655",
+   "id": "9038d47b7240",
+   "version": "b549b3c145",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
   "a3a1e029406d": {
    "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
@@ -4446,281 +3541,6 @@
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-04"
   },
-  "a4a04cccb1b7": {
-   "titulo": "BÁDMINTON - GUATEMALA INTERNATIONAL SERIES EN CIUDAD DE GUATEMALA, GUATEMALA",
-   "deporte": "BÁDMINTON",
-   "evento": "GUATEMALA INTERNATIONAL SERIES EN CIUDAD DE GUATEMALA, GUATEMALA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 17 al 22/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://bwfbadminton.com/tournament/5755/guatemala-international-series-2026/draws/",
-       "href": "https://bwfbadminton.com/tournament/5755/guatemala-international-series-2026/draws/"
-      },
-      {
-       "t": " (Cuadros)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.badmintonpanam.org/pan-am-athletes-shine-at-guatemala-international-series-2026/",
-       "href": "https://www.badmintonpanam.org/pan-am-athletes-shine-at-guatemala-international-series-2026/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compitieron Nicolás Oliva, Santiago Otero, Iona Gualdi y Ailén Oliva. Argentina se llevó 4 medallas"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Iona Gualdi y Ailén Oliva lograron la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " tras perder la final vs Diana Corleto / Nikte Sotomayor (GUA) por 21-13 y 21-11"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Oliva y Ailén Oliva lograron la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " tras perder la final vs Christopher Martínez / Diana Corleto (GUA) por 21-9 y 21-12"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero e Iona Gualdi lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Iona Gualdi logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "b716fff1",
-    "da07196c"
-   ],
-   "id": "a4a04cccb1b7",
-   "version": "657488cae1",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
-  },
-  "a4cfb7f743ac": {
-   "titulo": "GOLF - WALA (WOMENS AMATEUR LATIN AMERICA) EN GUATEMALA",
-   "deporte": "GOLF",
-   "evento": "WALA (WOMENS AMATEUR LATIN AMERICA) EN GUATEMALA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 19 al 22/11 en El Pulté (Guatemala)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://walagolf.com/leaderboard/T20261112-452",
-       "href": "https://walagolf.com/leaderboard/T20261112-452"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina estuvo representada por: María Cabanillas, María Olivero, Mía Yaya, Bernardita Villalba, Ana Giuliano, Malena Castro, Mercedes Aldana y Clementina Castaño"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Clasificación final (par 72)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María Olivero fue la mejor argentina: 12° con 289 golpes (76-69-68-76, +1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mercedes Aldana 17° con 293 (70-74-73-76, +5)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María Cabanillas 31° con 298 (81-71-74-72, +10)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mía Yaya 33° con 300 (73-71-77-79, +12)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ana Giuliano 38° con 302 (77-72-79-74, +14)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Clementina Castaño 41° con 303 (74-79-74-76, +15)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Malena Castro 44° con 305 (75-77-76-77, +17)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Bernardita Villalba 56° con 321 (81-78-78-84, +33)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ganó María José Marín (COL) con 268 (-20), su segundo título seguido"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "61c14a16"
-   ],
-   "id": "a4cfb7f743ac",
-   "version": "d992b613ae",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
-  },
   "a819ccc2468a": {
    "titulo": "BOXEO - ELIMINATORIA MUNDIALISTA AMB EN NAIROBI, KENIA",
    "deporte": "BOXEO",
@@ -4772,6 +3592,45 @@
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-01"
   },
+  "af6e0389ce6c": {
+   "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
+   "deporte": "RACQUETBALL",
+   "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
+   "fechas": "4 al 12 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder",
+       "href": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Lautaro Cufré (Singles 16 and Under A, Singles 14 and Under Gold y Dobles Mixto 14 and Under con Rafaela Páez Bejarano) y Rafaela Páez Bejarano (Singles 14 and Under, Singles 12 and Under y el Dobles Mixto 14 and Under)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "ff30977a",
+    "3d034047"
+   ],
+   "id": "af6e0389ce6c",
+   "version": "a9c325b196",
+   "publicado_en_doc": false,
+   "visto": "2026-12-05"
+  },
   "b533ebd242c4": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
    "deporte": "FÚTBOL",
@@ -4819,85 +3678,6 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-04"
-  },
-  "b650cbbb9356": {
-   "titulo": "SURF ADAPTADO - ISA WORLD PARA SURFING CHAMPIONSHIP EN PALM DESERT, ESTADOS UNIDOS",
-   "deporte": "SURF ADAPTADO",
-   "evento": "ISA WORLD PARA SURFING CHAMPIONSHIP EN PALM DESERT, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Terminó el 22/11 en la pileta de olas DSRT Surf (California)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://wavepoolmag.com/isa-world-para-surfing-championship-2026/",
-       "href": "https://wavepoolmag.com/isa-world-para-surfing-championship-2026/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Women's Stand 1",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Lara Llanos Alfonso logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": ", detrás de Saioa Huarte (ESP)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Francia ganó el título por equipos por 4° vez seguida (2° Estados Unidos y 3° Brasil)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan: resultado de Nicolás Gallegos y puesto de Argentina por equipos"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "ff8a5211"
-   ],
-   "id": "b650cbbb9356",
-   "version": "1281ba820d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
   },
   "b7d50d18f33c": {
    "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
@@ -4984,124 +3764,7 @@
    "id": "b7d50d18f33c",
    "version": "8fca6f1cc3",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
-  },
-  "b8c1d6b05111": {
-   "titulo": "BOCHAS - MUNDIAL DE PETANCA EN KHON KAEN, TAILANDIA",
-   "deporte": "BOCHAS",
-   "evento": "MUNDIAL DE PETANCA EN KHON KAEN, TAILANDIA",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 20 al 24/11 en la Universidad de Khon Kaen"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://khon-kaen2026.fipjp.com/",
-       "href": "https://khon-kaen2026.fipjp.com/"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://petanqueacademy.fr/en/petanque-world-championships/",
-       "href": "https://petanqueacademy.fr/en/petanque-world-championships/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Competirán: Juan Roldán, Gabriel Crespi, Ezequiel Pereyra y José Giménez"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el Mundial de tripletas masculino con 48 países. Argentina se clasificó en el clasificatorio de Iquique 2025"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Tripletas",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina ganó 2 de sus 5 partidos del sistema suizo y terminó 34° de 48 países (37 puntos a favor y 48 en contra)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Tiro de precisión",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Néstor Omar Guevara fue 30° en la clasificación con 26 puntos (Creo)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Campeón: Madagascar, que le ganó la final 13-9 a Francia"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan: si Argentina jugó la Copa de las Naciones y su puesto final"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "27aa5cea"
-   ],
-   "id": "b8c1d6b05111",
-   "version": "056da00e3d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
   "c5e59897c0ef": {
    "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
@@ -5282,31 +3945,23 @@
    "id": "c5e59897c0ef",
    "version": "97a3039789",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
-  "c801c33caff0": {
-   "titulo": "ESQUÍ CROSS COUNTRY - CAMPEONATO FIS EN BEITOSTØLEN, NORUEGA",
-   "deporte": "ESQUÍ CROSS COUNTRY",
-   "evento": "CAMPEONATO FIS EN BEITOSTØLEN, NORUEGA",
-   "fechas": null,
-   "etiqueta": "publicable",
+  "d7a34971c3d9": {
+   "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
+   "deporte": "SKATEBOARDING",
+   "evento": "STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
+   "fechas": "4 al 6 de diciembre",
+   "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 20 al 22/11"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63292&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63292&seasoncode=2027"
+       "t": "https://stuskateboard.com/",
+       "href": "https://stuskateboard.com/"
       },
       {
        "t": " (Web oficial)"
@@ -5314,47 +3969,19 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compitieron Agustina Groetzner, Franco Dal Farra, Nahiara Diaz Gonzalez y Mateo Sauma"
-      }
-     ]
-    },
-    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "10km Clásico Femenino (20/11)",
+       "t": "Park",
        "b": true
       }
      ]
     },
     {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52681",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52681"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Nahiara Diaz Gonzalez fue 63° con 31:28.7 (+5:15.7)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agustina Groetzner fue 70° con 33:02.4 (+6:49.4)"
+       "t": "Compite Valentino Damico"
       }
      ]
     },
@@ -5365,47 +3992,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "10km Clásico Masculino (20/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52682",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52682"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Dal Farra fue 95° con 25:49.2 (+3:03.3)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mateo Sauma fue 142° con 28:08.9 (+5:23.0)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Sprint clásico (21/11)",
+       "t": "Street",
        "b": true
       }
      ]
@@ -5414,232 +4001,18 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "En los resultados del sprint no figura ningún argentino (Creo que no largaron)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "15km Libre Femenino (22/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52687",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52687"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nahiara Diaz Gonzalez fue 56° con 44:25.8 (+7:28.6)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agustina Groetzner fue 61° con 46:43.5 (+9:46.3)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "15km Libre Masculino (22/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52688",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52688"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Dal Farra fue 86° con 35:31.3 (+3:58.0)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mateo Sauma fue 132° con 39:18.7 (+7:45.4)"
+       "t": "Compite Mauro Iglesias"
       }
      ]
     }
    ],
    "refs_panel": [
-    "50809f8d",
-    "bd1103ad"
+    "4ce14279"
    ],
-   "id": "c801c33caff0",
-   "version": "1d1fda5a27",
+   "id": "d7a34971c3d9",
+   "version": "020059219e",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
-  },
-  "d686a7382d49": {
-   "titulo": "BMX FREESTYLE - CAMPEONATO PANAMERICANO EN SANTIAGO, CHILE",
-   "deporte": "BMX FREESTYLE",
-   "evento": "CAMPEONATO PANAMERICANO EN SANTIAGO, CHILE",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 18 al 21/11 en el Parque Estadio Nacional"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://deportv.gob.ar/polideportivo/argentina-representantes-panamericano-bmx-freestyle-chile-nid:19048",
-       "href": "https://deportv.gob.ar/polideportivo/argentina-representantes-panamericano-bmx-freestyle-chile-nid:19048"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.noticiasdelacalle.com.ar/noticias/2026/11/20/208800-argentina-tendra-cuatro-representantes-en-el-panamericano-de-bmx-freestyle-en-chile",
-       "href": "https://www.noticiasdelacalle.com.ar/noticias/2026/11/20/208800-argentina-tendra-cuatro-representantes-en-el-panamericano-de-bmx-freestyle-en-chile"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Argentinos",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Manu Turone (Neuquén, plata en los Panamericanos Junior Asunción 2025), Santiago Dotta (Tierra del Fuego), Octavio Augusto Miranda (Tierra del Fuego) y Analía Zacarías (Misiones, en femenino)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://g5noticias.cl/2026/11/23/chile-obtiene-dos-medallas-en-el-campeonato-panamericano-de-bmx-freestyle-y-flatland-2026/",
-       "href": "https://g5noticias.cl/2026/11/23/chile-obtiene-dos-medallas-en-el-campeonato-panamericano-de-bmx-freestyle-y-flatland-2026/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Park Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Analía Zacarías logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 54 puntos. Ganó Queen Saray Villegas (COL) con 79 y 2° fue Macarena Pérez (CHI) con 78"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Park Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Manu Turone fue 9° en la final con 68 puntos (había sido 1° en la clasificación con 87.17). Ganó Juan Camilo Caicedo (COL) con 93"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Dotta y Octavio Miranda no figuran entre los 12 finalistas (Creo que quedaron en la clasificación)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "03f26685"
-   ],
-   "id": "d686a7382d49",
-   "version": "7ea46fb595",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
   "da9041c32bff": {
    "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
@@ -5931,7 +4304,7 @@
    "id": "da9041c32bff",
    "version": "e0f804c947",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "daca2fda8556": {
    "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
@@ -6459,32 +4832,24 @@
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-01"
   },
-  "dfbf893bf031": {
-   "titulo": "REMO - CAMPEONATO ARGENTINO EN TIGRE, BUENOS AIRES",
-   "deporte": "REMO",
-   "evento": "CAMPEONATO ARGENTINO EN TIGRE, BUENOS AIRES",
-   "fechas": null,
-   "etiqueta": "mas_info",
+  "e3885911fb70": {
+   "titulo": "ESQUÍ CROSS COUNTRY - FESA CUP EN GOMS, SUIZA (4 al 6 de diciembre)",
+   "deporte": "ESQUÍ CROSS COUNTRY",
+   "evento": "FESA CUP EN GOMS, SUIZA",
+   "fechas": "4 al 6 de diciembre",
+   "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se corrió del 20 al 22/11"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.remodeprimera.com.ar/2026/?m=1",
-       "href": "https://www.remodeprimera.com.ar/2026/?m=1"
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027"
       },
       {
-       "t": " (Fuente)"
+       "t": " (FIS)"
       }
      ]
     },
@@ -6492,52 +4857,18 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Sede: Pista Nacional de Remo, Tigre"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Participación récord de la serie 2021–2026: 377 botes, 416 atletas y 36 clubes"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Serán 53 pruebas"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Dato extra: la AARA cumple 125 años"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan resultados"
+       "t": "Compiten Agustina Groetzner, Nahiara Díaz González y Mateo Sauma"
       }
      ]
     }
    ],
    "refs_panel": [
-    "e8637829",
-    "cbdcf02f"
+    "a1a7b41c"
    ],
-   "id": "dfbf893bf031",
-   "version": "a3fe568fe9",
+   "id": "e3885911fb70",
+   "version": "1c13c6fe79",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-25",
-   "visto": "2026-11-29"
+   "visto": "2026-12-05"
   },
   "ed73ab76c383": {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -6645,7 +4976,7 @@
    "version": "e99db9479a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "f3cfad5fd630": {
    "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
@@ -7154,7 +5485,7 @@
    "id": "f6c6acb70e43",
    "version": "4abaafa685",
    "publicado_en_doc": false,
-   "visto": "2026-12-04"
+   "visto": "2026-12-05"
   },
   "fd616fd33d8c": {
    "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",

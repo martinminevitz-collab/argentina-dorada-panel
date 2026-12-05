@@ -1,13 +1,87 @@
 {
- "leido": "2026-12-04T11:24-03:00",
- "actualizado_doc": "04/12/2026 11:25",
+ "leido": "2026-12-05T00:02-03:00",
+ "actualizado_doc": "04/12/2026 22:55",
  "eventos": [
+  {
+   "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
+   "deporte": "FÚTBOL",
+   "evento": "AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://canalshowsport.com.ar/la-seleccion-argentina-femenina-cerro-el-ano-con-un-triunfo-en-el-clasico-rioplatense/",
+       "href": "https://canalshowsport.com.ar/la-seleccion-argentina-femenina-cerro-el-ano-con-un-triunfo-en-el-clasico-rioplatense/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Selección femenina le ganó 2-1 a Uruguay el viernes 4/12 en el Estadio Claudio Chiqui Tapia de Barracas Central (Agostina Holzheier x2, a los 18' y 25'). El gol de Uruguay llegó en el rebote de un penal de Karol Bermúdez que le atajó Solana Pereyra: la pelota pegó en Sophia Braun y entró"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue el último amistoso del año y de la gira de preparación para el Mundial Brasil 2027, después del histórico triunfo ante Alemania"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "vs Uruguay el viernes 4/12 a las 20:15hs",
+       "b": true
+      },
+      {
+       "t": " en el Estadio de Barracas Central"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Según la AFA el partido es a las 19hs "
+      },
+      {
+       "t": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central",
+       "href": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "3e10a17f",
+    "3156086f"
+   ],
+   "id": "86a834f665cb",
+   "version": "e724a9e6c2",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-05"
+  },
   {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
    "deporte": "PARA BÁDMINTON",
    "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -335,28 +409,18 @@
        "t": "Jonatan Mattos y Micaela Delgado Rivero perdieron en el dobles mixto SH6 vs Batista da Costa y Kauyne Luz (BRA) por 21-15 y 21-15. Mauro Juárez perdió en singles SH6 vs Batista da Costa por 21-7 y 21-6"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Falta confirmar el singles de Jonatan Mattos: Prensa Mercosur lo da como campeón y Intermix FM como \"doble subcampeón sudamericano\" "
-      },
-      {
-       "t": "https://intermixfm.com.ar/parabadminton-jonatan-mattos-se-corono-doble-subcampeon-sudamericano/",
-       "href": "https://intermixfm.com.ar/parabadminton-jonatan-mattos-se-corono-doble-subcampeon-sudamericano/"
-      }
-     ]
     }
    ],
    "refs_panel": [
     "eb07ac63",
     "08685880",
     "20036d83",
-    "96bb3dba"
+    "96bb3dba",
+    "834a2429",
+    "d13d8516"
    ],
    "id": "78b397fb3996",
-   "version": "93e75f136e",
+   "version": "b555b6f9a5",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03"
   },
@@ -741,7 +805,8 @@
    "id": "6e4c0acfdf32",
    "version": "d678efaa94",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
+   "terminado_desde": "2026-11-30",
+   "vencido": true
   },
   {
    "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
@@ -1312,7 +1377,8 @@
    "id": "a3a1e029406d",
    "version": "68a0f0c8b4",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
+   "terminado_desde": "2026-11-30",
+   "vencido": true
   },
   {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -1648,7 +1714,8 @@
    "id": "52871f18efdc",
    "version": "fe921e1c57",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
+   "terminado_desde": "2026-11-30",
+   "vencido": true
   },
   {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
@@ -1695,7 +1762,8 @@
    "id": "b533ebd242c4",
    "version": "bae836f2d0",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
+   "terminado_desde": "2026-11-30",
+   "vencido": true
   },
   {
    "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
@@ -1763,7 +1831,8 @@
    "id": "78530b96ebb7",
    "version": "55e68a627a",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
+   "terminado_desde": "2026-11-30",
+   "vencido": true
   },
   {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
@@ -1861,7 +1930,8 @@
    "id": "8404f3a7d334",
    "version": "5a93ffe54a",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30"
+   "terminado_desde": "2026-11-30",
+   "vencido": true
   },
   {
    "titulo": "POOL - MUNDIAL JUVENIL DE BOLA 9 EN SAN ANTONIO, ESTADOS UNIDOS",
@@ -3129,6 +3199,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultados actualizados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras 3 regatas de 8vos, Argentina va 2° del Grupo D con 8 puntos (Francia 9, Tailandia 6 y Uruguay 4)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -3315,7 +3405,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "01827a75ca",
+   "version": "efcded18fe",
    "publicado_en_doc": false
   },
   {
@@ -3688,23 +3778,32 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA (4 de diciembre)",
-   "deporte": "FÚTBOL",
-   "evento": "AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
-   "fechas": "4 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA (3 al 5 de diciembre)",
+   "deporte": "ESGRIMA",
+   "evento": "GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+   "fechas": "3 al 5 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "vs Uruguay el viernes 4/12 a las 20:15hs",
-       "b": true
+       "t": "https://www.fencingtimelive.com/tournaments/eventSchedule/30D42C98A88346069A5DD33634E5A4D6#today",
+       "href": "https://www.fencingtimelive.com/tournaments/eventSchedule/30D42C98A88346069A5DD33634E5A4D6#today"
       },
       {
-       "t": " en el Estadio de Barracas Central"
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sable Femenino",
+       "b": true
       }
      ]
     },
@@ -3712,21 +3811,97 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Según la AFA el partido es a las 19hs "
-      },
+       "t": "Candela Belén Espinosa Veloso terminó con récord 2-4 en la fase de grupos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
       {
-       "t": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central",
-       "href": "https://www.afa.com.ar/es/posts/la-seleccion-femenina-cerrara-la-fecha-fifa-ante-uruguay-en-barracas-central"
+       "t": "Catalina Borrelli terminó con récord 3-3 en la fase de grupos, después en los cruces le ganó a Louise Klein (FRA) por 15-13 y a Jolien Corteyn (BEL) por 15-11 y está en Tabla de 64"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alicia Perroni terminó con récord 3-3 en la fase de grupos y perdió en Tabla de 128 vs Jiayi Wei (CHN) por 15-11"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sable Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pietro José Di Martino terminó la fase de grupos con récord de 3-3"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite también Juan Bacha"
       }
      ]
     }
    ],
    "refs_panel": [
-    "3e10a17f",
-    "3156086f"
+    "5e2d5ab6"
    ],
-   "id": "86a834f665cb",
-   "version": "af4ad09032",
+   "id": "18966b3a208e",
+   "version": "894820cb56",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
+   "deporte": "PENTATLÓN MODERNO",
+   "evento": "CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
+   "fechas": "3 al 5 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.uipmworld.org/event/2026-panamerican-norceca-championships-u13-u15-u17-u19-junior",
+       "href": "https://www.uipmworld.org/event/2026-panamerican-norceca-championships-u13-u15-u17-u19-junior"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Catalina Serio y Valdir Fernández"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "38925d18"
+   ],
+   "id": "23e04b456646",
+   "version": "e305aaac3d",
    "publicado_en_doc": false
   },
   {
@@ -3734,8 +3909,8 @@
    "deporte": "SKATEBOARDING",
    "evento": "STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
    "fechas": "4 al 6 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -3800,8 +3975,8 @@
    "deporte": "RACQUETBALL",
    "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
    "fechas": "4 al 12 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -3838,8 +4013,8 @@
    "deporte": "FÓRMULA 1",
    "evento": "GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
    "fechas": "4 al 6 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -3871,6 +4046,46 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730",
+       "href": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730"
+      },
+      {
+       "t": " (Práctica 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 15° en la primera práctica libre (llegó a estar 8° con 1:30.179)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html",
+       "href": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html"
+      },
+      {
+       "t": " (Práctica 2)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 12° en la segunda práctica libre"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -3897,7 +4112,7 @@
     }
    ],
    "id": "9038d47b7240",
-   "version": "1b54ca5ad0",
+   "version": "b549b3c145",
    "publicado_en_doc": false
   },
   {
@@ -3905,8 +4120,8 @@
    "deporte": "ESQUÍ CROSS COUNTRY",
    "evento": "COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
    "fechas": "4 al 6 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -3942,8 +4157,8 @@
    "deporte": "ESQUÍ CROSS COUNTRY",
    "evento": "FESA CUP EN GOMS, SUIZA",
    "fechas": "4 al 6 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {

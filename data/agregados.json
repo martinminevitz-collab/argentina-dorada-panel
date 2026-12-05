@@ -168,22 +168,6 @@
    "tipo": "correccion",
    "texto": "[PUBLICABLE] Ya está completo: en el título cambiar (Necesito más info) por PUBLICABLE",
    "creado_en": "2026-11-29T16:50:32.330772+00:00"
-  },
-  {
-   "ref": "834a2429",
-   "evento_id": "78b397fb3996",
-   "evento_titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "tipo": "dato",
-   "texto": "Confirmo que fue CAMPEON en singles. Con eso se pasa a publicable",
-   "creado_en": "2026-12-04T16:34:42.465286+00:00"
-  },
-  {
-   "ref": "d13d8516",
-   "evento_id": "78b397fb3996",
-   "evento_titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "tipo": "correccion",
-   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
-   "creado_en": "2026-12-04T16:34:47.974119+00:00"
   }
  ],
  "noticias": [
