@@ -862,7 +862,16 @@ function selectorEstado(e, t) {
   const sel = document.createElement("select"); sel.className = "sel-estado"; sel.setAttribute("aria-label", "Cambiar estado");
   sel.innerHTML = ["publicable", "mas_info", "en_curso"].map((k) => `<option value="${k}"${k === e.etiqueta ? " selected" : ""}>${k === e.etiqueta ? "Estado: " : "Pasar a "}${ETIQUETAS[k]}</option>`).join("");
   sel.onchange = async () => {
-    const nuevo = sel.value; sel.disabled = true;
+    const nuevo = sel.value;
+    if (nuevo === "publicable") {
+      // ¿quedan partidos por jugar? (próximo partido en negrita, "Semis/Final vs…", "se juega(n) el…", "el sábado 5/12 a las…")
+      const lineas = (e.bloques || []).map((b) => (b.partes || []).map((p) => p.t || "").join("")).filter(Boolean);
+      const pend = lineas.filter((l) => !/^~/.test(l) && (/\b(semis?|final(es)?|4tos|cuartos|8vos|octavos|3er puesto|tercer puesto|repechaje)\s+(vs|contra|ante)\b/i.test(l)
+        || /\bse\s+juega(n)?\b|\bjuega(n)?\s+(el|este|ma[ñn]ana)\b|\bpr[oó]ximo partido\b/i.test(l)));
+      const ultimo = pend.at(-1);
+      if (ultimo && !confirm(`Este evento todavía tiene partidos por jugar:\n\n"${ultimo.slice(0, 140)}"\n\n¿Pasarlo igual a Publicable? (Publicable = terminó todo el evento, todas las ramas)`)) { sel.value = e.etiqueta; return; }
+    }
+    sel.disabled = true;
     try {
       const vieja = e.cambioEstado || e.pasadoAPublicable;
       if (vieja && vieja.antes === nuevo && vieja.idBase) await Base.borrarDato(vieja.idBase); // volver a como estaba: se borra el cambio
