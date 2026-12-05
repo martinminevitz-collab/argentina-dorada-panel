@@ -85,6 +85,31 @@ def texto(c, x, y, s, size=11, font="Mont", color=TEXTO, ancho=None, interlinea=
     return y
 
 
+FOTOS = __import__("pathlib").Path(__file__).parent / "fotos"
+
+
+def foto(c, nombre, x, y, w, h, foco=(0.5, 0.5), radio=6):
+    """Foto recortada para llenar el recuadro (como 'cover' en la web), centrada en el foco (0-1)."""
+    from io import BytesIO
+    from PIL import Image
+    from reportlab.lib.utils import ImageReader
+    ruta = FOTOS / f"{nombre}.jpg"
+    if not ruta.exists():
+        return
+    im = Image.open(ruta)
+    ra, rb = im.width / im.height, w / h
+    if ra > rb:  # sobra ancho
+        nw = int(im.height * rb); x0 = int(min(max(foco[0] * im.width - nw / 2, 0), im.width - nw)); im = im.crop((x0, 0, x0 + nw, im.height))
+    else:
+        nh = int(im.width / rb); y0 = int(min(max(foco[1] * im.height - nh / 2, 0), im.height - nh)); im = im.crop((0, y0, im.width, y0 + nh))
+    buf = BytesIO(); im.save(buf, "JPEG", quality=85); buf.seek(0)
+    c.saveState()
+    if radio:
+        p = c.beginPath(); p.roundRect(x, y, w, h, radio); c.clipPath(p, stroke=0, fill=0)
+    c.drawImage(ImageReader(buf), x, y, w, h)
+    c.restoreState()
+
+
 def fondo(c):
     c.setFillColor(NOCHE); c.rect(0, 0, W, H, stroke=0, fill=1)
 
@@ -129,18 +154,20 @@ def pie(c, n):
 
 def portada(c, k):
     fondo(c)
-    curvas(c, 0, H * 0.30, W, H * 0.70)
+    corte = H * 0.30
+    curvas(c, 0, corte, W * 0.5, H - corte)
+    foto(c, "portada", W * 0.5, corte + 1, W * 0.5, H - corte - 1, foco=(0.45, 0.42), radio=0)
     if LOGO.exists():
         c.drawImage(str(LOGO), M, H - M - 84, 84, 84, mask="auto")
-    y = H - 300
+    col = W * 0.5 - M - 24
+    y = H - 290
     texto(c, M, y, "MEDIA KIT · " + str(datetime.now().year), 19, "Bebas", CELESTE)
     c.setStrokeColor(DORADO); c.setLineWidth(1.6); c.line(M, y - 16, M + 56, y - 16)
-    y = texto(c, M, y - 56, "El deporte argentino de selecciones, todos los días.", 34, "Mont-Semi", BLANCO, W - 2 * M - 40, 1.2)
-    texto(c, M, y - 10, "Resultados, medallas e historias de los deportistas argentinos, con foco en los deportes olímpicos que casi nadie cubre.", 12.5, "Mont", TEXTO, W - 2 * M - 80, 1.55)
-    # línea dorada fina con margen, como debajo de la portada de la web
-    c.setStrokeColor(DORADO); c.setLineWidth(0.8); c.line(M, H * 0.30, W - M, H * 0.30)
-    c.setFillColor(BLANCO); c.setFont("Bebas", 84); c.drawString(M, H * 0.30 - 110, num(k["seg"]))
-    texto(c, M, H * 0.30 - 134, "seguidores en Instagram", 13, "Mont", SECUNDARIO)
+    y = texto(c, M, y - 54, "El deporte argentino de selecciones, todos los días.", 28, "Mont-Semi", BLANCO, col, 1.2)
+    texto(c, M, y - 10, "Resultados, medallas e historias de los deportistas argentinos, con foco en los deportes olímpicos que casi nadie cubre.", 11, "Mont", TEXTO, col, 1.55)
+    c.setStrokeColor(DORADO); c.setLineWidth(0.8); c.line(M, corte - 22, W - M, corte - 22)
+    c.setFillColor(BLANCO); c.setFont("Bebas", 84); c.drawString(M, corte - 120, num(k["seg"]))
+    texto(c, M, corte - 144, "seguidores en Instagram", 13, "Mont", SECUNDARIO)
     hoy = datetime.now()
     texto(c, M, 40, f"@{k['usuario']} · datos de {MESES[hoy.month - 1]} de {hoy.year}", 9, "Mont", SECUNDARIO)
     c.showPage()
@@ -205,13 +232,21 @@ def oferta(c, k):
         c.setStrokeColor(BORDE); c.setLineWidth(0.6); c.line(M, y + 18, W - M, y + 18)
         c.setFillColor(DORADO); c.setFont("Bebas", 26); c.drawString(M, y - 10, f"{i:02d}")
         y2 = texto(c, M + 46, y, t, 13, "Mont-Semi", BLANCO)
-        y = texto(c, M + 46, y2 - 1, d, 10, "Mont", TEXTO, W - 2 * M - 46, 1.5) - 22
-    y -= 10
-    c.setFillColor(SUPERFICIE); c.setStrokeColor(BORDE); c.roundRect(M, y - 118, W - 2 * M, 118, 10, stroke=1, fill=1)
-    c.setStrokeColor(DORADO); c.setLineWidth(1.4); c.line(M + 24, y - 26, M + 68, y - 26)
-    texto(c, M + 24, y - 54, "HABLEMOS", 26, "Bebas", BLANCO)
-    texto(c, M + 24, y - 80, MAIL, 12, "Mont", TEXTO)
-    texto(c, M + 24, y - 100, "Instagram: @argentinadorada", 12, "Mont", TEXTO)
+        y = texto(c, M + 46, y2 - 1, d, 10, "Mont", TEXTO, W - 2 * M - 46, 1.45) - 16
+    # galería de fotos propias, de distintos tamaños
+    gh, g = 168, 8
+    y -= 4
+    ancho = W - 2 * M; izq = ancho * 0.58
+    foto(c, "handball", M, y - gh, izq, gh, foco=(0.5, 0.35))
+    dx = M + izq + g; dw = ancho - izq - g; mh = (gh - g) / 2
+    foto(c, "ciclismo", dx, y - mh, dw, mh, foco=(0.55, 0.45))
+    foto(c, "hockey", dx, y - gh, (dw - g) / 2, mh, foco=(0.3, 0.5))
+    foto(c, "bmx", dx + (dw - g) / 2 + g, y - gh, (dw - g) / 2, mh, foco=(0.2, 0.4))
+    y -= gh + 18
+    c.setFillColor(SUPERFICIE); c.setStrokeColor(BORDE); c.roundRect(M, y - 96, W - 2 * M, 96, 10, stroke=1, fill=1)
+    c.setStrokeColor(DORADO); c.setLineWidth(1.4); c.line(M + 24, y - 22, M + 68, y - 22)
+    texto(c, M + 24, y - 48, "HABLEMOS", 24, "Bebas", BLANCO)
+    texto(c, M + 24, y - 72, f"{MAIL}  ·  Instagram: @argentinadorada", 11, "Mont", TEXTO)
     pie(c, 3)
     c.showPage()
 
