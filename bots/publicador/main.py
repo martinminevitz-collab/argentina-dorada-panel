@@ -149,7 +149,13 @@ def borrar_archivos(p):
 
 def main():
     token = os.environ.get("IG_TOKEN", "").strip()
-    pendientes = rpc("bot_tomar_programados") or []
+    try:
+        pendientes = rpc("bot_tomar_programados") or []
+    except Falla as e:
+        if "PGRST202" in str(e):
+            print("Falta correr supabase/programados.sql en Supabase: no hago nada.")
+            return
+        raise
     print(f"{len(pendientes)} para publicar")
     if not pendientes:
         return
