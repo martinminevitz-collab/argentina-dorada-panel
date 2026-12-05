@@ -1031,7 +1031,7 @@
       pags = [pag(plantilla, { ...vacio, deporte: o.deporte, torneo: o.evento, ...extra })];
       if (plantilla === "sede" || plantilla === "s-sede") pags[0].datos.credito = "";
     } else {
-      pags = [pag("portada", { ...base, titulo: o.titulo || tituloAuto(lineas, lineasMed) }), ...lasPlacas];
+      pags = [pag("portada", { ...base, titulo: o.titulo || tituloAuto(lineas, lineasMed, o.deporte) }), ...lasPlacas];
     }
     if (pags.length === 1 && TIPOS[pags[0].tipo].formato === "feed" && ["carrusel", "medalla", "lateral"].includes(plantilla)) pags.push(pag("placa", { titulo: "Título", texto: "", credito: "", acento }));
     return { plantilla, sel: 0, paginas: pags, origen: o };
@@ -1044,7 +1044,9 @@
     let h = 0; for (const ch of semilla) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     return opciones[h % opciones.length];
   }
-  function tituloAuto(lineas, meds) {
+  function tituloAuto(lineas, meds, deporte = "") {
+    const dep = deporte ? deporte.charAt(0).toUpperCase() + deporte.slice(1).toLowerCase() : "";
+    const nom = (meds[0]?.nom || "").replace(/\s*\(.*?\)/g, "").trim();
     const todo = lineas.join(" ");
     // total: "29 medallas" / "(29 total)" / suma de "7 doradas, 12 plateadas y 10 de bronce" / las contadas una por una
     const suma = [...todo.matchAll(/(\d+)\s+(?:de\s+)?(?:dorad|platead|bronce)/gi)].reduce((a, m) => a + +m[1], 0);
@@ -1058,7 +1060,14 @@
       "¡Argentina al podio!", "¡Podio celeste y blanco!", "¡Así brilló Argentina!", "Medallas con sello argentino", "¡Puro podio!",
       "¡Argentina se hizo sentir!", "¡Una lluvia de medallas!",
       ...(oros ? ["¡Día dorado para Argentina!", "¡Argentina en lo más alto!", "¡Brillo DORADO!"] : []),
+      // tenues, con un poco más de desarrollo
+      "Así terminó la participación argentina", "Las medallas que se trae Argentina", "Balance de la delegación argentina",
+      "Un buen torneo para Argentina", "Cierre con medallas para Argentina",
+      ...(dep ? [`El ${dep.toLowerCase()} argentino sumó podios`, `${dep}: el balance argentino`] : []),
     ], todo);
+    if (total === 1 && meds.length && nom && elegir([0, 1, 2], todo + "t") === 0) // a veces, tenue y con el nombre
+      return elegir({ oro: [`Medalla DORADA para ${nom}`, `${nom} se quedó con el oro`], plata: [`${nom} subió al podio`, `Medalla PLATEADA para ${nom}`],
+        bronce: [`${nom} subió al podio`, `Medalla de BRONCE para ${nom}`] }[meds[0].clave], todo);
     if (total === 1 && meds.length) return elegir({
       oro: ["¡Medalla DORADA!", "¡DORADA para Argentina!", "¡Oro argentino!", "¡A lo más alto: DORADA!", "¡Argentina en lo más alto!", "¡Nadie pudo con Argentina!"],
       plata: ["¡Medalla PLATEADA!", "¡PLATEADA para Argentina!", "¡Al podio con la PLATEADA!", "¡Argentina al podio!", "¡Podio celeste y blanco!"],
@@ -1068,7 +1077,8 @@
     if (lineas.some((l) => /campe[oó]na\b/i.test(l))) return elegir(["¡Campeona!", "¡Se quedó con el título!", "¡Es campeona!"], todo);
     if (lineas.some((l) => /campe[oó]n\b/i.test(l))) return elegir(["¡Campeón!", "¡Se quedó con el título!", "¡Es campeón!"], todo);
     if (lineas.some((l) => /clasific/i.test(l))) return elegir(["¡Clasificados!", "¡Pasaje asegurado!", "¡Adentro!"], todo);
-    return elegir(["Así le fue a Argentina", "Lo que dejó Argentina", "El paso argentino", "Así les fue a los argentinos"], todo);
+    return elegir(["Así le fue a Argentina", "Lo que dejó Argentina", "El paso argentino", "Así les fue a los argentinos",
+      "Los resultados argentinos", "Cómo terminaron los argentinos", ...(dep ? [`${dep}: así les fue a los argentinos`] : [])], todo);
   }
 
   // abre una plantilla con datos ya cargados (ej. desde la pestaña 🎯 Clasificados)
