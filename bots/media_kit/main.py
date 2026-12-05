@@ -110,14 +110,14 @@ def curvas(c, x0, y0, w, h):
 
 def titulo(c, y, kicker, t):
     """Kicker en Bebas celeste + línea dorada corta arriba + título Montserrat 600 blanco."""
-    texto(c, M, y, kicker, 13, "Bebas", CELESTE)
+    texto(c, M, y, kicker, 16, "Bebas", CELESTE)
     c.setStrokeColor(DORADO); c.setLineWidth(1.4); c.line(M, y - 14, M + 44, y - 14)
     return texto(c, M, y - 44, t, 24, "Mont-Semi", BLANCO, W - 2 * M, 1.2)
 
 
 def subtitulo(c, y, t):
     c.setStrokeColor(DORADO); c.setLineWidth(1); c.line(M, y + 16, M + 28, y + 16)
-    return texto(c, M, y, t, 13, "Bebas", CELESTE) - 4
+    return texto(c, M, y, t, 16, "Bebas", CELESTE) - 4
 
 
 def pie(c, n):
@@ -133,7 +133,7 @@ def portada(c, k):
     if LOGO.exists():
         c.drawImage(str(LOGO), M, H - M - 84, 84, 84, mask="auto")
     y = H - 300
-    texto(c, M, y, "MEDIA KIT · " + str(datetime.now().year), 15, "Bebas", CELESTE)
+    texto(c, M, y, "MEDIA KIT · " + str(datetime.now().year), 19, "Bebas", CELESTE)
     c.setStrokeColor(DORADO); c.setLineWidth(1.6); c.line(M, y - 16, M + 56, y - 16)
     y = texto(c, M, y - 56, "El deporte argentino de selecciones, todos los días.", 34, "Mont-Semi", BLANCO, W - 2 * M - 40, 1.2)
     texto(c, M, y - 10, "Resultados, medallas e historias de los deportistas argentinos, con foco en los deportes olímpicos que casi nadie cubre.", 12.5, "Mont", TEXTO, W - 2 * M - 80, 1.55)
