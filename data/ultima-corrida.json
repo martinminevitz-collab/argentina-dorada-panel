@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-12-05T04:39-03:00",
-  "nuevos": 4,
-  "resultado": 1,
+  "cuando": "2026-12-05T07:18-03:00",
+  "nuevos": 2,
+  "resultado": 0,
   "agenda": 0,
-  "otro": 3,
+  "otro": 2,
   "noticias": 0,
   "en_buenos_aires": 0,
-  "revisadas": 3264,
-  "viejas": 358,
-  "no_argentinas": 1045,
-  "excluidas": 53,
-  "repetidas": 328,
+  "revisadas": 3242,
+  "viejas": 357,
+  "no_argentinas": 1043,
+  "excluidas": 50,
+  "repetidas": 331,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -21,6 +21,7 @@
    "wbsc.org",
    "uci.org",
    "cricketargentina.com",
+   "worlddodgeballfederation.com",
    "fei.org",
    "fencingtimelive.com",
    "americanfootball.sport",
@@ -40,10 +41,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 295
+  "segundos": 299
  },
  "doc": {
-  "cuando": "2026-12-05T05:55-03:00",
+  "cuando": "2026-12-05T07:18-03:00",
   "ok": true,
   "eventos": 59,
   "publicable": 12,

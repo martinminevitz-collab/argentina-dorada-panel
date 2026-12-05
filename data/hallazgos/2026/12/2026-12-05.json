@@ -1,5 +1,19 @@
 [
  {
+  "id": "82fad0baaa1b",
+  "titulo": "Franco Colapinto y la emoción que vivió con la victoria de Argentina contra Inglaterra",
+  "resumen": "Franco Colapinto y la emoción que vivió con la victoria de Argentina contra Inglaterra ESPN Deportes",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZbXFuY3B6d3ExQnkxRHNfRklMakN4MzhtanZkNlJ2YmtNNkZsTWpjOHIzYXFGejFFM05MRFVQSzBpenBJTEJ2SnJHZ3RiSUVFVUMwTXdmYlVUT0laU3cxWGFjeDRhQ0U?oc=5",
+  "fuente": "ESPN Deportes",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T08:14+00:00",
+  "encontrado": "2026-12-05T07:14-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "612fb080852f",
   "titulo": "Conocé por qué hoy el Día del Ciclista en Argentina",
   "resumen": "Conocé por qué hoy el Día del Ciclista en Argentina TeleSol Diario",
@@ -80,6 +94,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-05T01:34+00:00",
   "encontrado": "2026-12-05T01:25-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "df484919d123",
+  "titulo": "Gorzegol siempre aparece en Las Leonas",
+  "resumen": "Gorzegol siempre aparece en Las Leonas ESPN Deportes",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zaGh0QUR5UDNTdTVGb0pGaG8yaWpvLW5qQkQ4c19RVUd2Vkg1ZnBwRVRrMllUNHF1NVQ5ZV9KT2NVLVp0TGVFWmhJbUdDdnFoMkc3WUs2eGFlREQ3SHFFU2tRUEVLalk?oc=5",
+  "fuente": "ESPN Deportes",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T00:53+00:00",
+  "encontrado": "2026-12-05T07:14-03:00",
   "bot": "resultados",
   "noticia": false
  },
