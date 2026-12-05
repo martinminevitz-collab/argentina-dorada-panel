@@ -633,7 +633,37 @@
     let fallo = null;
     const venc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: (e) => (fallo = e) });
     venc.configure(vconf);
-    for (let k = 0; k < total; k++) {
+    const progreso = (x) => { b.textContent = `Armando video… ${Math.round(x * 100)}%`; };
+    if (video && video.requestVideoFrameCallback) {
+      // con video de fondo: se reproduce una vez (mudo) y se toma CADA cuadro que entrega el navegador con su tiempo exacto.
+      // Tarda lo que dura el video (no hay que buscar cuadro por cuadro, que es lo lento) y no se saltea nada.
+      video.muted = true; video.pause(); video.currentTime = 0;
+      await new Promise((ok) => { video.onseeked = () => ok(); setTimeout(ok, 1500); });
+      let ultimoT = -1, k = 0;
+      const tope = Math.min(dur, (video.duration || dur));
+      await new Promise((ok, mal) => {
+        const tomar = (_, meta) => {
+          try {
+            if (fallo) return mal(fallo);
+            const t = meta.mediaTime;
+            if (t > ultimoT + 0.001 && t <= tope) {
+              cuadro(t);
+              const fr = new VideoFrame(lienzo, { timestamp: Math.round(t * 1e6) });
+              venc.encode(fr, { keyFrame: k % (FPS * 2) === 0 }); fr.close(); k++; ultimoT = t;
+              if (k % 10 === 0) progreso(t / tope);
+            }
+            if (video.ended || t >= tope - 0.02) return ok();
+            video.requestVideoFrameCallback(tomar);
+          } catch (e) { mal(e); }
+        };
+        video.requestVideoFrameCallback(tomar);
+        video.onended = () => setTimeout(ok, 50);
+        video.play().catch(mal);
+      });
+      video.pause();
+      // lo que falte hasta el final (si el video es más corto que la duración pedida) queda quieto en el último cuadro
+      for (let t = ultimoT + 1 / FPS; t < dur; t += 1 / FPS) { cuadro(t); const fr = new VideoFrame(lienzo, { timestamp: Math.round(t * 1e6) }); venc.encode(fr); fr.close(); }
+    } else for (let k = 0; k < total; k++) {
       if (fallo) throw fallo;
       const t = k / FPS;
       if (video) { // se lleva el video subido justo a ese instante (sin depender de que se reproduzca a tiempo)
@@ -644,7 +674,7 @@
       const fr = new VideoFrame(lienzo, { timestamp: Math.round(k * 1e6 / FPS), duration: Math.round(1e6 / FPS) });
       venc.encode(fr, { keyFrame: k % (FPS * 2) === 0 }); fr.close();
       while (venc.encodeQueueSize > 8) await new Promise((ok) => setTimeout(ok, 5));
-      if (k % 10 === 0) { b.textContent = `Armando video… ${Math.round((k / total) * 100)}%`; await new Promise((ok) => setTimeout(ok, 0)); }
+      if (k % 10 === 0) { progreso(k / total); await new Promise((ok) => setTimeout(ok, 0)); }
     }
     await venc.flush(); venc.close();
     if (sonido) {
@@ -1008,17 +1038,33 @@
   }
 
   // título de la portada cuando el evento no trae uno
+  // Títulos automáticos con variantes (Martín, 4/12: que no salgan todos "¡X medallas para Argentina!").
+  // La variante sale del texto del evento: el mismo evento repite el mismo título, eventos distintos varían.
+  function elegir(opciones, semilla) {
+    let h = 0; for (const ch of semilla) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return opciones[h % opciones.length];
+  }
   function tituloAuto(lineas, meds) {
     const todo = lineas.join(" ");
     // total: "29 medallas" / "(29 total)" / suma de "7 doradas, 12 plateadas y 10 de bronce" / las contadas una por una
     const suma = [...todo.matchAll(/(\d+)\s+(?:de\s+)?(?:dorad|platead|bronce)/gi)].reduce((a, m) => a + +m[1], 0);
     const total = +((todo.match(/(\d+)\s+medallas|(\d+)\s+(?:en\s+)?total/i) || []).slice(1).find(Boolean) || 0) || suma || meds.reduce((a, x) => a + x.pruebas.length, 0);
-    if (total > 1) return `¡${total} medallas para Argentina!`;
-    if (total === 1 && meds.length) return { oro: "¡Medalla DORADA!", plata: "¡Medalla PLATEADA!", bronce: "¡Medalla de BRONCE!" }[meds[0].clave];
-    if (lineas.some((l) => /campeon(es|as)\b/i.test(l))) return "¡Campeones!";
-    if (lineas.some((l) => /campe[oó]n(a)?\b/i.test(l))) return "¡Campeón!";
-    if (lineas.some((l) => /clasific/i.test(l))) return "¡Clasificados!";
-    return "Así le fue a Argentina";
+    const oros = +((todo.match(/(\d+)\s+dorad/i) || [])[1] || 0) || meds.filter((m) => m.clave === "oro").reduce((a, x) => a + x.pruebas.length, 0);
+    if (total > 1) return elegir([
+      `¡${total} medallas para Argentina!`, `¡Lluvia de medallas: ${total}!`, `${total} veces al podio`, `¡Cosecha de ${total} medallas!`,
+      `${total} medallas argentinas`, `Argentina se trajo ${total} medallas`,
+      ...(oros > 1 ? [`¡${oros} DORADAS y ${total} medallas!`, `¡${oros} veces DORADA!`] : oros === 1 ? [`¡Una DORADA y ${total} medallas!`] : []),
+    ], todo);
+    if (total === 1 && meds.length) return elegir({
+      oro: ["¡Medalla DORADA!", "¡DORADA para Argentina!", "¡Oro argentino!", "¡A lo más alto: DORADA!"],
+      plata: ["¡Medalla PLATEADA!", "¡PLATEADA para Argentina!", "¡Al podio con la PLATEADA!"],
+      bronce: ["¡Medalla de BRONCE!", "¡BRONCE para Argentina!", "¡Al podio con el BRONCE!"],
+    }[meds[0].clave], todo);
+    if (lineas.some((l) => /campeon(es|as)\b/i.test(l))) return elegir(["¡Campeones!", "¡Dueños del título!", "¡Son campeones!"], todo);
+    if (lineas.some((l) => /campe[oó]na\b/i.test(l))) return elegir(["¡Campeona!", "¡Se quedó con el título!", "¡Es campeona!"], todo);
+    if (lineas.some((l) => /campe[oó]n\b/i.test(l))) return elegir(["¡Campeón!", "¡Se quedó con el título!", "¡Es campeón!"], todo);
+    if (lineas.some((l) => /clasific/i.test(l))) return elegir(["¡Clasificados!", "¡Pasaje asegurado!", "¡Adentro!"], todo);
+    return elegir(["Así le fue a Argentina", "Lo que dejó Argentina", "El paso argentino", "Así les fue a los argentinos"], todo);
   }
 
   // abre una plantilla con datos ya cargados (ej. desde la pestaña 🎯 Clasificados)
