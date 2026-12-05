@@ -597,6 +597,73 @@
     for (const t of ["video/mp4;codecs=avc1.42E01E", "video/mp4", "video/webm;codecs=vp9", "video/webm"]) if (window.MediaRecorder?.isTypeSupported?.(t)) return t;
     return "";
   }
+  // ---------- video cuadro por cuadro (WebCodecs + mp4-muxer): parejo, sin saltos ----------
+  const MUXER = "https://cdn.jsdelivr.net/npm/mp4-muxer@5.2.1/build/mp4-muxer.min.js";
+  function cargarMuxer() {
+    if (window.Mp4Muxer) return Promise.resolve();
+    return new Promise((ok, mal) => { const s = document.createElement("script"); s.src = MUXER; s.onload = ok; s.onerror = mal; document.head.append(s); });
+  }
+  async function videoCuadroPorCuadro({ w, h, dur, cuadro, lienzo, video, b }) {
+    await cargarMuxer();
+    const FPS = 30, total = Math.max(1, Math.round(dur * FPS));
+    // códec: H.264 (lo que mejor toma Instagram); se prueba de mayor a menor perfil
+    let vconf = null;
+    for (const codec of ["avc1.640028", "avc1.4d0028", "avc1.42003e", "avc1.42001f"]) {
+      const c = { codec, width: w, height: h, bitrate: 8e6, framerate: FPS, avc: { format: "avc" } };
+      if ((await VideoEncoder.isConfigSupported(c).catch(() => ({}))).supported) { vconf = c; break; }
+    }
+    if (!vconf) throw new Error("sin H.264");
+    // sonido del video subido (si tiene): se decodifica entero y se recorta a la duración
+    let sonido = null, aconf = null;
+    if (video && window.AudioEncoder) {
+      try {
+        const buf = await (await fetch(video.src)).arrayBuffer();
+        sonido = await new OfflineAudioContext(2, 48000, 48000).decodeAudioData(buf);
+        for (const codec of ["mp4a.40.2", "opus"]) {
+          const c = { codec, sampleRate: sonido.sampleRate, numberOfChannels: Math.min(2, sonido.numberOfChannels), bitrate: 128000 };
+          if ((await AudioEncoder.isConfigSupported(c).catch(() => ({}))).supported) { aconf = c; break; }
+        }
+        if (!aconf) sonido = null;
+      } catch { sonido = null; } // video sin sonido o formato raro: va mudo
+    }
+    const destino = new Mp4Muxer.ArrayBufferTarget();
+    const muxer = new Mp4Muxer.Muxer({ target: destino, fastStart: "in-memory", firstTimestampBehavior: "offset",
+      video: { codec: "avc", width: w, height: h, frameRate: FPS },
+      audio: sonido ? { codec: aconf.codec === "opus" ? "opus" : "aac", sampleRate: aconf.sampleRate, numberOfChannels: aconf.numberOfChannels } : undefined });
+    let fallo = null;
+    const venc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: (e) => (fallo = e) });
+    venc.configure(vconf);
+    for (let k = 0; k < total; k++) {
+      if (fallo) throw fallo;
+      const t = k / FPS;
+      if (video) { // se lleva el video subido justo a ese instante (sin depender de que se reproduzca a tiempo)
+        const destinoT = Math.min(t, Math.max(0, (video.duration || dur) - 0.04));
+        if (Math.abs(video.currentTime - destinoT) > 0.001) await new Promise((ok) => { video.onseeked = () => ok(); video.currentTime = destinoT; setTimeout(ok, 1500); });
+      }
+      cuadro(t);
+      const fr = new VideoFrame(lienzo, { timestamp: Math.round(k * 1e6 / FPS), duration: Math.round(1e6 / FPS) });
+      venc.encode(fr, { keyFrame: k % (FPS * 2) === 0 }); fr.close();
+      while (venc.encodeQueueSize > 8) await new Promise((ok) => setTimeout(ok, 5));
+      if (k % 10 === 0) { b.textContent = `Armando video… ${Math.round((k / total) * 100)}%`; await new Promise((ok) => setTimeout(ok, 0)); }
+    }
+    await venc.flush(); venc.close();
+    if (sonido) {
+      const aenc = new AudioEncoder({ output: (c, m) => muxer.addAudioChunk(c, m), error: (e) => (fallo = e) });
+      aenc.configure(aconf);
+      const sr = sonido.sampleRate, canales = aconf.numberOfChannels, largo = Math.min(sonido.length, Math.round(dur * sr)), PASO = sr; // de a 1 segundo
+      for (let ini = 0; ini < largo; ini += PASO) {
+        const n = Math.min(PASO, largo - ini), plano = new Float32Array(n * canales);
+        for (let c = 0; c < canales; c++) plano.set(sonido.getChannelData(Math.min(c, sonido.numberOfChannels - 1)).subarray(ini, ini + n), c * n);
+        const ad = new AudioData({ format: "f32-planar", sampleRate: sr, numberOfFrames: n, numberOfChannels: canales, timestamp: Math.round(ini * 1e6 / sr), data: plano });
+        aenc.encode(ad); ad.close();
+      }
+      await aenc.flush(); aenc.close();
+      if (fallo) throw fallo;
+    }
+    muxer.finalize();
+    return new Blob([destino.buffer], { type: "video/mp4" });
+  }
+
   // { quieto: true } = los textos ya están desde el principio (para "Descargar" una página con video); devuelve el archivo en vez de mostrarlo
   async function grabarVideo(p, i, { quieto = false, boton = null } = {}) {
     const tipo = tipoVideo();
@@ -707,6 +774,17 @@
           if (capa.desde === "costado") ctx.drawImage(capa.c, -w * 0.3 * falta, 0);
           else ctx.drawImage(capa.c, 0, h * 0.08 * falta); });
       };
+      // Primero se intenta armar el video cuadro por cuadro (WebCodecs): sale parejo a 30 cuadros por segundo aunque
+      // la compu o el celu estén lentos. Grabar "en vivo" (MediaRecorder) salteaba cuadros y quedaba trabado.
+      if (window.VideoEncoder && window.VideoFrame) {
+        try {
+          stream.getTracks().forEach((tr) => tr.stop());
+          const blob = await videoCuadroPorCuadro({ w, h, dur, cuadro, lienzo, video: conVideo ? video : null, b });
+          const archivo = new File([blob], `argentina-dorada-${G.plantilla}-${num(i)}.mp4`, { type: "video/mp4" });
+          if (quieto) return archivo;
+          mostrarVideo(archivo, "mp4"); return null;
+        } catch (err) { console.warn("Cuadro por cuadro no anduvo, grabo en vivo:", err); }
+      }
       cuadro(0); rec.start(250);
       if (conVideo) { video.currentTime = 0; await audio?.resume().catch(() => {});
         await video.play().catch(() => { video.muted = true; return video.play(); }); } // si el navegador no deja con sonido, va sin sonido
