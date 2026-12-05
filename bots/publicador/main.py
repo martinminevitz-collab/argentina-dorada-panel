@@ -99,20 +99,48 @@ def contenedor(ig, token, archivo, **extra):
     return cont
 
 
-def publicar_ig(ig, token, p):
+def etiquetas(texto, con_posicion=True):
+    """@cuentas del texto → etiquetas en la imagen (máx. 20), repartidas abajo para no tapar nada. Sin la propia cuenta."""
+    vistos = []
+    for u in re.findall(r"(?<![\w.])@([A-Za-z0-9._]{1,30})", texto or ""):
+        u = u.rstrip(".")
+        if u and u.lower() != "argentinadorada" and u.lower() not in [v.lower() for v in vistos]:
+            vistos.append(u)
+    vistos = vistos[:20]
+    if not con_posicion:
+        return json.dumps([{"username": u} for u in vistos]) if vistos else None
+    n = len(vistos)
+    return json.dumps([{"username": u, "x": round((i + 1) / (n + 1), 3), "y": 0.9} for i, u in enumerate(vistos)]) if vistos else None
+
+
+def con_etiquetas(fn, tags, nota):
+    """Intenta con etiquetas; si Instagram rechaza alguna cuenta (no existe, privada…), publica igual sin etiquetas."""
+    if not tags:
+        return fn({})
+    try:
+        r = fn({"user_tags": tags}); nota.append(f"{len(json.loads(tags))} etiquetados"); return r
+    except Falla as e:
+        nota.append(f"sin etiquetas ({e})"); return fn({})
+
+
+def publicar_ig(ig, token, p, nota):
     arch, texto, ids = p["archivos"], p.get("texto") or "", []
     if p["tipo"] == "historia":
         for a in arch:  # cada página es una historia, en orden
             c = contenedor(ig, token, a, media_type="STORIES")
             ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     elif p["tipo"] == "reel" or (len(arch) == 1 and arch[0].get("video")):
-        c = contenedor(ig, token, arch[0], media_type="REELS", caption=texto, share_to_feed="true")
+        c = con_etiquetas(lambda t: contenedor(ig, token, arch[0], media_type="REELS", caption=texto, share_to_feed="true", **t), etiquetas(texto, False), nota)
         ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     elif len(arch) == 1:
-        c = contenedor(ig, token, arch[0], caption=texto)
+        c = con_etiquetas(lambda t: contenedor(ig, token, arch[0], caption=texto, **t), etiquetas(texto), nota)
         ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     else:
-        hijos = [contenedor(ig, token, a, is_carousel_item="true") for a in arch[:10]]
+        # las etiquetas van en la portada (primera imagen); si la primera es video, sin posición
+        primero = arch[0]
+        tags = etiquetas(texto, not primero.get("video"))
+        hijos = [con_etiquetas(lambda t: contenedor(ig, token, primero, is_carousel_item="true", **t), tags, nota)]
+        hijos += [contenedor(ig, token, a, is_carousel_item="true") for a in arch[1:10]]
         c = g("POST", f"{ig}/media", token, media_type="CAROUSEL", children=",".join(hijos), caption=texto)["id"]
         esperar(c, token)
         ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
@@ -171,13 +199,14 @@ def main():
         return
     for p in sorted(pendientes, key=lambda x: x["cuando"]):
         print("-", p["tipo"], len(p["archivos"]), "archivo(s), de", p.get("creado_por"))
+        notas_ig = []
         try:
-            link = publicar_ig(ig, token, p)
+            link = publicar_ig(ig, token, p, notas_ig)
         except Exception as e:  # noqa: BLE001
             print("  IG falló:", e)
             rpc("bot_resultado_programado", p_id=p["id"], p_estado="error", p_resultado=f"Instagram: {e}", p_link=None)
             continue
-        nota = "Instagram ok"
+        nota = "Instagram ok" + (f" ({', '.join(notas_ig)})" if notas_ig else "")
         if p.get("facebook"):
             try:
                 nota += " · Facebook " + publicar_fb(pagina, ptoken, p)

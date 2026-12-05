@@ -39,7 +39,8 @@
       <label>Tipo <select name="tipo">${Object.entries(TIPOS).map(([k, t]) => `<option value="${k}" ${k === tipoInicial ? "selected" : ""}>${t}</option>`).join("")}</select></label>
       <label>Día y hora <input type="datetime-local" name="cuando" required value="${local(sugerida())}" min="${local(new Date(Date.now() + 5 * 60e3))}"></label>
       <p class="ayuda">Sugerido: entre las 15 y las 18 h (el mejor horario según los números). Sale hasta 15 minutos después de la hora elegida.</p>
-      <label class="prog-texto">Texto del posteo <textarea name="texto" rows="7" maxlength="2200">${esc(texto)}</textarea></label>
+      <label class="prog-texto">Texto del posteo <textarea name="texto" rows="7" maxlength="2200">${esc(texto)}</textarea>
+        <span class="ayuda">Las @cuentas del texto se etiquetan solas en la foto (portada del carrusel o reel), hasta 20.</span></label>
       <label class="prog-fb"><input type="checkbox" name="facebook" checked> También en la página de Facebook (Threads se repite solo desde Instagram)</label>
       <p class="prog-msj" role="status"></p>
       <div class="g-acciones"><button value="cancelar" formnovalidate>Cancelar</button><button class="principal" value="ok">Programar</button></div>
