@@ -1054,11 +1054,15 @@
       `¡${total} medallas para Argentina!`, `¡Lluvia de medallas: ${total}!`, `${total} veces al podio`, `¡Cosecha de ${total} medallas!`,
       `${total} medallas argentinas`, `Argentina se trajo ${total} medallas`,
       ...(oros > 1 ? [`¡${oros} DORADAS y ${total} medallas!`, `¡${oros} veces DORADA!`] : oros === 1 ? [`¡Una DORADA y ${total} medallas!`] : []),
+      // sin números
+      "¡Argentina al podio!", "¡Podio celeste y blanco!", "¡Así brilló Argentina!", "Medallas con sello argentino", "¡Puro podio!",
+      "¡Argentina se hizo sentir!", "¡Una lluvia de medallas!",
+      ...(oros ? ["¡Día dorado para Argentina!", "¡Argentina en lo más alto!", "¡Brillo DORADO!"] : []),
     ], todo);
     if (total === 1 && meds.length) return elegir({
-      oro: ["¡Medalla DORADA!", "¡DORADA para Argentina!", "¡Oro argentino!", "¡A lo más alto: DORADA!"],
-      plata: ["¡Medalla PLATEADA!", "¡PLATEADA para Argentina!", "¡Al podio con la PLATEADA!"],
-      bronce: ["¡Medalla de BRONCE!", "¡BRONCE para Argentina!", "¡Al podio con el BRONCE!"],
+      oro: ["¡Medalla DORADA!", "¡DORADA para Argentina!", "¡Oro argentino!", "¡A lo más alto: DORADA!", "¡Argentina en lo más alto!", "¡Nadie pudo con Argentina!"],
+      plata: ["¡Medalla PLATEADA!", "¡PLATEADA para Argentina!", "¡Al podio con la PLATEADA!", "¡Argentina al podio!", "¡Podio celeste y blanco!"],
+      bronce: ["¡Medalla de BRONCE!", "¡BRONCE para Argentina!", "¡Al podio con el BRONCE!", "¡Argentina al podio!", "¡Podio celeste y blanco!"],
     }[meds[0].clave], todo);
     if (lineas.some((l) => /campeon(es|as)\b/i.test(l))) return elegir(["¡Campeones!", "¡Dueños del título!", "¡Son campeones!"], todo);
     if (lineas.some((l) => /campe[oó]na\b/i.test(l))) return elegir(["¡Campeona!", "¡Se quedó con el título!", "¡Es campeona!"], todo);
