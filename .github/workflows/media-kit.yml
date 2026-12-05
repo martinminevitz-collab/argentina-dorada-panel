@@ -25,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install reportlab
+      - name: Bajar Bebas Neue (Google Fonts, licencia OFL)
+        run: curl -sfL https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf -o bots/media_kit/fuentes/BebasNeue-Regular.ttf || echo "sin Bebas: usa Montserrat"
       - run: python -m bots.media_kit.main
       - name: Guardar
         run: |

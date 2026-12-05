@@ -11,7 +11,24 @@ from reportlab.pdfgen import canvas
 
 from bots.comun import guardar
 
-AZUL, CELESTE, SOL, TINTA, PAPEL, GRIS = (HexColor(c) for c in ("#1A5E9A", "#4FB3E8", "#F2B632", "#0F1F2E", "#F6F3EC", "#5B6675"))
+# Estilo de la web nueva (skill "marca-argentina-dorada-web"): siempre azul noche, dorado y celeste con cuentagotas,
+# Bebas Neue para números y títulos cortos, Montserrat para el resto, línea dorada fina ARRIBA de los títulos.
+NOCHE, SUPERFICIE, BORDE, TEXTO, BLANCO, SECUNDARIO, CELESTE, DORADO = (HexColor(c) for c in (
+    "#0C1A2C", "#13253B", "#2C4A6E", "#D5DDE7", "#FFFFFF", "#B9C6D6", "#8EC3EE", "#D4AE5C"))
+FUENTES = __import__("pathlib").Path(__file__).parent / "fuentes"
+
+
+def registrar_fuentes():
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    for nombre, archivo in (("Mont", "Montserrat-Regular.ttf"), ("Mont-Semi", "Montserrat-SemiBold.ttf"), ("Mont-Bold", "Montserrat-Bold.ttf"), ("Bebas", "BebasNeue-Regular.ttf")):
+        ruta = FUENTES / archivo
+        if ruta.exists():
+            pdfmetrics.registerFont(TTFont(nombre, str(ruta)))
+        else:  # sin Bebas (se baja en GitHub): usar Montserrat Bold
+            pdfmetrics.registerFont(TTFont(nombre, str(FUENTES / "Montserrat-Bold.ttf")))
+
+
 LOGO = guardar.RAIZ / "panel" / "img" / "logo-ad.png"
 SALIDA = guardar.DATA / "media-kit.pdf"
 W, H = A4
@@ -29,7 +46,7 @@ OFERTA = [
 ]
 
 
-def limpio(t):  # Helvetica no tiene emojis: se sacan
+def limpio(t):  # la tipografía no tiene emojis: se sacan
     import re
     return re.sub(r"\s+", " ", "".join(ch for ch in t if ord(ch) < 0x2000 or ch in "–—‘’“”…")).strip(" |·-")
 
@@ -61,106 +78,140 @@ def datos():
     }
 
 
-def texto(c, x, y, s, size=11, font="Helvetica", color=TINTA, ancho=None, interlinea=1.35):
+def texto(c, x, y, s, size=11, font="Mont", color=TEXTO, ancho=None, interlinea=1.45):
     c.setFont(font, size); c.setFillColor(color)
-    lineas = simpleSplit(s, font, size, ancho) if ancho else [s]
-    for ln in lineas:
+    for ln in (simpleSplit(s, font, size, ancho) if ancho else [s]):
         c.drawString(x, y, ln); y -= size * interlinea
     return y
 
 
+def fondo(c):
+    c.setFillColor(NOCHE); c.rect(0, 0, W, H, stroke=0, fill=1)
+
+
+def curvas(c, x0, y0, w, h):
+    """Trama sutil de curvas de nivel celeste (opacidad baja), solo en la portada."""
+    import math
+    c.saveState()
+    p = c.beginPath(); p.rect(x0, y0, w, h); c.clipPath(p, stroke=0, fill=0)
+    c.setStrokeColor(CELESTE); c.setStrokeAlpha(0.08); c.setLineWidth(0.8)
+    cx, cy = x0 + w * 0.78, y0 + h * 0.55
+    for i in range(1, 22):
+        r = i * 22
+        path = c.beginPath()
+        for k in range(0, 361, 6):
+            t = math.radians(k)
+            rr = r * (1 + 0.10 * math.sin(3 * t + i * 0.4) + 0.05 * math.cos(5 * t))
+            px, py = cx + rr * math.cos(t) * 1.25, cy + rr * math.sin(t)
+            path.moveTo(px, py) if k == 0 else path.lineTo(px, py)
+        path.close(); c.drawPath(path, stroke=1, fill=0)
+    c.restoreState()
+
+
+def titulo(c, y, kicker, t):
+    """Kicker en Bebas celeste + línea dorada corta arriba + título Montserrat 600 blanco."""
+    texto(c, M, y, kicker, 13, "Bebas", CELESTE)
+    c.setStrokeColor(DORADO); c.setLineWidth(1.4); c.line(M, y - 14, M + 44, y - 14)
+    return texto(c, M, y - 44, t, 24, "Mont-Semi", BLANCO, W - 2 * M, 1.2)
+
+
+def subtitulo(c, y, t):
+    c.setStrokeColor(DORADO); c.setLineWidth(1); c.line(M, y + 16, M + 28, y + 16)
+    return texto(c, M, y, t, 13, "Bebas", CELESTE) - 4
+
+
 def pie(c, n):
-    c.setFillColor(GRIS); c.setFont("Helvetica", 8.5)
-    c.drawString(M, 28, f"Argentina Dorada · @argentinadorada · {MAIL}")
-    c.drawRightString(W - M, 28, str(n))
+    c.setStrokeColor(BORDE); c.setLineWidth(0.6); c.line(M, 44, W - M, 44)
+    c.setFillColor(SECUNDARIO); c.setFont("Mont", 8)
+    c.drawString(M, 30, f"Argentina Dorada · @argentinadorada · {MAIL}")
+    c.setFont("Bebas", 11); c.drawRightString(W - M, 30, f"{n:02d}")
 
 
 def portada(c, k):
-    c.setFillColor(TINTA); c.rect(0, 0, W, H, stroke=0, fill=1)
-    c.setFillColor(AZUL); c.rect(0, 0, W, H * 0.36, stroke=0, fill=1)
+    fondo(c)
+    curvas(c, 0, H * 0.30, W, H * 0.70)
     if LOGO.exists():
-        c.drawImage(str(LOGO), M, H - M - 120, 120, 120, mask="auto")
-    c.setFillColor(SOL); c.setFont("Helvetica-Bold", 13); c.drawString(M, H - 230, "MEDIA KIT")
-    y = texto(c, M, H - 290, "El deporte argentino", 40, "Helvetica-Bold", PAPEL)
-    y = texto(c, M, y - 4, "de selecciones,", 40, "Helvetica-Bold", PAPEL)
-    texto(c, M, y - 4, "todos los días.", 40, "Helvetica-Bold", SOL)
-    texto(c, M, H * 0.36 + 40, "Resultados, medallas e historias de los deportistas argentinos, con foco en los deportes olímpicos que casi nadie cubre.", 13, "Helvetica", PAPEL, W - 2 * M)
-    c.setFillColor(PAPEL); c.setFont("Helvetica-Bold", 54); c.drawString(M, H * 0.36 - 110, num(k["seg"]))
-    c.setFont("Helvetica", 14); c.drawString(M, H * 0.36 - 135, "seguidores en Instagram")
+        c.drawImage(str(LOGO), M, H - M - 84, 84, 84, mask="auto")
+    y = H - 300
+    texto(c, M, y, "MEDIA KIT · " + str(datetime.now().year), 15, "Bebas", CELESTE)
+    c.setStrokeColor(DORADO); c.setLineWidth(1.6); c.line(M, y - 16, M + 56, y - 16)
+    y = texto(c, M, y - 56, "El deporte argentino de selecciones, todos los días.", 34, "Mont-Semi", BLANCO, W - 2 * M - 40, 1.2)
+    texto(c, M, y - 10, "Resultados, medallas e historias de los deportistas argentinos, con foco en los deportes olímpicos que casi nadie cubre.", 12.5, "Mont", TEXTO, W - 2 * M - 80, 1.55)
+    # línea dorada fina con margen, como debajo de la portada de la web
+    c.setStrokeColor(DORADO); c.setLineWidth(0.8); c.line(M, H * 0.30, W - M, H * 0.30)
+    c.setFillColor(BLANCO); c.setFont("Bebas", 84); c.drawString(M, H * 0.30 - 110, num(k["seg"]))
+    texto(c, M, H * 0.30 - 134, "seguidores en Instagram", 13, "Mont", SECUNDARIO)
     hoy = datetime.now()
-    c.setFont("Helvetica", 10); c.setFillColor(HexColor("#CFE3F5"))
-    c.drawString(M, 40, f"@{k['usuario']} · datos de {MESES[hoy.month - 1]} de {hoy.year}")
+    texto(c, M, 40, f"@{k['usuario']} · datos de {MESES[hoy.month - 1]} de {hoy.year}", 9, "Mont", SECUNDARIO)
     c.showPage()
 
 
 def numeros(c, k):
-    c.setFillColor(PAPEL); c.rect(0, 0, W, H, stroke=0, fill=1)
-    y = texto(c, M, H - M - 10, "Los números", 28, "Helvetica-Bold", TINTA)
-    y = texto(c, M, y - 2, "Últimos 30 días en Instagram. Datos oficiales de la cuenta, actualizados cada semana.", 11, "Helvetica", GRIS, W - 2 * M)
+    fondo(c)
+    y = titulo(c, H - M - 16, "LOS NÚMEROS", "Últimos 30 días en Instagram")
+    y = texto(c, M, y - 2, "Datos oficiales de la cuenta, actualizados cada semana.", 10.5, "Mont", SECUNDARIO) - 14
     tarjetas = [
-        (num(k["seg"]), "seguidores"),
-        (num(k["alcance_prom"]), "personas alcanzadas por posteo, en promedio"),
-        (num(k["vistas_mes"]), "visualizaciones en el mes"),
-        (num(k["inter_mes"]), "interacciones en el mes (me gusta, comentarios, guardados y compartidos)"),
-        (num(k["posteos_mes"]), "publicaciones en el mes"),
-        (num(k["top"][0].get("reach") or 0) if k["top"] else "—", "personas alcanzadas por nuestro posteo más visto del período"),
+        (num(k["seg"]), "seguidores", True),
+        (num(k["alcance_prom"]), "personas alcanzadas por posteo, en promedio", False),
+        (num(k["vistas_mes"]), "visualizaciones en el mes", False),
+        (num(k["inter_mes"]), "interacciones en el mes (me gusta, comentarios, guardados y compartidos)", False),
+        (num(k["posteos_mes"]), "publicaciones en el mes", False),
+        (num(k["top"][0].get("reach") or 0) if k["top"] else "—", "personas alcanzadas por el posteo más visto", False),
     ]
-    tw, th, gap = (W - 2 * M - 16) / 2, 96, 16
-    y0 = y - 24
-    for i, (n, et) in enumerate(tarjetas):
-        x = M + (i % 2) * (tw + gap); yy = y0 - (i // 2) * (th + gap) - th
-        c.setFillColor(HexColor("#FFFFFF")); c.roundRect(x, yy, tw, th, 10, stroke=0, fill=1)
-        c.setFillColor(SOL if i == 0 else AZUL); c.rect(x, yy + 14, 4, th - 28, stroke=0, fill=1)
-        c.setFillColor(TINTA); c.setFont("Helvetica-Bold", 30); c.drawString(x + 20, yy + th - 44, n)
-        texto(c, x + 20, yy + th - 64, et, 10, "Helvetica", GRIS, tw - 36, 1.25)
-    y = y0 - 3 * (th + gap) - 18
+    gap = 12; tw, th = (W - 2 * M - gap) / 2, 92
+    for i, (n, et, oro) in enumerate(tarjetas):
+        x = M + (i % 2) * (tw + gap); yy = y - (i // 2) * (th + gap) - th
+        c.setFillColor(SUPERFICIE); c.setStrokeColor(BORDE); c.setLineWidth(0.6); c.roundRect(x, yy, tw, th, 8, stroke=1, fill=1)
+        c.setFillColor(DORADO if oro else BLANCO); c.setFont("Bebas", 40); c.drawString(x + 18, yy + th - 46, n)
+        texto(c, x + 18, yy + th - 64, et, 8.8, "Mont", SECUNDARIO, tw - 34, 1.35)
+    y = y - 3 * (th + gap) - 26
 
     demo = k["demo"]
     if demo:
-        y = texto(c, M, y, "Quiénes nos siguen", 16, "Helvetica-Bold", TINTA) - 4
+        y = subtitulo(c, y, "QUIÉNES NOS SIGUEN")
         paises = demo.get("country") or {}
         if paises:
             ar = paises.get("AR", 0) / (sum(paises.values()) or 1) * 100
-            y = texto(c, M, y, f"País: Argentina {ar:.0f}% · el resto, comunidad argentina y fans del deporte en el exterior", 10.5, "Helvetica", TINTA, W - 2 * M) - 2
+            y = texto(c, M, y, f"País: Argentina {ar:.0f}%, el resto es comunidad argentina y fans del deporte en el exterior", 10, "Mont", TEXTO, W - 2 * M) - 1
         ciudades = sorted((demo.get("city") or {}).items(), key=lambda kv: -kv[1])[:5]
         if ciudades:
-            y = texto(c, M, y, "Ciudades principales: " + ", ".join(n.split(",")[0].replace("Buenos Aires", "CABA") if "Autónoma" in n else n.split(",")[0] for n, _ in ciudades), 10.5, "Helvetica", TINTA, W - 2 * M) - 2
-        for titulo, clave in (("Edad", "age"), ("Género", "gender")):
+            y = texto(c, M, y, "Ciudades principales: " + ", ".join("CABA" if "Autónoma" in n else n.split(",")[0] for n, _ in ciudades), 10, "Mont", TEXTO, W - 2 * M) - 1
+        for et, clave in (("Edad", "age"), ("Género", "gender")):
             vals = sorted((demo.get(clave) or {}).items(), key=lambda kv: -kv[1])[:4]
-            if not vals:
-                continue
             tot = sum((demo.get(clave) or {}).values()) or 1
-            linea = " · ".join(f"{({'F': 'Mujeres', 'M': 'Varones', 'U': 'Sin dato'}).get(a, a)} {v / tot * 100:.0f}%" for a, v in vals)
-            y = texto(c, M, y, f"{titulo}: {linea}", 10.5, "Helvetica", TINTA, W - 2 * M) - 2
-        y -= 10
+            if vals:
+                linea = " · ".join(f"{({'F': 'Mujeres', 'M': 'Varones', 'U': 'Sin dato'}).get(a, a)} {v / tot * 100:.0f}%" for a, v in vals)
+                y = texto(c, M, y, f"{et}: {linea}", 10, "Mont", TEXTO, W - 2 * M) - 1
+        y -= 16
 
-    y = texto(c, M, y, "Dónde estamos", 16, "Helvetica-Bold", TINTA) - 2
-    y = texto(c, M, y, " · ".join(REDES) + " · y nuestra web", 10.5, "Helvetica", TINTA, W - 2 * M) - 14
+    y = subtitulo(c, y, "DÓNDE ESTAMOS")
+    y = texto(c, M, y, " · ".join(REDES) + " · y nuestra web", 10, "Mont", TEXTO, W - 2 * M) - 16
 
     if k["top"]:
-        y = texto(c, M, y, "Lo que más se vio", 16, "Helvetica-Bold", TINTA) - 4
+        y = subtitulo(c, y, "LO QUE MÁS SE VIO")
         for p in k["top"]:
             primera = limpio((p.get("caption") or "").split("\n")[0])[:110] or "Publicación"
-            y = texto(c, M + 12, y, "• " + primera, 10.5, "Helvetica-Bold", TINTA, W - 2 * M - 12, 1.25)
-            y = texto(c, M + 22, y, f"{num(p.get('reach') or 0)} personas alcanzadas · {num(p['_i'])} interacciones", 9.5, "Helvetica", GRIS) - 6
+            y = texto(c, M, y, primera, 10, "Mont-Semi", BLANCO, W - 2 * M, 1.3)
+            y = texto(c, M, y, f"{num(p.get('reach') or 0)} personas alcanzadas · {num(p['_i'])} interacciones", 9, "Mont", SECUNDARIO) - 7
     pie(c, 2)
     c.showPage()
 
 
 def oferta(c, k):
-    c.setFillColor(PAPEL); c.rect(0, 0, W, H, stroke=0, fill=1)
-    y = texto(c, M, H - M - 10, "Trabajemos juntos", 28, "Helvetica-Bold", TINTA)
-    y = texto(c, M, y - 2, "Formatos pensados para marcas, federaciones y organizadores que quieren llegar a la comunidad del deporte olímpico argentino.", 11, "Helvetica", GRIS, W - 2 * M) - 18
+    fondo(c)
+    y = titulo(c, H - M - 16, "TRABAJEMOS JUNTOS", "Formatos para marcas, federaciones y organizadores")
+    y = texto(c, M, y - 2, "Para llegar a la comunidad del deporte olímpico argentino, con nuestra línea gráfica y nuestra voz.", 10.5, "Mont", SECUNDARIO, W - 2 * M) - 22
     for i, (t, d) in enumerate(OFERTA, 1):
-        c.setFillColor(AZUL); c.circle(M + 12, y - 4, 12, stroke=0, fill=1)
-        c.setFillColor(PAPEL); c.setFont("Helvetica-Bold", 11); c.drawCentredString(M + 12, y - 8, str(i))
-        y2 = texto(c, M + 36, y, t, 13, "Helvetica-Bold", TINTA)
-        y = texto(c, M + 36, y2 - 1, d, 10.5, "Helvetica", GRIS, W - 2 * M - 36, 1.3) - 16
-    y -= 6
-    c.setFillColor(TINTA); c.roundRect(M, y - 110, W - 2 * M, 110, 12, stroke=0, fill=1)
-    texto(c, M + 22, y - 34, "Hablemos", 20, "Helvetica-Bold", SOL)
-    texto(c, M + 22, y - 60, MAIL, 13, "Helvetica", PAPEL)
-    texto(c, M + 22, y - 82, "Instagram: @argentinadorada", 13, "Helvetica", PAPEL)
+        c.setStrokeColor(BORDE); c.setLineWidth(0.6); c.line(M, y + 18, W - M, y + 18)
+        c.setFillColor(DORADO); c.setFont("Bebas", 26); c.drawString(M, y - 10, f"{i:02d}")
+        y2 = texto(c, M + 46, y, t, 13, "Mont-Semi", BLANCO)
+        y = texto(c, M + 46, y2 - 1, d, 10, "Mont", TEXTO, W - 2 * M - 46, 1.5) - 22
+    y -= 10
+    c.setFillColor(SUPERFICIE); c.setStrokeColor(BORDE); c.roundRect(M, y - 118, W - 2 * M, 118, 10, stroke=1, fill=1)
+    c.setStrokeColor(DORADO); c.setLineWidth(1.4); c.line(M + 24, y - 26, M + 68, y - 26)
+    texto(c, M + 24, y - 54, "HABLEMOS", 26, "Bebas", BLANCO)
+    texto(c, M + 24, y - 80, MAIL, 12, "Mont", TEXTO)
+    texto(c, M + 24, y - 100, "Instagram: @argentinadorada", 12, "Mont", TEXTO)
     pie(c, 3)
     c.showPage()
 
@@ -170,6 +221,7 @@ def main():
     if not k["seg"]:
         print("Sin datos de Instagram todavía: no armo el media kit.")
         return
+    registrar_fuentes()
     c = canvas.Canvas(str(SALIDA), pagesize=A4)
     c.setTitle("Media kit – Argentina Dorada"); c.setAuthor("Argentina Dorada")
     portada(c, k); numeros(c, k); oferta(c, k)
