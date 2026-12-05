@@ -121,6 +121,8 @@
       </div>
       <section class="nu-caja"><h3>🐆 Mascota</h3>${mascota.length ? mascota.map((p) => `<a class="nu-mejor" href="${escapar(p.permalink)}" target="_blank" rel="noopener"><span>${escapar((p.caption || "").split("\n")[0].slice(0, 120))}</span>
         <small>${fecha(p.timestamp)} · ${num(p.a)} de alcance · ${num(p.like_count)} me gusta · ${num(p.comments_count)} comentarios (votos)</small></a>`).join("") : `<p class="ayuda">Todavía no se detectó ningún posteo de la mascota (se reconocen por "mascota" o el nombre en el texto).</p>`}</section>
+      <section class="nu-caja"><h3>📄 Media kit</h3><p class="ayuda">PDF con los números de AD para mandarle a marcas, federaciones u organizadores. Se actualiza solo todos los lunes.</p>
+        <a class="nu-boton" href="data/media-kit.pdf" target="_blank" rel="noopener" download="Media kit Argentina Dorada.pdf">Descargar media kit</a></section>
       <p class="nu-pie">@${escapar(datos.cuenta.username)} · actualizado ${new Date(datos.actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" })} · últimos ${ps.length} posteos · la llave vence aprox. el ${vence.toLocaleDateString("es-AR")}</p>`;
     lista.append(caja);
   }

@@ -1,0 +1,38 @@
+# MEDIA KIT: una vez por semana arma data/media-kit.pdf con los números de Instagram (botón en la pestaña 📊 Números).
+name: Media kit
+
+on:
+  schedule:
+    - cron: "13 12 * * 1"   # lunes 9:13 (Argentina)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install reportlab
+      - run: python -m bots.media_kit.main
+      - name: Guardar
+        run: |
+          git config user.name "bot-argentina-dorada"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/media-kit.pdf
+          git diff --cached --quiet || (git commit -m "Media kit: $(date -u +'%Y-%m-%d')" && git pull --rebase --autostash && git push)
+
+  publicar:
+    needs: armar
+    uses: ./.github/workflows/publicar-panel.yml

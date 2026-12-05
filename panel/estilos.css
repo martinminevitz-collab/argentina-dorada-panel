@@ -880,3 +880,4 @@ details.prox-multi summary b { text-transform: none; }
 .la28-lista { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }
 @media (max-width: 480px) { .la28-cuenta { grid-template-columns: 1fr; } }
 .nu-fuego { display: block; text-decoration: none; background: var(--rojo-fondo); color: var(--rojo); }
+.nu-boton { display: inline-block; background: var(--texto); color: var(--fondo); padding: 9px 16px; border-radius: 99px; font-weight: 600; text-decoration: none; }

@@ -164,6 +164,19 @@ def main():
     except RuntimeError as e:
         errores.append(f"online_followers: {e}")
 
+    demografia = previo.get("demografia") or {}
+    for corte in ("age", "gender", "city", "country"):
+        for extra_p in ({}, {"timeframe": "this_month"}):
+            try:
+                d = pedir(f"{ig}/insights", token, metric="follower_demographics", period="lifetime", metric_type="total_value", breakdown=corte, **extra_p)
+                res = ((d.get("data") or [{}])[0].get("total_value", {}).get("breakdowns") or [{}])[0].get("results") or []
+                if res:
+                    demografia[corte] = {r["dimension_values"][0]: r["value"] for r in res}
+                break
+            except RuntimeError as e:
+                if extra_p:
+                    errores.append(f"demografía {corte}: {e}")
+
     historial = [h for h in previo.get("historial", []) if h.get("fecha") != hoy]
     historial.append({"fecha": hoy, "seguidores": cuenta.get("followers_count"), "siguiendo": cuenta.get("follows_count"),
                       "posteos": cuenta.get("media_count"), **{k: v for k, v in extra.items() if v is not None}})
@@ -179,6 +192,7 @@ def main():
         "historial": historial,
         "posteos": posteos,
         "online_seguidores": online,
+        "demografia": demografia,
         "errores": errores,
     })
     print(f"@{cuenta.get('username')}: {cuenta.get('followers_count')} seguidores, {len(posteos)} posteos. Avisos: {len(errores)}")
