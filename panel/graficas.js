@@ -396,6 +396,7 @@
         <select class="g-entrada" aria-label="Cómo entran los textos">${[["mezcla", "Títulos del costado, resto de abajo"], ["abajo", "Todo desde abajo"], ["costado", "Todo desde el costado"]]
           .map(([v, t]) => `<option value="${v}" ${v === ENTRADA ? "selected" : ""}>${t}</option>`).join("")}</select></span>
         ${G.origen?.textoIG ? `<button class="g-copiar-ig">📋 Copiar texto para IG</button>` : ""}
+        ${window.Base?.activa?.() && window.Programar ? `<button class="g-programar">📅 Programar en IG</button>` : ""}
         <button class="g-reset">Volver a la plantilla</button></div>
       <p class="ayuda">🎬 Video animado: al terminar de grabar aparece abajo para verlo, descargarlo o publicarlo (en "Descargar" podés bajar todas o una sola página; las páginas con video se bajan como video). Los textos entran de a uno sobre la foto (o sobre el video, si subiste uno). Al terminar la animación queda 5 segundos quieta para que se pueda leer. Con video dura lo que dure el video (hasta 20 s). Se arma en el momento: no cierres la pantalla mientras graba.</p>
       ${navigator.canShare ? `<p class="ayuda">📲 Publicar abre la lista de apps del celu: elegí Instagram → Publicación y ya va con las ${G.paginas.length} imágenes en orden, sin guardarlas.
@@ -430,6 +431,10 @@
     areaIG?.addEventListener("input", () => { G.origen.textoIG = areaIG.value; guardar(); cuentaIG(); });
     raiz.querySelector(".g-copiar-ig")?.addEventListener("click", async () => {
       try { await navigator.clipboard.writeText(G.origen.textoIG); alertar("Texto copiado para Instagram"); } catch { alertar("No se pudo copiar"); }
+    });
+    raiz.querySelector(".g-programar")?.addEventListener("click", async (ev) => {
+      const archivos = await descargar(false, null, { soloArmar: true, boton: ev.currentTarget });
+      if (archivos?.length) window.Programar.abrir({ archivos, formato: TIPOS[G.paginas[0].tipo].formato, texto: G.origen?.textoIG || "" });
     });
     raiz.querySelector(".g-reset").onclick = () => { G = G.origen ? armarDesde(G.origen, G.plantilla) : nuevo(G.plantilla); guardar(); armar(); };
     raiz.querySelectorAll(".g-mini").forEach((m) => ajustar(m.querySelector(".g-pagina"), G.paginas[Number(m.dataset.i)]));
@@ -550,8 +555,9 @@
     return fuentesCSS;
   }
 
-  async function descargar(compartir, cuales = null) {
-    const b = raiz.querySelector(compartir ? ".g-compartir" : ".g-bajar"); const txt = b.textContent;
+  // { soloArmar: true } = devuelve los archivos sin bajarlos (para "📅 Programar en IG")
+  async function descargar(compartir, cuales = null, { soloArmar = false, boton = null } = {}) {
+    const b = boton || raiz.querySelector(compartir ? ".g-compartir" : ".g-bajar"); const txt = b.textContent;
     b.disabled = true; b.textContent = "Armando las imágenes…";
     const taller = document.createElement("div"); taller.className = "g-taller";
     document.body.append(taller);
@@ -571,6 +577,7 @@
         const blob = await htmlToImage.toBlob(nodo, { width: w, height: h, pixelRatio: 1, fontEmbedCSS });
         archivos.push(new File([blob], `argentina-dorada-${G.plantilla}-${num(i)}.png`, { type: "image/png" }));
       }
+      if (soloArmar) return archivos;
       // "Publicar": se abre la lista de apps (Instagram, X, WhatsApp...) con las imágenes en orden, sin guardarlas
       if (compartir) {
         if (!archivos.length) return;
@@ -848,10 +855,12 @@
     caja.innerHTML = `<h3>🎬 Video listo</h3><video src="${url}" controls playsinline loop autoplay muted></video>
       <div class="g-acciones">${puede ? `<button class="principal v-compartir">📲 Publicar / compartir</button>` : ""}
         <a class="boton ${puede ? "" : "principal"} v-bajar" href="${url}" download="${archivo.name}">⬇ Descargar video</a>
+        ${window.Base?.activa?.() && window.Programar ? `<button class="v-programar">📅 Programar en IG</button>` : ""}
         <button class="v-cerrar">Cerrar</button></div>
       ${ext === "webm" ? `<p class="ayuda">Salió en WebM: si Instagram no lo toma, armalo desde el celu (ahí sale en MP4).</p>` : ""}`;
     caja.querySelector(".v-compartir")?.addEventListener("click", () => navigator.share({ files: [archivo] }).catch(() => {}));
     caja.querySelector(".v-cerrar").onclick = () => caja.remove();
+    caja.querySelector(".v-programar")?.addEventListener("click", () => window.Programar.abrir({ archivos: [archivo], formato: TIPOS[G.paginas[0].tipo].formato, texto: G.origen?.textoIG || "" }));
     raiz.querySelector(".g-acciones").after(caja);
     caja.scrollIntoView({ behavior: "smooth", block: "center" });
   }

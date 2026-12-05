@@ -1,0 +1,29 @@
+# PUBLICADOR: cada 15 minutos publica en Instagram (y Facebook) lo programado desde el panel (pestaña 📅 Programados).
+# Usa la llave IG_TOKEN (la misma de "Números de Instagram"). GitHub a veces atrasa los horarios unos minutos.
+name: Publicador
+
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publicador
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python -m bots.publicador.main
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}

@@ -731,11 +731,11 @@ function dibujar() {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" || t === "numeros" ? "" : eventosDe(t, false).length;
+    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
-  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "web" || estado.tab === "numeros";
+  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "web" || estado.tab === "numeros" || estado.tab === "programados";
 
   const lista = $("#lista");
   lista.innerHTML = "";
@@ -743,6 +743,7 @@ function dibujar() {
   if (estado.tab === "graficas") return window.Graficas?.dibujar(lista);
   if (estado.tab === "web") return window.Web?.dibujar(lista);
   if (estado.tab === "numeros") return window.Numeros?.dibujar(lista, estado.igStats);
+  if (estado.tab === "programados") return window.Programar?.dibujar(lista);
   if (estado.tab === "radar") return dibujarRadar(lista);
   if (estado.tab === "noticias") return dibujarNoticias(lista);
   if (estado.tab === "clasif") return dibujarClasif(lista);

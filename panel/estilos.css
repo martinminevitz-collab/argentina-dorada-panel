@@ -881,3 +881,29 @@ details.prox-multi summary b { text-transform: none; }
 @media (max-width: 480px) { .la28-cuenta { grid-template-columns: 1fr; } }
 .nu-fuego { display: block; text-decoration: none; background: var(--rojo-fondo); color: var(--rojo); }
 .nu-boton { display: inline-block; background: var(--texto); color: var(--fondo); padding: 9px 16px; border-radius: 99px; font-weight: 600; text-decoration: none; }
+
+/* ---------- 📅 Programar en IG ---------- */
+.prog-dialogo { border: 1px solid var(--borde); border-radius: var(--radio); background: var(--tarjeta); color: var(--texto); padding: 0; width: min(560px, 94vw); }
+.prog-dialogo::backdrop { background: rgb(0 0 0 / .55); }
+.prog-form { display: grid; gap: 12px; padding: 18px 20px; }
+.prog-form h3 { margin: 0; }
+.prog-form label { display: grid; gap: 4px; font-weight: 600; font-size: 14px; }
+.prog-form label.prog-fb { display: flex; align-items: center; gap: 8px; font-weight: 400; }
+.prog-form [hidden] { display: none !important; }
+.prog-form input, .prog-form select, .prog-form textarea { font: inherit; font-weight: 400; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); }
+.prog-miniaturas { display: flex; gap: 6px; overflow-x: auto; }
+.prog-miniaturas img, .prog-miniaturas video { height: 92px; border-radius: 6px; flex: none; }
+.prog-msj { margin: 0; min-height: 1.2em; color: var(--texto-2); }
+.prog-lista { display: grid; gap: 14px; }
+.prog-item { display: grid; grid-template-columns: 72px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--borde); }
+.prog-item:first-of-type { border-top: 0; }
+.prog-mini { width: 72px; height: 90px; object-fit: cover; border-radius: 6px; background: var(--suave); }
+.prog-mini-vacio { display: grid; place-items: center; font-size: 12px; color: var(--texto-2); }
+.prog-info p { margin: 0 0 4px; }
+.prog-txt { color: var(--texto-2); font-size: 14px; }
+.prog-meta { font-size: 12.5px; color: var(--texto-2); }
+.prog-estado { font-size: 12.5px; padding: 2px 8px; border-radius: 99px; background: var(--suave); white-space: nowrap; }
+.prog-error { background: var(--rojo-fondo); color: var(--rojo); }
+.prog-publicado { color: var(--verde); }
+.prog-botones { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
+.prog-hora { font: inherit; font-size: 13px; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); }

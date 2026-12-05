@@ -35,6 +35,31 @@
       if (error) throw error;
     },
 
+    // publicaciones programadas (📅 Programar en IG / pestaña 📅 Programados; tabla programados + carpeta programados)
+    urlProgramado: (ruta) => `${cfg.supabaseUrl}/storage/v1/object/public/programados/${ruta}`,
+    async subirProgramado(ruta, archivo) {
+      const { error } = await cliente.storage.from("programados").upload(ruta, archivo, { contentType: archivo.type, upsert: false });
+      if (error) throw error;
+    },
+    async programar(fila) { const { error } = await cliente.from("programados").insert(fila); if (error) throw error; },
+    async programados() {
+      const { data, error } = await cliente.from("programados").select("*").order("cuando", { ascending: false }).limit(80);
+      if (error) throw error; return data;
+    },
+    async cambiarProgramado(id, d) {
+      const { error } = await cliente.from("programados").update({ ...d, actualizado_en: new Date().toISOString() }).eq("id", id);
+      if (error) throw error;
+    },
+    async borrarArchivosProgramado(fila) {
+      const rutas = (fila.archivos || []).map((a) => a.ruta);
+      if (rutas.length) await cliente.storage.from("programados").remove(rutas);
+    },
+    async borrarProgramado(fila) {
+      await Base.borrarArchivosProgramado(fila).catch(() => {});
+      const { error } = await cliente.from("programados").delete().eq("id", fila.id);
+      if (error) throw error;
+    },
+
     // eventos cargados a mano desde el panel ("+ Crear evento")
     async crearManual(datos) {
       const { error } = await cliente.from("eventos_manuales").insert(datos);

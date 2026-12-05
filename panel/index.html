@@ -15,7 +15,7 @@
     // modo noche: se aplica antes de dibujar para que no "parpadee" en blanco
     try { const t = localStorage.getItem("ad-tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="estilos.css?v=100">
+  <link rel="stylesheet" href="estilos.css?v=101">
 </head>
 <body>
   <header class="top">
@@ -72,6 +72,7 @@
         <button role="tab" data-tab="graficas" class="pestana-directa">🎨 Gráficas <span class="n"></span></button>
         <button role="tab" data-tab="clasif" class="pestana-directa">🎯 LA 2028 <span class="n"></span></button>
         <button role="tab" data-tab="numeros" class="pestana-directa">📊 Números <span class="n"></span></button>
+        <button role="tab" data-tab="programados" class="pestana-directa">📅 Programados <span class="n"></span></button>
         <button role="tab" data-tab="radar" hidden>Radar del bot <span class="n"></span></button>
         <div class="menu" data-menu="web">
           <button type="button" class="menu-boton" aria-expanded="false" aria-haspopup="true">🌐 Web <span class="menu-actual"></span> ▾</button>
@@ -144,12 +145,13 @@
 
   <div id="aviso" class="aviso" hidden></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.min.js"></script>
-  <script src="config.js?v=100"></script>
-  <script src="base.js?v=100"></script>
-  <script src="graficas.js?v=100"></script>
-  <script src="web.js?v=100"></script>
-  <script src="numeros.js?v=100"></script>
-  <script src="menus.js?v=100"></script>
-  <script src="app.js?v=100"></script>
+  <script src="config.js?v=101"></script>
+  <script src="base.js?v=101"></script>
+  <script src="graficas.js?v=101"></script>
+  <script src="web.js?v=101"></script>
+  <script src="numeros.js?v=101"></script>
+  <script src="programar.js?v=101"></script>
+  <script src="menus.js?v=101"></script>
+  <script src="app.js?v=101"></script>
 </body>
 </html>
