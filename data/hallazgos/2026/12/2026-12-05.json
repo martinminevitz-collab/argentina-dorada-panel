@@ -1,5 +1,33 @@
 [
  {
+  "id": "612fb080852f",
+  "titulo": "Conocé por qué hoy el Día del Ciclista en Argentina",
+  "resumen": "Conocé por qué hoy el Día del Ciclista en Argentina TeleSol Diario",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa29uWk1ORG1EbEdoUnMyVWhsZWEzTkNtVzlTdnZKbG52U0ppdkJrZWtLSkFiamNSWFdIWWEzOXhINVRnTE1XeU5UTlRqelhZRml3VjNvLUZfTElaNGNXeDRoQ2t1UjBYa1luc3kwdjFuTGRNNGZoUXNTX2VqQklpUVRTYkNaYXlURzh0d1VyVQ?oc=5",
+  "fuente": "TeleSol Diario",
+  "deporte": "Ciclismo de pista",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T07:18+00:00",
+  "encontrado": "2026-12-05T04:35-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "2c72fb2a773c",
+  "titulo": "Los Pumas 7s vs. España, EN VIVO: dónde verlo por TV y cómo seguirlo ONLINE",
+  "resumen": "Los Pumas 7s vs. España, EN VIVO: dónde verlo por TV y cómo seguirlo ONLINE TyC Sports",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMjhLbW5uSl9hWm4ybWE4V1paMVM3S2RsZVZ5NzJkdml3Skp6d1FHT05PMnlwNEF5WnM4T1BMd01vY1dHd1hKQ1lOLUNBSXhNNTdCcVhBQ2xXZkhVaTduODBib1pxSGpJS3JIM29tbk5QMXRHUjBBZ1V4TFJwWTZQcTJ1R2VZNEJreHczSUFTSy02RXk0a0wzWEFRd0xBRndzZ0U1MA?oc=5",
+  "fuente": "TyC Sports",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T03:07+00:00",
+  "encontrado": "2026-12-05T04:37-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "f241cfe8dd4c",
   "titulo": "Cuánto costará estacionar para ver a Las Leonas y Los Leones en Córdoba",
   "resumen": "Cuánto costará estacionar para ver a Las Leonas y Los Leones en Córdoba El Diario de Carlos Paz",
@@ -52,6 +80,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-05T01:34+00:00",
   "encontrado": "2026-12-05T01:25-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "f8f9961f395a",
+  "titulo": "Colapinto en Abu Dabi: a qué hora es la clasificación de la Fórmula 1 y dónde verla",
+  "resumen": "Colapinto en Abu Dabi: a qué hora es la clasificación de la Fórmula 1 y dónde verla El Argentino Diario",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWlBLWWw3NldDZVAtZTY4TmE1YVBzT1psaDd2LUh6bmc5Y0JIRUkxZklaV25MSFRLeDBja0VMaUxoalZKTTNPbWl4LWlDV2tTa3VYUlFqTGNDcDYxd0d3U2gwUzR1WG9LMHpHUFYxNzB5Wm1jTC16di1WVnpPSWZ2X0pvYlhJbkZST1RlUHdoNXJmd21iYW1ha2lSODBYWkdqdW91aGxMc3pnRk1aaWhMNEFxWkVPTE1vaXhBemRHcGZVMHFtc3JEMmpnSVpZMDVaQ3NJOHA1eDhhUQ?oc=5",
+  "fuente": "El Argentino Diario",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-04T22:59+00:00",
+  "encontrado": "2026-12-05T04:35-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -192,6 +234,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-04T16:32+00:00",
   "encontrado": "2026-12-05T01:24-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "bd982bb40530",
+  "titulo": "Renovación entre la UAR y Nike: los Pumas seguirán vestidos por la marca de la pipa",
+  "resumen": "Renovación entre la UAR y Nike: los Pumas seguirán vestidos por la marca de la pipa El Ciudadano",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWUZzRGRzaFZFSFhXNmF5czVFQzJfY0NyanZqT1JOczVMU25zbnFNU2Z2WUJub3hyQXRyRXd4RW00U2hRWW9DSjZOR3o5d3YyZ1l4OEpXUUJRVUd6LW9rbVhRdzRkUDdaWUZRRVE3aHlCTlFqam9rZEJFdjBudE9lZEFrZS1qYUFzTWxhM0VzSVczeW82NXEzX3RfcEk5UGc4QnpGRVhQQ2RqQzJrZjhkRjV6SDPSAbQBQVVfeXFMUFlGc0Rkc2hWRUhYVzZheXM1RUMyX2NDcmp2ak9STnM1TFNuc25xTVNmdllCbm94ckF0ckV3eEVtNFNoUVlvQ0o2Tkd6OXd2MmdZeDhKV1FCUVVHei1va21YUXc0ZFA3WllGUUVRN2h5Qk5Rampva2RCRXYwbnRPZWRBa2UtamFBc01sYTNFc0lXM3lvNjVxM190X3BJOVBnOEJ6RkVYUENkakMya2Y4ZEY1ekgz?oc=5",
+  "fuente": "El Ciudadano",
+  "deporte": "Rugby",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-04T15:57+00:00",
+  "encontrado": "2026-12-05T04:37-03:00",
   "bot": "resultados",
   "noticia": false
  },
