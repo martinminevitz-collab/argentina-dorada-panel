@@ -118,7 +118,14 @@ def numeros(c, k):
     demo = k["demo"]
     if demo:
         y = texto(c, M, y, "Quiénes nos siguen", 16, "Helvetica-Bold", TINTA) - 4
-        for titulo, clave in (("Edad", "age"), ("Género", "gender"), ("Ciudades", "city")):
+        paises = demo.get("country") or {}
+        if paises:
+            ar = paises.get("AR", 0) / (sum(paises.values()) or 1) * 100
+            y = texto(c, M, y, f"País: Argentina {ar:.0f}% · el resto, comunidad argentina y fans del deporte en el exterior", 10.5, "Helvetica", TINTA, W - 2 * M) - 2
+        ciudades = sorted((demo.get("city") or {}).items(), key=lambda kv: -kv[1])[:5]
+        if ciudades:
+            y = texto(c, M, y, "Ciudades principales: " + ", ".join(n.split(",")[0].replace("Buenos Aires", "CABA") if "Autónoma" in n else n.split(",")[0] for n, _ in ciudades), 10.5, "Helvetica", TINTA, W - 2 * M) - 2
+        for titulo, clave in (("Edad", "age"), ("Género", "gender")):
             vals = sorted((demo.get(clave) or {}).items(), key=lambda kv: -kv[1])[:4]
             if not vals:
                 continue
