@@ -672,6 +672,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sail-world.com/news/302060/SSL-Gold-Cup-1-8-Finals-Day-3",
+       "href": "https://www.sail-world.com/news/302060/SSL-Gold-Cup-1-8-Finals-Day-3"
+      },
+      {
+       "t": " (Resultados día 3)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina ganó la 3° regata. El sábado 5/12 es el \"Golden Day\" de los 8vos, con puntos dobles, donde se define quién avanza a 4tos"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -858,7 +878,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "efcded18fe",
+   "version": "4192b1640a",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -1162,6 +1182,168 @@
    "version": "318fcca2fe",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-02",
+   "visto": "2026-12-05"
+  },
+  "42f3e9688119": {
+   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA (5 al 6 de diciembre)",
+   "deporte": "RUGBY 7",
+   "evento": "HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
+   "fechas": "5 al 6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/",
+       "href": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Segunda etapa del Circuito Mundial, después de Dubái"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/"
+      },
+      {
+       "t": " (Plantel)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
+      },
+      {
+       "t": " (Fixture y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Grupo B con España, Sudáfrica y Australia (sábado 5/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-golearon-a-espana-en-el-debut-en-ciudad-del-cabo-y-siguen-enchufados-nid05122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-golearon-a-espana-en-el-debut-en-ciudad-del-cabo-y-siguen-enchufados-nid05122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 26-0 a España (Luciano González x2, Matteo Graziano y Marcos Moneta, con un try de unos 75 metros)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "📈 Marca cercana: Luciano González llegó a 194 tries en el Circuito Mundial; le faltan 36 para ser el máximo tryman argentino del Circuito Mundial de Seven (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Sudáfrica el sábado 5/12 a las 11:35hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Australia el sábado 5/12 a las 14:54hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Semis y finales el domingo 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Plantel",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Santiago Mare, Marcos Moneta, Gregorio Pérez Pardo, Santiago Vera Feld, Santino Zangara y Santiago Castro. DT: Santiago Gómez Cora"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Castro (vuelve al Circuito después de 2022) reemplaza a Joaquín Pellandini y Luca Juliano, que tienen lesiones musculares"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: Fox Sports, Flow, DGO, Telecentro Play y Disney+ Premium "
+      },
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
+      }
+     ]
+    }
+   ],
+   "id": "42f3e9688119",
+   "version": "8280f9c0aa",
+   "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
   "4fbf664ae03e": {
@@ -1516,6 +1698,64 @@
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-04"
   },
+  "552ebfde46a3": {
+   "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN (5 al 6 de diciembre)",
+   "deporte": "JUDO",
+   "evento": "GRAND SLAM DE TOKIO, JAPÓN",
+   "fechas": "5 al 6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ijf.org/events/gs_jpn2026",
+       "href": "https://ijf.org/events/gs_jpn2026"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Karim Adarvez en -73kg e Iván Ferreyra en -81kg"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo",
+       "href": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo"
+      },
+      {
+       "t": " (Día 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El sábado 5/12 no compitieron argentinos: -73kg y -81kg se disputan el domingo 6/12"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "978192e2"
+   ],
+   "id": "552ebfde46a3",
+   "version": "4713c5567e",
+   "publicado_en_doc": false,
+   "visto": "2026-12-05"
+  },
   "55fa6f0b3b60": {
    "titulo": "HANDBALL - TORNEO INTERNACIONAL DE ESPAÑA FEMENINO EN PUERTOLLANO, ESPAÑA",
    "deporte": "HANDBALL",
@@ -1683,13 +1923,33 @@
        "t": "Compiten Nicolás Quintero en Slalom Gigante y Tiziano Gravier en Descenso, Super-G y Slalom Gigante"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/",
+       "href": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El descenso del jueves 3/12 se canceló por las nevadas. Del viernes 4 al domingo 6/12 quedan otro descenso, un Super-G y un Slalom Gigante"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "4329b034"
    ],
    "id": "5a857672acf5",
-   "version": "f473964ba6",
+   "version": "0c75b2a24f",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -3343,6 +3603,35 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/colapinto-quedo-13-en-la-ultima-practica-libre-del-gran-premio-de-abu-dhabi-y-se-prepara-para-la-nid05122026/",
+       "href": "https://www.lanacion.com.ar/deportes/colapinto-quedo-13-en-la-ultima-practica-libre-del-gran-premio-de-abu-dhabi-y-se-prepara-para-la-nid05122026/"
+      },
+      {
+       "t": " (Práctica 3)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 13° en la tercera práctica libre, a 1.492 del más rápido (Lando Norris, 1:24.902)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Clasificación hoy sábado 5/12 a las 11hs",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
@@ -3361,7 +3650,7 @@
     }
    ],
    "id": "9038d47b7240",
-   "version": "b549b3c145",
+   "version": "74c0de90ca",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -3766,6 +4055,32 @@
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
+  "bf77771022ad": {
+   "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
+   "deporte": "TENIS DE MESA",
+   "evento": "ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES",
+   "fechas": "5 al 8 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "También hay competencia en el Romero Brest"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8cebb25d"
+   ],
+   "id": "bf77771022ad",
+   "version": "8399e6a799",
+   "publicado_en_doc": false,
+   "visto": "2026-12-05"
+  },
   "c5e59897c0ef": {
    "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
    "deporte": "BEACH HANDBALL",
@@ -3824,10 +4139,15 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 2° con 4 puntos. "
-      },
+       "t": "Le ganó 2-1 a Chile (viernes 4/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
       {
-       "t": "vs Chile el viernes 4/12",
+       "t": "Semis vs Brasil el sábado 5/12",
        "b": true
       }
      ]
@@ -3864,10 +4184,26 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 1° con 4 puntos. "
+       "t": "Le ganó 2-0 a Chile (viernes 4/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Brasil (viernes 4/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Terminó invicto la fase de grupos. "
       },
       {
-       "t": "vs Chile y vs Brasil el viernes 4/12",
+       "t": "Semis vs Perú el sábado 5/12",
        "b": true
       }
      ]
@@ -3876,7 +4212,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Semis y final el sábado 5/12"
+       "t": "Las finales y los partidos por el 3er puesto se juegan el sábado 5/12 a la tarde"
       }
      ]
     },
@@ -3943,7 +4279,7 @@
     "8111ebf9"
    ],
    "id": "c5e59897c0ef",
-   "version": "97a3039789",
+   "version": "cda7d1f1a7",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -4870,6 +5206,44 @@
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
+  "eaa688035042": {
+   "titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA (5 al 6 de diciembre)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
+   "fechas": "5 al 6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Francesca Baruzzi en Slalom y Slalom Gigante"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "6ec31c5c"
+   ],
+   "id": "eaa688035042",
+   "version": "655620c968",
+   "publicado_en_doc": false,
+   "visto": "2026-12-05"
+  },
   "ed73ab76c383": {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
    "deporte": "RAFTING",
@@ -5413,6 +5787,53 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://www.diariodecuyo.com.ar/pasion-deportiva/agostina-hein-hizo-historia-gano-una-medalla-argentina-el-mundial-pileta-corta-despues-20-anos-n6590455",
+       "href": "https://www.diariodecuyo.com.ar/pasion-deportiva/agostina-hein-hizo-historia-gano-una-medalla-argentina-el-mundial-pileta-corta-despues-20-anos-n6590455"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "400m combinado Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein fue 3° con 4:22.66 y logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": ", nuevo récord sudamericano (el anterior era 4:26.98 de Joanna Maranhão, de 2009). Quedó a 30 centésimas del oro: ganó Jenna Forrester (AUS) con 4:22.36 y la plata fue para Zidi Yu (CHN) con 4:22.65"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es la primera medalla argentina en un Mundial de pileta corta desde el bronce de Georgina Bardach en los 400m combinado (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233",
        "href": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233"
       },
@@ -5483,7 +5904,7 @@
     }
    ],
    "id": "f6c6acb70e43",
-   "version": "4abaafa685",
+   "version": "2b67c8d1f9",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },

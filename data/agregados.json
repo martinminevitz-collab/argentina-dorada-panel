@@ -154,6 +154,22 @@
    "creado_en": "2026-11-28T16:43:27.473086+00:00"
   },
   {
+   "ref": "d1b5873b",
+   "evento_id": "78530b96ebb7",
+   "evento_titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN (26 al 29 de noviembre)",
+   "tipo": "dato",
+   "texto": "Finalizo 23º en la clasificaciòn final tras la semifinal",
+   "creado_en": "2026-11-29T16:39:03.239023+00:00"
+  },
+  {
+   "ref": "bd929914",
+   "evento_id": "78530b96ebb7",
+   "evento_titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN (26 al 29 de noviembre)",
+   "tipo": "correccion",
+   "texto": "[PUBLICABLE] Ya se puede publicar aunque siga en curso: en el título cambiar (EN CURSO) por PUBLICABLE y seguir actualizándolo",
+   "creado_en": "2026-11-29T16:39:05.99235+00:00"
+  },
+  {
    "ref": "6e9be882",
    "evento_id": "f3cfad5fd630",
    "evento_titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
@@ -176,6 +192,14 @@
    "tipo": "dato",
    "texto": "[NOTICIA-EDIT] {\"id\":\"mano-74108c69\",\"extra\":\"**MALE ATHLETE OF THE YEAR 2026**\\nGustavo Fernández\\n**FEMALE ATHLETE OF THE YEAR 2026**\\nNadia Baez\\n**MALE TEAM OF THE YEAR 2026**\\nLos Topos - Goalball\\n**FEMALE TEAM OF THE YEAR 2026**\\nBasquet en silla de ruedas\"}",
    "creado_en": "2026-12-05T03:30:41.615779+00:00"
+  },
+  {
+   "ref": "ff799ec0",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "María José Vargas y Valeria Centellas se enfrentan en la final de singles. Natalia Mendez logró la medalla de **BRONCE** al perder en semis vs Centellas por 14-15, 15-11, 11-4\n\nMaría José Vargas y Valeria Centellas están en la final de dobles vs Gabriela Martinez / Jessica Parrilla. Natalia Mendez con Brenda Laime (COL) lograron la medalla de **BRONCE** al perder en semis vs Vargas y Centellas (Fuente: https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34&combinedID=0&print=&fromPage=&leftFrame=&highlightMatchNum=&drawVar=&message=)",
+   "creado_en": "2026-12-05T14:00:25.136095+00:00"
   }
  ],
  "noticias": [
