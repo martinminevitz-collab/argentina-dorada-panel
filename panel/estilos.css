@@ -879,3 +879,4 @@ details.prox-multi summary b { text-transform: none; }
 .la28-tabla tr.con-arg td { font-weight: 600; }
 .la28-lista { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }
 @media (max-width: 480px) { .la28-cuenta { grid-template-columns: 1fr; } }
+.nu-fuego { display: block; text-decoration: none; background: var(--rojo-fondo); color: var(--rojo); }

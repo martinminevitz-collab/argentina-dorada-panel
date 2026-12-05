@@ -45,6 +45,33 @@ def insights_posteo(mid, token, errores):
         return out
 
 
+def revisar_alertas(posteos, alertas):
+    """Posteo de las últimas 48 h que va al doble (o más) del alcance normal → alerta (una sola vez por posteo).
+    Si existe el secreto NTFY_TOPIC, además manda un aviso al celu con la app gratis ntfy."""
+    from datetime import datetime, timezone
+    ahora = datetime.now(timezone.utc)
+    edad = lambda p: (ahora - datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z")).total_seconds() / 3600
+    viejos = sorted((p.get("reach") or 0) for p in posteos if edad(p) > 48)[:60] or [0]
+    normal = sorted(viejos)[len(viejos) // 2]  # mediana: el alcance "de siempre"
+    ya = {a["id"] for a in alertas}
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    for p in posteos:
+        r = p.get("reach") or 0
+        if p["id"] in ya or edad(p) > 48 or not normal or r < 2 * normal or r < 300:
+            continue
+        a = {"id": p["id"], "cuando": guardar.ahora().isoformat(timespec="minutes"), "texto": (p.get("caption") or "").split("\n")[0][:120],
+             "alcance": r, "veces": round(r / normal, 1), "horas": round(edad(p)), "link": p.get("permalink")}
+        alertas.append(a)
+        print("🔥 Alerta:", a["texto"], a["veces"], "veces lo normal")
+        if topic:
+            try:
+                requests.post(f"https://ntfy.sh/{topic}", data=f"{a['texto']}\nVa {a['veces']}x de lo normal ({r} personas en {a['horas']} h). Aprovechalo: historia, responder comentarios.".encode(),
+                              headers={"Title": "Posteo que explota en IG", "Tags": "fire", "Click": a["link"] or ""}, timeout=15)
+            except requests.RequestException as e:
+                print("ntfy →", e)
+    return alertas[-30:]
+
+
 def main():
     global API
     token = os.environ.get("IG_TOKEN", "").strip().strip('"').strip("'").replace(" ", "").replace("\n", "")
@@ -142,7 +169,10 @@ def main():
                       "posteos": cuenta.get("media_count"), **{k: v for k, v in extra.items() if v is not None}})
     historial = sorted(historial, key=lambda h: h["fecha"])[-DIAS_HISTORIAL:]
 
+    alertas = revisar_alertas(posteos, previo.get("alertas", []))
+
     guardar.escribir(ARCHIVO, {
+        "alertas": alertas,
         "actualizado": guardar.ahora().isoformat(timespec="minutes"),
         "token_desde": previo.get("token_desde") or hoy,
         "cuenta": {k: cuenta.get(k) for k in ("username", "name", "followers_count", "follows_count", "media_count")},

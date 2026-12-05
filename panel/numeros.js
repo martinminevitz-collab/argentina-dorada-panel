@@ -101,6 +101,7 @@
     caja.innerHTML = `
       ${datos.error_llave ? `<p class="nu-alerta">⚠️ La última vuelta falló: ${escapar(datos.error_llave)}. Si dice algo de token o "session", hay que renovar la llave.</p>` : ""}
       ${faltan <= 10 ? `<p class="nu-alerta">🔑 La llave de Instagram vence en ${Math.max(faltan, 0)} días. Generá una nueva en developers.facebook.com y pegala en GitHub (secreto IG_TOKEN).</p>` : ""}
+      ${(datos.alertas || []).filter((a) => (Date.now() - new Date(a.cuando)) / 864e5 <= 3).reverse().map((a) => `<a class="nu-alerta nu-fuego" href="${escapar(a.link)}" target="_blank" rel="noopener">🔥 <b>Posteo que explota:</b> ${escapar(a.texto)} · va ${String(a.veces).replace(".", ",")}x de lo normal (${num(a.alcance)} personas en ${a.horas} h). Aprovechalo: historia o responder comentarios.</a>`).join("")}
       <div class="nu-kpis">
         ${kpi(num(seg), "seguidores", seg7 !== null ? `<small class="${seg7 >= 0 ? "sube" : "baja"}">${seg7 >= 0 ? "+" : ""}${num(seg7)} en 7 días</small>` : "")}
         ${kpi(num(prom(base.map((p) => p.a))), "alcance promedio", "<small>personas por posteo</small>")}

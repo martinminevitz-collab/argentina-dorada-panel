@@ -1,10 +1,10 @@
-# NÚMEROS DE INSTAGRAM: una vez por día baja las estadísticas de la cuenta de AD → data/ig-stats.json (pestaña 📊 Números).
+# NÚMEROS DE INSTAGRAM: cada 3 horas baja las estadísticas de la cuenta de AD → data/ig-stats.json (pestaña 📊 Números).
 # La llave está en el secreto IG_TOKEN (Settings → Secrets and variables → Actions). Vence a los 60 días: renovarla ahí.
 name: Números de Instagram
 
 on:
   schedule:
-    - cron: "23 11 * * *"   # todos los días 8:23 (Argentina)
+    - cron: "23 11,14,17,20,23,2 * * *"   # cada 3 horas de 8:23 a 23:23 (Argentina): números + alerta de posteo que explota
   workflow_dispatch:
 
 permissions:
@@ -33,6 +33,7 @@ jobs:
       - run: python -m bots.instagram_stats.main
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - id: guardar
         name: Guardar si cambió
         run: |
