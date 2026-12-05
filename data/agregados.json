@@ -208,14 +208,6 @@
    "tipo": "dato",
    "texto": "¡Medalla de BRONCE para la Selección femenina! \n\nEn el partido por el tercer puesto del Sur-Centro Juvenil de Punta Rocas, el conjunto argentino derrotó a Chile por 2 a 0 y cerró su participación en el certamen subiéndose al podio.",
    "creado_en": "2026-12-05T21:17:45.658559+00:00"
-  },
-  {
-   "ref": "d5a7821a",
-   "evento_id": "c5e59897c0ef",
-   "evento_titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
-   "tipo": "correccion",
-   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
-   "creado_en": "2026-12-05T21:20:02.083912+00:00"
   }
  ],
  "noticias": [
