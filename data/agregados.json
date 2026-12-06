@@ -200,6 +200,54 @@
    "tipo": "dato",
    "texto": "En la su última carrera, Franco Colapinto terminó en el puesto 11° en la puerta de los puntos. \nMientras que su compañero de equipo, Piere Gasly, quedo noveno. (Fuente: https://lat.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881055/)",
    "creado_en": "2026-12-06T17:40:28.560235+00:00"
+  },
+  {
+   "ref": "a6256855",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "María José Vargas venció a Valeria Centellas en la final,en dos sets, y logró consagrarse bicampeona consecutiva del Christmas Classic. (Fuente: https://www.instagram.com/p/Dgltb6UkcLR/?hl=es&img_index=3)",
+   "creado_en": "2026-12-06T20:01:31.561273+00:00"
+  },
+  {
+   "ref": "952bff5c",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Sábado 5/12\nEn la final de dobles, la dupla argentina integrada por María José Vargas/ Valeria Centellas se consagraron campeonas.",
+   "creado_en": "2026-12-06T20:04:54.97522+00:00"
+  },
+  {
+   "ref": "d66b3430",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Categoría U20:\nValentina Velardez se impuso en los 6 kilómetros con un tiempo de 22:27.31 y aventajó por más de 36 segundos a la brasileña Thaylane da Silva Mota, quien terminó segunda con 23:03.32. El tercer puesto también fue para Brasil, con Yasmin Nogueira Ferreira (23:45.52).\n\nCategoría U18: \nZoé Gorski se consagró campeona en los 4 kilómetros U18 con un registro de 13:58.81. La brasileña Samira Santana de Souza (15:21.82) y la paraguaya Lenys Benítez Arzamendia (15:40.72) completaron el podio. (Fuente: https://deportv.gob.ar/polideportivo/argentina-gano-titulos-sudamericano-cross-country-nid:19556)",
+   "creado_en": "2026-12-06T20:15:37.132753+00:00"
+  },
+  {
+   "ref": "a7859f66",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Mayores: \nEl atleta argentino, Germán Vega, ganó la medalla plateada en la prueba de 10 kilómetros con un tiempo de 32:29.08. El podio lo completaron dos atletas brasileños: Gilberto Silvestre Lopes, con el primer puesto (32:23.21) y Juliano de Araujo con el bronce (32:38.68).",
+   "creado_en": "2026-12-06T20:24:33.049351+00:00"
+  },
+  {
+   "ref": "5db7c5b8",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "U20 varones (8 km)\nEn la categoría U20 varones sobre 8 kilómetros, el argentino Julio Leonel Ledesma se subió al podio al conseguir la medalla de bronce con un tiempo de 27:13.55. Por delante suyo finalizaron los brasileños Vinicius de Oliveira Pereira da Silva, quien se consagró campeón con 26:48.62, y Valdir de Sousa Rocha Junior, que obtuvo la medalla de plata al registrar 27:05.87.\nU18 varones (6 km)\nPor su parte, en la prueba de U18 varones sobre 6 kilómetros, el representante argentino Agustín Bandiera también logró el tercer puesto y se quedó con el bronce tras cruzar la meta en 21:09.99. El podio lo completaron en los primeros lugares dos corredores de Brasil: Emanuel Rodrigues Garcia, ganador del oro con 20:16.51, y Kaio Marques Assis, medallista de plata con 20:18.05. (Fuente: https://www.runningtime.org)",
+   "creado_en": "2026-12-06T20:33:17.688878+00:00"
+  },
+  {
+   "ref": "7e42193c",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-06T20:34:02.253503+00:00"
   }
  ],
  "noticias": [
