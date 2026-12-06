@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-05T23:55-03:00",
+ "leido": "2026-12-06T00:59-03:00",
  "actualizado_doc": "05/12/2026 22:56",
  "eventos": [
   {
@@ -1305,7 +1305,8 @@
    "id": "0acb5e93acfa",
    "version": "566ca02b52",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-01"
+   "terminado_desde": "2026-12-01",
+   "vencido": true
   },
   {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -1489,7 +1490,8 @@
    "id": "85460b79514f",
    "version": "c4eea6a46c",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-01"
+   "terminado_desde": "2026-12-01",
+   "vencido": true
   },
   {
    "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
