@@ -95,3 +95,6 @@ revoke all on function public.bot_tomar_programados() from public;
 revoke all on function public.bot_resultado_programado(uuid, text, text, text) from public;
 grant execute on function public.bot_tomar_programados() to anon;
 grant execute on function public.bot_resultado_programado(uuid, text, text, text) to anon;
+
+-- 4) Colaboradores de Instagram (05/12): hasta 3 cuentas invitadas a compartir el posteo
+alter table public.programados add column if not exists colaboradores jsonb not null default '[]'::jsonb;

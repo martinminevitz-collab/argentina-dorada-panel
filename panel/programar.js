@@ -41,14 +41,29 @@
       <p class="ayuda">Sugerido: entre las 15 y las 18 h (el mejor horario según los números). Sale hasta 15 minutos después de la hora elegida.</p>
       <label class="prog-texto">Texto del posteo <textarea name="texto" rows="7" maxlength="2200">${esc(texto)}</textarea>
         <span class="ayuda">Las @cuentas del texto se etiquetan solas en la foto (portada del carrusel o reel), hasta 20.</span></label>
+      <label class="prog-colab">Colaboradores (opcional, hasta 3 @cuentas)
+        <input name="colab" placeholder="@lasleonasarg, @cahockey" autocomplete="off">
+        <span class="ayuda">Si aceptan, el posteo aparece también en su perfil y en el feed de sus seguidores. No va en historias.</span>
+        <span class="prog-sugeridos"></span></label>
       <label class="prog-fb"><input type="checkbox" name="facebook" checked> También en la página de Facebook (Threads se repite solo desde Instagram)</label>
       <p class="prog-msj" role="status"></p>
       <div class="g-acciones"><button value="cancelar" formnovalidate>Cancelar</button><button class="principal" value="ok">Programar</button></div>
     </form>`;
     document.body.append(dlg);
     const f = dlg.querySelector("form"), msj = dlg.querySelector(".prog-msj");
+    // sugerencias: las @cuentas del texto, para sumarlas con un toque
+    const sugeridos = f.querySelector(".prog-sugeridos");
+    const cuentasTexto = () => [...new Set((f.texto.value.match(/(?<![\w.])@[A-Za-z0-9._]{1,30}/g) || []).map((c) => c.replace(/\.$/, "")))].filter((c) => c.toLowerCase() !== "@argentinadorada").slice(0, 8);
+    const pintarSug = () => { sugeridos.innerHTML = cuentasTexto().map((c) => `<button type="button" class="prog-sug">+ ${esc(c)}</button>`).join(""); };
+    sugeridos.addEventListener("click", (ev) => {
+      const b = ev.target.closest(".prog-sug"); if (!b) return;
+      const lista = f.colab.value.split(/[\s,]+/).filter(Boolean); const c = b.textContent.slice(2);
+      if (lista.length < 3 && !lista.includes(c)) f.colab.value = [...lista, c].join(", ");
+    });
+    f.texto.addEventListener("input", pintarSug); pintarSug();
     const refrescar = () => {
       const t = f.tipo.value;
+      f.querySelector(".prog-colab").hidden = t === "historia";
       f.querySelector(".prog-texto").hidden = t === "historia";
       f.querySelector(".prog-fb").hidden = t === "historia";
     };
@@ -74,7 +89,8 @@
           await Base.subirProgramado(ruta, a);
           subidos.push({ ruta, video: a.type.startsWith("video") });
         }
-        await Base.programar({ id, tipo, archivos: subidos, texto: tipo === "historia" ? "" : f.texto.value.trim(), cuando: cuando.toISOString(), facebook: tipo !== "historia" && f.facebook.checked });
+        const colaboradores = tipo === "historia" ? [] : f.colab.value.split(/[\s,]+/).map((c) => c.replace(/^@/, "")).filter(Boolean).slice(0, 3);
+        await Base.programar({ id, tipo, archivos: subidos, ...(colaboradores.length ? { colaboradores } : {}), texto: tipo === "historia" ? "" : f.texto.value.trim(), cuando: cuando.toISOString(), facebook: tipo !== "historia" && f.facebook.checked });
         msj.textContent = "¡Listo! Queda en la pestaña 📅 Programados.";
         setTimeout(() => dlg.close(), 1200);
       } catch (e) {
@@ -119,7 +135,7 @@
     const mini = !primero || f.estado === "publicado" ? `<span class="prog-mini prog-mini-vacio">${f.tipo === "historia" ? "Historia" : f.tipo === "reel" ? "Reel" : "Feed"}</span>`
       : primero.video ? `<video class="prog-mini" src="${Base.urlProgramado(primero.ruta)}" muted playsinline preload="metadata"></video>` : `<img class="prog-mini" src="${Base.urlProgramado(primero.ruta)}" alt="" loading="lazy">`;
     el.innerHTML = `${mini}<div class="prog-info">
-      <p><b>${esc(lindo(f.cuando))}</b> · ${esc(TIPOS[f.tipo] || f.tipo)}${f.archivos?.length > 1 ? ` · ${f.archivos.length} páginas` : ""}${f.facebook ? " · + Facebook" : ""} <span class="prog-estado prog-${f.estado}">${ESTADOS[f.estado] || f.estado}</span></p>
+      <p><b>${esc(lindo(f.cuando))}</b> · ${esc(TIPOS[f.tipo] || f.tipo)}${f.archivos?.length > 1 ? ` · ${f.archivos.length} páginas` : ""}${f.facebook ? " · + Facebook" : ""}${f.colaboradores?.length ? ` · con ${f.colaboradores.map((c) => "@" + esc(c)).join(", ")}` : ""} <span class="prog-estado prog-${f.estado}">${ESTADOS[f.estado] || f.estado}</span></p>
       ${f.texto ? `<p class="prog-txt">${esc(f.texto.split("\n").slice(0, 2).join(" ").slice(0, 160))}</p>` : ""}
       <p class="prog-meta">Programó ${esc(quien(f.creado_por))}${f.resultado ? ` · ${esc(f.resultado)}` : ""}</p>
       <div class="prog-botones"></div></div>`;

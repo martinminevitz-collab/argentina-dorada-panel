@@ -128,17 +128,28 @@ def con_etiquetas(fn, tags, nota):
         nota.append(f"sin etiquetas ({e})"); return fn({})
 
 
+def con_colab(fn, colab, nota):
+    """Invita colaboradores (hasta 3); si Instagram rechaza alguno, publica igual sin colaboración."""
+    if not colab:
+        return fn({})
+    try:
+        r = fn({"collaborators": json.dumps(colab)}); nota.append("colaboración: " + ", ".join("@" + c for c in colab)); return r
+    except Falla as e:
+        nota.append(f"sin colaboración ({e})"); return fn({})
+
+
 def publicar_ig(ig, token, p, nota):
     arch, texto, ids = p["archivos"], p.get("texto") or "", []
+    colab = [c.strip().lstrip("@") for c in (p.get("colaboradores") or []) if c and c.strip()][:3]
     if p["tipo"] == "historia":
         for a in arch:  # cada página es una historia, en orden
             c = contenedor(ig, token, a, media_type="STORIES")
             ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     elif p["tipo"] == "reel" or (len(arch) == 1 and arch[0].get("video")):
-        c = con_etiquetas(lambda t: contenedor(ig, token, arch[0], media_type="REELS", caption=texto, share_to_feed="true", **t), etiquetas(texto, False), nota)
+        c = con_colab(lambda k: con_etiquetas(lambda t: contenedor(ig, token, arch[0], media_type="REELS", caption=texto, share_to_feed="true", **t, **k), etiquetas(texto, False), nota), colab, nota)
         ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     elif len(arch) == 1:
-        c = con_etiquetas(lambda t: contenedor(ig, token, arch[0], caption=texto, **t), etiquetas(texto), nota)
+        c = con_colab(lambda k: con_etiquetas(lambda t: contenedor(ig, token, arch[0], caption=texto, **t, **k), etiquetas(texto), nota), colab, nota)
         ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     else:
         # las etiquetas van en la portada (primera imagen); si la primera es video, sin posición
@@ -146,7 +157,7 @@ def publicar_ig(ig, token, p, nota):
         tags = etiquetas(texto, not primero.get("video"))
         hijos = [con_etiquetas(lambda t: contenedor(ig, token, primero, is_carousel_item="true", **t), tags, nota)]
         hijos += [contenedor(ig, token, a, is_carousel_item="true") for a in arch[1:10]]
-        c = g("POST", f"{ig}/media", token, media_type="CAROUSEL", children=",".join(hijos), caption=texto)["id"]
+        c = con_colab(lambda k: g("POST", f"{ig}/media", token, media_type="CAROUSEL", children=",".join(hijos), caption=texto, **k)["id"], colab, nota)
         esperar(c, token)
         ids.append(g("POST", f"{ig}/media_publish", token, creation_id=c)["id"])
     try:
