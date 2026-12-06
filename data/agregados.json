@@ -248,6 +248,22 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-06T20:34:02.253503+00:00"
+  },
+  {
+   "ref": "16f415e2",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "dato",
+   "texto": "Resultados: https://alaslatintour.com/envivo.asp?EventoId=8179 (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-06T23:17:19.259832+00:00"
+  },
+  {
+   "ref": "f5dbd4a1",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "dato",
+   "texto": "https://www.instagram.com/p/Dgnr2zpI3RD/?lqvp=MWFieTUwZjRxOHRrZg%3D%3D (videos de Passeri campeon Sub 18)",
+   "creado_en": "2026-12-06T23:18:57.554854+00:00"
   }
  ],
  "noticias": [
