@@ -79,6 +79,10 @@ def facebook(token, previo):
     try:
         d = requests.get("https://graph.facebook.com/v24.0/me/accounts", params={"fields": "id,name,access_token,instagram_business_account", "access_token": token}, timeout=30).json()
         pag = next((p for p in d.get("data", []) if p.get("instagram_business_account")), None)
+        if not pag and "error" in d:  # llave de página (no vence): "me" ya es la página
+            yo = requests.get("https://graph.facebook.com/v24.0/me", params={"fields": "id,name,instagram_business_account", "access_token": token}, timeout=30).json()
+            if yo.get("instagram_business_account"):
+                pag = {**yo, "access_token": token}
         if not pag:
             return {"errores": ["No encontré la página de Facebook"]}
         pt, pid, base = pag["access_token"], pag["id"], "https://graph.facebook.com/v24.0"
@@ -126,7 +130,7 @@ def main():
 
     cuenta, ig = None, "me"
     campos = "username,name,followers_count,follows_count,media_count"
-    if not token.startswith("EAA"):  # llave de Instagram
+    if not token.startswith("EAA"):  # llave de Instagram (las de Facebook y de página empiezan con EAA)
         cuenta = pedir("me", token, fields="user_id," + campos)
     else:  # llave de Facebook ("Unified login"): buscar la cuenta de Instagram a la que da acceso
         API = HOSTS[1]

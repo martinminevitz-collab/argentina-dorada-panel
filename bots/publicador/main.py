@@ -48,10 +48,15 @@ def url_publica(ruta):
 
 def cuentas(token):
     """Página de Facebook de AD (con su llave propia) y la cuenta de Instagram unida a ella."""
-    d = g("GET", "me/accounts", token, fields="id,name,access_token,instagram_business_account{id,username}")
-    for p in d.get("data", []):
-        if p.get("instagram_business_account"):
-            return p["instagram_business_account"]["id"], p["id"], p.get("access_token")
+    try:
+        d = g("GET", "me/accounts", token, fields="id,name,access_token,instagram_business_account{id,username}")
+        for p in d.get("data", []):
+            if p.get("instagram_business_account"):
+                return p["instagram_business_account"]["id"], p["id"], p.get("access_token")
+    except Falla:  # llave de página (no vence): "me" ya es la página
+        yo = g("GET", "me", token, fields="id,instagram_business_account")
+        if yo.get("instagram_business_account"):
+            return yo["instagram_business_account"]["id"], yo["id"], token
     raise Falla("La llave no da acceso a la página de Facebook con Instagram")
 
 
