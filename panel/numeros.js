@@ -84,10 +84,11 @@
       <div class="nu-kpis">
         <div class="nu-kpi"><b>${num(fb.seguidores)}</b><span>seguidores de la página</span>${d7 !== null ? `<small class="${d7 >= 0 ? "sube" : "baja"}">${d7 >= 0 ? "+" : ""}${num(d7)} en 7 días</small>` : ""}</div>
         <div class="nu-kpi"><b>${num(fb.seguidores / segIG * 100)}%</b><span>del tamaño de Instagram</span></div>
+        ${ps.some((p) => p.alcance) ? `<div class="nu-kpi"><b>${num(prom(ps.filter((p) => p.alcance).map((p) => p.alcance)))}</b><span>personas alcanzadas por posteo</span><small>en IG: ${num(prom(baseIG.map((p) => p.a)))}</small></div>` : ""}
         ${ps.length ? `<div class="nu-kpi"><b>${num(promFB)}</b><span>interacciones por posteo</span><small>en IG: ${num(promIG)}</small></div>` : ""}
       </div>
-      ${mejor ? `<a class="nu-mejor" href="${escapar(mejor.link)}" target="_blank" rel="noopener"><span>${escapar((mejor.texto || "(sin texto)").split("\n")[0].slice(0, 120))}</span><small>Mejor posteo del mes · ${num(inter(mejor))} interacciones</small></a>` : ""}
-      ${!ps.length ? `<p class="ayuda">Los posteos de Facebook todavía no se leen (falta el permiso pages_read_user_content en la llave).</p>` : ""}
+      ${mejor ? `<a class="nu-mejor" href="${escapar(mejor.link)}" target="_blank" rel="noopener"><span>${escapar((mejor.texto || "(sin texto)").split("\n")[0].slice(0, 120))}</span><small>Mejor posteo del mes · ${num(inter(mejor))} interacciones${mejor.alcance ? ` · ${num(mejor.alcance)} personas` : ""}</small></a>` : ""}
+      ${!ps.length ? `<p class="ayuda">No hubo posteos en Facebook en los últimos 30 días. Con "📅 Programar" + Facebook marcado, se llena solo.</p>` : ""}
     </section>`;
   }
 
