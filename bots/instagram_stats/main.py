@@ -222,6 +222,14 @@ def main():
                 if extra_p:
                     errores.append(f"demografía {corte}: {e}")
 
+    vence = None  # cuándo vence la llave (0 = nunca, como las llaves de página)
+    try:
+        dt = requests.get("https://graph.facebook.com/v24.0/debug_token", params={"input_token": token, "access_token": token}, timeout=30).json().get("data", {})
+        vence = dt.get("data_access_expires_at") if dt.get("expires_at") == 0 else dt.get("expires_at")
+        vence = 0 if dt.get("expires_at") == 0 else vence
+    except Exception:  # noqa: BLE001
+        pass
+
     historial = [h for h in previo.get("historial", []) if h.get("fecha") != hoy]
     historial.append({"fecha": hoy, "seguidores": cuenta.get("followers_count"), "siguiendo": cuenta.get("follows_count"),
                       "posteos": cuenta.get("media_count"), **{k: v for k, v in extra.items() if v is not None}})
@@ -233,6 +241,7 @@ def main():
         "alertas": alertas,
         "actualizado": guardar.ahora().isoformat(timespec="minutes"),
         "token_desde": previo.get("token_desde") or hoy,
+        "token_vence": vence,
         "cuenta": {k: cuenta.get(k) for k in ("username", "name", "followers_count", "follows_count", "media_count")},
         "historial": historial,
         "posteos": posteos,

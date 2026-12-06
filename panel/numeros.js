@@ -90,7 +90,10 @@
     const semana = ps.filter((p) => dias(p) <= 7).sort((a, b) => b.i - a.i);
     const mejor = semana[0] || [...ps].sort((a, b) => b.i - a.i)[0];
     const seg = datos.cuenta.followers_count, seg7 = hist.length >= 8 ? seg - hist.at(-8).seguidores : null;
-    const vence = new Date(new Date(datos.token_desde).getTime() + 60 * 864e5), faltan = Math.ceil((vence - Date.now()) / 864e5);
+    // token_vence: segundos (0 = no vence, llave de página); si no está, se calcula 60 días desde token_desde
+    const nunca = datos.token_vence === 0;
+    const vence = datos.token_vence ? new Date(datos.token_vence * 1000) : new Date(new Date(datos.token_desde).getTime() + 60 * 864e5);
+    const faltan = nunca ? Infinity : Math.ceil((vence - Date.now()) / 864e5);
 
     const kpi = (n, et, extra = "") => `<div class="nu-kpi"><b>${n}</b><span>${et}</span>${extra}</div>`;
     const lineaSeg = hist.length >= 2 ? (() => {
@@ -123,7 +126,7 @@
         <small>${fecha(p.timestamp)} · ${num(p.a)} de alcance · ${num(p.like_count)} me gusta · ${num(p.comments_count)} comentarios (votos)</small></a>`).join("") : `<p class="ayuda">Todavía no se detectó ningún posteo de la mascota (se reconocen por "mascota" o el nombre en el texto).</p>`}</section>
       <section class="nu-caja"><h3>📄 Media kit</h3><p class="ayuda">PDF con los números de AD para mandarle a marcas, federaciones u organizadores. Se actualiza solo todos los lunes.</p>
         <a class="nu-boton" href="data/media-kit.pdf" target="_blank" rel="noopener" download="Media kit Argentina Dorada.pdf">Descargar media kit</a></section>
-      <p class="nu-pie">@${escapar(datos.cuenta.username)} · actualizado ${new Date(datos.actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" })} · últimos ${ps.length} posteos · la llave vence aprox. el ${vence.toLocaleDateString("es-AR")}</p>`;
+      <p class="nu-pie">@${escapar(datos.cuenta.username)} · actualizado ${new Date(datos.actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" })} · últimos ${ps.length} posteos · ${nunca ? "llave de página (no vence)" : `la llave vence aprox. el ${vence.toLocaleDateString("es-AR")}`}</p>`;
     lista.append(caja);
   }
 
