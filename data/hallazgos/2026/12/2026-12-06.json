@@ -1,5 +1,33 @@
 [
  {
+  "id": "31d421da473b",
+  "titulo": "Sofía Cairó se llevó el Jorge Newbery de Oro por su año dorado con Las Leonas",
+  "resumen": "Sofía Cairó se llevó el Jorge Newbery de Oro por su año dorado con Las Leonas Prensa Libre Online",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUhpMnY3Yk9qVllSOGJfQjdhMlN6NzV3VmJUeVQxRy0wc3JybnVXZVNRdUZjYXlDcGdPalJMZnZTZFp5NmZCZ2FrRkQ1VThEWlN4MDFkZTFwWlpkaGNnWEszenJuSjFSY0lpSzNIREl3ZThpMEgxTlJZdnZLX2t3MmROU2RnLTA4TEJPUE1POWNOVEMxRVJNSkJnQV9wSmljcWczOXJSYW9OZ25F?oc=5",
+  "fuente": "Prensa Libre Online",
+  "deporte": "Hockey",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T05:40+00:00",
+  "encontrado": "2026-12-06T04:35-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "644fd658d16a",
+  "titulo": "Desde las 7.52hs Los Pumas 7s bucarán la final ante Francia en la semifinal de Ciudad del Cabo",
+  "resumen": "Desde las 7.52hs Los Pumas 7s bucarán la final ante Francia en la semifinal de Ciudad del Cabo Rugby Champagne",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLTg3NndRLXoyWkN3TzFHM0dIU0RDTnRiSnNudlFCT2VIdXVfSUY1R29XUWFQV0RBNUJwQmlla2g5emZfUVcxaVEwNmRhT3c5NUdNVm81UGdaOHp3NnJha1Vwa0h6MzdNMm5JcXdMaUVwWjJLOW9JbkM0alNtaE9wWU1tdWpHbXBpc3BwSVpsUkFwYU1pLUFibnVkWHJ3MExRQW1YamlwekVfSWNKSWhzbFlBSVlpcmtsdHd3UnNNZkY4OENqZ3FoSW9JeEg2eEVOT3J6RjhNMmc?oc=5",
+  "fuente": "Rugby Champagne",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T04:32+00:00",
+  "encontrado": "2026-12-06T04:36-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "71cb4f550219",
   "titulo": "Horarios de Los Pumas 7's: cuándo juegan en el Seven de Ciudad del Cabo",
   "resumen": "Horarios de Los Pumas 7's: cuándo juegan en el Seven de Ciudad del Cabo ESPN Argentina",
@@ -28,6 +56,34 @@
   "noticia": false
  },
  {
+  "id": "d5401170ac30",
+  "titulo": "Argentina volvió al podio de un Mundial de Natación después de 20 años",
+  "resumen": "Argentina volvió al podio de un Mundial de Natación después de 20 años Diario Hoy En la noticia",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRktBLXBDU0dKbW1FYm51QmNvODNaZ3ZENV9KVmx0MjBMc0NSR3FCSWg2UmJ2QjZ5VGREYjZlVC1jMkZRRHdTX3dFanZBN2tub3piRnFBenA1Umd4NmJLQ0d5R0Z5UWUwU0ljYm1zMkpsV3Q5OW1fZ0NHY3FsbTRLMXExamNDYWJGbXRaMk5nenlnZmdaMkdTTERsck93UmtSNldXRzlVbTZIMXItV0Rj0gG0AUFVX3lxTE5RYzlFb3ZMZUx0cVplMkRienI5OHZHQUFKQmZMQ1g3YUQ2WW9ma0F5cUxLa2VxRnJITmdfQktoQVNEbjgxNnJ5NmkwUXFYcnp5b3FTNHl5WFZ2M3RLNmx6MUVmczJUaHRSOHpmYzktNWtTUzJvbWlBRktVdk5rbllYdlZCWDZNbUlHM1VCX2lya2otR3R2M1M2SXFSU0FnQWxnamRybUlIeTZUcWpnUTI1aFV2LQ?oc=5",
+  "fuente": "Diario Hoy En la noticia",
+  "deporte": "Natacion",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T03:00+00:00",
+  "encontrado": "2026-12-06T04:35-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "2e202c06f1bc",
+  "titulo": "El tenis argentino se aseguró una final en Temuco y Valerio Aboian buscará otro título en Bogotá",
+  "resumen": "El tenis argentino se aseguró una final en Temuco y Valerio Aboian buscará otro título en Bogotá airederadioweb.com.ar",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTc2RzFWcjEzSEg3eUUyZEtJNWRkZjVOUFEtN256OUdnalJnRExYeE9sZW9LenFxMUNzYmVYUnhGMVp3ekRIMDUzRF83bVBpR0JMU3RDdDZUYW51cEFCTUgzZm13Z0RPeDFsdUwyTDZ3aXlIWFBrREpyQzl5Sy1WLWV6dDI0RzFpWGVBa1FCaVgwakVHVk9qWGZnLVZPcWV1NWdRbExUc3U1TnRBWWREbVIwelpUcFVkR0VRM0tWaFpGN1pocllaSUs0QWFlSWJJWFE?oc=5",
+  "fuente": "airederadioweb.com.ar",
+  "deporte": "Futsal",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T01:15+00:00",
+  "encontrado": "2026-12-06T04:34-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "b61a08e38833",
   "titulo": "Con doblete de Agostina Holzheier, la Selección Argentina femenina venció 2-1 a Uruguay",
   "resumen": "Con doblete de Agostina Holzheier, la Selección Argentina femenina venció 2-1 a Uruguay Desde Entre Ríos",
@@ -38,6 +94,34 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-06T00:52+00:00",
   "encontrado": "2026-12-06T01:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "090a1080f147",
+  "titulo": "Con actividad argentina, el United Rugby Championship disputó la fecha 6",
+  "resumen": "Con actividad argentina, el United Rugby Championship disputó la fecha 6 ESPN Uruguay",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbVN4SmY1akVlbFdPUFdpWTl5TW9hazBDSnBlQ2M0SUVyaWtJbHNQaHc3cEQwT3czaVlvVG5YNzhUdFZyQWQ3VEJLajg3M3dYV1lKelU1Y1JrcWFpcERUQTMwQ1RWWkZtTFNza2IzTmc2d1UyT2VxWEFoNUExN09pb25jZkxpaC1OWXVULU13MmNNaG1QQjM3am9RSVowZk11Snkxc0dmZnJmVWhoeHZ2c05heU94bUYyVGYweDRTTXlHb09XR1RmUjhKcU44YnRrejlPaw?oc=5",
+  "fuente": "ESPN Uruguay",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T22:59+00:00",
+  "encontrado": "2026-12-06T04:36-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "044a9e3eab3e",
+  "titulo": "Los Pumas 7s golearon a Australia, clasificaron a semifinales y van por el oro ante Francia",
+  "resumen": "Los Pumas 7s golearon a Australia, clasificaron a semifinales y van por el oro ante Francia Flipr.news",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNGVhRWI1RGFuZXRDV1V2NnFqUWlrTGs4aS01UG82ZkJOVEk5b3RrVDBvWmlBYTBqcWtzNXkwTVBFMGpZY3VlRHpIMWVEYV9WVXljcE96SEgyeWt4UFpoaHY3US1nVDJkWFVqOE45ZGJKdlJCLVJaekgyMUFXUzdpSENFa2tDQW9OZnFsWlVRamNRVnFVanpQRkFhRU1aTERVVkw4OTVHR1NPbXNLZDhncmNQUUd6QWNLa1FuTTgwTDFvU2RaOS1ZVWpMNmFhNUxhQlB0TTluOA?oc=5",
+  "fuente": "Flipr.news",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T22:58+00:00",
+  "encontrado": "2026-12-06T04:36-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -122,6 +206,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-05T20:40+00:00",
   "encontrado": "2026-12-06T01:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ddf95a800ab3",
+  "titulo": "\"No sabía\": la sorpresa de Álvarez Fourcade al alcanzar una marca histórica con Los Pumas 7s en Ciudad del Cabo",
+  "resumen": "\"No sabía\": la sorpresa de Álvarez Fourcade al alcanzar una marca histórica con Los Pumas 7s en Ciudad del Cabo ESPN Chile",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbll1cW9xT3RVZXFacV9uQ3FiNjNzSXdjNGo1MkdLMG13RnZMTnAzaFotai0yQTFhWndfVExnNXctVUFnUFowYU9hZjQwVngzY21iTUEtWmpKMmE1dmMtQ2xpaEZTMVNTc3FGd1pQOWZ3anViY3lqY0dSMEREUU1KbUt5SkphNzNQejloeWFjejBxOHdXOGFMQlBsUWRFQVhIZW5Hakg3YVBVaWFNZ0hNa3Y2eGZOTXVjN05GaDRPeVoxLUxNOC1RaVdoeDBia25CX2tOM1IwN2Mzd1V4WGRWcUplemNOUQ?oc=5",
+  "fuente": "ESPN Chile",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T19:26+00:00",
+  "encontrado": "2026-12-06T04:36-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -280,6 +378,20 @@
   "noticia": false
  },
  {
+  "id": "389651ac025b",
+  "titulo": "Franco Colapinto y Alpine, un paso atrás antes de la qualy de Abu Dhabi",
+  "resumen": "Franco Colapinto y Alpine, un paso atrás antes de la qualy de Abu Dhabi ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSFNHTF9VakRDSzhEWU5NV0xKSFREdXMwb2F4WmVOM1g1NjN2SUhZQ3gzWmFYZWlNdXh3YzNiQUdRbWxEbXliMnBaZWx0eGI1Q2dTamZwYlNBdWdKc3IwdTM1elJuU1hjVDkxSEl2RkRtNlRJYmZLcEwzRlhBWS1JLU9STC10M0JzWDhSbEdqRTRsTWFrZkxId1RWRWdmd2VuSG5URThubEx5ZXUweDF0Z2NXM3lVSldJLVh5S2lYQjZwWk9KbENnTTRR?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-05T11:33+00:00",
+  "encontrado": "2026-12-06T04:34-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "f460aea0db10",
   "titulo": "Con Los Pumas 7's, el fixture y todos los resultados del Seven de Ciudad del Cabo",
   "resumen": "Con Los Pumas 7's, el fixture y todos los resultados del Seven de Ciudad del Cabo ESPN Argentina",
@@ -360,6 +472,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-04T19:26+00:00",
   "encontrado": "2026-12-06T01:21-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "f6231b4a42d3",
+  "titulo": "Mundial Sub 17: Argentina se lo dio vuelta a Croacia con tres de Salinas y está en cuartos",
+  "resumen": "Mundial Sub 17: Argentina se lo dio vuelta a Croacia con tres de Salinas y está en cuartos LT7Noticias",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2lhY3hWeE11RGN0MmplemtHWFpmTGw0RVYxNlBBNzRkQzAtT25JRnlLSFpDOXJGWkd4LTN6WEtPdE1yb2JuemlzbkF0WmVXc1hwVkVscXZUWnhoYWZHYWdubi1tQzRHOElvLVR2czAtX2M0VnVrUVJDZG9kWXB3cVFERDYtTlpfVHJQYXBGNHctVURwNENmUm8tM0hoUUlHaTZvLVhvOGkwUkdaNG14MHhaTUMwemJ5WjM4UzZBaFo?oc=5",
+  "fuente": "LT7Noticias",
+  "deporte": "Hockey sobre hielo",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-04T09:52+00:00",
+  "encontrado": "2026-12-06T04:35-03:00",
   "bot": "resultados",
   "noticia": false
  }
