@@ -1851,10 +1851,10 @@ function cabeceraLA28() {
   if ((d.cupos || []).length) {
     const tiene = (dep) => cs.filter((c) => sinTildes(nombreDeporte(c.deporte)) === sinTildes(nombreDeporte(dep))).length;
     const filas = d.cupos.map((c) => ({ ...c, arg: c.argentina ?? tiene(c.deporte) })).sort((a, b) => b.arg - a.arg || a.deporte.localeCompare(b.deporte, "es"));
-    const det = document.createElement("details"); det.className = "la28-bloque";
-    det.innerHTML = `<summary>Cupos por deporte <small>(${filas.filter((f) => f.arg).length} deportes con argentinos)</small></summary>
-      <table class="la28-tabla"><thead><tr><th>Deporte</th><th>Cupos totales</th><th>Argentina</th></tr></thead><tbody>${filas.map((f) =>
-        `<tr${f.arg ? ' class="con-arg"' : ""}><td>${escapar(f.deporte)}${f.nota ? `<small> · ${escapar(f.nota)}</small>` : ""}</td><td>${escapar(String(f.cupos ?? "—"))}</td><td>${f.arg || "—"}</td></tr>`).join("")}</tbody></table>`;
+    const det = document.createElement("details"); det.className = "la28-bloque"; det.open = matchMedia("(min-width: 900px)").matches; // en compu abierto, al lado de los clasificatorios
+    det.innerHTML = `<summary>Cupos por deporte <small>(${filas.length} deportes · ${filas.filter((f) => f.arg).length} con argentinos)</small></summary>
+      <div class="la28-scroll"><table class="la28-tabla"><thead><tr><th>Deporte</th><th>Cupos totales</th><th>Argentina</th></tr></thead><tbody>${filas.map((f) =>
+        `<tr${f.arg ? ' class="con-arg"' : ""}><td>${escapar(f.deporte)}${f.nota ? `<small> · ${escapar(f.nota)}</small>` : ""}</td><td>${escapar(String(f.cupos ?? "—"))}</td><td>${f.arg || "—"}</td></tr>`).join("")}</tbody></table></div>`;
     caja.append(det);
   }
   const prox = (d.clasificatorios || []).filter((c) => !c.hasta || new Date(c.hasta) >= hoy).sort((a, b) => String(a.desde).localeCompare(String(b.desde)));

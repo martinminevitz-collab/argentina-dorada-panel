@@ -907,3 +907,22 @@ details.prox-multi summary b { text-transform: none; }
 .prog-publicado { color: var(--verde); }
 .prog-botones { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
 .prog-hora { font: inherit; font-size: 13px; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); }
+
+/* ---------- ancho completo en compu: 📊 Números y 🎯 LA 2028 (antes quedaban en la columna izquierda) ---------- */
+.lista > .numeros, .lista > .la28 { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+  /* Números: lo que se compara va al lado (ideas | mejor posteo, Facebook | Threads…); KPIs, alerta y gráficos de barras a lo ancho */
+  .numeros { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .numeros > .nu-alerta, .numeros > .nu-kpis, .numeros > .nu-spark, .numeros > .nu-grilla, .numeros > p, .numeros > .vacio { grid-column: 1 / -1; }
+  .numeros > .nu-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .numeros > .nu-grilla { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .numeros > .nu-spark { height: 40px; }
+  /* LA 2028: cuenta regresiva arriba; cupos y clasificatorios uno al lado del otro */
+  .la28 { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .la28 > .la28-cuenta, .la28 > .ayuda { grid-column: 1 / -1; }
+  .la28 > .la28-bloque:only-of-type { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) and (max-width: 1199px) { .numeros > .nu-grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.la28-scroll { max-height: 460px; overflow: auto; margin-top: 8px; }
+.la28-scroll .la28-tabla { margin-top: 0; }
+.la28-scroll thead th { position: sticky; top: 0; background: var(--tarjeta, #13253B); }
