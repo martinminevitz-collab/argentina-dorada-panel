@@ -192,6 +192,14 @@
    "tipo": "dato",
    "texto": "[NOTICIA-EDIT] {\"id\":\"mano-74108c69\",\"extra\":\"**MALE ATHLETE OF THE YEAR 2026**\\nGustavo Fernández\\n**FEMALE ATHLETE OF THE YEAR 2026**\\nNadia Baez\\n**MALE TEAM OF THE YEAR 2026**\\nLos Topos - Goalball\\n**FEMALE TEAM OF THE YEAR 2026**\\nBasquet en silla de ruedas\"}",
    "creado_en": "2026-12-05T03:30:41.615779+00:00"
+  },
+  {
+   "ref": "767eb04a",
+   "evento_id": "9038d47b7240",
+   "evento_titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS (4 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "En la su última carrera, Franco Colapinto terminó en el puesto 11° en la puerta de los puntos. \nMientras que su compañero de equipo, Piere Gasly, quedo noveno. (Fuente: https://lat.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881055/)",
+   "creado_en": "2026-12-06T17:40:28.560235+00:00"
   }
  ],
  "noticias": [
