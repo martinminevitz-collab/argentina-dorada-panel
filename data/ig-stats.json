@@ -1854,5 +1854,6 @@
    "PK": 8
   }
  },
- "errores": []
+ "errores": [],
+ "error_llave": "2026-12-05: La llave es de Facebook y no da acceso a Instagram. Generala de nuevo entrando con la cuenta de Instagram de AD (Error validating access token: Session has expired on Saturday, 05-Dec-26 17:00:00 PST. The current time is Saturday, 05-Dec-26 17:15:43 PST.)"
 }
