@@ -92,6 +92,24 @@
     </section>`;
   }
 
+  // Threads: seguidores, vistas e interacciones por posteo (llave aparte THREADS_TOKEN)
+  function seccionThreads(th, baseIG) {
+    if (!th) return "";
+    if (!th.usuario) return `<section class="nu-caja"><h3>Threads</h3><p class="ayuda">No se pudo leer Threads: ${escapar((th.errores || [])[0] || "revisar la llave THREADS_TOKEN")}</p></section>`;
+    const h = th.historial || [], d7 = h.length >= 8 && th.seguidores ? th.seguidores - h.at(-8).seguidores : null;
+    const ps = (th.posteos || []).filter((p) => (Date.now() - new Date(p.fecha)) / 864e5 <= 30);
+    const inter = (p) => (p.likes || 0) + (p.replies || 0) + (p.reposts || 0) + (p.quotes || 0) + (p.shares || 0);
+    const mejor = [...ps].sort((a, b) => (b.views || 0) - (a.views || 0))[0];
+    return `<section class="nu-caja"><h3>Threads</h3>
+      <div class="nu-kpis">
+        ${th.seguidores ? `<div class="nu-kpi"><b>${num(th.seguidores)}</b><span>seguidores</span>${d7 !== null ? `<small class="${d7 >= 0 ? "sube" : "baja"}">${d7 >= 0 ? "+" : ""}${num(d7)} en 7 días</small>` : ""}</div>` : ""}
+        ${ps.length ? `<div class="nu-kpi"><b>${num(prom(ps.map((p) => p.views || 0)))}</b><span>vistas por posteo</span><small>alcance en IG: ${num(prom(baseIG.map((p) => p.a)))}</small></div>` : ""}
+        ${ps.length ? `<div class="nu-kpi"><b>${num(prom(ps.map(inter)))}</b><span>interacciones por posteo</span><small>${num(ps.length)} posteos en 30 días</small></div>` : ""}
+      </div>
+      ${mejor ? `<a class="nu-mejor" href="${escapar(mejor.link)}" target="_blank" rel="noopener"><span>${escapar((mejor.texto || "(sin texto)").split("\n")[0].slice(0, 120))}</span><small>Más visto del mes · ${num(mejor.views || 0)} vistas · ${num(inter(mejor))} interacciones</small></a>` : ""}
+    </section>`;
+  }
+
   function dibujar(lista, datos) {
     lista.classList.add("modo-numeros");
     const caja = document.createElement("div"); caja.className = "numeros";
@@ -145,6 +163,7 @@
       <section class="nu-caja"><h3>🐆 Mascota</h3>${mascota.length ? mascota.map((p) => `<a class="nu-mejor" href="${escapar(p.permalink)}" target="_blank" rel="noopener"><span>${escapar((p.caption || "").split("\n")[0].slice(0, 120))}</span>
         <small>${fecha(p.timestamp)} · ${num(p.a)} de alcance · ${num(p.like_count)} me gusta · ${num(p.comments_count)} comentarios (votos)</small></a>`).join("") : `<p class="ayuda">Todavía no se detectó ningún posteo de la mascota (se reconocen por "mascota" o el nombre en el texto).</p>`}</section>
       ${seccionFacebook(datos.facebook, seg, base)}
+      ${seccionThreads(datos.threads, base)}
       <section class="nu-caja"><h3>📄 Media kit</h3><p class="ayuda">PDF con los números de AD para mandarle a marcas, federaciones u organizadores. Se actualiza solo todos los lunes.</p>
         <a class="nu-boton" href="data/media-kit.pdf" target="_blank" rel="noopener" download="Media kit Argentina Dorada.pdf">Descargar media kit</a></section>
       <p class="nu-pie">@${escapar(datos.cuenta.username)} · actualizado ${new Date(datos.actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" })} · últimos ${ps.length} posteos · ${nunca ? "llave de página (no vence)" : `la llave vence aprox. el ${vence.toLocaleDateString("es-AR")}`}</p>`;

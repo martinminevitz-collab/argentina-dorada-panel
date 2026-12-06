@@ -34,6 +34,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
       - id: guardar
         name: Guardar si cambió
         run: |

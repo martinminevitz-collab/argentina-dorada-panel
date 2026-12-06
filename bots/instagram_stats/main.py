@@ -131,6 +131,46 @@ def facebook(token, previo):
     return fb
 
 
+def threads(previo):
+    """Threads de AD (llave aparte: secreto THREADS_TOKEN). Seguidores, vistas y posteos recientes con sus números."""
+    tok = os.environ.get("THREADS_TOKEN", "").strip()
+    if not tok:
+        return None
+    base, th = "https://graph.threads.net/v1.0", {"errores": []}
+    def tget(ruta, **params):
+        r = requests.get(f"{base}/{ruta}", params={**params, "access_token": tok}, timeout=30).json()
+        if "error" in r:
+            raise RuntimeError(r["error"].get("message", "error"))
+        return r
+    try:
+        th["usuario"] = tget("me", fields="id,username").get("username")
+        try:
+            d = tget("me/threads_insights", metric="followers_count")
+            th["seguidores"] = ((d.get("data") or [{}])[0].get("total_value") or {}).get("value")
+        except RuntimeError as e:
+            th["errores"].append(f"seguidores: {e}")
+        posts = tget("me/threads", fields="id,text,timestamp,permalink,media_type,is_quote_post", limit=50).get("data", [])
+        th["posteos"] = []
+        for p in posts:
+            fila = {"texto": (p.get("text") or "")[:300], "fecha": p.get("timestamp"), "link": p.get("permalink"), "tipo": p.get("media_type")}
+            try:
+                ins = tget(f"{p['id']}/insights", metric="views,likes,replies,reposts,quotes,shares").get("data", [])
+                for m in ins:
+                    fila[m["name"]] = (m.get("values") or [{}])[0].get("value", (m.get("total_value") or {}).get("value"))
+            except RuntimeError as e:
+                if len(th["errores"]) < 3:
+                    th["errores"].append(f"posteo: {e}")
+            th["posteos"].append(fila)
+    except Exception as e:  # noqa: BLE001
+        th["errores"].append(str(e))
+    hoy = guardar.ahora().strftime("%Y-%m-%d")
+    hist = [h for h in (previo.get("threads") or {}).get("historial", []) if h.get("fecha") != hoy]
+    if th.get("seguidores"):
+        hist.append({"fecha": hoy, "seguidores": th["seguidores"]})
+    th["historial"] = sorted(hist, key=lambda h: h["fecha"])[-DIAS_HISTORIAL:]
+    return th
+
+
 def main():
     global API
     token = os.environ.get("IG_TOKEN", "").strip().strip('"').strip("'").replace(" ", "").replace("\n", "")
@@ -262,6 +302,7 @@ def main():
         "online_seguidores": online,
         "demografia": demografia,
         "facebook": facebook(token, previo) if token.startswith("EAA") else None,
+        "threads": threads(previo),
         "errores": errores,
     })
     print(f"@{cuenta.get('username')}: {cuenta.get('followers_count')} seguidores, {len(posteos)} posteos. Avisos: {len(errores)}")
