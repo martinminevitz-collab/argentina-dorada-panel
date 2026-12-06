@@ -72,6 +72,47 @@ def revisar_alertas(posteos, alertas):
     return alertas[-30:]
 
 
+def facebook(token, previo):
+    """Página de Facebook de AD (con la misma llave): seguidores, posteos recientes con reacciones/comentarios/compartidos
+    y, si la llave tiene el permiso read_insights, alcance. Si algo falla, no frena lo de Instagram."""
+    fb = {"errores": []}
+    try:
+        d = requests.get("https://graph.facebook.com/v24.0/me/accounts", params={"fields": "id,name,access_token,instagram_business_account", "access_token": token}, timeout=30).json()
+        pag = next((p for p in d.get("data", []) if p.get("instagram_business_account")), None)
+        if not pag:
+            return {"errores": ["No encontré la página de Facebook"]}
+        pt, pid, base = pag["access_token"], pag["id"], "https://graph.facebook.com/v24.0"
+        def fbget(ruta, **params):
+            r = requests.get(f"{base}/{ruta}", params={**params, "access_token": pt}, timeout=30).json()
+            if "error" in r:
+                raise RuntimeError(r["error"].get("message", "error"))
+            return r
+        info = fbget(pid, fields="name,followers_count,fan_count")
+        fb.update({"nombre": info.get("name"), "seguidores": info.get("followers_count") or info.get("fan_count")})
+        posts = fbget(f"{pid}/posts", fields="message,created_time,permalink_url,shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)", limit=50).get("data", [])
+        fb["posteos"] = [{
+            "texto": (p.get("message") or "")[:300], "fecha": p.get("created_time"), "link": p.get("permalink_url"),
+            "reacciones": p.get("reactions", {}).get("summary", {}).get("total_count", 0),
+            "comentarios": p.get("comments", {}).get("summary", {}).get("total_count", 0),
+            "compartidos": p.get("shares", {}).get("count", 0),
+        } for p in posts]
+        try:  # alcance por posteo (necesita read_insights)
+            for p, crudo in zip(fb["posteos"][:25], posts[:25]):
+                ins = fbget(f"{crudo['id']}/insights", metric="post_impressions_unique").get("data", [])
+                if ins:
+                    p["alcance"] = (ins[0].get("values") or [{}])[0].get("value")
+        except RuntimeError as e:
+            fb["errores"].append(f"alcance: {e}")
+    except Exception as e:  # noqa: BLE001
+        fb["errores"].append(str(e))
+    hoy = guardar.ahora().strftime("%Y-%m-%d")
+    hist = [h for h in (previo.get("facebook") or {}).get("historial", []) if h.get("fecha") != hoy]
+    if fb.get("seguidores"):
+        hist.append({"fecha": hoy, "seguidores": fb["seguidores"]})
+    fb["historial"] = sorted(hist, key=lambda h: h["fecha"])[-DIAS_HISTORIAL:]
+    return fb
+
+
 def main():
     global API
     token = os.environ.get("IG_TOKEN", "").strip().strip('"').strip("'").replace(" ", "").replace("\n", "")
@@ -193,6 +234,7 @@ def main():
         "posteos": posteos,
         "online_seguidores": online,
         "demografia": demografia,
+        "facebook": facebook(token, previo) if token.startswith("EAA") else None,
         "errores": errores,
     })
     print(f"@{cuenta.get('username')}: {cuenta.get('followers_count')} seguidores, {len(posteos)} posteos. Avisos: {len(errores)}")
