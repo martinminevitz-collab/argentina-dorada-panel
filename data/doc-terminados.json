@@ -35,6 +35,10 @@
   "titulo": "PICKLEBALL - CAMPEONATO SUDAMERICANO EN CARMELO, URUGUAY",
   "desde": "2026-11-25"
  },
+ "18966b3a208e": {
+  "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+  "desde": "2026-12-06"
+ },
  "1ffc05f899c1": {
   "titulo": "RACQUETBALL - GOLDEN STATE OPEN (LPRT / IRT) EN ESTADOS UNIDOS",
   "desde": "2026-11-12"
@@ -251,6 +255,10 @@
   "titulo": "LUCHA DE BRAZOS - CAMPEONATO MUNDIAL",
   "desde": "2026-11-10"
  },
+ "c471c37fbe7a": {
+  "titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
+  "desde": "2026-12-06"
+ },
  "c5e59897c0ef": {
   "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
   "desde": "2026-12-05"
@@ -318,6 +326,10 @@
  "f3cfad5fd630": {
   "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
   "desde": "2026-11-29"
+ },
+ "f6c6acb70e43": {
+  "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
+  "desde": "2026-12-06"
  },
  "f9141d114373": {
   "titulo": "UFC - FIGHT NIGHT EN DOHA, QATAR",

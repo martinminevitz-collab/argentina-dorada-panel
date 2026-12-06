@@ -398,15 +398,61 @@
    "terminado_desde": "2026-12-01",
    "visto": "2026-12-05"
   },
-  "18966b3a208e": {
-   "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA (3 al 5 de diciembre)",
-   "deporte": "ESGRIMA",
-   "evento": "GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
-   "fechas": "3 al 5 de diciembre",
+  "13756cd98568": {
+   "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES (6 de diciembre)",
+   "deporte": "BMX STREET",
+   "evento": "RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
+   "fechas": "6 de diciembre",
    "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5",
+       "href": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Primero hay una bicicleteada de 7,5km por la ciudad y después la competencia de 14 a 18hs en el parque. Dani Dhers y Gaby Chaves hacen exhibición"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "07f7a78c"
+   ],
+   "id": "13756cd98568",
+   "version": "d2d389f934",
+   "publicado_en_doc": false,
+   "visto": "2026-12-06"
+  },
+  "18966b3a208e": {
+   "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+   "deporte": "ESGRIMA",
+   "evento": "GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 3 al 5/12"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -479,14 +525,23 @@
        "t": "Compite también Juan Bacha"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta cómo le fue a Catalina Borrelli en la Tabla de 64 y los resultados de Juan Bacha y Pietro Di Martino en los cruces"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "5e2d5ab6"
    ],
    "id": "18966b3a208e",
-   "version": "894820cb56",
+   "version": "0bb7a707e2",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-06",
    "visto": "2026-12-06"
   },
   "208855783ac0": {
@@ -628,6 +683,125 @@
    "version": "d3f0a0d6c3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
+   "visto": "2026-12-06"
+  },
+  "26199b37b342": {
+   "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ (6 al 12 de diciembre) - CLASIFICATORIO A LIMA 2027",
+   "deporte": "PELOTA VASCA",
+   "evento": "CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "fechas": "6 al 12 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DfAo1VtJP17/",
+       "href": "https://www.instagram.com/p/DfAo1VtJP17/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Modalidades: Frontball, Paleta Frontón, Paleta Goma Trinquete, Paleta Goma 30 Metros y Frontenis"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontenis",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Helena Pedretti, Melina Spahn y Mora Grafh"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Emiliano García, Patricio Peloni y Lorenzo Cardozo"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Goma Individual",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Sabrina Andrade y Lucía Lumini"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Nicolás Berruezo y Federico Fernández"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontball",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Micaela Cortez y Milagros Corrales"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Adrián Astorga e Ignacio Mernes"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "778b1f3f"
+   ],
+   "id": "26199b37b342",
+   "version": "523ffa2858",
+   "publicado_en_doc": false,
    "visto": "2026-12-06"
   },
   "293979ee6706": {
@@ -1365,14 +1539,6 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "📈 Marca cercana: Luciano González llegó a 194 tries en el Circuito Mundial; le faltan 36 para ser el máximo tryman argentino del Circuito Mundial de Seven (Creo)"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
@@ -1408,7 +1574,48 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Semis vs Francia el domingo 6/12 a las 7:52hs",
+       "t": "Semis vs Francia (domingo 6/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariocronica.com.ar/noticias/2026/12/06/181844-los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-ante-sudafrica-en-ciudad-del-cabo",
+       "href": "https://www.diariocronica.com.ar/noticias/2026/12/06/181844-los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-ante-sudafrica-en-ciudad-del-cabo"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 21-19 a Francia (Matteo Graziano, Marcos Moneta y Luciano González, con una corrida de 75 metros) y "
+      },
+      {
+       "t": "CLASIFICÓ A LA FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "📈 Marca cercana: Luciano González llegó a 196 tries en el Circuito Mundial; le faltan 34 para ser el máximo tryman argentino del Circuito Mundial de Seven (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final vs Sudáfrica el domingo 6/12 a las 12:13hs",
        "b": true
       }
      ]
@@ -1455,7 +1662,7 @@
     }
    ],
    "id": "42f3e9688119",
-   "version": "31c8f595f0",
+   "version": "78a79160b7",
    "publicado_en_doc": false,
    "visto": "2026-12-06"
   },
@@ -2007,6 +2214,32 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-29",
    "visto": "2026-12-01"
+  },
+  "592163c371e5": {
+   "titulo": "ATLETISMO - MARATÓN DE VALENCIA, ESPAÑA (6 de diciembre)",
+   "deporte": "ATLETISMO",
+   "evento": "MARATÓN DE VALENCIA, ESPAÑA",
+   "fechas": "6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquín Arbe participará"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "397df877"
+   ],
+   "id": "592163c371e5",
+   "version": "17572721d5",
+   "publicado_en_doc": false,
+   "visto": "2026-12-06"
   },
   "5a857672acf5": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS (1 al 6 de diciembre)",
@@ -4206,6 +4439,41 @@
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-04"
   },
+  "b606a38a8d28": {
+   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "deporte": "ATLETISMO",
+   "evento": "CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
+   "fechas": "6 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Categorías Mayores, U20 y U18"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Delegación: Germán Vega, Natacha Castaño, Valentina Velárdez, Julio Ledesma, Agustín Bandiera y Zoé Gorski"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "15c3fda3",
+    "4cc0d8f3"
+   ],
+   "id": "b606a38a8d28",
+   "version": "b47372f1a4",
+   "publicado_en_doc": false,
+   "visto": "2026-12-06"
+  },
   "b7d50d18f33c": {
    "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
    "deporte": "SURF",
@@ -4317,6 +4585,147 @@
    "id": "bf77771022ad",
    "version": "8399e6a799",
    "publicado_en_doc": false,
+   "visto": "2026-12-06"
+  },
+  "c471c37fbe7a": {
+   "titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
+   "deporte": "LUCHA",
+   "evento": "CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cbw.org.br/evento/261/campeonato-sul-americano-2026",
+       "href": "https://www.cbw.org.br/evento/261/campeonato-sul-americano-2026"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DgiakGKmz0e/",
+       "href": "https://www.instagram.com/p/DgiakGKmz0e/"
+      },
+      {
+       "t": " (Fotos)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Álvaro Miranda (@alvaro.mirandd) logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en Grecorromana 57kg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Álvaro Miranda (@alvaro.mirandd) logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en Libre 57kg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natanael Criado (@cria2.wg) logró una medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " y una de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Antonio Martínez logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en Sub-15 Libre 68kg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Claudio Vázquez logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en Sub-17 Grecorromana 60kg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jazmín Coronado llegó a 4tos de final en Sub-17 Libre femenina 49kg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan confirmar las categorías de Álvaro Miranda y las pruebas de Natanael Criado"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "419da269"
+   ],
+   "id": "c471c37fbe7a",
+   "version": "26da24004b",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-06",
    "visto": "2026-12-06"
   },
   "c5e59897c0ef": {
@@ -5772,14 +6181,22 @@
    "visto": "2026-12-03"
   },
   "f6c6acb70e43": {
-   "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA (1 al 6 de diciembre)",
+   "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
    "deporte": "NATACIÓN",
    "evento": "MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
-   "fechas": "1 al 6 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 1 al 6/12"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -6131,6 +6548,118 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "http://www.lanueva.com/nota/2026-12-5-10-35-0-records-y-medalla-enorme-e-historico-logro-de-agostina-hein-en-el-mundial-de-beijing",
+       "href": "http://www.lanueva.com/nota/2026-12-5-10-35-0-records-y-medalla-enorme-e-historico-logro-de-agostina-hein-en-el-mundial-de-beijing"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "200m pecho Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Macarena Ceballos fue 7° en su serie con 2:25.53 y no clasificó a la final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "50m pecho Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Macarena Ceballos fue 9° en su serie con 30.35 y no clasificó a semis"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lavozdesanjusto.com.ar/malena-santillan-establecio-dos-records-argentinos-en-el-mundial-de-natacion",
+       "href": "https://www.lavozdesanjusto.com.ar/malena-santillan-establecio-dos-records-argentinos-en-el-mundial-de-natacion"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "200m espalda Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Malena Santillán fue 17° con 2:06.91, nuevo récord argentino juvenil (bajó casi 2 segundos su marca), y no clasificó a la final"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado de Cecilia Dieleke"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Posta 4x100m combinado Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein, Cecilia Dieleke, Macarena Ceballos y Malena Santillán fueron 11° con 4:03.10, nuevo récord argentino (bajaron 3 segundos la marca anterior), y no clasificaron a la final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233",
        "href": "https://deportv.gob.ar/polideportivo/mundial-natacion-piscina-corta-agenda-argentinas-nid:19233"
       },
@@ -6204,8 +6733,9 @@
     "3b34e09a"
    ],
    "id": "f6c6acb70e43",
-   "version": "0f6a434902",
+   "version": "0cd282a8f3",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-06",
    "visto": "2026-12-06"
   },
   "fd616fd33d8c": {
