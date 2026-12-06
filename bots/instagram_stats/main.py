@@ -100,13 +100,27 @@ def facebook(token, previo):
             "comentarios": p.get("comments", {}).get("summary", {}).get("total_count", 0),
             "compartidos": p.get("shares", {}).get("count", 0),
         } for p in posts]
-        try:  # alcance por posteo (necesita read_insights)
+        # alcance por posteo (necesita read_insights). Meta cambió los nombres: se prueba con el primero que ande
+        metrica, ultimo_error = None, None
+        for m in ("post_total_media_view_unique", "post_media_view", "post_impressions_unique"):
+            if not posts:
+                break
+            try:
+                fbget(f"{posts[0]['id']}/insights", metric=m); metrica = m; break
+            except RuntimeError as e:
+                ultimo_error = e
+        if metrica:
+            fb["metrica_alcance"] = metrica
             for p, crudo in zip(fb["posteos"][:25], posts[:25]):
-                ins = fbget(f"{crudo['id']}/insights", metric="post_impressions_unique").get("data", [])
-                if ins:
-                    p["alcance"] = (ins[0].get("values") or [{}])[0].get("value")
-        except RuntimeError as e:
-            fb["errores"].append(f"alcance: {e}")
+                try:
+                    ins = fbget(f"{crudo['id']}/insights", metric=metrica).get("data", [])
+                    if ins:
+                        v = (ins[0].get("values") or [{}])[0].get("value")
+                        p["alcance"] = sum(v.values()) if isinstance(v, dict) else v
+                except RuntimeError:
+                    pass
+        elif ultimo_error:
+            fb["errores"].append(f"alcance: {ultimo_error}")
     except Exception as e:  # noqa: BLE001
         fb["errores"].append(str(e))
     hoy = guardar.ahora().strftime("%Y-%m-%d")
