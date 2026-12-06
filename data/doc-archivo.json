@@ -528,14 +528,22 @@
    "visto": "2026-12-05"
   },
   "23e04b456646": {
-   "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
+   "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
    "deporte": "PENTATLÓN MODERNO",
    "evento": "CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
-   "fechas": "3 al 5 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 3 al 5/12"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -549,20 +557,77 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U17",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Compiten Catalina Serio y Valdir Fernández"
+       "t": "Catalina Serio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en el Abierto Panamericano con 1459 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Catalina Serio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en el campeonato de Obstáculos con 31.82"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Catalina Serio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en Obstáculos-Laser Run con 815 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valdir Fernández fue 8° en el Abierto Panamericano y Norceca con 1377 puntos"
       }
      ]
     }
    ],
    "refs_panel": [
-    "38925d18"
+    "38925d18",
+    "6d9147c1",
+    "15260080"
    ],
    "id": "23e04b456646",
-   "version": "e305aaac3d",
+   "version": "d3f0a0d6c3",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-05",
    "visto": "2026-12-05"
   },
   "293979ee6706": {
@@ -687,7 +752,40 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Argentina ganó la 3° regata. El sábado 5/12 es el \"Golden Day\" de los 8vos, con puntos dobles, donde se define quién avanza a 4tos"
+       "t": "Argentina ganó la 3° regata. El sábado 5/12 era el \"Golden Day\" de los 8vos, con puntos dobles"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/12/06/ssl-gold-cup-1-8-finals-completed-seeded-teams-join-quarter-finals",
+       "href": "https://www.sailweb.co.uk/2026/12/06/ssl-gold-cup-1-8-finals-completed-seeded-teams-join-quarter-finals"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Por la lluvia se suspendió la 4° regata (Golden Race) del Grupo D y se definió con las 3 primeras: Argentina terminó 2° detrás de Francia y "
+      },
+      {
+       "t": "CLASIFICÓ A 4TOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos del 7 al 10/12",
+       "b": true
       }
      ]
     },
@@ -878,7 +976,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "4192b1640a",
+   "version": "a603f865bf",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -1275,20 +1373,14 @@
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "link",
      "partes": [
       {
-       "t": "vs Sudáfrica el sábado 5/12 a las 11:35hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
+       "t": "https://www.cba24n.com.ar/deportes/los-pumas-7s-aplastaron-40-12-a-australia-y-estan-en-semifinales_a6b14ab630896e503c68ae288",
+       "href": "https://www.cba24n.com.ar/deportes/los-pumas-7s-aplastaron-40-12-a-australia-y-estan-en-semifinales_a6b14ab630896e503c68ae288"
+      },
       {
-       "t": "vs Australia el sábado 5/12 a las 14:54hs",
-       "b": true
+       "t": " (Resultados)"
       }
      ]
     },
@@ -1296,7 +1388,28 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Semis y finales el domingo 6/12"
+       "t": "Perdió 33-7 vs Sudáfrica"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 40-12 a Australia (tries de Luciano González, Matteo Graziano, Marcos Moneta, Martiniano Arrieta y Francisco Calello) y "
+      },
+      {
+       "t": "CLASIFICÓ A SEMIS",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Semis vs Francia el domingo 6/12 a las 7:52hs",
+       "b": true
       }
      ]
     },
@@ -1342,7 +1455,7 @@
     }
    ],
    "id": "42f3e9688119",
-   "version": "8280f9c0aa",
+   "version": "31c8f595f0",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -1943,13 +2056,42 @@
        "t": "El descenso del jueves 3/12 se canceló por las nevadas. Del viernes 4 al domingo 6/12 quedan otro descenso, un Super-G y un Slalom Gigante"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
+      },
+      {
+       "t": " (Resultados Super-G)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tiziano Gravier no figura en los resultados oficiales del descenso del viernes 4/12 ni del Super-G del sábado 5/12 (ganó Raphael Haaser, AUT)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Gigante el domingo 6/12",
+       "b": true
+      }
+     ]
     }
    ],
    "refs_panel": [
     "4329b034"
    ],
    "id": "5a857672acf5",
-   "version": "0c75b2a24f",
+   "version": "4a1099cb20",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -3507,13 +3649,98 @@
        "t": "María José Vargas con Valeria Centellas y Natalia Méndez con Brenda Laime (COL)"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34",
+       "href": "https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34"
+      },
+      {
+       "t": " (Cuadro)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Méndez logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " al perder en semis vs Valeria Centellas por 14-15, 15-11 y 11-4"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "María José Vargas y Valeria Centellas juegan la final de singles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Méndez y Brenda Laime (COL) lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " al perder en semis vs Vargas y Centellas"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "María José Vargas y Valeria Centellas juegan la final de dobles vs Gabriela Martínez / Jessica Parrilla",
+       "b": true
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "2920abb2"
+    "2920abb2",
+    "ff799ec0"
    ],
    "id": "8cb13c0060f3",
-   "version": "9d0cbe1598",
+   "version": "488ab5ea67",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -3623,11 +3850,22 @@
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Clasificación hoy sábado 5/12 a las 11hs",
-       "b": true
+       "t": "https://442.perfil.com/noticias/futbol/franco-colapinto-en-la-clasificacion-del-gp-de-abu-dhabi-2026.phtml",
+       "href": "https://442.perfil.com/noticias/futbol/franco-colapinto-en-la-clasificacion-del-gp-de-abu-dhabi-2026.phtml"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 13° en la clasificación con 1:25.537: quedó eliminado en la Q2 y larga 13°. La pole fue para Isack Hadjar (Red Bull) con 1:23.956, la primera de su carrera"
       }
      ]
     },
@@ -3650,7 +3888,7 @@
     }
    ],
    "id": "9038d47b7240",
-   "version": "74c0de90ca",
+   "version": "6c31a10575",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },
@@ -4082,14 +4320,22 @@
    "visto": "2026-12-05"
   },
   "c5e59897c0ef": {
-   "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
+   "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
    "deporte": "BEACH HANDBALL",
    "evento": "SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
-   "fechas": "2 al 5 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 2 al 5/12"
+      }
+     ]
+    },
     {
      "tipo": "link",
      "partes": [
@@ -4144,10 +4390,21 @@
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "Semis vs Brasil el sábado 5/12",
+       "t": "Perdió 2-0 vs Brasil en semis (sábado 5/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Chile en el partido por el 3er puesto y logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
        "b": true
       }
      ]
@@ -4200,11 +4457,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Terminó invicto la fase de grupos. "
-      },
-      {
-       "t": "Semis vs Perú el sábado 5/12",
-       "b": true
+       "t": "Terminó invicto la fase de grupos"
       }
      ]
     },
@@ -4212,7 +4465,29 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Las finales y los partidos por el 3er puesto se juegan el sábado 5/12 a la tarde"
+       "t": "Le ganó 2-0 a Perú en semis (sábado 5/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Brasil en la final, ganó la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " y se consagró "
+      },
+      {
+       "t": "CAMPEÓN DEL SUR-CENTRO JUVENIL",
+       "b": true
+      },
+      {
+       "t": " invicto"
       }
      ]
     },
@@ -4276,11 +4551,13 @@
    "refs_panel": [
     "9685d5ce",
     "6abf4e6c",
-    "8111ebf9"
+    "8111ebf9",
+    "085b5268"
    ],
    "id": "c5e59897c0ef",
-   "version": "cda7d1f1a7",
+   "version": "6c85e4a5fd",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-05",
    "visto": "2026-12-05"
   },
   "d7a34971c3d9": {
@@ -5823,7 +6100,27 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Es la primera medalla argentina en un Mundial de pileta corta desde el bronce de Georgina Bardach en los 400m combinado (Creo)"
+       "t": "Había sido la más rápida en las eliminatorias y largó por el andarivel 4. Pasó 4° tras la mariposa, 5° tras la espalda y recuperó el 4° puesto en pecho antes del cierre en libre"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/12/05/el-emotivo-llanto-de-la-argentina-agostina-hein-tras-romper-una-racha-de-20-anos-en-el-mundial-de-pileta-corta-para-los-libros-de-historia/",
+       "href": "https://www.infobae.com/deportes/2026/12/05/el-emotivo-llanto-de-la-argentina-agostina-hein-tras-romper-una-racha-de-20-anos-en-el-mundial-de-pileta-corta-para-los-libros-de-historia/"
+      },
+      {
+       "t": " (Nota)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es la primera medalla argentina en un Mundial de pileta corta en 20 años: la última había sido de José Meolans en los 100m libre de Shanghái 2006"
       }
      ]
     },
@@ -5903,8 +6200,11 @@
      ]
     }
    ],
+   "refs_panel": [
+    "3b34e09a"
+   ],
    "id": "f6c6acb70e43",
-   "version": "2b67c8d1f9",
+   "version": "0f6a434902",
    "publicado_en_doc": false,
    "visto": "2026-12-05"
   },

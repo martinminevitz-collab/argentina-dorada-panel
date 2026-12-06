@@ -192,38 +192,6 @@
    "tipo": "dato",
    "texto": "[NOTICIA-EDIT] {\"id\":\"mano-74108c69\",\"extra\":\"**MALE ATHLETE OF THE YEAR 2026**\\nGustavo Fernández\\n**FEMALE ATHLETE OF THE YEAR 2026**\\nNadia Baez\\n**MALE TEAM OF THE YEAR 2026**\\nLos Topos - Goalball\\n**FEMALE TEAM OF THE YEAR 2026**\\nBasquet en silla de ruedas\"}",
    "creado_en": "2026-12-05T03:30:41.615779+00:00"
-  },
-  {
-   "ref": "ff799ec0",
-   "evento_id": "8cb13c0060f3",
-   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
-   "tipo": "dato",
-   "texto": "María José Vargas y Valeria Centellas se enfrentan en la final de singles. Natalia Mendez logró la medalla de **BRONCE** al perder en semis vs Centellas por 14-15, 15-11, 11-4\n\nMaría José Vargas y Valeria Centellas están en la final de dobles vs Gabriela Martinez / Jessica Parrilla. Natalia Mendez con Brenda Laime (COL) lograron la medalla de **BRONCE** al perder en semis vs Vargas y Centellas (Fuente: https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34&combinedID=0&print=&fromPage=&leftFrame=&highlightMatchNum=&drawVar=&message=)",
-   "creado_en": "2026-12-05T14:00:25.136095+00:00"
-  },
-  {
-   "ref": "085b5268",
-   "evento_id": "c5e59897c0ef",
-   "evento_titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
-   "tipo": "dato",
-   "texto": "¡Medalla de BRONCE para la Selección femenina! \n\nEn el partido por el tercer puesto del Sur-Centro Juvenil de Punta Rocas, el conjunto argentino derrotó a Chile por 2 a 0 y cerró su participación en el certamen subiéndose al podio.",
-   "creado_en": "2026-12-05T21:17:45.658559+00:00"
-  },
-  {
-   "ref": "6d9147c1",
-   "evento_id": "23e04b456646",
-   "evento_titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
-   "tipo": "correccion",
-   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
-   "creado_en": "2026-12-06T01:02:28.802395+00:00"
-  },
-  {
-   "ref": "15260080",
-   "evento_id": "23e04b456646",
-   "evento_titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
-   "tipo": "dato",
-   "texto": "Catalina Serio logró 3 medallas **DORADAS** en la categoria U17. Ganó el Abierto Panamericano con 1459 puntos, el campeonato de Obstaculos con un tiempo de 31.82 y el Obstaculos-Laser Run con 815 puntos.\nValdir Fernández fue 8º en el abierto Panamericano y Norceca con 1377 puntos",
-   "creado_en": "2026-12-06T01:02:29.165357+00:00"
   }
  ],
  "noticias": [
