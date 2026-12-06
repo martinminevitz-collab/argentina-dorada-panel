@@ -72,6 +72,25 @@
     return out;
   }
 
+  // Facebook (página de AD): seguidores, crecimiento y, si el permiso alcanza, posteos. Comparado con IG.
+  function seccionFacebook(fb, segIG, baseIG) {
+    if (!fb || !fb.seguidores) return "";
+    const h = fb.historial || [], d7 = h.length >= 8 ? fb.seguidores - h.at(-8).seguidores : null;
+    const ps = (fb.posteos || []).filter((p) => (Date.now() - new Date(p.fecha)) / 864e5 <= 30);
+    const inter = (p) => (p.reacciones || 0) + (p.comentarios || 0) + (p.compartidos || 0);
+    const promFB = prom(ps.map(inter)), promIG = prom(baseIG.map((p) => p.i));
+    const mejor = [...ps].sort((a, b) => inter(b) - inter(a))[0];
+    return `<section class="nu-caja"><h3>Facebook</h3>
+      <div class="nu-kpis">
+        <div class="nu-kpi"><b>${num(fb.seguidores)}</b><span>seguidores de la página</span>${d7 !== null ? `<small class="${d7 >= 0 ? "sube" : "baja"}">${d7 >= 0 ? "+" : ""}${num(d7)} en 7 días</small>` : ""}</div>
+        <div class="nu-kpi"><b>${num(fb.seguidores / segIG * 100)}%</b><span>del tamaño de Instagram</span></div>
+        ${ps.length ? `<div class="nu-kpi"><b>${num(promFB)}</b><span>interacciones por posteo</span><small>en IG: ${num(promIG)}</small></div>` : ""}
+      </div>
+      ${mejor ? `<a class="nu-mejor" href="${escapar(mejor.link)}" target="_blank" rel="noopener"><span>${escapar((mejor.texto || "(sin texto)").split("\n")[0].slice(0, 120))}</span><small>Mejor posteo del mes · ${num(inter(mejor))} interacciones</small></a>` : ""}
+      ${!ps.length ? `<p class="ayuda">Los posteos de Facebook todavía no se leen (falta el permiso pages_read_user_content en la llave).</p>` : ""}
+    </section>`;
+  }
+
   function dibujar(lista, datos) {
     lista.classList.add("modo-numeros");
     const caja = document.createElement("div"); caja.className = "numeros";
@@ -124,6 +143,7 @@
       </div>
       <section class="nu-caja"><h3>🐆 Mascota</h3>${mascota.length ? mascota.map((p) => `<a class="nu-mejor" href="${escapar(p.permalink)}" target="_blank" rel="noopener"><span>${escapar((p.caption || "").split("\n")[0].slice(0, 120))}</span>
         <small>${fecha(p.timestamp)} · ${num(p.a)} de alcance · ${num(p.like_count)} me gusta · ${num(p.comments_count)} comentarios (votos)</small></a>`).join("") : `<p class="ayuda">Todavía no se detectó ningún posteo de la mascota (se reconocen por "mascota" o el nombre en el texto).</p>`}</section>
+      ${seccionFacebook(datos.facebook, seg, base)}
       <section class="nu-caja"><h3>📄 Media kit</h3><p class="ayuda">PDF con los números de AD para mandarle a marcas, federaciones u organizadores. Se actualiza solo todos los lunes.</p>
         <a class="nu-boton" href="data/media-kit.pdf" target="_blank" rel="noopener" download="Media kit Argentina Dorada.pdf">Descargar media kit</a></section>
       <p class="nu-pie">@${escapar(datos.cuenta.username)} · actualizado ${new Date(datos.actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" })} · últimos ${ps.length} posteos · ${nunca ? "llave de página (no vence)" : `la llave vence aprox. el ${vence.toLocaleDateString("es-AR")}`}</p>`;
