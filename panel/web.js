@@ -26,7 +26,7 @@
     notas: NOTA, entrevistas: NOTA, investigaciones: NOTA,
     atletas: [["foto", "Foto (arrastrala para acomodarla en el perfil)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
       ["ad_especialidad", "Especialidad / disciplina", "texto"], ["ad_nacimiento", "Fecha de nacimiento", "fecha"], ["ad_ciudad", "Ciudad", "texto"],
-      ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_otras_medallas", "Otras medallas (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
+      ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_otras_medallas", "Otras medallas y títulos (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
       ["ad_equipo", "Nombre del equipo (si es de equipo)", "texto"], ["ad_atleta", "Atletas", "atletas"], ["ad_deportistas_txt", "Deportistas (texto original)", "area"]],
     agenda: [["titulo", "Evento", "titulo"], ["ad_inicio", "Empieza", "fecha"], ["ad_fin", "Termina", "fecha"], ["ad_lugar", "Lugar", "texto"],
@@ -662,7 +662,7 @@
     const lista = document.createElement("div");
     const fila = (m = {}) => {
       const d = document.createElement("div"); d.className = "w-otra";
-      d.innerHTML = `<select data-c="metal" aria-label="Medalla"><option value="">Medalla</option><option value="oro">Oro</option><option value="plata">Plata</option><option value="bronce">Bronce</option></select>
+      d.innerHTML = `<select data-c="metal" aria-label="Medalla"><option value="">Medalla</option><option value="oro">Oro</option><option value="plata">Plata</option><option value="bronce">Bronce</option><option value="titulo">🏆 Título</option></select>
         <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="Año" aria-label="Año">
         <input data-c="sede" placeholder="Sede" aria-label="Sede"><input data-c="prueba" placeholder="Prueba (opcional)" aria-label="Prueba">
         <input data-c="fuente" type="url" placeholder="Link de la fuente (opcional)" aria-label="Link de la fuente"><button type="button" class="borrar">Borrar</button>`;
@@ -674,7 +674,7 @@
     const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Agregar medalla" });
     mas.onclick = () => { fila(); lista.lastChild.querySelector("select").focus(); };
     caja.append(lista, mas);
-    const METAL = { oro: "🥇 Oro", plata: "🥈 Plata", bronce: "🥉 Bronce" };
+    const METAL = { oro: "🥇 Oro", plata: "🥈 Plata", bronce: "🥉 Bronce", titulo: "🏆 Título" };
     botonBio(caja, lista, fila, bio, propuestasMedallasBio, (m) => `<b>${METAL[m.metal]}</b> · ${esc(m.evento)}${m.anio ? " · " + m.anio : ""}`, "metal", "No encontré medallas ni títulos fuera de los Juegos en la biografía.");
     caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
       .filter((m) => m.metal && m.evento)
@@ -742,11 +742,10 @@
     for (const f of frasesBio(html)) {
       if (/Juegos (Ol[ií]mpicos|Paral[ií]mpicos|Panamericanos|Parapanamericanos|Suramericanos|Sudamericanos|Odesur|Mundiales|de la Juventud|Bolivarianos)|\b(Tokio|R[ií]o|Londres|Par[ií]s|Pek[ií]n|Beijing|Atenas|Lima|Santiago|Toronto|Guadalajara) (19|20)\d{2}\b/i.test(f)) continue;
       let metal = "";
-      if (/\b(sub-?campe[oó]n|subcampeona|finalista|plata)\b/i.test(f) && !/\bdel plata\b/i.test(f)) metal = "plata";
-      else if (/\b(campe[oó]n|campeona|conquist[oó]|gan[oó] (?:el|la|los|su)? ?(?:t[ií]tulo|torneo|copa|abierto|campeonato)|t[ií]tulo|oro|dorada)\b/i.test(f)) metal = "oro";
-      else if (/\b(bronce|tercer(?:o)? puesto|tercer lugar)\b/i.test(f)) metal = "bronce";
-      else if (/\bmedalla\b/i.test(f)) metal = "oro";
-      if (!metal || metal === "plata" && /finalista/i.test(f) && !/\b(sub-?campe|plata)/i.test(f)) continue; // "finalista" solo no es medalla
+      if (/medalla de (oro|plata|bronce)|\b(oro|bronce|dorada)\b|(?<!del )\bplata\b/i.test(f)) metal = (f.match(/\b(oro|dorada|plata|bronce)\b/i)?.[1] || "oro").toLowerCase().replace("dorada", "oro");
+      else if (/\b(campe[oó]n|campeona|bicampe[oó]n|tricampe[oó]n|conquist[oó]|gan[oó] (?:el|la|los|su)? ?(?:t[ií]tulo|torneo|copa|abierto|campeonato)|t[ií]tulos?)\b/i.test(f) && !/\bsub-?campe/i.test(f)) metal = "titulo";
+      else if (/\b(tercer(?:o)? puesto|tercer lugar)\b/i.test(f)) metal = "bronce";
+      if (!metal) continue; // subcampeón / finalista sin medalla → van en Otros resultados
       const hallado = f.match(EVENTO)?.[0] || "";
       const ev = hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").replace(/\s+(con|tras|donde|y|en la|en el|al vencer|ante|frente)\s.*$/i, "").trim();
       const anio = hallado.match(/\b(19|20)\d{2}\b/)?.[0] || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
@@ -759,7 +758,7 @@
   function propuestasBio(html) {
     const frases = frasesBio(html);
     const ORD = { cuarto: 4, cuarta: 4, quinto: 5, quinta: 5, sexto: 6, sexta: 6, "séptimo": 7, "séptima": 7, octavo: 8, octava: 8, noveno: 9, novena: 9, "décimo": 10, "décima": 10 };
-    const EVENTO = /(Juegos (?:Ol[ií]mpicos|Paral[ií]mpicos|Panamericanos|Parapanamericanos|Suramericanos|Sudamericanos|Odesur|Mundiales|de la Juventud|Ol[ií]mpicos de la Juventud)[^,.;()]*|(?:Campeonato|Copa|Circuito|Serie|Liga) (?:Mundial|del Mundo|Am[eé]rica|Panamericana|Sudamericana|Suramericana|Europea|Diamante)[^,.;()]*|Mundial(?:es)?[^,.;()]*|Panamericano[^,.;()]*|Sudamericano[^,.;()]*|Grand Prix[^,.;()]*|Grand Slam[^,.;()]*|Diamond League[^,.;()]*|World (?:Cup|Championships?|Games|Tour)[^,.;()]*|Masters[^,.;()]*)/i;
+    const EVENTO = /(Juegos (?:Ol[ií]mpicos|Paral[ií]mpicos|Panamericanos|Parapanamericanos|Suramericanos|Sudamericanos|Odesur|Mundiales|de la Juventud|Ol[ií]mpicos de la Juventud)[^,.;()]*|(?:Campeonato|Copa|Circuito|Serie|Liga) (?:Mundial|del Mundo|Am[eé]rica|Panamericana|Sudamericana|Suramericana|Europea|Diamante)[^,.;()]*|Mundial(?:es)?[^,.;()]*|Panamericano[^,.;()]*|Sudamericano[^,.;()]*|Grand Prix[^,.;()]*|Grand Slam[^,.;()]*|Diamond League[^,.;()]*|World (?:Cup|Championships?|Games|Tour)[^,.;()]*|Masters(?: \d+)?[^,.;()]*|ATP[^,.;()]*|WTA[^,.;()]*|Roland Garros|Wimbledon|US Open|Abierto de [A-ZÁÉÍÓÚ][^,.;()]*|Dakar[^,.;()]*|Seven de [A-ZÁÉÍÓÚ][^,.;()]*)/i;
     const out = [];
     for (const f of frases) {
       if (/\b(oro|(?<!del )plata|bronce|medalla|podio)\b/i.test(f)) continue; // eso va en medallas / otras medallas
@@ -769,6 +768,7 @@
       else if (/diploma ol[ií]mpico/i.test(f)) res = "Diploma olímpico";
       else if (/diploma paral[ií]mpico/i.test(f)) res = "Diploma paralímpico";
       else if (/\b(r[eé]cord (?:argentino|sudamericano|panamericano|mundial|ol[ií]mpico|nacional))/i.test(f)) res = f.match(/r[eé]cord (?:argentino|sudamericano|panamericano|mundial|ol[ií]mpico|nacional)/i)[0].replace(/^r[eé]cord/i, "Récord");
+      else if (/\bsub-?campe[oó]n|subcampeona/i.test(f)) res = "Subcampeón";
       else if (/\bfinalista\b|\bfinal(?:es)? (?:ol[ií]mpica|mundial)|lleg[oó] a la final|disput[oó] la final/i.test(f)) res = "Finalista";
       else if (/semifinal/i.test(f)) res = "Semifinalista";
       else if (/cuartos de final/i.test(f)) res = "Cuartos de final";
