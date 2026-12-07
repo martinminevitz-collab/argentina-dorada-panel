@@ -28,15 +28,15 @@
    "link": "https://www.instagram.com/p/Dgk_MC6E-Vy/"
   }
  ],
- "actualizado": "2026-12-06T21:03-03:00",
+ "actualizado": "2026-12-07T00:23-03:00",
  "token_desde": "2026-12-04",
  "token_vence": 0,
  "cuenta": {
   "username": "argentinadorada",
   "name": "Argentina Dorada",
-  "followers_count": 17337,
+  "followers_count": 17338,
   "follows_count": 5027,
-  "media_count": 2498
+  "media_count": 2499
  },
  "historial": [
   {
@@ -68,109 +68,136 @@
    "views": 27623,
    "profile_views": 66,
    "accounts_engaged": 533
+  },
+  {
+   "fecha": "2026-12-07",
+   "seguidores": 17338,
+   "siguiendo": 5027,
+   "posteos": 2499,
+   "reach": 11020,
+   "views": 30740,
+   "profile_views": 68,
+   "accounts_engaged": 585
   }
  ],
  "posteos": [
   {
+   "id": "18087707591711729",
+   "caption": "🏃‍♂️ JOAQUÍN ARBE, GRAN CARRERA EN VALENCIA 🇦🇷\n\nEl atleta de Esquel terminó 39° en la clasificación general de élite de la 46ª edición del Maratón de Valencia, con un tiempo de 2:10:26. 💪\n\n🌧️ Corrió con lluvia y viento durante buena parte del recorrido, junto a unos 36.500 corredores, y mantuvo un ritmo promedio cercano a 3:05 por kilómetro.\n\n📊 LOS NÚMEROS\n\n🔹 Primera mitad: 1:04:07 (3:02 por km), en carrera para la marca olímpica\n🔹 A solo 50 segundos de su récord argentino (2:09:36, logrado en este mismo circuito en 2021)\n🔹 A 2:16 de la mínima de 2:08:10 para los Juegos Olímpicos de Los Ángele",
+   "comments_count": 0,
+   "like_count": 11,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgoHOt9m6R7/",
+   "timestamp": "2026-12-07T00:12:06+0000",
+   "reach": 276,
+   "views": 698,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 11,
+   "likes": 11,
+   "comments": 0
+  },
+  {
    "id": "17932451790185500",
    "caption": "ATLETISMO | CAMPEONATO SUDAMERICANO DE CROSS COUNTRY\n\n🗓️ 6 de diciembre – Asunción, Paraguay\n\nOrganizado desde 1986 por Atletismo Sudamericano, es el principal torneo continental de carreras a campo traviesa, disputado sobre circuitos naturales de césped y tierra en categorías Mayores, U20 y U18.\n\n🥇 Categoría U20 mujeres (6 km):\nValentina Velárdez se impuso con un tiempo de 22:27.31 y aventajó por más de 36 segundos a la brasileña Thaylane da Silva Mota, quien terminó segunda con 23:03.32. El tercer puesto también fue para Brasil, con Yasmin Nogueira Ferreira (23:45.52).\n\n🥇 Categoría U18 mujer",
    "comments_count": 1,
-   "like_count": 26,
+   "like_count": 38,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/Dgn3gVCk3AT/",
    "timestamp": "2026-12-06T21:54:42+0000",
-   "reach": 393,
-   "views": 913,
+   "reach": 608,
+   "views": 1364,
    "saved": 1,
-   "shares": 0,
-   "total_interactions": 28,
-   "likes": 26,
+   "shares": 2,
+   "total_interactions": 43,
+   "likes": 38,
    "comments": 1
   },
   {
    "id": "18123912110091898",
    "caption": "🏆 ¡LOS PUMAS 7s, CAMPEONES EN CIUDAD DEL CABO! 🇦🇷\n\nEn la final le ganaron 24-17 a Sudáfrica, que jugaba de local y es el campeón vigente del circuito.\n\n🔹 Tries: Santiago Mare, Juan Patricio Batac, Marcos Moneta y Dubuc\n🔹 Conversiones: Santiago Vera Feld\n🔹 Se fueron al descanso 12-0 y llegaron a estar 24-0 arriba\n\nDespués del subcampeonato en Dubái, el equipo de Santiago Gómez Cora gana su primer título de la temporada 2026/27. 💪\n\n📋 ASÍ FUE EL TORNEO\n\n🟢 Fase de grupos\n✅ Argentina 26-0 España\n❌ Argentina 7-33 Sudáfrica\n✅ Argentina 40-12 Australia\n\n🟢 Semifinal\n✅ Argentina 21-19 Francia, en un par",
    "comments_count": 1,
-   "like_count": 54,
+   "like_count": 61,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgnPaPOm_ld/",
    "timestamp": "2026-12-06T16:04:21+0000",
-   "reach": 425,
-   "views": 999,
+   "reach": 468,
+   "views": 1101,
    "saved": 2,
    "shares": 4,
-   "total_interactions": 61,
-   "likes": 54,
+   "total_interactions": 68,
+   "likes": 61,
    "comments": 1
   },
   {
    "id": "18206328856384934",
    "caption": "🇦🇷 PENTATLÓN MODERNO | CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA\n\n▪️ U17\n🥇 Catalina Serio logró la medalla DORADA en el Abierto Panamericano con 1459 puntos\n🥇 Catalina Serio logró la medalla DORADA en el campeonato de Obstáculos con 31.82\n🥇 Catalina Serio logró la medalla DORADA en Obstáculos-Laser Run con 815 puntos\nValdir Fernández fue 8° en el Abierto Panamericano y Norceca con 1377 puntos\n\n@pentathlonarg\n\n#PentatlonModerno #PanamericanoPentatlonModerno",
-   "comments_count": 7,
-   "like_count": 204,
+   "comments_count": 9,
+   "like_count": 222,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgmyEsWm2-w/",
    "timestamp": "2026-12-06T11:48:00+0000",
-   "reach": 3989,
-   "views": 7934,
+   "reach": 4607,
+   "views": 9050,
    "saved": 4,
-   "shares": 12,
-   "total_interactions": 232,
-   "likes": 204,
-   "comments": 7
+   "shares": 13,
+   "total_interactions": 253,
+   "likes": 222,
+   "comments": 9
   },
   {
    "id": "18157627987542167",
    "caption": "🇦🇷 BEACH HANDBALL | SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ\n\n🗓️ 2 al 5 de diciembre.\n\n🥇 ORO MASCULINO:\n\nLa Seleccion masculina de Beach Handball gritaron campeón tras un torneo demoledor.\n\nFASE DE GRUPOS: Puntaje ideal en el todos contra todos, ganando todos sus cruces.\n\nSEMIS Y FINAL:  Superaron a Perú en semis y se quedaron con el título continental frente a Brasil por 2 a 0. Además, lograron obtener el boleto directo al Mundial U19 2027.\n\n🥉 BRONCE FEMENINO:\n\nEl conjunto albiceleste demostró carácter y se colgaron una medalla luchada de principio a fin\n \nFASE DE GRUPOS: Tras un debut ajustad",
-   "comments_count": 2,
-   "like_count": 62,
+   "comments_count": 3,
+   "like_count": 65,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgldsW-m0bS/",
    "timestamp": "2026-12-05T23:30:40+0000",
-   "reach": 1005,
-   "views": 2225,
-   "saved": 2,
+   "reach": 1078,
+   "views": 2355,
+   "saved": 3,
    "shares": 9,
-   "total_interactions": 80,
-   "likes": 62,
-   "comments": 2
+   "total_interactions": 85,
+   "likes": 65,
+   "comments": 3
   },
   {
    "id": "17892740670474811",
    "caption": "🇦🇷 HEIN MEDALLA DE BRONCE EN EL MUNDIAL DE PILETA CORTA \n\nAgostina Hein ganó el bronce con RÉCORD sudamericano en el Mundial de pileta corta. \nLa nadadora de 18 años finalizó en el tercer lugar de los 400 metros combinados en el mundial que se desarrolla en Pekín y registró una nueva plusmarca a nivel sudamericano gracias a su tiempo de 4m22s66. \nTras haber sido la más rápida en la clasificación, largó desde el andarivel número 4. Pasó cuarta los primeros 100 metros de mariposa, cayó al quinto lugar al completar el tramo de espalda y recuperó el cuarto puesto en el sector de pecho. La australi",
    "comments_count": 2,
-   "like_count": 123,
+   "like_count": 125,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/Dgk_MC6E-Vy/",
    "timestamp": "2026-12-05T19:04:07+0000",
-   "reach": 2252,
-   "views": 4324,
+   "reach": 2273,
+   "views": 4412,
    "saved": 1,
    "shares": 4,
-   "total_interactions": 134,
-   "likes": 123,
+   "total_interactions": 136,
+   "likes": 125,
    "comments": 2
   },
   {
    "id": "18043118471851736",
    "caption": "#PARABADMINTON | Campeonato Sudamericano 🏸🇦🇷\n\nLa delegación argentina tuvo una destacada actuación en el VIII Campeonato Sudamericano de Parabádminton, disputado del 27 de noviembre al 2 de diciembre en Asunción, Paraguay. \n✅ Jonatan Mattos se consagró campeón en singles SH6 y también obtuvo el título en dobles junto a Martín Casini. \n✅ Por su parte, Natalia Caro consiguió tres medallas de bronce: en singles femenino WH1, dobles femenino junto a Ruth Vicente y dobles mixto con Sebastián Robledo. \n✅ Además, Casini logró una medalla de plata en dobles mixto SH6 y Pablo Cinti obtuvo un bronce en ",
    "comments_count": 2,
-   "like_count": 33,
+   "like_count": 34,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/Dgir9Qom0zr/",
    "timestamp": "2026-12-04T21:37:35+0000",
-   "reach": 996,
-   "views": 2185,
+   "reach": 1006,
+   "views": 2213,
    "saved": 2,
    "shares": 2,
-   "total_interactions": 42,
-   "likes": 33,
+   "total_interactions": 43,
+   "likes": 34,
    "comments": 2
   },
   {
@@ -182,8 +209,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DggJFYem0Bv/",
    "timestamp": "2026-12-03T21:54:23+0000",
-   "reach": 969,
-   "views": 2210,
+   "reach": 974,
+   "views": 2230,
    "saved": 1,
    "shares": 0,
    "total_interactions": 43,
@@ -193,19 +220,19 @@
   {
    "id": "17918704725472080",
    "caption": "🇦🇷 BÁDMINTON | EL SALVADOR INTERNATIONAL EN SAN SALVADOR,🏸\n\nEl torneo se desarrolló del 25 al 29/11 en el Complejo Deportivo El Polvorín.\n\nEl equipo argentino cosechó tres medallas .\n\n▪️ DOBLES MASCULINO\n🥇 Nicolás Oliva y Santiago Otero ganaron la medalla DORADA tras vencer en la final a Javier Alas y Melvin Calzadilla (ESA).\n\n▪️ SINGLES FEMENINO\n🥉 Iona Gualdi logró la medalla de BRONCE.\n\n▪️ DOBLES MIXTO\n🥉 Santiago Otero e Iona Gualdi lograron la medalla de BRONCE.\n\n¡Felicitaciones equipo!\n\n#Badminton #DeporteArgentino 🇦🇷",
-   "comments_count": 1,
-   "like_count": 60,
+   "comments_count": 2,
+   "like_count": 61,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DggBtB1m5Gj/",
    "timestamp": "2026-12-03T20:49:53+0000",
-   "reach": 975,
-   "views": 2120,
+   "reach": 985,
+   "views": 2141,
    "saved": 2,
    "shares": 2,
-   "total_interactions": 69,
-   "likes": 60,
-   "comments": 1
+   "total_interactions": 71,
+   "likes": 61,
+   "comments": 2
   },
   {
    "id": "18131176405877956",
@@ -216,8 +243,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/Dgfu3BiG9ow/",
    "timestamp": "2026-12-03T18:05:14+0000",
-   "reach": 2734,
-   "views": 4831,
+   "reach": 2745,
+   "views": 4852,
    "saved": 3,
    "shares": 12,
    "total_interactions": 96,
@@ -233,8 +260,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgcjW5kGz3J/",
    "timestamp": "2026-12-02T12:27:00+0000",
-   "reach": 1100,
-   "views": 1845,
+   "reach": 1105,
+   "views": 1852,
    "saved": 0,
    "shares": 7,
    "total_interactions": 31,
@@ -245,17 +272,17 @@
    "id": "18139676974673010",
    "caption": "🇦🇷 FAUSTBALL | PANAMERICANO\n🗓️ Manquehue, Chile\n\n🏆 El equipo masculino se consagró CAMPEÓN por primera vez en la historia al ganarle a Brasil en la final por 2-1. El femenino logró la medalla PLATEADA tras caer con Brasil en la final.\n\n@faustballarg\n\n#Faustball #PanamericanoFaustball #panamericano",
    "comments_count": 4,
-   "like_count": 236,
+   "like_count": 238,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgcjIy3G2cM/",
    "timestamp": "2026-12-02T12:25:05+0000",
-   "reach": 2807,
-   "views": 7627,
-   "saved": 8,
+   "reach": 2835,
+   "views": 7667,
+   "saved": 9,
    "shares": 10,
-   "total_interactions": 266,
-   "likes": 236,
+   "total_interactions": 269,
+   "likes": 238,
    "comments": 4
   },
   {
@@ -267,8 +294,8 @@
    "media_type": "IMAGE",
    "permalink": "https://www.instagram.com/p/Dgbly2ltEAW/",
    "timestamp": "2026-12-02T03:29:06+0000",
-   "reach": 685,
-   "views": 1296,
+   "reach": 689,
+   "views": 1309,
    "saved": 0,
    "shares": 0,
    "total_interactions": 17,
@@ -285,7 +312,7 @@
    "permalink": "https://www.instagram.com/p/DgbgAjzjbu0/",
    "timestamp": "2026-12-02T02:38:30+0000",
    "reach": 872,
-   "views": 2046,
+   "views": 2047,
    "saved": 0,
    "shares": 1,
    "total_interactions": 56,
@@ -301,8 +328,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgbczdbDcSK/",
    "timestamp": "2026-12-02T02:10:30+0000",
-   "reach": 2892,
-   "views": 7808,
+   "reach": 2896,
+   "views": 7835,
    "saved": 20,
    "shares": 6,
    "total_interactions": 353,
@@ -318,8 +345,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgbEUo6G7oK/",
    "timestamp": "2026-12-01T22:36:34+0000",
-   "reach": 1140,
-   "views": 2323,
+   "reach": 1145,
+   "views": 2328,
    "saved": 2,
    "shares": 1,
    "total_interactions": 132,
@@ -335,8 +362,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/Dga2YcLm6_w/",
    "timestamp": "2026-12-01T20:34:45+0000",
-   "reach": 409,
-   "views": 1066,
+   "reach": 411,
+   "views": 1068,
    "saved": 3,
    "shares": 1,
    "total_interactions": 25,
@@ -352,8 +379,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgasfbBG6H-/",
    "timestamp": "2026-12-01T19:08:20+0000",
-   "reach": 3145,
-   "views": 10420,
+   "reach": 3159,
+   "views": 10448,
    "saved": 2,
    "shares": 3,
    "total_interactions": 226,
@@ -369,8 +396,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgarWsrGziU/",
    "timestamp": "2026-12-01T18:58:24+0000",
-   "reach": 1069,
-   "views": 2907,
+   "reach": 1076,
+   "views": 2926,
    "saved": 1,
    "shares": 3,
    "total_interactions": 108,
@@ -386,8 +413,8 @@
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DgYi4gDSG-L/",
    "timestamp": "2026-11-30T23:06:10+0000",
-   "reach": 1152,
-   "views": 1957,
+   "reach": 1154,
+   "views": 1958,
    "saved": 1,
    "shares": 2,
    "total_interactions": 74,
@@ -404,7 +431,7 @@
    "permalink": "https://www.instagram.com/p/DgYFWrum0SP/",
    "timestamp": "2026-11-30T18:47:52+0000",
    "reach": 342,
-   "views": 929,
+   "views": 946,
    "saved": 0,
    "shares": 1,
    "total_interactions": 20,
@@ -420,8 +447,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgYEcpsG4W3/",
    "timestamp": "2026-11-30T18:39:57+0000",
-   "reach": 576,
-   "views": 1513,
+   "reach": 581,
+   "views": 1528,
    "saved": 2,
    "shares": 2,
    "total_interactions": 66,
@@ -437,8 +464,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgWAnSLG9Zy/",
    "timestamp": "2026-11-29T23:27:58+0000",
-   "reach": 1491,
-   "views": 3167,
+   "reach": 1493,
+   "views": 3175,
    "saved": 1,
    "shares": 2,
    "total_interactions": 77,
@@ -454,8 +481,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgSViTym3DX/",
    "timestamp": "2026-11-28T13:13:49+0000",
-   "reach": 584,
-   "views": 1435,
+   "reach": 585,
+   "views": 1436,
    "saved": 0,
    "shares": 0,
    "total_interactions": 22,
@@ -471,8 +498,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgQ6jGKmz_F/",
    "timestamp": "2026-11-27T23:58:46+0000",
-   "reach": 1386,
-   "views": 3045,
+   "reach": 1390,
+   "views": 3050,
    "saved": 5,
    "shares": 18,
    "total_interactions": 94,
@@ -489,7 +516,7 @@
    "permalink": "https://www.instagram.com/p/DgP2A8Um06e/",
    "timestamp": "2026-11-27T13:59:54+0000",
    "reach": 1794,
-   "views": 4486,
+   "views": 4501,
    "saved": 4,
    "shares": 4,
    "total_interactions": 77,
@@ -539,8 +566,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgNof9emwuC/",
    "timestamp": "2026-11-26T17:23:19+0000",
-   "reach": 1396,
-   "views": 3309,
+   "reach": 1398,
+   "views": 3311,
    "saved": 1,
    "shares": 4,
    "total_interactions": 97,
@@ -557,7 +584,7 @@
    "permalink": "https://www.instagram.com/p/DgLLiwgG_zx/",
    "timestamp": "2026-11-25T18:31:49+0000",
    "reach": 4704,
-   "views": 10744,
+   "views": 10749,
    "saved": 9,
    "shares": 35,
    "total_interactions": 396,
@@ -574,7 +601,7 @@
    "permalink": "https://www.instagram.com/p/DgJM8DemwqI/",
    "timestamp": "2026-11-25T00:05:32+0000",
    "reach": 3250,
-   "views": 8883,
+   "views": 8899,
    "saved": 1,
    "shares": 8,
    "total_interactions": 230,
@@ -591,7 +618,7 @@
    "permalink": "https://www.instagram.com/p/DgI81tAG1w1/",
    "timestamp": "2026-11-24T21:44:51+0000",
    "reach": 6862,
-   "views": 15232,
+   "views": 15239,
    "saved": 5,
    "shares": 14,
    "total_interactions": 446,
@@ -607,8 +634,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DgIqESDGxbG/",
    "timestamp": "2026-11-24T19:00:49+0000",
-   "reach": 1078,
-   "views": 3133,
+   "reach": 1079,
+   "views": 3137,
    "saved": 2,
    "shares": 5,
    "total_interactions": 68,
@@ -624,8 +651,8 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DfzvhWgG2qA/",
    "timestamp": "2026-11-16T16:04:26+0000",
-   "reach": 3221,
-   "views": 8216,
+   "reach": 3225,
+   "views": 8217,
    "saved": 8,
    "shares": 13,
    "total_interactions": 252,
@@ -897,7 +924,7 @@
    "permalink": "https://www.instagram.com/reel/De1jaliyfUG/",
    "timestamp": "2026-10-23T12:31:22+0000",
    "reach": 1056,
-   "views": 1746,
+   "views": 1747,
    "saved": 2,
    "shares": 0,
    "total_interactions": 51,
@@ -1169,7 +1196,7 @@
    "permalink": "https://www.instagram.com/p/DdjpnqbGzts/",
    "timestamp": "2026-09-21T17:02:13+0000",
    "reach": 4374,
-   "views": 7201,
+   "views": 7202,
    "saved": 5,
    "shares": 9,
    "total_interactions": 124,
@@ -1322,7 +1349,7 @@
    "permalink": "https://www.instagram.com/reel/Ddd543kS5hw/",
    "timestamp": "2026-09-19T11:30:05+0000",
    "reach": 5644,
-   "views": 8541,
+   "views": 8542,
    "saved": 29,
    "shares": 8,
    "total_interactions": 802,
@@ -1424,7 +1451,7 @@
    "permalink": "https://www.instagram.com/p/DdZrfgJG01c/",
    "timestamp": "2026-09-17T20:06:11+0000",
    "reach": 5940,
-   "views": 16091,
+   "views": 16093,
    "saved": 10,
    "shares": 8,
    "total_interactions": 779,
@@ -1753,39 +1780,22 @@
    "total_interactions": 209,
    "likes": 175,
    "comments": 9
-  },
-  {
-   "id": "18095424122560789",
-   "caption": "CICLISMO BMX FREESTYLE: BRONCE PARA ARGENTINA 🚲🇦🇷\n\nEl BMX Freestyle sumó una nueva medalla para la delegación argentina en los Juegos Suramericanos Santa Fe 2026.\n\n🥉 Manuel Turone se quedó con la medalla de bronce en la final masculina, con 91.33 puntos.\n\nEn la competencia femenina, Analia Zacarias finalizó en el 4.º puesto con 45.33 puntos.\n\n🇦🇷 Otra actuación destacada para el ciclismo argentino en Santa Fe.\n\n#JuegosSuramericanos #SantaFe2026 #Ciclismo #BMXFreestyle #Argentina",
-   "comments_count": 2,
-   "like_count": 84,
-   "media_product_type": "FEED",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/p/DdUuD7iG765/",
-   "timestamp": "2026-09-15T21:52:26+0000",
-   "reach": 961,
-   "views": 1703,
-   "saved": 1,
-   "shares": 4,
-   "total_interactions": 97,
-   "likes": 84,
-   "comments": 2
   }
  ],
  "online_seguidores": null,
  "demografia": {
   "age": {
-   "13-17": 117,
-   "18-24": 1372,
-   "25-34": 4161,
-   "35-44": 4812,
-   "45-54": 3998,
-   "55-64": 1750,
-   "65+": 715
+   "13-17": 118,
+   "18-24": 1370,
+   "25-34": 4163,
+   "35-44": 4813,
+   "45-54": 3999,
+   "55-64": 1746,
+   "65+": 718
   },
   "gender": {
-   "F": 7939,
-   "M": 6964,
+   "F": 7940,
+   "M": 6965,
    "U": 2022
   },
   "city": {
@@ -1796,12 +1806,12 @@
    "Florencio Varela, Buenos Aires": 72,
    "Bahía Blanca, Buenos Aires": 140,
    "Olivos, Buenos Aires": 81,
-   "Neuquén, Neuquén": 173,
+   "Neuquén, Neuquén": 172,
    "Río Cuarto, Córdoba": 73,
    "Formosa, Formosa": 66,
    "Comodoro Rivadavia, Chubut": 66,
    "Mar del Plata, Buenos Aires": 399,
-   "Buenos Aires, Ciudad Autónoma de Buenos Aires": 2164,
+   "Buenos Aires, Ciudad Autónoma de Buenos Aires": 2165,
    "Paraná, Entre Rios": 134,
    "Córdoba, Córdoba": 546,
    "Ushuaia, Tierra del Fuego": 87,
@@ -1830,14 +1840,14 @@
    "Temperley, Buenos Aires": 65,
    "Quilmes, Buenos Aires": 73,
    "Posadas, Misiones": 79,
-   "Rosario, Santa Fe": 547,
+   "Rosario, Santa Fe": 548,
    "La Plata, Buenos Aires": 196,
    "Tandil, Buenos Aires": 73,
    "Resistencia, Chaco": 97
   },
   "country": {
    "DE": 20,
-   "PR": 3,
+   "BD": 3,
    "RU": 4,
    "BE": 8,
    "PT": 14,
@@ -1849,9 +1859,9 @@
    "BO": 22,
    "BR": 122,
    "SE": 5,
+   "MA": 3,
    "ID": 4,
    "GB": 11,
-   "IE": 3,
    "CA": 15,
    "EC": 26,
    "US": 156,
@@ -1872,7 +1882,7 @@
    "CR": 6,
    "VE": 40,
    "PA": 10,
-   "AR": 15380,
+   "AR": 15382,
    "CU": 4,
    "AT": 4,
    "TH": 6,
@@ -1884,9 +1894,7 @@
   }
  },
  "facebook": {
-  "errores": [
-   "alcance: (#100) The value must be a valid insights metric"
-  ],
+  "errores": [],
   "nombre": "Argentina Dorada",
   "seguidores": 2393,
   "posteos": [
@@ -1896,7 +1904,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1827314519401734",
     "reacciones": 2,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 71
    },
    {
     "texto": "#GimnasiaTrampolín \nLucila Maldonado y Tobías Weise ganaron la medalla PLATEADA en Sincronizado mixto. Hicieron un puntaje de 44.020 en la final.\n\nAquí las imágenes de la pasada de la ronda clasificatoria.\n\n¡Felicitaciones! 🇦🇷\n\n#JuegosSuramericanos",
@@ -1904,7 +1913,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1747440557389131",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 16
    },
    {
     "texto": "Catalina Serio ganó dos medallas en Pentatlón Moderno: \n🥇 DORADA en individual \n🥈 PLATEADA en relevo mixto junto con Franco Serrano.\n\nLa atleta de 16 años vive un gran presente que la encamina para lograr su objetivo de participar en los Juegos Olimpicos.\n\n#vamosargentina🇦🇷 #pentatlonmoderno",
@@ -1912,7 +1922,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1747439030722617",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 36
    },
    {
     "texto": "Belén Perez Maurice, Candela Espinosa, Catalina Borrelli y María Alicia Perroni ganaron la medalla DORADA en Equipo femenino de sable.\n\nEn la nota hablaron de su alegría de subir al podio, también hubo palabras para el Maestro Lucas Saucedo y dejaron un mensaje a su compañera Macarena Morán, que no ",
@@ -1920,7 +1931,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1747438640722656",
     "reacciones": 1,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 47
    },
    {
     "texto": "#GimnasiaRitmica Gran actuación de Celeste D'Arcangelo en cinta, con 26 puntos. 🇦🇷👏\n\n#juegossuramericanos #GimnasiaRitmica",
@@ -1928,7 +1940,8 @@
     "link": "https://www.facebook.com/reel/1754080539230850/",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 47
    },
    {
     "texto": "Todos los resultados de los atletas argentinos en los Juegos Suramericanos de Santa Fe 2026 los encontrás en el Instagram de Argentina Dorada. \n\n#JuegosSuramericanos \n#VamosArgentina 🇦🇷💪",
@@ -1936,7 +1949,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1737282095071644",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 14
    },
    {
     "texto": "Cuenta regresiva para el inicio de los Juegos Suramericanos de Santa Fe 2026.\n\nSeguí toda la cobertura del evento en Argentina Dorada.\n\nVamos Argentina!!! 🇦🇷",
@@ -1944,7 +1958,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1733104462156074",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 14
    },
    {
     "texto": "#Hockey Nota con la Leona campeona del mundo Sofia Cairó. \nHabló con Argentina Dorada en la previa de los Juegos Suramericanos de Santa Fe  2026.",
@@ -1952,7 +1967,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1731021329031054",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 15
    },
    {
     "texto": "#Hockey LAS LEONAS SON CAMPEONAS DEL MUNDO!!!!!! 🇦🇷🏑\nVencieron en shoot outs por 3 - 1 a Países Bajos, tras empatar 1 a 1 en el tiempo regular.\n\nVamos Argentina!!!!!",
@@ -1960,7 +1976,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1720492010083986",
     "reacciones": 3,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 41
    },
    {
     "texto": "¡ARRANCA EL MUNDIAL Y HAY REGLAS NUEVAS! 🌎⚽📖\n\nEl Mundial ya está en marcha y el fútbol trae varias modificaciones que vale la pena conocer para entender mejor lo que pasa dentro de la cancha. 👀\n\n#Futbol #Mundial #WorldCup2026",
@@ -1968,7 +1985,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1639945628138625",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 47
    },
    {
     "texto": "Ya pueden ver la nota con las chicas que viajan al Mundial de Footgolf.\n\n#Footgolf #VamosArgentina\n\n",
@@ -1976,7 +1994,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1619963970136791",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 22
    },
    {
     "texto": "Se viene una gran nota con la Selección femenina de Footgolf que viaja al Mundial de Acapulco en unos días.\nEnterate de todo en nuestro IG y en nuestro canal de Youtube.\n\n#Footgolf\n#VamosArgentina 🇦🇷",
@@ -1984,7 +2003,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1617463960386792",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 70
    },
    {
     "texto": "#Panama2026\nLuego de tres dias de competencia en los Juegos Suramericanos de la Juventud, la delegación argentina lleva acumuladas 9 medallas y ocupa el 3er lugar en el medallero.\n\nSeguí todos los resultados de 🇦🇷 en nuestro IG ➡️ @argentinadorada\n\n#VamosArgentina",
@@ -1992,7 +2012,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1583044227162099",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 52
    },
    {
     "texto": "✅✅✅ SORTEO!!!!! \nCumplimos 10 años y los regalos los hacemos nosotros! 🎉\nEnterate cómo ganarte una camiseta Argentum en nuestro Instagram ▶️ @argentinadorada",
@@ -2000,7 +2021,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1581308200669035",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 34
    },
    {
     "texto": "#Panama2026 \nAyer se realizó la ceremonia inaugural de los IV Juegos Suramericanos de la Juventud de Panama 2026. \n🇦🇷 Los abanderados argentinos Matías Chaillou y Agostina Hein (representantes en natación) encabezaron la delegación de 250 atletas de nuestro país.\n\nSeguí todos los resultados en nuest",
@@ -2008,7 +2030,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1580113950788460",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 36
    },
    {
     "texto": "Toda la información de los Juegos Paralímpicos de París, encontrala en nuestras redes IG y X. @Argetinadorada\n\n#VamosArgentina 🇦🇷",
@@ -2016,7 +2039,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1044545164345344",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 48
    },
    {
     "texto": "LEONAS DE BRONCE!!!\nVencieron a Bélgica por penales australianos y cosecharon una nueva medalla para Argentina. \n\n#Paris2024 #VamosArgentina #hockey",
@@ -2024,7 +2048,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1025126986287162",
     "reacciones": 8,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 45
    },
    {
     "texto": "#Vela #Paris2024\nAyer llegó una medalla más para Argentina de la mano de Eugenia Bosco y Mateo Majdalani!!!!!\n\n#VamosArgentina",
@@ -2032,7 +2057,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1024966252969902",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 35
    },
    {
     "texto": "#Paris2024\nAquí la agenda de mañana en los Juegos Olímpicos. \n\n#VamosArgentina",
@@ -2040,7 +2066,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1022779459855248",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 32
    },
    {
     "texto": "#Paris2024\nRESUMEN DIA 8 de los y las deportistas de Argentina. 🇦🇷\n\n#VamosArgentina",
@@ -2048,7 +2075,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1020588743407653",
     "reacciones": 0,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 30
    },
    {
     "texto": "#Paris2024\nRESUMEN DEL DIA 5.\nCon medalla dorada incluida!!!!\n\n#VamosArgentina",
@@ -2056,7 +2084,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1018366400296554",
     "reacciones": 12,
     "comentarios": 1,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 23
    },
    {
     "texto": "José \"Maligno\" Torres se consagro CAMPEÓN OLÍMPICO en BMX freestyle!!!!\n \n#VamosArgentina #Paris2024 #bmxfreestyle",
@@ -2064,7 +2093,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1018322426967618",
     "reacciones": 4,
     "comentarios": 0,
-    "compartidos": 1
+    "compartidos": 1,
+    "alcance": 26
    },
    {
     "texto": "#Paris2024\nRESUMEN del Día 3 de los Juegos Olímpicos. \n\n#VamosArgentina",
@@ -2072,7 +2102,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1016905213776006",
     "reacciones": 1,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 16
    },
    {
     "texto": "#Paris2024\nDOS DIPLOMAS OLÍMPICOS para Argentina!!!",
@@ -2080,7 +2111,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1016799633786564",
     "reacciones": 2,
     "comentarios": 0,
-    "compartidos": 1
+    "compartidos": 1,
+    "alcance": 14
    },
    {
     "texto": "#Paris2024 RESUMEN del día de los argentinos y argentinas en los Juegos Olímpicos. \n\n#VamosArgentina 🇦🇷",
@@ -2088,7 +2120,8 @@
     "link": "https://www.facebook.com/1838624571604062/posts/1016200007179860",
     "reacciones": 1,
     "comentarios": 0,
-    "compartidos": 0
+    "compartidos": 0,
+    "alcance": 12
    },
    {
     "texto": "#Remo Debutaron ambas duplas en París 2024.",
@@ -2291,6 +2324,7 @@
     "compartidos": 0
    }
   ],
+  "metrica_alcance": "post_total_media_view_unique",
   "historial": [
    {
     "fecha": "2026-12-05",
@@ -2298,6 +2332,10 @@
    },
    {
     "fecha": "2026-12-06",
+    "seguidores": 2393
+   },
+   {
+    "fecha": "2026-12-07",
     "seguidores": 2393
    }
   ]
@@ -2915,6 +2953,10 @@
    },
    {
     "fecha": "2026-12-06",
+    "seguidores": 2674
+   },
+   {
+    "fecha": "2026-12-07",
     "seguidores": 2674
    }
   ]
