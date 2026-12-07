@@ -26,7 +26,7 @@
     notas: NOTA, entrevistas: NOTA, investigaciones: NOTA,
     atletas: [["foto", "Foto", "foto"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
       ["ad_especialidad", "Especialidad / disciplina", "texto"], ["ad_nacimiento", "Fecha de nacimiento", "fecha"], ["ad_ciudad", "Ciudad", "texto"],
-      ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["cuerpo", "Biografía y títulos", "cuerpo"], ["ad_otras_medallas", "Otras medallas (torneos fuera del medallero: no suman en ningún total)", "otras"]],
+      ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_otras_medallas", "Otras medallas (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
       ["ad_equipo", "Nombre del equipo (si es de equipo)", "texto"], ["ad_atleta", "Atletas", "atletas"], ["ad_deportistas_txt", "Deportistas (texto original)", "area"]],
     agenda: [["titulo", "Evento", "titulo"], ["ad_inicio", "Empieza", "fecha"], ["ad_fin", "Termina", "fecha"], ["ad_lugar", "Lugar", "texto"],
@@ -680,6 +680,30 @@
     return caja;
   }
 
+  // "Otros resultados" del atleta (meta ad_otros_resultados): grandes resultados sin medalla, una fila por resultado; se manda la lista entera
+  function otrosResultados(filas) {
+    const caja = document.createElement("div"); caja.className = "w-otras";
+    const lista = document.createElement("div");
+    const fila = (m = {}) => {
+      const d = document.createElement("div"); d.className = "w-otra";
+      d.innerHTML = `<input data-c="resultado" placeholder="Resultado * (ej. 4° puesto)" aria-label="Resultado">
+        <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="Año" aria-label="Año">
+        <input data-c="sede" placeholder="Sede" aria-label="Sede"><input data-c="prueba" placeholder="Prueba (opcional)" aria-label="Prueba">
+        <input data-c="fuente" type="url" placeholder="Link de la fuente (opcional)" aria-label="Link de la fuente"><button type="button" class="borrar">Borrar</button>`;
+      for (const el of d.querySelectorAll("[data-c]")) el.value = m[el.dataset.c] ?? "";
+      d.querySelector(".borrar").onclick = () => d.remove();
+      lista.append(d);
+    };
+    (Array.isArray(filas) ? filas : []).forEach(fila);
+    const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Agregar resultado" });
+    mas.onclick = () => { fila(); lista.lastChild.querySelector("input").focus(); };
+    caja.append(lista, mas);
+    caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
+      .filter((m) => m.resultado && m.evento)
+      .map((m) => ({ ...m, anio: /^\d{4}$/.test(m.anio) ? m.anio : "", fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
+    return caja;
+  }
+
   function formulario(it, s, campos, mini, art, lista) {
     const form = document.createElement("form");
     form.className = "crear w-editar";
@@ -719,6 +743,7 @@
       else if (tipo === "cuerpo") { control = editorTexto(it.content?.raw ?? ""); extras.cuerpo = control; }
       else if (tipo === "atletas") { control = selector(k, "atletas", (it.meta?.[k] || []).map(Number).filter(Boolean), true); extras[k] = control; }
       else if (tipo === "otras") { control = otrasMedallas(it.meta?.[k]); extras[k] = control; }
+      else if (tipo === "otrosres") { control = otrosResultados(it.meta?.[k]); extras[k] = control; }
       else if (tipo === "nota") { control = selector(k, "posts", it.meta?.[k] ? [Number(it.meta[k])] : [], false); extras[k] = control; }
       else if (tipo === "metal") control = sel("ad_metal", [["oro", "Oro"], ["plata", "Plata"], ["bronce", "Bronce"]], it.meta?.ad_metal);
       else if (tipo === "seccion") control = sel("seccion", ["notas", "entrevistas", "investigaciones"].map((c) => [est.cat[c]?.id, est.cat[c]?.name]).filter((o) => o[0]), it.categories?.[0] || est.cat[s.categoria]?.id);
@@ -770,7 +795,7 @@
         else if (tipo === "deporte") cuerpo.deportes = f.get("deporte") ? [Number(f.get("deporte"))] : [];
         else if (tipo === "edicion") cuerpo.ediciones = f.get("edicion") ? [Number(f.get("edicion"))] : [];
         else if (tipo === "atletas") cuerpo.meta[k] = extras[k].valor();
-        else if (tipo === "otras") cuerpo.meta[k] = extras[k].valor();
+        else if (tipo === "otras" || tipo === "otrosres") cuerpo.meta[k] = extras[k].valor();
         else if (tipo === "nota") cuerpo.meta[k] = extras[k].valor()[0] || 0;
         else if (tipo !== "foto" && tipo !== "credito") cuerpo.meta[k] = f.get(k) ?? "";
       }
