@@ -874,7 +874,17 @@
   // opciones.medalla(partes) -> {clave: "oro"|"plata"|"bronce"} si la línea tiene una medalla en negrita
   function desdeEvento(e, opciones = {}) {
     // se guarda de dónde salió, así se puede pasar a otra plantilla (carrusel, medalla, historias) con los mismos datos
-    const origen = { deporte: e.deporte || "", evento: e.evento || e.titulo || "", bloques: (e.bloques || []).filter((b) => b.partes || b.tipo === "espacio"),
+    // lo que cargó el equipo con "+ Agregar dato" (todavía no pasado al Doc) iba al final y quedaba debajo del último
+    // subtítulo (ej. la lista de jugadores del masculino), que la gráfica descarta: va con su propio subtítulo
+    const bl = (e.bloques || []).filter((b) => b.partes || b.tipo === "espacio");
+    const nuevos = bl.filter((b) => b.agregado && !/^Corrección:/i.test((b.partes || []).map((p) => p.t).join("")));
+    const bloques = nuevos.length ? [...bl.filter((b) => !b.agregado), { tipo: "espacio" }, { tipo: "sub", partes: [{ t: "Últimas novedades" }] },
+      ...nuevos.flatMap((b) => { // un dato con varios renglones = varios renglones (manteniendo negritas y links)
+        const lineas = [[]];
+        for (const p of b.partes || []) String(p.t || "").split("\n").forEach((tr, k) => { if (k) lineas.push([]); if (tr) lineas.at(-1).push({ ...p, t: tr }); });
+        return lineas.filter((ps) => ps.map((p) => p.t).join("").trim()).map((ps) => ({ tipo: "texto", partes: ps }));
+      })] : bl;
+    const origen = { deporte: e.deporte || "", evento: e.evento || e.titulo || "", bloques,
       titulo: opciones.titulo || "", medallaAuto: !!opciones.medalla, textoIG: opciones.textoIG || "" };
     G = armarDesde(origen, opciones.plantilla);
     guardar();
