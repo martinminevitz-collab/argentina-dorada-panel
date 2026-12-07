@@ -261,12 +261,13 @@ function combinar() {
   estado.eventos = [...manuales, ...doc, ...archivados].filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
     const baja = bajas.find((a) => esDe(a, e));
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
-    const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e));
+    const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e) && !refs.has(refDe(a)));
     if (listo) e = { ...e, etiqueta: "publicable", pasadoAPublicable: { antes: e.etiqueta, idBase: String(listo.id || "").includes("-") ? listo.id : null } };
-    const cambio = cambios.filter((a) => esDe(a, e)).sort((a, b) => String(a.creado_en).localeCompare(String(b.creado_en))).at(-1);
+    const cambio = cambios.filter((a) => esDe(a, e) && !refs.has(refDe(a))).sort((a, b) => String(a.creado_en).localeCompare(String(b.creado_en))).at(-1);
     const nuevaEt = cambio && (String(cambio.texto).match(/^\[ESTADO\]\s*(publicable|mas_info|en_curso)/) || [])[1];
     if (nuevaEt && nuevaEt !== e.etiqueta) e = { ...e, etiqueta: nuevaEt, cambioEstado: { antes: e.etiqueta, idBase: String(cambio.id || "").includes("-") ? cambio.id : null } };
-    const mios = ags.filter((a) => esDe(a, e));
+    // datos que el agente ya pasó al Doc (dejó su "Ref panel") se ven como el resto del texto: no se repiten resaltados
+    const mios = ags.filter((a) => esDe(a, e) && !refs.has(refDe(a)));
     if (!mios.length) return e;
     return { ...e, version: e.version + ":" + huella(mios.map((a) => a.texto).join("|")),
       bloques: [...e.bloques, ...mios.map((a) => ({ tipo: "texto", agregado: true, idBase: String(a.id || "").includes("-") ? a.id : null,
