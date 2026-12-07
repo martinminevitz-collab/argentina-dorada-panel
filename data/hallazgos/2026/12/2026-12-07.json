@@ -1,5 +1,19 @@
 [
  {
+  "id": "5c4d8fae8e7a",
+  "titulo": "Doble podio argentino juvenil en beach handball",
+  "resumen": "Doble podio argentino juvenil en beach handball AgenciaFe",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUG1PbGxYcDhnRTRNS3pVazlETFQ1ZnNYR3NKRUpyZE9jTF9qWnBDTFdYQk0wNXlnU011elNabTRJcVY1YU96SWx3QnVSV3dlbk5LeEVIRUM5YzhoaGwtZFJqVUplNmhQMWtVZmFEU0d2RmFveGVxTnRxZTg4TTZSWGJ0a3YtNm9weFJKRkN3?oc=5",
+  "fuente": "AgenciaFe",
+  "deporte": "Beach handball",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-07T09:39+00:00",
+  "encontrado": "2026-12-07T07:39-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "b1eb0428c3ed",
   "titulo": "Colapinto versus Gasly: todas las estadísticas de la temporada de la Fórmula 1 que reflejan la pelea que dio el argentino en Alpine",
   "resumen": "Colapinto versus Gasly: todas las estadísticas de la temporada de la Fórmula 1 que reflejan la pelea que dio el argentino en Alpine Infobae",
@@ -24,6 +38,34 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-07T05:00+00:00",
   "encontrado": "2026-12-07T04:58-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "5b52e28a3e34",
+  "titulo": "Fútbol Playa: Argentina finalizó segunda en la Liga Evolución - Zona Sur",
+  "resumen": "Fútbol Playa: Argentina finalizó segunda en la Liga Evolución - Zona Sur AFA",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUJVWTNfcFNOd3phS29WX05qN0RFTU9iVnhYaS1nUUFCYzdnTTU4NDNvaFg0TkVuVUFodzc5cE1HX1hxc25Gb1hfOFVST2RjRWtqMUFlQ1dweGdfNzVjOW5FbGI3NEppQkN5VGZ0dUdTeDhJZVBETnZEWW0wb0p6aGJKZzNfbUxrZjZXRlNSdHR4X1FfMHhXMUQ2a2NoT2lsOU1R?oc=5",
+  "fuente": "AFA",
+  "deporte": "Futbol",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-07T04:11+00:00",
+  "encontrado": "2026-12-07T07:40-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "15c90909164a",
+  "titulo": "NCAA: calendario completo y resultados de tazones 2026-2027",
+  "resumen": "NCAA: calendario completo y resultados de tazones 2026-2027 ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmpVY3dyR2RORHRFeWlnZFAzS2pTUWE5MGZESDFqTURjQ2dRSGt0UHB4U29hQzZuMHdSYVQ5QjB2b0V6RHA1M0NrekRUcTZDZzFYOElNWjUzbG1xcklzY2JQVmtoZ2lqWE9rc25fT2RCeU1pZ2hZb1F6cThZNzlxdHRSeWI1OWdFVGtNd3ZtUVdOVUFuTG1FVWdybzdpc3NJYjJiRmdEdXNXTEh0QTZKcnk0enI2UWZYOG00?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Futbol americano",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-07T03:28+00:00",
+  "encontrado": "2026-12-07T07:40-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -462,6 +504,20 @@
   "noticia": false
  },
  {
+  "id": "94954d6cbb9b",
+  "titulo": "El crecimiento del fútbol femenino en Argentina: talentos, oportunidades y nuevos desafíos",
+  "resumen": "El crecimiento del fútbol femenino en Argentina: talentos, oportunidades y nuevos desafíos Diario Huarpe",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmFaS1gyVU9hMWxhOTU3MTYwWkQ5UGJDWUxWVVNvYldTMGNraXBPejRQRTFrLXJoQXZic0plNmx1QS0ybjZNQ2szOUUwdjBTdzhZZTdad1pkRXhWRDl5X1dRS1ZISGJDQXRpcUhmeF8tZ1NuVlgxOGJhaW10SGlqUkExOUZQbHc0VE5lS2hiWEVjZThHWUR5bVc1QmZpNmZDQnNBbUpYQVpCUW1MR0RkQnJaT1NJZThESnhFRU9QT09JUjJaMElyNEp4Q216NVE?oc=5",
+  "fuente": "Diario Huarpe",
+  "deporte": "Futbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T11:59+00:00",
+  "encontrado": "2026-12-07T07:40-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "3f1ceecab3ab",
   "titulo": "Cuándo juegan y cómo ver a Los Pumas 7's en la final por el Oro en Ciudad del Cabo",
   "resumen": "Cuándo juegan y cómo ver a Los Pumas 7's en la final por el Oro en Ciudad del Cabo ESPN Argentina",
@@ -486,6 +542,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-06T10:52+00:00",
   "encontrado": "2026-12-07T01:36-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "2423845ea6a1",
+  "titulo": "Previa España-Argentina sub-17: La final de los mayores se reedita en cuartos con partidazo (17:00)",
+  "resumen": "Previa España-Argentina sub-17: La final de los mayores se reedita en cuartos con partidazo (17:00) Eurosport",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSG1xOWd6bzhhU0xnTjZRTDNSRGJVNl9NWF9RQlhuUzV3b3c5cUNSU2pPbkRmV2ZHbXA2d3hMMTVaQ2xYTTE4SThpY09pS2NzNzVnLV8tbnhNQ1JzQzdudEFrVmlVTDJlX2JCSDItTng0YXR0eDM5VXhGVndxQXNpUHVyV05kVlI3anExekY0YV85UzNiRVZFMkU5VTdsTEJtV0pXX2ZwRkg4RFd5c0dRVmEzSVAyOHhMZTgxNmJGSnJVa2ZUTGs3RjlNcTRtSlNMVG9YU1QyZHRKMkJhUkV2cDJoVEpRT3A2TjA4X3lhYw?oc=5",
+  "fuente": "Eurosport",
+  "deporte": "Golf",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T10:09+00:00",
+  "encontrado": "2026-12-07T07:40-03:00",
   "bot": "resultados",
   "noticia": false
  },
