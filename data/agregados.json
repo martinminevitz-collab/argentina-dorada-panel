@@ -192,6 +192,30 @@
    "tipo": "dato",
    "texto": "[NOTICIA-EDIT] {\"id\":\"mano-74108c69\",\"extra\":\"**MALE ATHLETE OF THE YEAR 2026**\\nGustavo Fernández\\n**FEMALE ATHLETE OF THE YEAR 2026**\\nNadia Baez\\n**MALE TEAM OF THE YEAR 2026**\\nLos Topos - Goalball\\n**FEMALE TEAM OF THE YEAR 2026**\\nBasquet en silla de ruedas\"}",
    "creado_en": "2026-12-05T03:30:41.615779+00:00"
+  },
+  {
+   "ref": "66fc4283",
+   "evento_id": "da9041c32bff",
+   "evento_titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "Argentina quedó eliminado en 4tos vs España. Estaban arriba 2-0 y en los ultimos 10 minutos lo empato España. En los penales cayeron 4-3.",
+   "creado_en": "2026-12-07T18:08:50.334318+00:00"
+  },
+  {
+   "ref": "6984ff28",
+   "evento_id": "da9041c32bff",
+   "evento_titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T18:08:53.985566+00:00"
+  },
+  {
+   "ref": "c41fd507",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA (5 al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "Resultados: https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5 (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-07T18:17:37.940504+00:00"
   }
  ],
  "noticias": [
