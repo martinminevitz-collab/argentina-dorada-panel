@@ -374,28 +374,17 @@
    "creado_en": "2026-12-01T03:53:56.730356+00:00"
   },
   {
-   "ref": "bb0dbb6d",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Beach tenis",
-   "titulo": "Mundial",
-   "fechas": "08 al 13/12",
-   "lugar": "Brasilia, Brasil",
-   "detalle": "El equipo argentino está conformado por Carla Sangermano (@carla_sangermano), Catalina Fontiveros (@catafontiveros), Ivan Olichowski (@ivanolichowski) y Facundo Gallini (@facu.gallini)",
-   "link": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/",
-   "creado_en": "2026-12-07T03:24:35.205542+00:00"
-  },
-  {
-   "ref": "b8e2972e",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Kickboxing",
-   "titulo": "Copa Panamericana y Abierto de Brasil",
-   "fechas": "19 al 21/02/2027",
+   "ref": "7ef1139c",
+   "seccion": "resultados",
+   "estado": "publicable",
+   "deporte": null,
+   "titulo": "ManuxGinobili",
+   "fechas": null,
    "lugar": null,
-   "detalle": null,
-   "link": "https://www.instagram.com/wakopanam/",
-   "creado_en": "2026-12-07T03:33:02.786757+00:00"
+   "detalle": "El 16 de diciembre se estrena en Disney+ Manu por Ginobili, la docuserie del astro del básquet argentino",
+   "link": "https://www.lanueva.com/nota/2026-12-1-9-35-0-se-viene-manu-x-ginobili-la-produccion-sobre-la-vida-y-trayectoria-de-emanuel-ginobili",
+   "creado_en": "2026-12-02T03:22:17.865484+00:00",
+   "multideportivo": true
   }
  ]
 }

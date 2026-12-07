@@ -573,7 +573,7 @@
    "deporte": "ESGRIMA",
    "evento": "GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -631,6 +631,14 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Catalina Borrelli terminó 62° al perder en Tabla de 64 vs Battai (HUN) por 15-5. Es la primera vez que llega a Tabla de 64 en un Grand Prix"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -654,7 +662,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Compite también Juan Bacha"
+       "t": "Pietro José Di Martino le ganó en Tabla de 256 a Kafataridis (GRE) por 15-10 y perdió en Tabla de 128 vs Dragomir (ROU) por 15-11"
       }
      ]
     },
@@ -662,16 +670,18 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta cómo le fue a Catalina Borrelli en la Tabla de 64 y los resultados de Juan Bacha y Pietro Di Martino en los cruces"
+       "t": "Juan Bacha terminó la fase de grupos con 2-4 y después perdió en Tabla de 256 vs Schiffer (GER) por 15-12"
       }
      ]
     }
    ],
    "refs_panel": [
-    "5e2d5ab6"
+    "5e2d5ab6",
+    "f512a4b7",
+    "9cbd994a"
    ],
    "id": "18966b3a208e",
-   "version": "0bb7a707e2",
+   "version": "364a1f08f9",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
    "visto": "2026-12-07"
@@ -681,7 +691,7 @@
    "deporte": "ESQUÍ CROSS COUNTRY",
    "evento": "COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -709,16 +719,75 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se compitió del 4 al 6/12. Faltan los resultados de Franco Dal Farra"
+       "t": "Se compitió del 4 al 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "10km Interval Start Classic",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Dal Farra fue 70° con 29:48.4"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "1.4km Sprint",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Dal Farra fue 72° con 2:46.46"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "20km Skiathlon",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Dal Farra fue 70° con 52:05.6"
       }
      ]
     }
    ],
    "refs_panel": [
-    "9681f15d"
+    "9681f15d",
+    "ed1a619a",
+    "bc12c66c"
    ],
    "id": "208855783ac0",
-   "version": "04e52cbbc1",
+   "version": "2f547b5ba7",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-07"
@@ -1099,8 +1168,20 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos del 7 al 10/12",
+       "t": "4tos del 7 al 10/12: Grupo A con Gran Bretaña, Dinamarca y Suiza",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultados 4tos)"
       }
      ]
     },
@@ -1291,7 +1372,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "a603f865bf",
+   "version": "e7aebac3d2",
    "publicado_en_doc": false,
    "visto": "2026-12-07"
   },
@@ -2339,7 +2420,7 @@
    "deporte": "ESQUÍ ALPINO",
    "evento": "COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -2433,10 +2514,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131705",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131705"
+      },
+      {
+       "t": " (Resultados Slalom Gigante)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta el resultado de Nicolás Quintero"
+       "t": "Nicolás Quintero hizo 1:19.15 en la primera bajada y no clasificó a la segunda (pasaron los 30 mejores)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tiziano Gravier no figura en los resultados oficiales del Slalom Gigante"
       }
      ]
     }
@@ -2445,7 +2546,7 @@
     "4329b034"
    ],
    "id": "5a857672acf5",
-   "version": "273659651a",
+   "version": "90c778ea5e",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-07"
@@ -4476,7 +4577,7 @@
    "deporte": "RACQUETBALL",
    "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
    "fechas": null,
-   "etiqueta": "publicable",
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4578,7 +4679,8 @@
     "ff30977a",
     "3d034047",
     "6ac28816",
-    "00895ac1"
+    "00895ac1",
+    "ca106c1a"
    ],
    "id": "af6e0389ce6c",
    "version": "b019c7f16d",
@@ -4808,7 +4910,7 @@
    "deporte": "SURF",
    "evento": "SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4912,7 +5014,79 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Sub 18",
+       "t": "Resultados Shortboard Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Thiago Passeri quedó eliminado en semis con 7.9 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquín Muñoz quedó eliminado en 4ta ronda con 6.1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Facundo Ruggiero quedó eliminado en 4ta ronda con 7.8 (a 0.53 de la semis)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Passeri quedó eliminado en 2da ronda con 6.27"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Thaiel Sosa quedó eliminado en 1ra ronda con 7.63"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Resultados Shortboard Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Victoria Muñoz fue 4° en la final con 4.57"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Masculino Sub 18",
        "b": true
       }
      ]
@@ -4928,7 +5102,7 @@
        "b": true
       },
       {
-       "t": " (Creo)"
+       "t": " con un puntaje de 10.4 en la final"
       }
      ]
     },
@@ -4936,7 +5110,104 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan los resultados del resto de los argentinos"
+       "t": "Facundo Ruggiero quedó eliminado en 3ra ronda con 10.4"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Thaiel Sosa quedó eliminado en 2da ronda con 9.93"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Femenino Sub 18",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Victoria Muñoz logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " con 11.3 puntos en la final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Masculino Sub 16",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Thaiel Sosa se consagró "
+      },
+      {
+       "t": "CAMPEÓN",
+       "b": true
+      },
+      {
+       "t": " con un puntaje de 10.4 en la final"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Facundo Ruggiero quedó eliminado en 3ra ronda con 8.9"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Longboard Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Maturano logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con 11.57 puntos en la final"
       }
      ]
     }
@@ -4944,10 +5215,12 @@
    "refs_panel": [
     "8552104b",
     "16f415e2",
-    "f5dbd4a1"
+    "f5dbd4a1",
+    "67996b3e",
+    "2f16bf1e"
    ],
    "id": "b7d50d18f33c",
-   "version": "542000b504",
+   "version": "54b369559d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-07"
@@ -4983,7 +5256,7 @@
    "deporte": "LUCHA",
    "evento": "CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -5022,7 +5295,7 @@
        "b": true
       },
       {
-       "t": " en Grecorromana 57kg"
+       "t": " en Sub-15 Grecorromana 57kg"
       }
      ]
     },
@@ -5037,7 +5310,7 @@
        "b": true
       },
       {
-       "t": " en Libre 57kg"
+       "t": " en Sub-15 Libre 57kg"
       }
      ]
     },
@@ -5045,21 +5318,29 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Natanael Criado (@cria2.wg) logró una medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " y una de "
+       "t": "Natanael Criado (@cria2.wg) logró la medalla de "
       },
       {
        "t": "BRONCE",
        "b": true
       },
       {
-       "t": " (Creo)"
+       "t": " en Sub-15 Grecorromana 68kg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natanael Criado (@cria2.wg) logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en Sub-15 68kg (Creo)"
       }
      ]
     },
@@ -5082,7 +5363,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Claudio Vázquez logró la medalla de "
+       "t": "Claudio Velasquez logró la medalla de "
       },
       {
        "t": "BRONCE",
@@ -5097,7 +5378,14 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jazmín Coronado llegó a 4tos de final en Sub-17 Libre femenina 49kg"
+       "t": "Santino Morales logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en Sub-17 Grecorromana 75kg"
       }
      ]
     },
@@ -5105,16 +5393,19 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan confirmar las categorías de Álvaro Miranda y las pruebas de Natanael Criado"
+       "t": "Jazmín Coronado llegó a 4tos de final en Sub-17 Libre femenina 49kg"
       }
      ]
     }
    ],
    "refs_panel": [
-    "419da269"
+    "419da269",
+    "391e0d52",
+    "df2310d7",
+    "9408689e"
    ],
    "id": "c471c37fbe7a",
-   "version": "26da24004b",
+   "version": "0c0b977c93",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
    "visto": "2026-12-07"
@@ -5661,8 +5952,20 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos vs España el lunes 7/12 a las 9:30hs",
+       "t": "4tos vs España el lunes 7/12 a las 13hs",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598",
+       "href": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598"
+      },
+      {
+       "t": " (Horario y TV)"
       }
      ]
     },
@@ -5699,17 +6002,17 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: TyC Sports, TV Pública, DSports y TyC Sports Play "
+       "t": "Transmisión: TV Pública, TyC Sports, DSports, TyC Sports Play, DGO y YouTube de TV Pública "
       },
       {
-       "t": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/",
-       "href": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/"
+       "t": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598",
+       "href": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598"
       }
      ]
     }
    ],
    "id": "da9041c32bff",
-   "version": "42d9b213a3",
+   "version": "285b2faecc",
    "publicado_en_doc": false,
    "visto": "2026-12-07"
   },
@@ -6075,7 +6378,7 @@
    "deporte": "ESQUÍ CROSS COUNTRY",
    "evento": "FESA CUP EN GOMS, SUIZA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -6103,16 +6406,119 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se compitió del 4 al 6/12. Faltan los resultados de los argentinos"
+       "t": "Se compitió del 4 al 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "1.4km Sprint Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mateo Sauma fue 85° con 3:10.06"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "1.4km Sprint Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nahiara Díaz González fue 44° con 3:23.16"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustina Groetzner fue 51° con 3:32.84"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "10km Interval Start Free Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nahiara Díaz González fue 37° con 27:30.4"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustina Groetzner fue 44° con 28:04.8"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "10km Interval Start Classic Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nahiara Díaz González fue 44° con 30:53.9"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustina Groetzner fue 46° con 31:24.7"
       }
      ]
     }
    ],
    "refs_panel": [
-    "a1a7b41c"
+    "a1a7b41c",
+    "d4aded60",
+    "4e29bc3d"
    ],
    "id": "e3885911fb70",
-   "version": "fb47d26613",
+   "version": "a1a3a12ad2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-07"
@@ -6122,7 +6528,7 @@
    "deporte": "ESQUÍ ALPINO",
    "evento": "COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -6150,17 +6556,56 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se compitió el 5 y 6/12. Faltan los resultados de Francesca Baruzzi"
+       "t": "Se compitió el 5 y 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Gigante",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francesca Baruzzi fue 11° con 1:38.45 (tiempo total)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francesca Baruzzi no pudo completar la segunda bajada. Había hecho 46.34 en la primera"
       }
      ]
     }
    ],
    "refs_panel": [
     "6ec31c5c",
-    "c4ba0b51"
+    "c4ba0b51",
+    "0f1906d8",
+    "f6668ea7"
    ],
    "id": "eaa688035042",
-   "version": "10d212dd76",
+   "version": "2dbbfa9cee",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-07"
@@ -6170,7 +6615,7 @@
    "deporte": "RAFTING",
    "evento": "COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -6255,20 +6700,54 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Panamericano - Senior Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta confirmar la categoría y si compitieron otros equipos argentinos"
+       "t": "ARG 2 fue 6° en Sprint con 38.270 y 6° en Slalom con 2:32.160. Terminó 7° en la clasificación general"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Copa del Mundo - Senior Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Del Plata Rafting fue 13° en Sprint con 38.520 y 14° en Slalom con 3:13.390"
       }
      ]
     }
    ],
    "refs_panel": [
     "135cf3ac",
-    "3cd28f37"
+    "3cd28f37",
+    "5f3ff825",
+    "6864b21b"
    ],
    "id": "ed73ab76c383",
-   "version": "e99db9479a",
+   "version": "6474a7e3d4",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
    "visto": "2026-12-07"
