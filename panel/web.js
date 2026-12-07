@@ -24,7 +24,7 @@
     ["sticky", "Nota destacada de la portada (si hay varias marcadas, sale la más nueva)", "destacada"]];
   const CAMPOS = {
     notas: NOTA, entrevistas: NOTA, investigaciones: NOTA,
-    atletas: [["foto", "Foto", "foto"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
+    atletas: [["foto", "Foto (arrastrala para acomodarla en el perfil)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
       ["ad_especialidad", "Especialidad / disciplina", "texto"], ["ad_nacimiento", "Fecha de nacimiento", "fecha"], ["ad_ciudad", "Ciudad", "texto"],
       ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_otras_medallas", "Otras medallas (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
@@ -753,6 +753,37 @@
     return out;
   }
 
+  // Foto del perfil: se arrastra para elegir qué parte se ve (meta ad_foto_pos = "X% Y%", la web la usa como object-position)
+  function acomodarFoto(label, pos) {
+    const marco = label.querySelector(".w-foto");
+    marco.classList.add("w-foto-perfil");
+    const oculto = Object.assign(document.createElement("input"), { type: "hidden", name: "ad_foto_pos" });
+    let [x, y] = (String(pos || "").match(/^(\d{1,3}(?:\.\d+)?)% (\d{1,3}(?:\.\d+)?)%$/) || [0, 50, 50]).slice(1).map(Number);
+    const pintar = () => { oculto.value = `${Math.round(x)}% ${Math.round(y)}%`; const img = marco.querySelector("img"); if (img) img.style.objectPosition = oculto.value; };
+    const centrar = Object.assign(document.createElement("button"), { type: "button", className: "w-centrar-foto", textContent: "⊕ Centrar" });
+    centrar.onclick = (ev) => { ev.preventDefault(); x = 50; y = 50; pintar(); };
+    marco.after(centrar); label.append(oculto);
+    label.querySelector('input[type="file"]').addEventListener("change", (ev) => {
+      const archivo = ev.target.files[0]; if (!archivo) return;
+      marco.innerHTML = `<img src="${URL.createObjectURL(archivo)}" alt="">`; x = 50; y = 50; pintar();
+    });
+    let ini = null;
+    marco.addEventListener("click", (ev) => ev.preventDefault()); // está dentro del <label>: que arrastrar no abra el selector de archivos
+    marco.addEventListener("pointerdown", (ev) => { if (!marco.querySelector("img")) return; ev.preventDefault(); marco.setPointerCapture(ev.pointerId); ini = { px: ev.clientX, py: ev.clientY, x, y }; });
+    marco.addEventListener("pointermove", (ev) => {
+      if (!ini) return;
+      const img = marco.querySelector("img"), r = marco.getBoundingClientRect();
+      const esc = Math.max(r.width / (img.naturalWidth || r.width), r.height / (img.naturalHeight || r.height));
+      const sobraX = (img.naturalWidth || r.width) * esc - r.width, sobraY = (img.naturalHeight || r.height) * esc - r.height;
+      if (sobraX > 1) x = Math.min(100, Math.max(0, ini.x - (ev.clientX - ini.px) / sobraX * 100));
+      if (sobraY > 1) y = Math.min(100, Math.max(0, ini.y - (ev.clientY - ini.py) / sobraY * 100));
+      pintar();
+    });
+    const soltar = () => { ini = null; };
+    marco.addEventListener("pointerup", soltar); marco.addEventListener("pointercancel", soltar);
+    pintar();
+  }
+
   function formulario(it, s, campos, mini, art, lista) {
     const form = document.createElement("form");
     form.className = "crear w-editar";
@@ -777,8 +808,10 @@
           label.querySelector(".w-foto").innerHTML = extras.sacarFoto ? `<span>Sin foto (se saca al guardar)</span>` : `<img src="${esc(mini)}" alt="">`;
           bSacar.textContent = extras.sacarFoto ? "↩ Dejar la foto" : "✕ Sacar foto"; };
         label.querySelector('input[type="file"]').addEventListener("change", () => { if (extras.sacarFoto) bSacar?.click(); });
+        if (campos.some((c) => c[2] === "fotopos")) acomodarFoto(label, it.meta?.ad_foto_pos);
         form.append(label); continue;
       }
+      if (tipo === "fotopos") continue; // va dentro del campo Foto (input oculto)
       if (tipo === "destacada") {
         label.className = "check";
         label.prepend(Object.assign(document.createElement("input"), { type: "checkbox", name: "sticky", checked: Boolean(it.sticky) }));
