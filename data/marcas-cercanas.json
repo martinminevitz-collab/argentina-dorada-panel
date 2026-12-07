@@ -1,36 +1,36 @@
 {
   "_nota": "Pestaña 📈 Marcas cercanas. 'auto' lo escribe la tarea semanal (trig marcas cercanas): solo récords argentinos, sudamericanos o históricos de acumulados (tries, goles, partidos, medallas, títulos, presencias) con el deportista a 20% o menos del récord. 'a_mano' y 'quitados' los copia el bot de eventos a mano desde la base ([MARCA] / [QUITAR-MARCA]).",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-07",
   "auto": [
     {
       "id": "auto-moneta-tries-svns",
       "deportista": "Marcos Moneta",
       "deporte": "Rugby 7s",
       "que": "Máximo tryman argentino del Circuito Mundial de Seven",
-      "actual": 204,
+      "actual": 208,
       "record": 230,
       "unidad": "tries",
       "poseedor": "Santiago Gómez Cora",
-      "proxima": "HSBC SVNS Ciudad del Cabo (sábado 6 y domingo 7 de diciembre)",
-      "fuente": "https://espndeportes.espn.com/rugby/nota/_/id/16807883/rugby-los-pumas-7s-marcos-moneta-tryman-historico-200-tries-santiago-gomez-cora",
-      "al_dia": "2026-11-30",
+      "proxima": "HSBC SVNS Singapur (30 y 31 de enero de 2027)",
+      "fuente": "https://www.espn.com.ar/rugby/nota/_/id/17566925/rugby-argentina-los-pumas-7s-marcos-moneta-record-tries-santiago-gomez-cora-circuito-mundial",
+      "al_dia": "2026-12-06",
       "logrado": "",
-      "nota": "Números al 30/11 según ESPN; falta confirmar cuántos tries sumó en Dubái (28-29/11). La tarea semanal los actualiza el lunes 7/12."
+      "nota": "202 antes de Dubái (ESPN) + 2 en Dubái (Australia, Francia) + 4 en Ciudad del Cabo (España, Australia, Francia, Sudáfrica). Desglose partido por partido de svns.com."
     },
     {
       "id": "auto-gonzalez-tries-svns",
       "deportista": "Luciano González Rizzoni",
       "deporte": "Rugby 7s",
       "que": "Máximo tryman argentino del Circuito Mundial de Seven",
-      "actual": 192,
+      "actual": 196,
       "record": 230,
       "unidad": "tries",
       "poseedor": "Santiago Gómez Cora",
-      "proxima": "HSBC SVNS Ciudad del Cabo (sábado 6 y domingo 7 de diciembre)",
-      "fuente": "https://espndeportes.espn.com/rugby/nota/_/id/16807883/rugby-los-pumas-7s-marcos-moneta-tryman-historico-200-tries-santiago-gomez-cora",
-      "al_dia": "2026-11-30",
+      "proxima": "HSBC SVNS Singapur (30 y 31 de enero de 2027)",
+      "fuente": "https://www.espn.com.ar/rugby/nota/_/id/17566925/rugby-argentina-los-pumas-7s-marcos-moneta-record-tries-santiago-gomez-cora-circuito-mundial",
+      "al_dia": "2026-12-06",
       "logrado": "",
-      "nota": "Números al 30/11 según ESPN; falta confirmar cuántos tries sumó en Dubái (28-29/11). La tarea semanal los actualiza el lunes 7/12."
+      "nota": "184 antes de Dubái (ESPN) + 8 en Dubái (Sudáfrica 3, EE.UU. 2, Australia 1, Francia 2) + 4 en Ciudad del Cabo (España 2, Australia 1, Francia 1). Desglose partido por partido de svns.com."
     }
   ],
   "a_mano": [],
