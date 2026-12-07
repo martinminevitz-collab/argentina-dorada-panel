@@ -320,6 +320,14 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-07T03:37:46.857163+00:00"
+  },
+  {
+   "ref": "ca106c1a",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] mas_info — en el título poner (Necesito más info) en vez de PUBLICABLE: faltan datos, buscalos vos",
+   "creado_en": "2026-12-07T04:25:32.747751+00:00"
   }
  ],
  "noticias": [
