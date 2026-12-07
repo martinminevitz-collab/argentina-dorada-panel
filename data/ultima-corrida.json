@@ -1,16 +1,16 @@
 {
  "resultados": {
-  "cuando": "2026-12-07T10:47-03:00",
-  "nuevos": 12,
-  "resultado": 3,
-  "agenda": 1,
-  "otro": 8,
-  "noticias": 1,
+  "cuando": "2026-12-07T13:31-03:00",
+  "nuevos": 18,
+  "resultado": 5,
+  "agenda": 0,
+  "otro": 13,
+  "noticias": 0,
   "en_buenos_aires": 0,
-  "revisadas": 2985,
-  "viejas": 350,
-  "no_argentinas": 757,
-  "excluidas": 37,
+  "revisadas": 2997,
+  "viejas": 351,
+  "no_argentinas": 756,
+  "excluidas": 36,
   "repetidas": 355,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
@@ -41,10 +41,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 309
+  "segundos": 311
  },
  "doc": {
-  "cuando": "2026-12-07T12:10-03:00",
+  "cuando": "2026-12-07T13:32-03:00",
   "ok": true,
   "eventos": 54,
   "publicable": 20,
