@@ -1,13 +1,640 @@
 {
- "leido": "2026-12-06T11:06-03:00",
- "actualizado_doc": "06/12/2026 11:50",
+ "leido": "2026-12-07T00:02-03:00",
+ "actualizado_doc": "06/12/2026 22:58",
  "eventos": [
+  {
+   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
+   "deporte": "RUGBY 7",
+   "evento": "HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/",
+       "href": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Segunda etapa del Circuito Mundial, después de Dubái"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/"
+      },
+      {
+       "t": " (Plantel)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
+      },
+      {
+       "t": " (Fixture y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Grupo B con España, Sudáfrica y Australia (sábado 5/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-golearon-a-espana-en-el-debut-en-ciudad-del-cabo-y-siguen-enchufados-nid05122026/",
+       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-golearon-a-espana-en-el-debut-en-ciudad-del-cabo-y-siguen-enchufados-nid05122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 26-0 a España (Luciano González x2, Matteo Graziano y Marcos Moneta, con un try de unos 75 metros)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cba24n.com.ar/deportes/los-pumas-7s-aplastaron-40-12-a-australia-y-estan-en-semifinales_a6b14ab630896e503c68ae288",
+       "href": "https://www.cba24n.com.ar/deportes/los-pumas-7s-aplastaron-40-12-a-australia-y-estan-en-semifinales_a6b14ab630896e503c68ae288"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 33-7 vs Sudáfrica"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 40-12 a Australia (tries de Luciano González, Matteo Graziano, Marcos Moneta, Martiniano Arrieta y Francisco Calello) y "
+      },
+      {
+       "t": "CLASIFICÓ A SEMIS",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Semis vs Francia (domingo 6/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariocronica.com.ar/noticias/2026/12/06/181844-los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-ante-sudafrica-en-ciudad-del-cabo",
+       "href": "https://www.diariocronica.com.ar/noticias/2026/12/06/181844-los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-ante-sudafrica-en-ciudad-del-cabo"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 21-19 a Francia (Matteo Graziano, Marcos Moneta y Luciano González, con una corrida de 75 metros) y "
+      },
+      {
+       "t": "CLASIFICÓ A LA FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "📈 Marca cercana: Luciano González llegó a 196 tries en el Circuito Mundial; le faltan 34 para ser el máximo tryman argentino del Circuito Mundial de Seven (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final vs Sudáfrica (domingo 6/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/12/06/los-pumas-se-consagraron-campeones-del-seven-de-ciudad-del-cabo-le-ganaron-24-17-la-final-a-sudafrica/",
+       "href": "https://www.infobae.com/deportes/2026/12/06/los-pumas-se-consagraron-campeones-del-seven-de-ciudad-del-cabo-le-ganaron-24-17-la-final-a-sudafrica/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s le ganaron 24-17 a Sudáfrica en la final y se consagraron "
+      },
+      {
+       "t": "CAMPEONES",
+       "b": true
+      },
+      {
+       "t": " del Seven de Ciudad del Cabo (tries de Santiago Mare, Marcos Moneta y Sebastián Dubuc, entre otros). Ganaban 12-0 al descanso y 24-0 antes de que Sudáfrica descontara con tres tries sobre el final"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Con este título Argentina lidera el Circuito Mundial con 38 puntos, delante de Sudáfrica y Fiyi (34)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Próxima etapa: Singapur, el 30 y 31 de enero de 2027",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Plantel",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Santiago Mare, Marcos Moneta, Gregorio Pérez Pardo, Santiago Vera Feld, Santino Zangara y Santiago Castro. DT: Santiago Gómez Cora"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Castro (vuelve al Circuito después de 2022) reemplaza a Joaquín Pellandini y Luca Juliano, que tienen lesiones musculares"
+      }
+     ]
+    }
+   ],
+   "id": "42f3e9688119",
+   "version": "9f1b952860",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
+   "deporte": "ATLETISMO",
+   "evento": "CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Categorías Mayores, U20 y U18"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Delegación: Germán Vega, Natacha Castaño, Valentina Velárdez, Julio Ledesma, Agustín Bandiera y Zoé Gorski"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportv.gob.ar/polideportivo/argentina-gano-titulos-sudamericano-cross-country-nid:19556",
+       "href": "https://deportv.gob.ar/polideportivo/argentina-gano-titulos-sudamericano-cross-country-nid:19556"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Mayores",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Germán Vega logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en los 10km con 32:29.08 (ganó Gilberto Silvestre Lopes (BRA) con 32:23.21)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U20",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentina Velárdez ganó los 6km con 22:27.31 y logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": ", con más de 36 segundos de ventaja sobre Thaylane da Silva Mota (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julio Leonel Ledesma logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en los 8km con 27:13.55"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U18",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Zoé Gorski ganó los 4km con 13:58.81 y logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustín Bandiera logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en los 6km con 21:09.99"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.runningtime.org",
+       "href": "https://www.runningtime.org"
+      },
+      {
+       "t": " (Fuente)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "15c3fda3",
+    "4cc0d8f3",
+    "d66b3430",
+    "a7859f66",
+    "5db7c5b8",
+    "7e42193c"
+   ],
+   "id": "b606a38a8d28",
+   "version": "6b51408eeb",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "ATLETISMO - MARATÓN DE VALENCIA, ESPAÑA",
+   "deporte": "ATLETISMO",
+   "evento": "MARATÓN DE VALENCIA, ESPAÑA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://cada-atletismo.org/buena-actuacion-de-joaquin-emanuel-arbe-en-el-maraton-de-valencia-2026/",
+       "href": "https://cada-atletismo.org/buena-actuacion-de-joaquin-emanuel-arbe-en-el-maraton-de-valencia-2026/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corrió el domingo 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquín Arbe fue 40° con 2:10:26 y fue el mejor sudamericano de la carrera (su mejor marca es 2:09:36, de Valencia 2021)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María Luz Tesuri debutó en maratón con 2:43:22"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "397df877"
+   ],
+   "id": "592163c371e5",
+   "version": "1b8643224d",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
+   "deporte": "FÓRMULA 1",
+   "evento": "GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi",
+       "href": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi"
+      },
+      {
+       "t": " (Horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Última fecha de la temporada para Franco Colapinto (Alpine), que viene de terminar 13° en Qatar"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 4/12: prácticas libres a las 6:30hs y a las 10hs"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730",
+       "href": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730"
+      },
+      {
+       "t": " (Práctica 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 15° en la primera práctica libre (llegó a estar 8° con 1:30.179)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html",
+       "href": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html"
+      },
+      {
+       "t": " (Práctica 2)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 12° en la segunda práctica libre"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 5/12: práctica libre a las 7:30hs y clasificación a las 11hs"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/colapinto-quedo-13-en-la-ultima-practica-libre-del-gran-premio-de-abu-dhabi-y-se-prepara-para-la-nid05122026/",
+       "href": "https://www.lanacion.com.ar/deportes/colapinto-quedo-13-en-la-ultima-practica-libre-del-gran-premio-de-abu-dhabi-y-se-prepara-para-la-nid05122026/"
+      },
+      {
+       "t": " (Práctica 3)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 13° en la tercera práctica libre, a 1.492 del más rápido (Lando Norris, 1:24.902)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://442.perfil.com/noticias/futbol/franco-colapinto-en-la-clasificacion-del-gp-de-abu-dhabi-2026.phtml",
+       "href": "https://442.perfil.com/noticias/futbol/franco-colapinto-en-la-clasificacion-del-gp-de-abu-dhabi-2026.phtml"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 13° en la clasificación con 1:25.537: quedó eliminado en la Q2 y larga 13°. La pole fue para Isack Hadjar (Red Bull) con 1:23.956, la primera de su carrera"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Carrera (domingo 6/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://lat.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881055/",
+       "href": "https://lat.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881055/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Colapinto fue 11° en la última carrera del año, en la puerta de los puntos. Su compañero en Alpine, Pierre Gasly, terminó 9°. Ganó Max Verstappen"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "767eb04a"
+   ],
+   "id": "9038d47b7240",
+   "version": "d81fe39e20",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
   {
    "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
    "deporte": "NATACIÓN",
    "evento": "MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -451,7 +1078,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta el resultado de Cecilia Dieleke"
+       "t": "Cecilia Dieleke fue 19° con 2:08.97"
       }
      ]
     },
@@ -552,12 +1179,868 @@
     }
    ],
    "refs_panel": [
-    "3b34e09a"
+    "3b34e09a",
+    "d46cab8f",
+    "222a6c8f"
    ],
    "id": "f6c6acb70e43",
-   "version": "0cd282a8f3",
+   "version": "e9b6da83b0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06"
+  },
+  {
+   "titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS",
+   "deporte": "RACQUETBALL",
+   "evento": "CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/event-results.asp?TID=54416",
+       "href": "https://www.r2sports.com/website/event-results.asp?TID=54416"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten María José Vargas, Natalia Méndez y Valeria Centellas"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María José Vargas con Valeria Centellas y Natalia Méndez con Brenda Laime (COL)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34",
+       "href": "https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34"
+      },
+      {
+       "t": " (Cuadro)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Méndez logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " al perder en semis vs Valeria Centellas por 14-15, 15-11 y 11-4"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María José Vargas le ganó la final a Valeria Centellas en dos sets y se consagró "
+      },
+      {
+       "t": "CAMPEONA",
+       "b": true
+      },
+      {
+       "t": " por segundo año consecutivo. Valeria Centellas logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natalia Méndez y Brenda Laime (COL) lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " al perder en semis vs Vargas y Centellas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "María José Vargas y Valeria Centellas le ganaron la final a Gabriela Martínez y Jessica Parrilla y se consagraron "
+      },
+      {
+       "t": "CAMPEONAS",
+       "b": true
+      },
+      {
+       "t": " (sábado 5/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/Dgltb6UkcLR/",
+       "href": "https://www.instagram.com/p/Dgltb6UkcLR/"
+      },
+      {
+       "t": " (Fuente)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2920abb2",
+    "ff799ec0",
+    "a6256855",
+    "952bff5c",
+    "3f2d7f28"
+   ],
+   "id": "8cb13c0060f3",
+   "version": "2765fe5bbe",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
+   "deporte": "SKATEBOARDING",
+   "evento": "STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://stuskateboard.com/",
+       "href": "https://stuskateboard.com/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Park",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentino Damico fue 4° en su heat de primera fase con 80.15 puntos y en la 2da fase también fue 4° en su heat con 82.70 y quedó eliminado"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Street",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mauro Iglesias fue 4° en la final con 88.28 (a 1.72 del podio). En su heat de semis había pasado 3° con 83.40 y en la primera fase había ganado su heat con 77.07 para pasar directo a semis"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "4ce14279",
+    "7c771ecd",
+    "87ca8530"
+   ],
+   "id": "d7a34971c3d9",
+   "version": "f0d4573e26",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
+   "deporte": "RACQUETBALL",
+   "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder",
+       "href": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Lautaro Cufré (Singles 16 and Under A, Singles 14 and Under Gold y Dobles Mixto 14 and Under con Rafaela Páez Bejarano) y Rafaela Páez Bejarano (Singles 14 and Under, Singles 12 and Under y el Dobles Mixto 14 and Under)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Lautaro Cufré",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Singles 16 and Under A: terminó 1-1 en la fase de grupos y quedó eliminado en 4tos vs Han-Yang Huang (TPE) por 11-3, 10-12, 8-11, 11-7 y 11-9"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Singles 14 and Under Gold: perdió en 2da ronda y después quedó eliminado en 4tos de la tabla azul (por posiciones) vs Emilio Haro (ECU) por 11-1, 11-9 y 11-4"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Rafaela Páez Bejarano",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Singles 14 and Under: perdió en 4tos vs Valentina Villarroel Garzón (BOL) por 11-6, 11-4 y 11-8"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Singles 12 and Under: perdió en 4tos vs Fernanda Vargas Vidal (BOL) por 11-8, 11-2 y 11-8"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Mixto 14 and Under",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lautaro Cufré y Rafaela Páez Bejarano terminaron 1-1 en la fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7 y 11-6"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "ff30977a",
+    "3d034047",
+    "6ac28816",
+    "00895ac1"
+   ],
+   "id": "af6e0389ce6c",
+   "version": "b019c7f16d",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN",
+   "deporte": "JUDO",
+   "evento": "GRAND SLAM DE TOKIO, JAPÓN",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ijf.org/events/gs_jpn2026",
+       "href": "https://ijf.org/events/gs_jpn2026"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Karim Adarvez en -73kg e Iván Ferreyra en -81kg"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo",
+       "href": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo"
+      },
+      {
+       "t": " (Día 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El sábado 5/12 no compitieron argentinos: -73kg y -81kg se disputan el domingo 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ijf.org/judoka/51364",
+       "href": "https://ijf.org/judoka/51364"
+      },
+      {
+       "t": " (Karim Adarvez)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Karim Adarvez enfrentó a Illia Nazarenko (UKR) en -73kg (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados de Karim Adarvez e Iván Ferreyra del domingo 6/12 (en -73kg ganó Ryuga Tanaka (JPN) y en -81kg Yuhei Oino (JPN))"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "978192e2"
+   ],
+   "id": "552ebfde46a3",
+   "version": "5cb0583cc9",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Nicolás Quintero en Slalom Gigante y Tiziano Gravier en Descenso, Super-G y Slalom Gigante"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/",
+       "href": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El descenso del jueves 3/12 se canceló por las nevadas. Del viernes 4 al domingo 6/12 quedan otro descenso, un Super-G y un Slalom Gigante"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
+      },
+      {
+       "t": " (Resultados Super-G)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tiziano Gravier no figura en los resultados oficiales del descenso del viernes 4/12 ni del Super-G del sábado 5/12 (ganó Raphael Haaser, AUT)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Gigante (domingo 6/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/espana/agencias/2026/12/06/odermatt-gana-el-gigante-y-completa-un-fin-de-semana-de-ensueno-en-beaver-creek/",
+       "href": "https://www.infobae.com/espana/agencias/2026/12/06/odermatt-gana-el-gigante-y-completa-un-fin-de-semana-de-ensueno-en-beaver-creek/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero largó con el dorsal 62. Ganó Marco Odermatt (SUI), 2° Lucas Pinheiro Braathen (BRA) y 3° Loic Meillard (SUI)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado de Nicolás Quintero"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "4329b034"
+   ],
+   "id": "5a857672acf5",
+   "version": "273659651a",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Francesca Baruzzi en Slalom y Slalom Gigante"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió el 5 y 6/12. Faltan los resultados de Francesca Baruzzi"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "6ec31c5c",
+    "c4ba0b51"
+   ],
+   "id": "eaa688035042",
+   "version": "10d212dd76",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
+   "deporte": "ESQUÍ CROSS COUNTRY",
+   "evento": "COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Franco Dal Farra"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 4 al 6/12. Faltan los resultados de Franco Dal Farra"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "9681f15d"
+   ],
+   "id": "208855783ac0",
+   "version": "04e52cbbc1",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "ESQUÍ CROSS COUNTRY - FESA CUP EN GOMS, SUIZA",
+   "deporte": "ESQUÍ CROSS COUNTRY",
+   "evento": "FESA CUP EN GOMS, SUIZA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Agustina Groetzner, Nahiara Díaz González y Mateo Sauma"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 4 al 6/12. Faltan los resultados de los argentinos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "a1a7b41c"
+   ],
+   "id": "e3885911fb70",
+   "version": "fb47d26613",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
+  },
+  {
+   "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
+   "deporte": "SURF",
+   "evento": "SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/",
+       "href": "https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/"
+      },
+      {
+       "t": " (Series y cronograma)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Thaiel Sosa (también en Sub 18 y Sub 16), Facundo Ruggiero (también en Sub 18 y Sub 16), Martín Passeri, Thiago Passeri (también en Sub 18) y Joaquín Muñoz"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Shortboard Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Victoria Muñoz (también en Sub 18)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Longboard",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Maturano (masculino) y Juliette Duhaime (femenino) arrancan en semis"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://alaslatintour.com/envivo.asp?EventoId=8179",
+       "href": "https://alaslatintour.com/envivo.asp?EventoId=8179"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/Dgnr2zpI3RD/",
+       "href": "https://www.instagram.com/p/Dgnr2zpI3RD/"
+      },
+      {
+       "t": " (Videos)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sub 18",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Thiago Passeri se consagró "
+      },
+      {
+       "t": "CAMPEÓN",
+       "b": true
+      },
+      {
+       "t": " (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados del resto de los argentinos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8552104b",
+    "16f415e2",
+    "f5dbd4a1"
+   ],
+   "id": "b7d50d18f33c",
+   "version": "542000b504",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-07"
   },
   {
    "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
@@ -1713,7 +3196,8 @@
    "id": "3e8f2296794a",
    "version": "318fcca2fe",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-02"
+   "terminado_desde": "2026-12-02",
+   "vencido": true
   },
   {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -2053,15 +3537,6 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos vs España",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
        "t": "4tos vs España el lunes 7/12 a las 9:30hs",
        "b": true
       }
@@ -2110,7 +3585,7 @@
     }
    ],
    "id": "da9041c32bff",
-   "version": "e0f804c947",
+   "version": "42d9b213a3",
    "publicado_en_doc": false
   },
   {
@@ -2908,920 +4383,6 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
-   "deporte": "SURF",
-   "evento": "SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
-   "fechas": "03 al 06 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/",
-       "href": "https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/"
-      },
-      {
-       "t": " (Series y cronograma)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Shortboard Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Thaiel Sosa (también en Sub 18 y Sub 16), Facundo Ruggiero (también en Sub 18 y Sub 16), Martín Passeri, Thiago Passeri (también en Sub 18) y Joaquín Muñoz"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Shortboard Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Victoria Muñoz (también en Sub 18)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Longboard",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Matías Maturano (masculino) y Juliette Duhaime (femenino) arrancan en semis"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "8552104b"
-   ],
-   "id": "b7d50d18f33c",
-   "version": "8fca6f1cc3",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
-   "deporte": "RACQUETBALL",
-   "evento": "CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS",
-   "fechas": "3 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.r2sports.com/website/event-results.asp?TID=54416",
-       "href": "https://www.r2sports.com/website/event-results.asp?TID=54416"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten María José Vargas, Natalia Méndez y Valeria Centellas"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María José Vargas con Valeria Centellas y Natalia Méndez con Brenda Laime (COL)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34",
-       "href": "https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34"
-      },
-      {
-       "t": " (Cuadro)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Méndez logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " al perder en semis vs Valeria Centellas por 14-15, 15-11 y 11-4"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "María José Vargas y Valeria Centellas juegan la final de singles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Méndez y Brenda Laime (COL) lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " al perder en semis vs Vargas y Centellas"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "María José Vargas y Valeria Centellas juegan la final de dobles vs Gabriela Martínez / Jessica Parrilla",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "2920abb2",
-    "ff799ec0"
-   ],
-   "id": "8cb13c0060f3",
-   "version": "488ab5ea67",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS (1 al 6 de diciembre)",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
-   "fechas": "1 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027"
-      },
-      {
-       "t": " (FIS)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Nicolás Quintero en Slalom Gigante y Tiziano Gravier en Descenso, Super-G y Slalom Gigante"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/",
-       "href": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El descenso del jueves 3/12 se canceló por las nevadas. Del viernes 4 al domingo 6/12 quedan otro descenso, un Super-G y un Slalom Gigante"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
-      },
-      {
-       "t": " (Resultados Super-G)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tiziano Gravier no figura en los resultados oficiales del descenso del viernes 4/12 ni del Super-G del sábado 5/12 (ganó Raphael Haaser, AUT)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Slalom Gigante el domingo 6/12",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "4329b034"
-   ],
-   "id": "5a857672acf5",
-   "version": "4a1099cb20",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
-   "deporte": "SKATEBOARDING",
-   "evento": "STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
-   "fechas": "4 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://stuskateboard.com/",
-       "href": "https://stuskateboard.com/"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Park",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Valentino Damico"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Street",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Mauro Iglesias"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "4ce14279"
-   ],
-   "id": "d7a34971c3d9",
-   "version": "020059219e",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
-   "deporte": "RACQUETBALL",
-   "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
-   "fechas": "4 al 12 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder",
-       "href": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Lautaro Cufré (Singles 16 and Under A, Singles 14 and Under Gold y Dobles Mixto 14 and Under con Rafaela Páez Bejarano) y Rafaela Páez Bejarano (Singles 14 and Under, Singles 12 and Under y el Dobles Mixto 14 and Under)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "ff30977a",
-    "3d034047"
-   ],
-   "id": "af6e0389ce6c",
-   "version": "a9c325b196",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS (4 al 6 de diciembre)",
-   "deporte": "FÓRMULA 1",
-   "evento": "GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
-   "fechas": "4 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi",
-       "href": "https://diariopanorama.com/noticia/574691/ultimo-desafio-ano-para-franco-colapinto-se-juega-gp-abu-dhabi"
-      },
-      {
-       "t": " (Horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Última fecha de la temporada para Franco Colapinto (Alpine), que viene de terminar 13° en Qatar"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 4/12: prácticas libres a las 6:30hs y a las 10hs"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730",
-       "href": "https://www.lmneuquen.com/deportes/colapinto-termino-su-primera-prueba-el-gp-abu-dabi-la-ultima-fecha-del-ano-que-hora-vuelve-correr-n1263730"
-      },
-      {
-       "t": " (Práctica 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Colapinto fue 15° en la primera práctica libre (llegó a estar 8° con 1:30.179)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html",
-       "href": "https://www.lagaceta.com.ar/nota/1165573/deportes/en-vivo-abu-dhabi-franco-colapinto-termino-duodecimo-lugar-segunda-practica-libre.html"
-      },
-      {
-       "t": " (Práctica 2)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Colapinto fue 12° en la segunda práctica libre"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sábado 5/12: práctica libre a las 7:30hs y clasificación a las 11hs"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/colapinto-quedo-13-en-la-ultima-practica-libre-del-gran-premio-de-abu-dhabi-y-se-prepara-para-la-nid05122026/",
-       "href": "https://www.lanacion.com.ar/deportes/colapinto-quedo-13-en-la-ultima-practica-libre-del-gran-premio-de-abu-dhabi-y-se-prepara-para-la-nid05122026/"
-      },
-      {
-       "t": " (Práctica 3)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Colapinto fue 13° en la tercera práctica libre, a 1.492 del más rápido (Lando Norris, 1:24.902)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://442.perfil.com/noticias/futbol/franco-colapinto-en-la-clasificacion-del-gp-de-abu-dhabi-2026.phtml",
-       "href": "https://442.perfil.com/noticias/futbol/franco-colapinto-en-la-clasificacion-del-gp-de-abu-dhabi-2026.phtml"
-      },
-      {
-       "t": " (Clasificación)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Colapinto fue 13° en la clasificación con 1:25.537: quedó eliminado en la Q2 y larga 13°. La pole fue para Isack Hadjar (Red Bull) con 1:23.956, la primera de su carrera"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Carrera el domingo 6/12 a las 10hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Para cerrar 11° en el Campeonato de Pilotos tiene que terminar al menos 8° y que Arvid Lindblad no sume puntos"
-      }
-     ]
-    }
-   ],
-   "id": "9038d47b7240",
-   "version": "6c31a10575",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA (4 al 6 de diciembre)",
-   "deporte": "ESQUÍ CROSS COUNTRY",
-   "evento": "COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
-   "fechas": "4 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027"
-      },
-      {
-       "t": " (FIS)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Franco Dal Farra"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "9681f15d"
-   ],
-   "id": "208855783ac0",
-   "version": "9c9d91a62a",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ CROSS COUNTRY - FESA CUP EN GOMS, SUIZA (4 al 6 de diciembre)",
-   "deporte": "ESQUÍ CROSS COUNTRY",
-   "evento": "FESA CUP EN GOMS, SUIZA",
-   "fechas": "4 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027"
-      },
-      {
-       "t": " (FIS)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Agustina Groetzner, Nahiara Díaz González y Mateo Sauma"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "a1a7b41c"
-   ],
-   "id": "e3885911fb70",
-   "version": "1c13c6fe79",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA (5 al 6 de diciembre)",
-   "deporte": "RUGBY 7",
-   "evento": "HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
-   "fechas": "5 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/",
-       "href": "https://hoydia.com.ar/deportes/rugby/el-circuito-mundial-de-seven-confirmo-las-fechas-y-sedes-para-la-temporada-2026-27/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Segunda etapa del Circuito Mundial, después de Dubái"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/plantel-de-los-pumas-7s-para-el-seven-de-dubai-del-circuito-mundial-2026-2027-nid25112026/"
-      },
-      {
-       "t": " (Plantel)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
-      },
-      {
-       "t": " (Fixture y horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Grupo B con España, Sudáfrica y Australia (sábado 5/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-golearon-a-espana-en-el-debut-en-ciudad-del-cabo-y-siguen-enchufados-nid05122026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/los-pumas-7s-golearon-a-espana-en-el-debut-en-ciudad-del-cabo-y-siguen-enchufados-nid05122026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 26-0 a España (Luciano González x2, Matteo Graziano y Marcos Moneta, con un try de unos 75 metros)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cba24n.com.ar/deportes/los-pumas-7s-aplastaron-40-12-a-australia-y-estan-en-semifinales_a6b14ab630896e503c68ae288",
-       "href": "https://www.cba24n.com.ar/deportes/los-pumas-7s-aplastaron-40-12-a-australia-y-estan-en-semifinales_a6b14ab630896e503c68ae288"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 33-7 vs Sudáfrica"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 40-12 a Australia (tries de Luciano González, Matteo Graziano, Marcos Moneta, Martiniano Arrieta y Francisco Calello) y "
-      },
-      {
-       "t": "CLASIFICÓ A SEMIS",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Semis vs Francia (domingo 6/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariocronica.com.ar/noticias/2026/12/06/181844-los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-ante-sudafrica-en-ciudad-del-cabo",
-       "href": "https://www.diariocronica.com.ar/noticias/2026/12/06/181844-los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-ante-sudafrica-en-ciudad-del-cabo"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 21-19 a Francia (Matteo Graziano, Marcos Moneta y Luciano González, con una corrida de 75 metros) y "
-      },
-      {
-       "t": "CLASIFICÓ A LA FINAL",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "📈 Marca cercana: Luciano González llegó a 196 tries en el Circuito Mundial; le faltan 34 para ser el máximo tryman argentino del Circuito Mundial de Seven (Creo)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Final vs Sudáfrica el domingo 6/12 a las 12:13hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Plantel",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Sebastián Dubuc, Luciano González, Matteo Graziano, Santiago Mare, Marcos Moneta, Gregorio Pérez Pardo, Santiago Vera Feld, Santino Zangara y Santiago Castro. DT: Santiago Gómez Cora"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Castro (vuelve al Circuito después de 2022) reemplaza a Joaquín Pellandini y Luca Juliano, que tienen lesiones musculares"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: Fox Sports, Flow, DGO, Telecentro Play y Disney+ Premium "
-      },
-      {
-       "t": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/",
-       "href": "https://www.lanacion.com.ar/deportes/rugby/fixture-de-los-pumas-7s-para-el-seven-de-ciudad-del-cabo-rivales-y-horarios-nid01122026/"
-      }
-     ]
-    }
-   ],
-   "id": "42f3e9688119",
-   "version": "78a79160b7",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN (5 al 6 de diciembre)",
-   "deporte": "JUDO",
-   "evento": "GRAND SLAM DE TOKIO, JAPÓN",
-   "fechas": "5 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://ijf.org/events/gs_jpn2026",
-       "href": "https://ijf.org/events/gs_jpn2026"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Karim Adarvez en -73kg e Iván Ferreyra en -81kg"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo",
-       "href": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo"
-      },
-      {
-       "t": " (Día 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El sábado 5/12 no compitieron argentinos: -73kg y -81kg se disputan el domingo 6/12"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "978192e2"
-   ],
-   "id": "552ebfde46a3",
-   "version": "4713c5567e",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
    "deporte": "TENIS DE MESA",
    "evento": "ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES",
@@ -3844,43 +4405,6 @@
    ],
    "id": "bf77771022ad",
    "version": "8399e6a799",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA (5 al 6 de diciembre)",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
-   "fechas": "5 al 6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027"
-      },
-      {
-       "t": " (FIS)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Francesca Baruzzi en Slalom y Slalom Gigante"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "6ec31c5c"
-   ],
-   "id": "eaa688035042",
-   "version": "655620c968",
    "publicado_en_doc": false
   },
   {
@@ -4002,65 +4526,6 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "ATLETISMO - MARATÓN DE VALENCIA, ESPAÑA (6 de diciembre)",
-   "deporte": "ATLETISMO",
-   "evento": "MARATÓN DE VALENCIA, ESPAÑA",
-   "fechas": "6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Joaquín Arbe participará"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "397df877"
-   ],
-   "id": "592163c371e5",
-   "version": "17572721d5",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
-   "deporte": "ATLETISMO",
-   "evento": "CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
-   "fechas": "6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Categorías Mayores, U20 y U18"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Delegación: Germán Vega, Natacha Castaño, Valentina Velárdez, Julio Ledesma, Agustín Bandiera y Zoé Gorski"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "15c3fda3",
-    "4cc0d8f3"
-   ],
-   "id": "b606a38a8d28",
-   "version": "b47372f1a4",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES (6 de diciembre)",
    "deporte": "BMX STREET",
    "evento": "RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
@@ -4102,8 +4567,8 @@
    "deporte": "DODGEBALL",
    "evento": "CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
    "fechas": "5 al 13 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -5334,6 +5799,40 @@
    ],
    "id": "7a7ae83319ac",
    "version": "3a7cf95340",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN SINGAPUR (30 al 31 de enero de 2027)",
+   "deporte": "RUGBY 7",
+   "evento": "HSBC SVNS 2026-27 EN SINGAPUR",
+   "fechas": "30 al 31 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/12/06/los-pumas-se-consagraron-campeones-del-seven-de-ciudad-del-cabo-le-ganaron-24-17-la-final-a-sudafrica/",
+       "href": "https://www.infobae.com/deportes/2026/12/06/los-pumas-se-consagraron-campeones-del-seven-de-ciudad-del-cabo-le-ganaron-24-17-la-final-a-sudafrica/"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tercera etapa del Circuito Mundial. Los Pumas 7s llegan como líderes después de ganar en Ciudad del Cabo. Después siguen Perth (6 y 7 de febrero de 2027), Vancouver (6 y 7 de marzo) y Nueva York (13 y 14 de marzo)"
+      }
+     ]
+    }
+   ],
+   "id": "9436edabfacd",
+   "version": "a5904ed816",
    "publicado_en_doc": false
   },
   {
