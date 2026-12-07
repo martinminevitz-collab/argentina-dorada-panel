@@ -681,7 +681,7 @@
   }
 
   // "Otros resultados" del atleta (meta ad_otros_resultados): grandes resultados sin medalla, una fila por resultado; se manda la lista entera
-  function otrosResultados(filas) {
+  function otrosResultados(filas, bio = "") {
     const caja = document.createElement("div"); caja.className = "w-otras";
     const lista = document.createElement("div");
     const fila = (m = {}) => {
@@ -698,10 +698,59 @@
     const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Agregar resultado" });
     mas.onclick = () => { fila(); lista.lastChild.querySelector("input").focus(); };
     caja.append(lista, mas);
+    // "Sacar de la biografía": lee la biografía guardada (sin IA, por palabras clave) y propone filas para confirmar
+    if (bio.trim()) {
+      const sacar = Object.assign(document.createElement("button"), { type: "button", textContent: "✨ Sacar de la biografía" });
+      const vista = document.createElement("div");
+      sacar.onclick = () => {
+        const ya = new Set([...lista.children].map((d) => (d.querySelector('[data-c="resultado"]').value + "|" + d.querySelector('[data-c="evento"]').value).toLowerCase()));
+        const props = propuestasBio(bio).filter((m) => !ya.has((m.resultado + "|" + m.evento).toLowerCase()));
+        if (!props.length) { vista.innerHTML = `<p class="w-meta">No encontré resultados sin medalla en la biografía (busca puestos, finales, diplomas y récords).</p>`; return; }
+        vista.innerHTML = `<p>Encontré <b>${props.length}</b>. Destildá los que no van; después podés corregir cada fila.</p>
+          <ul class="w-cambios">${props.map((m, i) => `<li><label><input type="checkbox" checked value="${i}"> <b>${esc(m.resultado)}</b> · ${esc(m.evento)}${m.anio ? " · " + m.anio : ""}<br><span class="w-meta">${esc(m.frase)}</span></label></li>`).join("")}</ul>
+          <div class="pie"><button type="button" class="principal w-sumar">Sumar los tildados</button><button type="button" class="cancelar">Cancelar</button></div>`;
+        vista.querySelector(".cancelar").onclick = () => { vista.innerHTML = ""; };
+        vista.querySelector(".w-sumar").onclick = () => {
+          for (const c of vista.querySelectorAll("input:checked")) { const { frase, ...m } = props[Number(c.value)]; fila(m); }
+          vista.innerHTML = `<p class="w-meta">Listo: revisá las filas y tocá Guardar.</p>`;
+        };
+      };
+      caja.append(sacar, vista);
+    }
     caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
       .filter((m) => m.resultado && m.evento)
       .map((m) => ({ ...m, anio: /^\d{4}$/.test(m.anio) ? m.anio : "", fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
     return caja;
+  }
+
+  // Lee una biografía (HTML) y propone "otros resultados": puestos 4° en adelante, finales, diplomas, récords. Saltea medallas.
+  function propuestasBio(html) {
+    const div = document.createElement("div"); div.innerHTML = html.replace(/<\/(p|li|h\d)>|<br\s*\/?>/gi, "\n");
+    const frases = div.textContent.split(/\n|;\s*|(?<=\.)\s+(?=[A-ZÁÉÍÓÚÑ¿])/).map((f) => f.trim()).filter((f) => f.length > 8);
+    const ORD = { cuarto: 4, cuarta: 4, quinto: 5, quinta: 5, sexto: 6, sexta: 6, "séptimo": 7, "séptima": 7, octavo: 8, octava: 8, noveno: 9, novena: 9, "décimo": 10, "décima": 10 };
+    const EVENTO = /(Juegos (?:Ol[ií]mpicos|Paral[ií]mpicos|Panamericanos|Parapanamericanos|Suramericanos|Sudamericanos|Odesur|Mundiales|de la Juventud|Ol[ií]mpicos de la Juventud)[^,.;()]*|(?:Campeonato|Copa|Circuito|Serie|Liga) (?:Mundial|del Mundo|Am[eé]rica|Panamericana|Sudamericana|Suramericana|Europea|Diamante)[^,.;()]*|Mundial(?:es)?[^,.;()]*|Panamericano[^,.;()]*|Sudamericano[^,.;()]*|Grand Prix[^,.;()]*|Grand Slam[^,.;()]*|Diamond League[^,.;()]*|World (?:Cup|Championships?|Games|Tour)[^,.;()]*|Masters[^,.;()]*)/i;
+    const out = [];
+    for (const f of frases) {
+      if (/\b(oro|(?<!del )plata|bronce|medalla|podio)\b/i.test(f)) continue; // eso va en medallas / otras medallas
+      let res = "", m;
+      if ((m = f.match(/\b(\d{1,2})\s*(?:°|º|er|do|ro|to|vo|no|mo)\.?\s*(?:puesto|lugar)?/i)) && Number(m[1]) >= 4) res = `${m[1]}° puesto`;
+      else if ((m = f.match(/\b(cuart[oa]|quint[oa]|sext[oa]|s[eé]ptim[oa]|octav[oa]|noven[oa]|d[eé]cim[oa])\s+(puesto|lugar|posici[oó]n)/i))) res = `${ORD[m[1].toLowerCase()] || ORD[m[1].toLowerCase().replace("e", "é")]}° puesto`;
+      else if (/diploma ol[ií]mpico/i.test(f)) res = "Diploma olímpico";
+      else if (/diploma paral[ií]mpico/i.test(f)) res = "Diploma paralímpico";
+      else if (/\b(r[eé]cord (?:argentino|sudamericano|panamericano|mundial|ol[ií]mpico|nacional))/i.test(f)) res = f.match(/r[eé]cord (?:argentino|sudamericano|panamericano|mundial|ol[ií]mpico|nacional)/i)[0].replace(/^r[eé]cord/i, "Récord");
+      else if (/\bfinalista\b|\bfinal(?:es)? (?:ol[ií]mpica|mundial)|lleg[oó] a la final|disput[oó] la final/i.test(f)) res = "Finalista";
+      else if (/semifinal/i.test(f)) res = "Semifinalista";
+      else if (/cuartos de final/i.test(f)) res = "Cuartos de final";
+      if (!res) continue;
+      const sinRec = f.replace(/r[eé]cord (?:argentino|sudamericano|panamericano|mundial|ol[ií]mpico|nacional)/gi, "");
+      const hallado = sinRec.match(EVENTO)?.[0] || "";
+      let ev = hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").replace(/\s+(con|tras|donde|y|en la|en el)\s.*$/i, "").trim();
+      const sede = sinRec.match(/\ben ([A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?) (?:19|20)\d{2}\b/)?.[1] || "";
+      if (!ev && sede) ev = /ol[ií]mpico/i.test(res) ? `Juegos Olímpicos de ${sede}` : /paral[ií]mpico/i.test(res) ? `Juegos Paralímpicos de ${sede}` : sede;
+      const anio = hallado.match(/\b(19|20)\d{2}\b/)?.[0] || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+      out.push({ resultado: res, evento: ev || f.slice(0, 80), anio, sede: "", prueba: "", fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
+    }
+    return out;
   }
 
   function formulario(it, s, campos, mini, art, lista) {
@@ -743,7 +792,7 @@
       else if (tipo === "cuerpo") { control = editorTexto(it.content?.raw ?? ""); extras.cuerpo = control; }
       else if (tipo === "atletas") { control = selector(k, "atletas", (it.meta?.[k] || []).map(Number).filter(Boolean), true); extras[k] = control; }
       else if (tipo === "otras") { control = otrasMedallas(it.meta?.[k]); extras[k] = control; }
-      else if (tipo === "otrosres") { control = otrosResultados(it.meta?.[k]); extras[k] = control; }
+      else if (tipo === "otrosres") { control = otrosResultados(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
       else if (tipo === "nota") { control = selector(k, "posts", it.meta?.[k] ? [Number(it.meta[k])] : [], false); extras[k] = control; }
       else if (tipo === "metal") control = sel("ad_metal", [["oro", "Oro"], ["plata", "Plata"], ["bronce", "Bronce"]], it.meta?.ad_metal);
       else if (tipo === "seccion") control = sel("seccion", ["notas", "entrevistas", "investigaciones"].map((c) => [est.cat[c]?.id, est.cat[c]?.name]).filter((o) => o[0]), it.categories?.[0] || est.cat[s.categoria]?.id);
