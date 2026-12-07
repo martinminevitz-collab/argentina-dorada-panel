@@ -264,6 +264,70 @@
    "tipo": "dato",
    "texto": "https://www.instagram.com/p/Dgnr2zpI3RD/?lqvp=MWFieTUwZjRxOHRrZg%3D%3D (videos de Passeri campeon Sub 18)",
    "creado_en": "2026-12-06T23:18:57.554854+00:00"
+  },
+  {
+   "ref": "c4ba0b51",
+   "evento_id": "eaa688035042",
+   "evento_titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA (5 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] mas_info — en el título poner (Necesito más info) en vez de PUBLICABLE: faltan datos, buscalos vos",
+   "creado_en": "2026-12-07T00:08:43.33698+00:00"
+  },
+  {
+   "ref": "d46cab8f",
+   "evento_id": "f6c6acb70e43",
+   "evento_titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
+   "tipo": "dato",
+   "texto": "Cecilia Dieleke fue 19° en 200m espalda con un tiempo de 2:08.97",
+   "creado_en": "2026-12-07T00:28:41.014921+00:00"
+  },
+  {
+   "ref": "222a6c8f",
+   "evento_id": "f6c6acb70e43",
+   "evento_titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:28:43.873565+00:00"
+  },
+  {
+   "ref": "3f2d7f28",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:33:29.890762+00:00"
+  },
+  {
+   "ref": "7c771ecd",
+   "evento_id": "d7a34971c3d9",
+   "evento_titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Mauro Iglesias fue 4º en la final con un puntaje de 88.28 (a 1.72 del podio). En su heat de semifinal habia pasado 3º con 83.40 y en la primera fase había ganado su heat con 77.07 para pasar directo a la semis.\n\nValentino Damico fue 4º en su heat de primera fase con 80.15 puntos y en la 2da fase también fue 4º en su heat con 82.70 y quedó eliminado.",
+   "creado_en": "2026-12-07T00:39:20.40434+00:00"
+  },
+  {
+   "ref": "87ca8530",
+   "evento_id": "d7a34971c3d9",
+   "evento_titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:39:23.474598+00:00"
+  },
+  {
+   "ref": "6ac28816",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
+   "tipo": "dato",
+   "texto": "**Lautaro Cufré**\nSingles 16 and Under A: Terminó 1-1 en la fase de grupos y quedó eliminado en 4tos vs Han-Yang Huang (TPI) por 11-3, 10-12, 8-11, 11-7, 11-9.\nSingles 14 and Under Gold: Perdió en 2da ronda y despues quedó eliminado en 4tos de la tabla azul (por posiciones) vs Emilio Haro (ECU) por 11-1, 11-9, 11-4\nDobles Mixto 14 and Under con Rafaela Páez Bejarano: Terminaron 1-1 en fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7, 11-6\n\n**Rafaela Páez Bejarano**\nSingles 14 and Under: Perdió en 4tos vs Valentina Villarroel Garzon (BOL) por 11-6, 11-4, 11-8\nSingles 12 and Under: Perdió en 4tos vs Fernanda Vargas Vidal (BOL) por 11-8, 11-2, 11-8\nDobles Mixto 14 and Under con Lautaro Cufré: Terminaron 1-1 en fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7, 11-6",
+   "creado_en": "2026-12-07T00:54:32.654281+00:00"
+  },
+  {
+   "ref": "00895ac1",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:54:53.30512+00:00"
   }
  ],
  "noticias": [
