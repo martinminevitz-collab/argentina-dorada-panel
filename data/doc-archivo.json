@@ -131,7 +131,7 @@
    "id": "066c3036061d",
    "version": "b7835fc723",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "0acb5e93acfa": {
    "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
@@ -566,7 +566,7 @@
    "id": "13756cd98568",
    "version": "d2d389f934",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "18966b3a208e": {
    "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
@@ -684,7 +684,7 @@
    "version": "364a1f08f9",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "208855783ac0": {
    "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
@@ -790,7 +790,7 @@
    "version": "2f547b5ba7",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "23e04b456646": {
    "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
@@ -893,7 +893,7 @@
    "version": "d3f0a0d6c3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "26199b37b342": {
    "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ (6 al 12 de diciembre) - CLASIFICATORIO A LIMA 2027",
@@ -1012,7 +1012,7 @@
    "id": "26199b37b342",
    "version": "523ffa2858",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL (2 al 13 de diciembre)",
@@ -1374,7 +1374,7 @@
    "id": "293979ee6706",
    "version": "e7aebac3d2",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "2c66086da0a9": {
    "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ",
@@ -1919,7 +1919,7 @@
    "version": "9f1b952860",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "4fbf664ae03e": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
@@ -2358,7 +2358,7 @@
    "version": "5cb0583cc9",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "592163c371e5": {
    "titulo": "ATLETISMO - MARATÓN DE VALENCIA, ESPAÑA",
@@ -2413,7 +2413,7 @@
    "version": "1b8643224d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "5a857672acf5": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
@@ -2549,7 +2549,7 @@
    "version": "90c778ea5e",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "6be24051b46d": {
    "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
@@ -3342,7 +3342,7 @@
    "id": "7749c05218ce",
    "version": "9ce6e7a0d8",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "78530b96ebb7": {
    "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
@@ -4012,41 +4012,7 @@
    "version": "e724a9e6c2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
-   "visto": "2026-12-07"
-  },
-  "8732aea1ca0a": {
-   "titulo": "FLAG FOOTBALL - PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
-   "deporte": "FLAG FOOTBALL",
-   "evento": "PREMIER FLAG COMBINE EN CIUDAD DE MÉXICO, MÉXICO (fechas a confirmar)",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agustina Torres participará del Combine de Ciudad de México, el proceso de evaluación de talento de Premier Flag, la nueva liga profesional de flag football impulsada por la NFL y TMRW Sports"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es una oportunidad para medirse con atletas de todo el mundo y dar un paso más hacia la posibilidad de integrar la liga, que comenzará en el verano de 2027"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "9f6b994b"
-   ],
-   "id": "8732aea1ca0a",
-   "version": "aeaa6e6544",
-   "publicado_en_doc": false,
-   "visto": "2026-12-02"
+   "visto": "2026-12-08"
   },
   "8cb13c0060f3": {
    "titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS",
@@ -4230,7 +4196,7 @@
    "version": "2765fe5bbe",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "9038d47b7240": {
    "titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
@@ -4394,7 +4360,7 @@
    "version": "d81fe39e20",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "a3a1e029406d": {
    "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
@@ -4686,7 +4652,7 @@
    "version": "b019c7f16d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "b533ebd242c4": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
@@ -4903,7 +4869,7 @@
    "version": "6b51408eeb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "b7d50d18f33c": {
    "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
@@ -5223,7 +5189,7 @@
    "version": "54b369559d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "bf77771022ad": {
    "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
@@ -5249,7 +5215,7 @@
    "id": "bf77771022ad",
    "version": "8399e6a799",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "c471c37fbe7a": {
    "titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
@@ -5408,7 +5374,7 @@
    "version": "0c0b977c93",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "c5e59897c0ef": {
    "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
@@ -5649,7 +5615,7 @@
    "version": "6c85e4a5fd",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
@@ -5719,7 +5685,7 @@
    "version": "f0d4573e26",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "da9041c32bff": {
    "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
@@ -6014,7 +5980,7 @@
    "id": "da9041c32bff",
    "version": "285b2faecc",
    "publicado_en_doc": false,
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "daca2fda8556": {
    "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
@@ -6521,7 +6487,7 @@
    "version": "a1a3a12ad2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "eaa688035042": {
    "titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
@@ -6608,7 +6574,7 @@
    "version": "2dbbfa9cee",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "ed73ab76c383": {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -7452,7 +7418,7 @@
    "version": "e9b6da83b0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
-   "visto": "2026-12-07"
+   "visto": "2026-12-08"
   },
   "fd616fd33d8c": {
    "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
