@@ -1,7 +1,714 @@
 {
- "leido": "2026-12-08T00:00-03:00",
- "actualizado_doc": "07/12/2026 11:05",
+ "leido": "2026-12-08T12:03-03:00",
+ "actualizado_doc": "08/12/2026 11:05",
  "eventos": [
+  {
+   "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
+   "deporte": "FÚTBOL",
+   "evento": "MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.qfa.qa/en/news/fifa-confirms-full-fixture-list-for-qatar-2026-u-17-world-cup",
+       "href": "https://www.qfa.qa/en/news/fifa-confirms-full-fixture-list-for-qatar-2026-u-17-world-cup"
+      },
+      {
+       "t": " (Fixture)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina integra el Grupo C con Australia, Dinamarca y Mozambique. DT: Diego Placente. Se juega en el Aspire Zone (Al Rayyan)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/resultado-de-la-seleccion-argentina-sub-17-vs-australia-sub-17-quien-gano-el-partido-del-mundial-nid19112026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/resultado-de-la-seleccion-argentina-sub-17-vs-australia-sub-17-quien-gano-el-partido-del-mundial-nid19112026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Debut: perdió 2-0 vs Australia el jueves 19/11 (en contra de Álvaro Güich a los 60' y gol de Akol Akon a los 71', convalidado por el VAR). Benjamín Vallejo fue expulsado en el final"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.espn.com.br/futebol/partida/_/jogoId/401873539/mozambique-u17-argentina-sub-17",
+       "href": "https://www.espn.com.br/futebol/partida/_/jogoId/401873539/mozambique-u17-argentina-sub-17"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2° fecha: le ganó 2-1 a Mozambique el domingo 22/11 (Matheo Machuca a los 5' y Simón Escobar a los 32'; descontó Alírio Cuna Júnior a los 45+1')"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.afa.com.ar/es/posts/mundial-sub-17-desde-las-12.30-argentina-se-mide-ante-dinamarca-en-busca-de-la-clasificacion-a-16avos-de-final",
+       "href": "https://www.afa.com.ar/es/posts/mundial-sub-17-desde-las-12.30-argentina-se-mide-ante-dinamarca-en-busca-de-la-clasificacion-a-16avos-de-final"
+      },
+      {
+       "t": " (Previa)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lagaceta.com.ar/nota/1164215/deportes/mundial-sub-17-argentina-empato-33-dinamarca-partidazo-se-clasifico-16avos-final.html",
+       "href": "https://www.lagaceta.com.ar/nota/1164215/deportes/mundial-sub-17-argentina-empato-33-dinamarca-partidazo-se-clasifico-16avos-final.html"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "3° fecha: empató 3-3 vs Dinamarca el miércoles 25/11 (Giovanni Baroni, Juan Cruz Policella y Alan Alcaraz en el 2° tiempo; Dinamarca se había puesto 2-0 con goles de Noah Madsen de penal y Ekene Chukwuani, y Omran Khatar hizo el 3-3)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina terminó 2° del Grupo C con 4 puntos (1° Australia con 5) y "
+      },
+      {
+       "t": "CLASIFICÓ A 16AVOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariopanorama.com/noticia/574189/mundial-sub17-cuando-vuelve-jugar-argentina-quienes-podrian-ser-sus-rivales-16avos-final",
+       "href": "https://www.diariopanorama.com/noticia/574189/mundial-sub17-cuando-vuelve-jugar-argentina-quienes-podrian-ser-sus-rivales-16avos-final"
+      },
+      {
+       "t": " (Cómo sigue)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/27/se-definio-el-rival-de-argentina-en-el-mundial-sub-17-enfrentara-a-mexico-en-16avos-de-final/",
+       "href": "https://www.infobae.com/deportes/2026/11/27/se-definio-el-rival-de-argentina-en-el-mundial-sub-17-enfrentara-a-mexico-en-16avos-de-final/"
+      },
+      {
+       "t": " (Rival de 16avos)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "16avos vs México (lunes 30/11)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.vavel.com/ar/futbol-argentino/2026/11/30/seleccion-argentina/1281562-la-albiceleste-le-gano-a-mexico-4-1-y-avanza-en-el-mundial-sub-17.html",
+       "href": "https://www.vavel.com/ar/futbol-argentino/2026/11/30/seleccion-argentina/1281562-la-albiceleste-le-gano-a-mexico-4-1-y-avanza-en-el-mundial-sub-17.html"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 4-1 a México (Giovanni Baroni de tiro libre, Alan Alcaraz, Simón Escobar y Tobías Goytía; para México descontó Adán Sánchez a los 42' del 1° tiempo). Valentín Reigia le atajó un penal a Adán Sánchez a los 11' y "
+      },
+      {
+       "t": "CLASIFICÓ A 8VOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/"
+      },
+      {
+       "t": " (Horario y TV)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "8vos vs Croacia (jueves 3/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/como-salio-argentina-sub-17-vs-croacia-sub-17-por-los-octavos-de-final-del-mundial-2026-nid03122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/como-salio-argentina-sub-17-vs-croacia-sub-17-por-los-octavos-de-final-del-mundial-2026-nid03122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 4-2 a Croacia y lo dio vuelta (Giovanni Baroni de penal a los 3' y Facundo Salinas x3 a los 50', 74' y 79'; para Croacia, Juraj Frigan a los 11' y Marin Modric a los 29'). Salinas entró en el 2° tiempo e hizo un hat-trick. "
+      },
+      {
+       "t": "CLASIFICÓ A 4TOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml",
+       "href": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml"
+      },
+      {
+       "t": " (Día y horario)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos vs España (lunes 7/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598",
+       "href": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598"
+      },
+      {
+       "t": " (Horario y TV)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://bolavip.com/ar/seleccion/argentina-comienza-su-travesia-en-el-mundial-sub-17-plantel-como-ver-los-partidos-y-el-cronograma-completo",
+       "href": "https://bolavip.com/ar/seleccion/argentina-comienza-su-travesia-en-el-mundial-sub-17-plantel-como-ver-los-partidos-y-el-cronograma-completo"
+      },
+      {
+       "t": " (Plantel y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/como-salio-la-seleccion-argentina-sub-17-vs-espana-en-el-partido-del-mundial-2026-nid07122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/como-salio-la-seleccion-argentina-sub-17-vs-espana-en-el-partido-del-mundial-2026-nid07122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Empató 2-2 con España (Juan Cruz Policella en el 1° tiempo y Alan Alcaraz en el 2°; para España descontaron Guillermo Trujillano y Holmes Júnior sobre el final) y perdió 4-3 en los penales: quedó eliminado en 4tos. El arquero Guille Ponce les atajó los penales a Alex Cardozo y Tobías Goytía"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Plantel (21)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentín Reigia (Argentinos Juniors), Thiago Parga (Huracán), Kevin Báez (Aldosivi), Thiago Pérez (Huracán), Julio Coria (Boca), Álvaro Güich (Rosario Central), Mateo Mendizábal (Banfield), Bautista Giménez (River), Simón Escobar (Vélez, capitán), Alex Cardozo (Lanús), Matheo Machuca (Independiente), Galo Escobar (River), Benjamín Vallejo (Vélez), Marcos Ortiz (Belgrano), Giovanni Baroni (Talleres), Mateo Sánchez (Boca), Alan Alcaraz (Argentinos Juniors), Facundo Salinas (Vélez), Emiliano Barrionuevo (Boca), Tobías Goytía (River) y Juan Cruz Policella (Vélez)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: TV Pública, TyC Sports, DSports, TyC Sports Play, DGO y YouTube de TV Pública "
+      },
+      {
+       "t": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598",
+       "href": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "66fc4283",
+    "6984ff28"
+   ],
+   "id": "da9041c32bff",
+   "version": "25f6c2de5e",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08"
+  },
+  {
+   "titulo": "VELA - CAMPEONATO CENTRO Y SUDAMERICANO ILCA MASTER EN BÚZIOS, BRASIL",
+   "deporte": "VELA",
+   "evento": "CAMPEONATO CENTRO Y SUDAMERICANO ILCA MASTER EN BÚZIOS, BRASIL",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/ilcaargentina/",
+       "href": "https://www.instagram.com/ilcaargentina/"
+      },
+      {
+       "t": " (ILCA Argentina)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corrió del 3 al 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 7 - Master Apprentice",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Riquelme Antonetti ("
+      },
+      {
+       "t": "https://www.instagram.com/francoriquelmeantonetti/",
+       "href": "https://www.instagram.com/francoriquelmeantonetti/"
+      },
+      {
+       "t": ") logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " con 8 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 7 - Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lars Fauszleger fue 6° con 29 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sebastián Dávalos fue 7° con 30 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Master Apprentice",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sebastián Clua Dalessandro fue 6° con 23 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustín Solano fue 14° con 71 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Alemano fue 15° con 72 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Grand Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Eduardo Santambrogio fue 1° con 8 puntos y logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Luis Cerrato fue 4° con 21 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Adrián Pis fue 5° con 21 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hernán José Burde fue 8° con 38 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alejandro Capizzano fue 13° con 55 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Agnoletti fue 19° con 98 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Javier Geiman fue 21° con 104 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Luis Mirabelli fue 27° con 140 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Great Grand Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Edy Branz fue 10° con 41 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Ferreyra fue 16° con 72 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Legend",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alberto Jorge Nago fue 20° con 102 puntos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "6538048e"
+   ],
+   "id": "8d69d5a1af90",
+   "version": "16ba258bf4",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08"
+  },
+  {
+   "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
+   "deporte": "BMX STREET",
+   "evento": "RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5",
+       "href": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Primero hay una bicicleteada de 7,5km por la ciudad y después la competencia de 14 a 18hs en el parque. Dani Dhers y Gaby Chaves hacen exhibición"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo el sábado 6/12. Faltan los resultados de los argentinos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "07f7a78c"
+   ],
+   "id": "13756cd98568",
+   "version": "2705cf9527",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08"
+  },
+  {
+   "titulo": "GRAPPLING - ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
+   "deporte": "GRAPPLING",
+   "evento": "ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DglaqYbncRv/",
+       "href": "https://www.instagram.com/p/DglaqYbncRv/"
+      },
+      {
+       "t": " (Fotos)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo el sábado 5/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "170lb Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Wendler ("
+      },
+      {
+       "t": "https://www.instagram.com/nicolaswendler/",
+       "href": "https://www.instagram.com/nicolaswendler/"
+      },
+      {
+       "t": ") logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " después de ganarle a Collins (USA) en 4tos y caer en semis vs Reed Hall (USA). Además tuvo la finalización más rápida del torneo"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "88981410"
+   ],
+   "id": "afff718287ee",
+   "version": "43f09af99d",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08"
+  },
   {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
    "deporte": "RUGBY 7",
@@ -2969,355 +3676,6 @@
    "terminado_desde": "2026-12-05"
   },
   {
-   "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "deporte": "PARA BÁDMINTON",
-   "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 27/11 al 2/12"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/",
-       "href": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/"
-      },
-      {
-       "t": " (Resultados de Natalia Caro)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Jonatan Mattos ("
-      },
-      {
-       "t": "https://www.instagram.com/jonatanmattos9/",
-       "href": "https://www.instagram.com/jonatanmattos9/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "SH6",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jonatan Mattos ("
-      },
-      {
-       "t": "https://www.instagram.com/jonatanmattos9/",
-       "href": "https://www.instagram.com/jonatanmattos9/"
-      },
-      {
-       "t": ") se consagró "
-      },
-      {
-       "t": "CAMPEÓN",
-       "b": true
-      },
-      {
-       "t": " del singles y también del dobles con Martín Casini ("
-      },
-      {
-       "t": "https://www.instagram.com/martincasini20/",
-       "href": "https://www.instagram.com/martincasini20/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino WH1",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") avanzó a semis tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras caer en semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Ruth Vicente ("
-      },
-      {
-       "t": "https://www.instagram.com/ruthvicente.arg/",
-       "href": "https://www.instagram.com/ruthvicente.arg/"
-      },
-      {
-       "t": ") clasificaron a semis al derrotar a una dupla de Brasil por 21-19 y 21-12"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Ruth Vicente ("
-      },
-      {
-       "t": "https://www.instagram.com/ruthvicente.arg/",
-       "href": "https://www.instagram.com/ruthvicente.arg/"
-      },
-      {
-       "t": ") lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras caer en semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Sebastián Robledo ("
-      },
-      {
-       "t": "https://www.instagram.com/sebastianroble2/",
-       "href": "https://www.instagram.com/sebastianroble2/"
-      },
-      {
-       "t": ") pasaron a semis tras superar a Denis Lara (PER) y Ruth Vicente"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Sebastián Robledo ("
-      },
-      {
-       "t": "https://www.instagram.com/sebastianroble2/",
-       "href": "https://www.instagram.com/sebastianroble2/"
-      },
-      {
-       "t": ") lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras caer en semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://prensamercosur.org/2026/12/03/paraguay-aluno-da-escola-paralimpica-conquista-duas-medalhas-em-sul-americano-de-badminton-no-paraguai/",
-       "href": "https://prensamercosur.org/2026/12/03/paraguay-aluno-da-escola-paralimpica-conquista-duas-medalhas-em-sul-americano-de-badminton-no-paraguai/"
-      },
-      {
-       "t": " (Resultados SH6)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Más resultados",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Martín Casini ("
-      },
-      {
-       "t": "https://www.instagram.com/martincasini20/",
-       "href": "https://www.instagram.com/martincasini20/"
-      },
-      {
-       "t": ") logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en el dobles mixto SH6 junto a Andrea Montoya (PER), tras perder la final vs Gabriel Batista da Costa y Kauyne Luz (BRA) por 22-20 y 21-19"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Pablo Cinti logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en el dobles SL3-SU5 junto a André Luiz Vieira (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El dobles masculino SH6 de Jonatan Mattos y Martín Casini fue de exhibición (le ganaron a Gabriel Batista da Costa y Faltino Saraiva Damasceno por 2-1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jonatan Mattos y Micaela Delgado Rivero perdieron en el dobles mixto SH6 vs Batista da Costa y Kauyne Luz (BRA) por 21-15 y 21-15. Mauro Juárez perdió en singles SH6 vs Batista da Costa por 21-7 y 21-6"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "eb07ac63",
-    "08685880",
-    "20036d83",
-    "96bb3dba",
-    "834a2429",
-    "d13d8516"
-   ],
-   "id": "78b397fb3996",
-   "version": "b555b6f9a5",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-03",
-   "vencido": true
-  },
-  {
    "titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
    "deporte": "LUCHA",
    "evento": "CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
@@ -3474,550 +3832,6 @@
    "version": "0c0b977c93",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06"
-  },
-  {
-   "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
-   "deporte": "BÁDMINTON",
-   "evento": "EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 25 al 29/11 en el Complejo Deportivo El Polvorín"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/",
-       "href": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Oliva y Santiago Otero ganaron la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " tras vencer en la final a Javier Alas y Melvin Calzadilla (ESA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Iona Gualdi logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero e Iona Gualdi lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "id": "6be24051b46d",
-   "version": "4031d48576",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-03",
-   "vencido": true
-  },
-  {
-   "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
-   "deporte": "RAFTING",
-   "evento": "COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 27 al 29/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
-       "href": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.neuquenalinstante.com.ar/noticias/2026/12/03/149672-medalla-de-bronce-para-equipo-neuquino-de-rafting-en-brasil",
-       "href": "https://www.neuquenalinstante.com.ar/noticias/2026/12/03/149672-medalla-de-bronce-para-equipo-neuquino-de-rafting-en-brasil"
-      },
-      {
-       "t": " (Resultados Patagonia Team)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Patagonia Team (Aluminé, Neuquén)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Matías Cordero, Denis Gelves, Mauro Solano y Sebastián Contreras lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en RX (Head to head), tras ganarle a Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fue 4° en Sprint. En Slalom tuvo una penalización que lo dejó afuera de la pelea por el podio"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Terminó 4° en la clasificación general y fue el 2° país, detrás de tres equipos de Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Próximo objetivo: Mundial de Rafting en Turquía, del 25 al 28 de agosto de 2027"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Panamericano - Senior Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ARG 2 fue 6° en Sprint con 38.270 y 6° en Slalom con 2:32.160. Terminó 7° en la clasificación general"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Copa del Mundo - Senior Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Del Plata Rafting fue 13° en Sprint con 38.520 y 14° en Slalom con 3:13.390"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "135cf3ac",
-    "3cd28f37",
-    "5f3ff825",
-    "6864b21b"
-   ],
-   "id": "ed73ab76c383",
-   "version": "6474a7e3d4",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-03",
-   "vencido": true
-  },
-  {
-   "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
-   "deporte": "FÚTBOL",
-   "evento": "MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
-   "fechas": "19 de noviembre al 13 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.qfa.qa/en/news/fifa-confirms-full-fixture-list-for-qatar-2026-u-17-world-cup",
-       "href": "https://www.qfa.qa/en/news/fifa-confirms-full-fixture-list-for-qatar-2026-u-17-world-cup"
-      },
-      {
-       "t": " (Fixture)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina integra el Grupo C con Australia, Dinamarca y Mozambique. DT: Diego Placente. Se juega en el Aspire Zone (Al Rayyan)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/futbol/resultado-de-la-seleccion-argentina-sub-17-vs-australia-sub-17-quien-gano-el-partido-del-mundial-nid19112026/",
-       "href": "https://www.lanacion.com.ar/deportes/futbol/resultado-de-la-seleccion-argentina-sub-17-vs-australia-sub-17-quien-gano-el-partido-del-mundial-nid19112026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Debut: perdió 2-0 vs Australia el jueves 19/11 (en contra de Álvaro Güich a los 60' y gol de Akol Akon a los 71', convalidado por el VAR). Benjamín Vallejo fue expulsado en el final"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.espn.com.br/futebol/partida/_/jogoId/401873539/mozambique-u17-argentina-sub-17",
-       "href": "https://www.espn.com.br/futebol/partida/_/jogoId/401873539/mozambique-u17-argentina-sub-17"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "2° fecha: le ganó 2-1 a Mozambique el domingo 22/11 (Matheo Machuca a los 5' y Simón Escobar a los 32'; descontó Alírio Cuna Júnior a los 45+1')"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.afa.com.ar/es/posts/mundial-sub-17-desde-las-12.30-argentina-se-mide-ante-dinamarca-en-busca-de-la-clasificacion-a-16avos-de-final",
-       "href": "https://www.afa.com.ar/es/posts/mundial-sub-17-desde-las-12.30-argentina-se-mide-ante-dinamarca-en-busca-de-la-clasificacion-a-16avos-de-final"
-      },
-      {
-       "t": " (Previa)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lagaceta.com.ar/nota/1164215/deportes/mundial-sub-17-argentina-empato-33-dinamarca-partidazo-se-clasifico-16avos-final.html",
-       "href": "https://www.lagaceta.com.ar/nota/1164215/deportes/mundial-sub-17-argentina-empato-33-dinamarca-partidazo-se-clasifico-16avos-final.html"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "3° fecha: empató 3-3 vs Dinamarca el miércoles 25/11 (Giovanni Baroni, Juan Cruz Policella y Alan Alcaraz en el 2° tiempo; Dinamarca se había puesto 2-0 con goles de Noah Madsen de penal y Ekene Chukwuani, y Omran Khatar hizo el 3-3)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina terminó 2° del Grupo C con 4 puntos (1° Australia con 5) y "
-      },
-      {
-       "t": "CLASIFICÓ A 16AVOS DE FINAL",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariopanorama.com/noticia/574189/mundial-sub17-cuando-vuelve-jugar-argentina-quienes-podrian-ser-sus-rivales-16avos-final",
-       "href": "https://www.diariopanorama.com/noticia/574189/mundial-sub17-cuando-vuelve-jugar-argentina-quienes-podrian-ser-sus-rivales-16avos-final"
-      },
-      {
-       "t": " (Cómo sigue)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/deportes/2026/11/27/se-definio-el-rival-de-argentina-en-el-mundial-sub-17-enfrentara-a-mexico-en-16avos-de-final/",
-       "href": "https://www.infobae.com/deportes/2026/11/27/se-definio-el-rival-de-argentina-en-el-mundial-sub-17-enfrentara-a-mexico-en-16avos-de-final/"
-      },
-      {
-       "t": " (Rival de 16avos)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "16avos vs México (lunes 30/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.vavel.com/ar/futbol-argentino/2026/11/30/seleccion-argentina/1281562-la-albiceleste-le-gano-a-mexico-4-1-y-avanza-en-el-mundial-sub-17.html",
-       "href": "https://www.vavel.com/ar/futbol-argentino/2026/11/30/seleccion-argentina/1281562-la-albiceleste-le-gano-a-mexico-4-1-y-avanza-en-el-mundial-sub-17.html"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 4-1 a México (Giovanni Baroni de tiro libre, Alan Alcaraz, Simón Escobar y Tobías Goytía; para México descontó Adán Sánchez a los 42' del 1° tiempo). Valentín Reigia le atajó un penal a Adán Sánchez a los 11' y "
-      },
-      {
-       "t": "CLASIFICÓ A 8VOS DE FINAL",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/",
-       "href": "https://www.lanacion.com.ar/deportes/futbol/argentina-sub-17-vs-croacia-sub-17-por-el-mundial-2026-dia-horario-tv-y-como-ver-online-nid01122026/"
-      },
-      {
-       "t": " (Horario y TV)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "8vos vs Croacia (jueves 3/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/futbol/como-salio-argentina-sub-17-vs-croacia-sub-17-por-los-octavos-de-final-del-mundial-2026-nid03122026/",
-       "href": "https://www.lanacion.com.ar/deportes/futbol/como-salio-argentina-sub-17-vs-croacia-sub-17-por-los-octavos-de-final-del-mundial-2026-nid03122026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 4-2 a Croacia y lo dio vuelta (Giovanni Baroni de penal a los 3' y Facundo Salinas x3 a los 50', 74' y 79'; para Croacia, Juraj Frigan a los 11' y Marin Modric a los 29'). Salinas entró en el 2° tiempo e hizo un hat-trick. "
-      },
-      {
-       "t": "CLASIFICÓ A 4TOS DE FINAL",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml",
-       "href": "https://442.perfil.com/noticias/seleccion-argentina/la-seleccion-argentina-enfrentara-a-espana-en-cuartos-del-mundial-sub-17-dia-y-horario-del-partido.phtml"
-      },
-      {
-       "t": " (Día y horario)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "4tos vs España el lunes 7/12 a las 13hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598",
-       "href": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598"
-      },
-      {
-       "t": " (Horario y TV)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://bolavip.com/ar/seleccion/argentina-comienza-su-travesia-en-el-mundial-sub-17-plantel-como-ver-los-partidos-y-el-cronograma-completo",
-       "href": "https://bolavip.com/ar/seleccion/argentina-comienza-su-travesia-en-el-mundial-sub-17-plantel-como-ver-los-partidos-y-el-cronograma-completo"
-      },
-      {
-       "t": " (Plantel y horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Plantel (21)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentín Reigia (Argentinos Juniors), Thiago Parga (Huracán), Kevin Báez (Aldosivi), Thiago Pérez (Huracán), Julio Coria (Boca), Álvaro Güich (Rosario Central), Mateo Mendizábal (Banfield), Bautista Giménez (River), Simón Escobar (Vélez, capitán), Alex Cardozo (Lanús), Matheo Machuca (Independiente), Galo Escobar (River), Benjamín Vallejo (Vélez), Marcos Ortiz (Belgrano), Giovanni Baroni (Talleres), Mateo Sánchez (Boca), Alan Alcaraz (Argentinos Juniors), Facundo Salinas (Vélez), Emiliano Barrionuevo (Boca), Tobías Goytía (River) y Juan Cruz Policella (Vélez)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: TV Pública, TyC Sports, DSports, TyC Sports Play, DGO y YouTube de TV Pública "
-      },
-      {
-       "t": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598",
-       "href": "https://www.launion.digital/deportes/argentina-enfrenta-espana-lugar-semifinales-mundial-sub-17-n247598"
-      }
-     ]
-    }
-   ],
-   "id": "da9041c32bff",
-   "version": "285b2faecc",
-   "publicado_en_doc": false
   },
   {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
@@ -4969,43 +4783,6 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES (6 de diciembre)",
-   "deporte": "BMX STREET",
-   "evento": "RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
-   "fechas": "6 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5",
-       "href": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Primero hay una bicicleteada de 7,5km por la ciudad y después la competencia de 14 a 18hs en el parque. Dani Dhers y Gaby Chaves hacen exhibición"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "07f7a78c"
-   ],
-   "id": "13756cd98568",
-   "version": "d2d389f934",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA (5 al 13 de diciembre)",
    "deporte": "DODGEBALL",
    "evento": "CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
@@ -5047,6 +4824,18 @@
       },
       {
        "t": " (Convocados)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5",
+       "href": "https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5"
+      },
+      {
+       "t": " (Resultados)"
       }
      ]
     },
@@ -5130,10 +4919,11 @@
    ],
    "refs_panel": [
     "d7e8d0e5",
-    "7d1b4711"
+    "7d1b4711",
+    "c41fd507"
    ],
    "id": "066c3036061d",
-   "version": "b7835fc723",
+   "version": "4bc4ec695f",
    "publicado_en_doc": false
   },
   {
@@ -5141,8 +4931,8 @@
    "deporte": "HANDBALL",
    "evento": "SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
    "fechas": "7 al 12 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -5176,6 +4966,47 @@
        "t": " (Convocadas)"
       }
      ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fecha 1 vs Nicaragua (lunes 7/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/",
+       "href": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 57-6 a Nicaragua (27-3 en el 1° tiempo). Goleadoras: Lucía Dalle Crode (8), Macarena Sans (6) y Micaela Casasola (6)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fecha 2 vs Chile el martes 8/12 a las 18hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "sub",
@@ -5285,13 +5116,25 @@
        "t": "Cuerpo técnico: Mariano Muñoz (entrenador), Martín Duhau (asistente), Fernando García (entrenador de arqueros), Carla Pérez (kinesióloga) y Omar Camel (preparador físico)"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: Fox Sports (todos los partidos de Argentina) "
+      },
+      {
+       "t": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/",
+       "href": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "1cb79b88"
    ],
    "id": "80d2e8d9badb",
-   "version": "87de60409b",
+   "version": "b2ec079aff",
    "publicado_en_doc": false
   },
   {
@@ -5299,8 +5142,8 @@
    "deporte": "ESQUÍ ALPINO",
    "evento": "NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
    "fechas": "7 al 10 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -5329,6 +5172,88 @@
    ],
    "id": "b541ef70ea17",
    "version": "2ce408dda5",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "deporte": "BASEBALL5",
+   "evento": "COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
+   "fechas": "8 al 13 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
+       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es la tercera edición y la primera vez que compite Argentina. Está en el Grupo B con Francia, Kenia y Tailandia"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodríguez y Luca Annovazzi"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "de6eeb9d"
+   ],
+   "id": "b7eae01cc930",
+   "version": "2f1ab146ad",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
+   "deporte": "BEACH TENIS",
+   "evento": "MUNDIAL EN BRASILIA, BRASIL",
+   "fechas": "8 al 13 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/",
+       "href": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/"
+      },
+      {
+       "t": " (Cuadros y resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo argentino está conformado por Carla Sangermano (@carla_sangermano), Catalina Fontiveros (@catafontiveros), Ivan Olichowski (@ivanolichowski) y Facundo Gallini (@facu.gallini)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "bb0dbb6d"
+   ],
+   "id": "41737440771b",
+   "version": "85e11cd046",
    "publicado_en_doc": false
   },
   {
@@ -5415,88 +5340,6 @@
    ],
    "id": "61326fe2ad0f",
    "version": "0c809cff94",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
-   "deporte": "BASEBALL5",
-   "evento": "COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
-   "fechas": "8 al 13 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
-       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es la tercera edición y la primera vez que compite Argentina. Está en el Grupo B con Francia, Kenia y Tailandia"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodríguez y Luca Annovazzi"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "de6eeb9d"
-   ],
-   "id": "b7eae01cc930",
-   "version": "2f1ab146ad",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
-   "deporte": "BEACH TENIS",
-   "evento": "MUNDIAL EN BRASILIA, BRASIL",
-   "fechas": "8 al 13 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/",
-       "href": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/"
-      },
-      {
-       "t": " (Cuadros y resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo argentino está conformado por Carla Sangermano (@carla_sangermano), Catalina Fontiveros (@catafontiveros), Ivan Olichowski (@ivanolichowski) y Facundo Gallini (@facu.gallini)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "bb0dbb6d"
-   ],
-   "id": "41737440771b",
-   "version": "85e11cd046",
    "publicado_en_doc": false
   },
   {
@@ -6403,6 +6246,43 @@
    ],
    "id": "7a7ae83319ac",
    "version": "3a7cf95340",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "SORDOLÍMPICOS DE INVIERNO INNSBRUCK 2027, AUSTRIA (15 al 24 de enero de 2027)",
+   "deporte": "",
+   "evento": "SORDOLÍMPICOS DE INVIERNO INNSBRUCK 2027, AUSTRIA",
+   "fechas": "15 al 24 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://winterdeaflympics2027.com/",
+       "href": "https://winterdeaflympics2027.com/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina lleva equipo masculino y femenino de futsal"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "bec2662e"
+   ],
+   "id": "dd6443c4055f",
+   "version": "c565addf86",
    "publicado_en_doc": false
   },
   {

@@ -302,6 +302,18 @@
    "creado_en": "2026-11-27T15:01:35.739725+00:00"
   },
   {
+   "ref": "eb07ac63",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "Para bádminton",
+   "titulo": "VIII Sudamericano",
+   "fechas": "27/11 al 2/12",
+   "lugar": "Asunción, Paraguay",
+   "detalle": "Compite Jonatan Mattos (@jonatanmattos9)",
+   "link": null,
+   "creado_en": "2026-11-27T17:51:35.834373+00:00"
+  },
+  {
    "ref": "fd34bcf0",
    "seccion": "resultados",
    "estado": "en_curso",
@@ -387,41 +399,16 @@
    "multideportivo": true
   },
   {
-   "ref": "6538048e",
+   "ref": "135cf3ac",
    "seccion": "resultados",
    "estado": "publicable",
-   "deporte": "Vela",
-   "titulo": "ILCA Master - Centro y Sudamericano",
-   "fechas": "03 al 06/12",
-   "lugar": "Buzios, Brasil",
-   "detalle": "@ilcaargentina\nCLASE ILCA 7\nMaster Apprentice:\nFranco Riquelme Antonetti (@francoriquelmeantonetti) logró la medalla **DORADA** con 8\tpuntos\n\nMaster:\n6th\tLars Fauszleger con 29 puntos\t\n7th\tSebastián Dávalos con 30 puntos\n\n\nCLASE ILCA 6\nMaster Apprentice:\n6th\tSebastián Clua Dalessandro con 23 puntos\n14th Agustín Solano\tcon 71 puntos\n\nMaster:\n15th Martin Alemano con 72 puntos\n\nGrand Master:\n1st\tEduardo Santambrogio logró la medalla **DORADA** con 8\tpuntos\n4th\tLuís Cerrato\tcon 21 puntos\n5th\tAdrian Pis con 21 puntos\n8th\tHernan Jose Burde con 38 puntos\n13th Alejandro Capizzano con 55 puntos\n19th Martin Agnoletti con 98 puntos\n21st Javier Geiman con 104 puntos\n27th Luis Mirabelli con 140 puntos\n\nGreat Grand Master:\n10th Edy Branz con 41 puntos\n16th Martin Ferreyra\tcon 72 puntos\n\nLegend:\n20th Alberto Jorge Nago con 102 puntos",
-   "link": null,
-   "creado_en": "2026-12-07T16:51:36.855185+00:00"
-  },
-  {
-   "ref": "88981410",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "Grappling",
-   "titulo": "Alabama Twisters PGF Qualifier Season 10",
-   "fechas": "05/12",
-   "lugar": "Alabama",
-   "detalle": "170lb Masculino:\nNicolás Wendler (@nicolaswendler) logró la medalla de **BRONCE** despues de ganarle a Collins (USA) en 4tos de final y caer en semis vs Reed Hall (USA). Además tuvo la finalización más rápida del torneo.\n\nhttps://www.instagram.com/p/DglaqYbncRv/?img_index=1&knvt=MXFqbThxaTV6MWdpdw%3D%3D (Fotos)",
-   "link": null,
-   "creado_en": "2026-12-07T16:57:34.865283+00:00"
-  },
-  {
-   "ref": "bec2662e",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": null,
-   "titulo": "Sordolímpiadas de Invierno",
-   "fechas": "15 al 24/01/2027",
-   "lugar": "Innsbruck, Austria",
-   "detalle": "Argentina lleva equipo masculino y femenino de futsal",
-   "link": "https://winterdeaflympics2027.com/",
-   "creado_en": "2026-12-08T00:32:59.846423+00:00",
-   "multideportivo": true
+   "deporte": "Rafting",
+   "titulo": "Copa del Mundo y Panamericano",
+   "fechas": "27 al 29/11",
+   "lugar": "Piracicaba, Brazil",
+   "detalle": "Buscar resultados en el link",
+   "link": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
+   "creado_en": "2026-12-03T20:20:30.420855+00:00"
   }
  ]
 }

@@ -47,6 +47,18 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5",
+       "href": "https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -126,10 +138,11 @@
    ],
    "refs_panel": [
     "d7e8d0e5",
-    "7d1b4711"
+    "7d1b4711",
+    "c41fd507"
    ],
    "id": "066c3036061d",
-   "version": "b7835fc723",
+   "version": "4bc4ec695f",
    "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
@@ -531,11 +544,11 @@
    "visto": "2026-12-05"
   },
   "13756cd98568": {
-   "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES (6 de diciembre)",
+   "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
    "deporte": "BMX STREET",
    "evento": "RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
-   "fechas": "6 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -558,14 +571,23 @@
        "t": "Primero hay una bicicleteada de 7,5km por la ciudad y después la competencia de 14 a 18hs en el parque. Dani Dhers y Gaby Chaves hacen exhibición"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo el sábado 6/12. Faltan los resultados de los argentinos"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "07f7a78c"
    ],
    "id": "13756cd98568",
-   "version": "d2d389f934",
+   "version": "2705cf9527",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08",
    "visto": "2026-12-08"
   },
   "18966b3a208e": {
@@ -1677,6 +1699,44 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-02",
    "visto": "2026-12-06"
+  },
+  "41737440771b": {
+   "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
+   "deporte": "BEACH TENIS",
+   "evento": "MUNDIAL EN BRASILIA, BRASIL",
+   "fechas": "8 al 13 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/",
+       "href": "https://www.world.tennis/en/tournament/beach-tennis-world-cup-2026/bra/2026/b-tc1-bra-01a-2026/draws-and-results/"
+      },
+      {
+       "t": " (Cuadros y resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El equipo argentino está conformado por Carla Sangermano (@carla_sangermano), Catalina Fontiveros (@catafontiveros), Ivan Olichowski (@ivanolichowski) y Facundo Gallini (@facu.gallini)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "bb0dbb6d"
+   ],
+   "id": "41737440771b",
+   "version": "85e11cd046",
+   "publicado_en_doc": false,
+   "visto": "2026-12-08"
   },
   "42f3e9688119": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
@@ -3762,6 +3822,218 @@
    "terminado_desde": "2026-12-03",
    "visto": "2026-12-07"
   },
+  "80d2e8d9badb": {
+   "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL (7 al 12 de diciembre)",
+   "deporte": "HANDBALL",
+   "evento": "SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
+   "fechas": "7 al 12 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/",
+       "href": "https://handballargentina.org/cah/2026/11/derrota-de-la-garra-con-portugal-en-el-cierre-del-tie/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Garra llega después del Torneo Internacional de España (1 triunfo y 2 derrotas)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/12/sur-centro-adulto-femenino-mariana-brasil-2026/",
+       "href": "https://handballargentina.org/cah/2026/12/sur-centro-adulto-femenino-mariana-brasil-2026/"
+      },
+      {
+       "t": " (Convocadas)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fecha 1 vs Nicaragua (lunes 7/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/",
+       "href": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 57-6 a Nicaragua (27-3 en el 1° tiempo). Goleadoras: Lucía Dalle Crode (8), Macarena Sans (6) y Micaela Casasola (6)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fecha 2 vs Chile el martes 8/12 a las 18hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Agenda",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lunes 7 - 17:50hs vs Nicaragua"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martes 8 - 17:50hs vs Chile"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 9 - 17:50hs vs Uruguay"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 10 - 17:50hs vs Guatemala"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 12 - 19:50hs vs Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Convocadas (18)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Arqueras: Candelaria Cuadrado (Rocasa – ESP) y Valentina Menucci (Le Havre – FRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Centrales: Carolina Bono (Sedalo) y Martina Romero (Málaga – ESP)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Extremos: Yamila Baggio (Ferro), Lucía Dalle Crode (Pozuelo – ESP), Martina Mazza (Morvedre – ESP) y Rosario Urban (Dijon – FRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Laterales: Mora Carballo (SAG Almirante Brown), Micaela Casasola (Beti-Onak – ESP), Malena Cavo (MKS Lubin – POL), Martina Lang (Beti-Onak – ESP), Luciana Martinellli (Pinheiros – BRA) y Macarena Sans (Beti-Onak – ESP)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pivots: Sol Azcune (Pozuelo – ESP), Giuliana Gavilán (Bera Bera – ESP), Carolina Luque (Sedalo) y Antonela Mena (Sedalo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cuerpo técnico: Mariano Muñoz (entrenador), Martín Duhau (asistente), Fernando García (entrenador de arqueros), Carla Pérez (kinesióloga) y Omar Camel (preparador físico)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: Fox Sports (todos los partidos de Argentina) "
+      },
+      {
+       "t": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/",
+       "href": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "1cb79b88"
+   ],
+   "id": "80d2e8d9badb",
+   "version": "b2ec079aff",
+   "publicado_en_doc": false,
+   "visto": "2026-12-08"
+  },
   "8404f3a7d334": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
    "deporte": "ESQUÍ ALPINO",
@@ -4196,6 +4468,280 @@
    "version": "2765fe5bbe",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
+   "visto": "2026-12-08"
+  },
+  "8d69d5a1af90": {
+   "titulo": "VELA - CAMPEONATO CENTRO Y SUDAMERICANO ILCA MASTER EN BÚZIOS, BRASIL",
+   "deporte": "VELA",
+   "evento": "CAMPEONATO CENTRO Y SUDAMERICANO ILCA MASTER EN BÚZIOS, BRASIL",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/ilcaargentina/",
+       "href": "https://www.instagram.com/ilcaargentina/"
+      },
+      {
+       "t": " (ILCA Argentina)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corrió del 3 al 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 7 - Master Apprentice",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Riquelme Antonetti ("
+      },
+      {
+       "t": "https://www.instagram.com/francoriquelmeantonetti/",
+       "href": "https://www.instagram.com/francoriquelmeantonetti/"
+      },
+      {
+       "t": ") logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " con 8 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 7 - Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lars Fauszleger fue 6° con 29 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sebastián Dávalos fue 7° con 30 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Master Apprentice",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sebastián Clua Dalessandro fue 6° con 23 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustín Solano fue 14° con 71 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Alemano fue 15° con 72 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Grand Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Eduardo Santambrogio fue 1° con 8 puntos y logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Luis Cerrato fue 4° con 21 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Adrián Pis fue 5° con 21 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hernán José Burde fue 8° con 38 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alejandro Capizzano fue 13° con 55 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Agnoletti fue 19° con 98 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Javier Geiman fue 21° con 104 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Luis Mirabelli fue 27° con 140 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Great Grand Master",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Edy Branz fue 10° con 41 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martín Ferreyra fue 16° con 72 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6 - Legend",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alberto Jorge Nago fue 20° con 102 puntos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "6538048e"
+   ],
+   "id": "8d69d5a1af90",
+   "version": "16ba258bf4",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08",
    "visto": "2026-12-08"
   },
   "9038d47b7240": {
@@ -4654,6 +5200,76 @@
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-08"
   },
+  "afff718287ee": {
+   "titulo": "GRAPPLING - ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
+   "deporte": "GRAPPLING",
+   "evento": "ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DglaqYbncRv/",
+       "href": "https://www.instagram.com/p/DglaqYbncRv/"
+      },
+      {
+       "t": " (Fotos)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo el sábado 5/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "170lb Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Wendler ("
+      },
+      {
+       "t": "https://www.instagram.com/nicolaswendler/",
+       "href": "https://www.instagram.com/nicolaswendler/"
+      },
+      {
+       "t": ") logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " después de ganarle a Collins (USA) en 4tos y caer en semis vs Reed Hall (USA). Además tuvo la finalización más rápida del torneo"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "88981410"
+   ],
+   "id": "afff718287ee",
+   "version": "43f09af99d",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08",
+   "visto": "2026-12-08"
+  },
   "b533ebd242c4": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
    "deporte": "FÚTBOL",
@@ -4701,6 +5317,44 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-04"
+  },
+  "b541ef70ea17": {
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS (7 al 10 de diciembre)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
+   "fechas": "7 al 10 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Tiziano Gravier, Nicole Begue y Nicolás Quintero en Descenso y Super-G"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8d28cda9"
+   ],
+   "id": "b541ef70ea17",
+   "version": "2ce408dda5",
+   "publicado_en_doc": false,
+   "visto": "2026-12-08"
   },
   "b606a38a8d28": {
    "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
@@ -5189,6 +5843,52 @@
    "version": "54b369559d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
+   "visto": "2026-12-08"
+  },
+  "b7eae01cc930": {
+   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "deporte": "BASEBALL5",
+   "evento": "COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
+   "fechas": "8 al 13 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
+       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es la tercera edición y la primera vez que compite Argentina. Está en el Grupo B con Francia, Kenia y Tailandia"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodríguez y Luca Annovazzi"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "de6eeb9d"
+   ],
+   "id": "b7eae01cc930",
+   "version": "2f1ab146ad",
+   "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
   "bf77771022ad": {
@@ -5688,11 +6388,11 @@
    "visto": "2026-12-08"
   },
   "da9041c32bff": {
-   "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
+   "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
    "deporte": "FÚTBOL",
    "evento": "MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
-   "fechas": "19 de noviembre al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -5918,7 +6618,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos vs España el lunes 7/12 a las 13hs",
+       "t": "4tos vs España (lunes 7/12)",
        "b": true
       }
      ]
@@ -5944,6 +6644,26 @@
       },
       {
        "t": " (Plantel y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/futbol/como-salio-la-seleccion-argentina-sub-17-vs-espana-en-el-partido-del-mundial-2026-nid07122026/",
+       "href": "https://www.lanacion.com.ar/deportes/futbol/como-salio-la-seleccion-argentina-sub-17-vs-espana-en-el-partido-del-mundial-2026-nid07122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Empató 2-2 con España (Juan Cruz Policella en el 1° tiempo y Alan Alcaraz en el 2°; para España descontaron Guillermo Trujillano y Holmes Júnior sobre el final) y perdió 4-3 en los penales: quedó eliminado en 4tos. El arquero Guille Ponce les atajó los penales a Alex Cardozo y Tobías Goytía"
       }
      ]
     },
@@ -5977,9 +6697,14 @@
      ]
     }
    ],
+   "refs_panel": [
+    "66fc4283",
+    "6984ff28"
+   ],
    "id": "da9041c32bff",
-   "version": "285b2faecc",
+   "version": "25f6c2de5e",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08",
    "visto": "2026-12-08"
   },
   "daca2fda8556": {
