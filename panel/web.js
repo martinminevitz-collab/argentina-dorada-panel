@@ -24,7 +24,7 @@
     ["sticky", "Nota destacada de la portada (si hay varias marcadas, sale la más nueva)", "destacada"]];
   const CAMPOS = {
     notas: NOTA, entrevistas: NOTA, investigaciones: NOTA,
-    atletas: [["foto", "Foto (arrastrala para acomodarla en el perfil)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
+    atletas: [["foto", "Foto (arrastrala para acomodarla en el perfil)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_foto_zoom", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
       ["ad_especialidad", "Especialidad / disciplina", "texto"], ["ad_nacimiento", "Fecha de nacimiento", "fecha"], ["ad_ciudad", "Ciudad", "texto"],
       ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_otras_medallas", "Otras medallas y títulos (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
@@ -35,7 +35,7 @@
       ["ad_resultado", "Resultado", "texto"], ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas", "atletas"], ["ad_nota", "Nota relacionada", "nota"]],
   };
 
-  const est = { seccion: "notas", estado: "draft", buscar: "", edicion: "", competencia: "", pagina: 1, total: 0, items: [], cat: null, deportes: null, ediciones: null };
+  const est = { seccion: "notas", estado: "draft", buscar: "", deporte: "", edicion: "", competencia: "", pagina: 1, total: 0, items: [], cat: null, deportes: null, ediciones: null };
 
   function conexion() { try { return JSON.parse(localStorage.getItem(CLAVE)) || null; } catch { return null; } }
 
@@ -210,6 +210,7 @@
     // orden por fecha: más nuevas primero (por defecto) o más viejas primero
     q.set("orderby", "date"); q.set("order", est.orden === "asc" ? "asc" : "desc");
     if (est.buscar) q.set("search", est.buscar);
+    if (est.deporte && CAMPOS[est.seccion]?.some((c) => c[2] === "deporte")) q.set("deportes", est.deporte);
     if (s.categoria) q.set("categories", est.cat[s.categoria]?.id || 0);
     if (est.seccion === "medallas" && (est.edicion || est.competencia)) {
       q.set("ediciones[terms]", est.edicion || est.competencia);
@@ -253,6 +254,13 @@
     lista.append(cont);
     try {
       await apoyo();
+      // filtro por deporte (en las secciones que tienen deporte)
+      if (CAMPOS[est.seccion]?.some((c) => c[2] === "deporte") && est.deportes?.length) {
+        const sd = document.createElement("select"); sd.className = "w-filtro-deporte"; sd.setAttribute("aria-label", "Filtrar por deporte");
+        sd.innerHTML = `<option value="">Todos los deportes</option>` + est.deportes.map((d) => `<option value="${d.id}"${String(d.id) === String(est.deporte) ? " selected" : ""}>${esc(d.name)}</option>`).join("");
+        sd.onchange = () => { est.deporte = sd.value; est.pagina = 1; dibujar(lista); };
+        $("form", barra)?.append(sd);
+      }
       if (est.seccion === "medallas") {
         // Dos pasos: tipo de evento (Juegos Olímpicos, Paralímpicos…) y, al elegirlo, el año (edición).
         // Así no se confunden ediciones con el mismo nombre en dos competencias (Tokio 2020 olímpico y paralímpico).
@@ -804,18 +812,28 @@
   }
 
   // Foto del perfil: se arrastra para elegir qué parte se ve (meta ad_foto_pos = "X% Y%", la web la usa como object-position)
-  function acomodarFoto(label, pos) {
+  function acomodarFoto(label, pos, zoomGuardado) {
     const marco = label.querySelector(".w-foto");
     marco.classList.add("w-foto-perfil");
     const oculto = Object.assign(document.createElement("input"), { type: "hidden", name: "ad_foto_pos" });
     let [x, y] = (String(pos || "").match(/^(\d{1,3}(?:\.\d+)?)% (\d{1,3}(?:\.\d+)?)%$/) || [0, 50, 50]).slice(1).map(Number);
-    const pintar = () => { oculto.value = `${Math.round(x)}% ${Math.round(y)}%`; const img = marco.querySelector("img"); if (img) img.style.objectPosition = oculto.value; };
+    const ocZoom = Object.assign(document.createElement("input"), { type: "hidden", name: "ad_foto_zoom" });
+    let z = Math.min(3, Math.max(1, Number(zoomGuardado) || 1));
+    const pintar = () => { oculto.value = `${Math.round(x)}% ${Math.round(y)}%`; ocZoom.value = z > 1.001 ? z.toFixed(2) : "";
+      const img = marco.querySelector("img"); if (img) { img.style.objectPosition = oculto.value; img.style.transformOrigin = oculto.value; img.style.transform = z > 1.001 ? `scale(${z})` : ""; }
+      if (rango) { rango.value = z; rangoTxt.textContent = `${Math.round(z * 100)}%`; } };
+    const zoomCaja = document.createElement("div"); zoomCaja.className = "w-zoom-foto";
+    zoomCaja.innerHTML = `<span>🔍 Zoom</span><input type="range" min="1" max="3" step="0.05" aria-label="Zoom de la foto"><span class="w-zoom-txt"></span>`;
+    const rango = zoomCaja.querySelector("input"), rangoTxt = zoomCaja.querySelector(".w-zoom-txt");
+    rango.addEventListener("input", () => { z = Number(rango.value); pintar(); });
+    rango.addEventListener("click", (ev) => ev.stopPropagation());
     const centrar = Object.assign(document.createElement("button"), { type: "button", className: "w-centrar-foto", textContent: "⊕ Centrar" });
-    centrar.onclick = (ev) => { ev.preventDefault(); x = 50; y = 50; pintar(); };
-    marco.after(centrar); label.append(oculto);
+    centrar.onclick = (ev) => { ev.preventDefault(); x = 50; y = 50; z = 1; pintar(); };
+    centrar.textContent = "⊕ Centrar y sin zoom";
+    marco.after(zoomCaja, centrar); label.append(oculto, ocZoom);
     label.querySelector('input[type="file"]').addEventListener("change", (ev) => {
       const archivo = ev.target.files[0]; if (!archivo) return;
-      marco.innerHTML = `<img src="${URL.createObjectURL(archivo)}" alt="">`; x = 50; y = 50; pintar();
+      marco.innerHTML = `<img src="${URL.createObjectURL(archivo)}" alt="">`; x = 50; y = 50; z = 1; pintar();
     });
     let ini = null;
     marco.addEventListener("click", (ev) => ev.preventDefault()); // está dentro del <label>: que arrastrar no abra el selector de archivos
@@ -824,7 +842,7 @@
       if (!ini) return;
       const img = marco.querySelector("img"), r = marco.getBoundingClientRect();
       const esc = Math.max(r.width / (img.naturalWidth || r.width), r.height / (img.naturalHeight || r.height));
-      const sobraX = (img.naturalWidth || r.width) * esc - r.width, sobraY = (img.naturalHeight || r.height) * esc - r.height;
+      const sobraX = (img.naturalWidth || r.width) * esc * z - r.width, sobraY = (img.naturalHeight || r.height) * esc * z - r.height;
       if (sobraX > 1) x = Math.min(100, Math.max(0, ini.x - (ev.clientX - ini.px) / sobraX * 100));
       if (sobraY > 1) y = Math.min(100, Math.max(0, ini.y - (ev.clientY - ini.py) / sobraY * 100));
       pintar();
@@ -858,7 +876,7 @@
           label.querySelector(".w-foto").innerHTML = extras.sacarFoto ? `<span>Sin foto (se saca al guardar)</span>` : `<img src="${esc(mini)}" alt="">`;
           bSacar.textContent = extras.sacarFoto ? "↩ Dejar la foto" : "✕ Sacar foto"; };
         label.querySelector('input[type="file"]').addEventListener("change", () => { if (extras.sacarFoto) bSacar?.click(); });
-        if (campos.some((c) => c[2] === "fotopos")) acomodarFoto(label, it.meta?.ad_foto_pos);
+        if (campos.some((c) => c[2] === "fotopos")) acomodarFoto(label, it.meta?.ad_foto_pos, it.meta?.ad_foto_zoom);
         form.append(label); continue;
       }
       if (tipo === "fotopos") continue; // va dentro del campo Foto (input oculto)
@@ -988,7 +1006,7 @@
   }
 
   // Menú Web: elegir sección (lo usa el desplegable de pestañas).
-  function irA(seccion) { if (SECCIONES[seccion]) { est.seccion = seccion; est.pagina = 1; est.buscar = ""; } }
+  function irA(seccion) { if (SECCIONES[seccion]) { est.seccion = seccion; est.pagina = 1; est.buscar = ""; est.deporte = ""; } }
 
   // ---------- puente Doc → web (tanda 16) ----------
   // Una tarjeta de Redes (resultado publicable o evento de agenda) pasa a la web como BORRADOR de Resultado o Evento,

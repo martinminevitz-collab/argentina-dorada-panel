@@ -1870,8 +1870,8 @@ function cabeceraLA28() {
 }
 
 function dibujarClasif(lista) {
+  lista.append(formClasif(lista)); // el botón arriba de todo; la lista de clasificados queda al fondo
   lista.append(cabeceraLA28());
-  lista.append(formClasif(lista));
   const cs = listaClasif();
   if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay clasificados. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → 🎯 en un evento)."; lista.append(p); }
   const porJuegos = {};
@@ -2147,9 +2147,18 @@ function enFondo(fn) { estado.fondo = true; try { const r = fn(); if (r?.finally
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {});
-  // cuando se instala una versión nueva del panel, se recarga sola una vez
-  let recargado = false;
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (!recargado) { recargado = true; location.reload(); } });
+  // versión nueva del panel: ya no se recarga sola (cortaba lo que estabas cargando). Aparece un aviso con "Actualizar";
+  // si la pestaña está en segundo plano y no hay nada abierto a medio cargar, se actualiza al volver.
+  let avisado = false;
+  const ocupado = () => estado.tab === "graficas" || !!document.querySelector("form.crear, .w-editar, .acred-form, .g-editor, [contenteditable='true']:focus") || [...document.querySelectorAll("input, textarea")].some((el) => el.type !== "search" && el.type !== "hidden" && el.value && el.closest("form"));
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (avisado) return; avisado = true;
+    const bar = document.createElement("div"); bar.className = "aviso-version";
+    bar.innerHTML = `Hay una versión nueva del panel. <button type="button">Actualizar</button>`;
+    bar.querySelector("button").onclick = () => location.reload();
+    document.body.append(bar);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && !ocupado()) location.reload(); });
+  });
 }
 // la base compartida avisa cuando cambian los publicados (de este u otro dispositivo)
 // la base avisa la 1ª vez (con datos o null si no hay sesión): cuando llegaron las tres, se dibuja (ver cargar())
