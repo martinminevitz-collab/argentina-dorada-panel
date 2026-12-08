@@ -5,18 +5,18 @@
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   // DORADA / PLATEADA / BRONCE en mayúscula salen con el color de su medalla
-  const colorMed = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(CAMPE(?:Ó|O)N(?:ES|AS|A)?)(?![\wÁÉÍÓÚÑáéíóúñ])/g, '$1<span class="g-med-oro">$2</span>') // CAMPEÓN/CAMPEONA = dorado
-    .replace(/\b(DORAD[AO]S?|ORO)\b/g, '<span class="g-med-oro">$1</span>')
-    .replace(/\b(PLATEAD[AO]S?|PLATA)\b/g, '<span class="g-med-plata">$1</span>').replace(/\b(BRONCES?)\b/g, '<span class="g-med-bronce">$1</span>');
+  // Una sola pasada (antes eran varias y la 2ª pintaba el "oro" de class="g-med-oro" que había puesto la 1ª → se rompía el texto con CAMPEÓN)
+  const L = "\\wÁÉÍÓÚÑáéíóúñ";
+  const claseMed = (p) => /^campe|^dorad|^oro/i.test(p) ? "g-med-oro" : /^platead|^plata/i.test(p) ? "g-med-plata" : "g-med-bronce";
+  const pintaMed = (re) => (h) => h.replace(re, (m, pre, pal, i, todo) =>
+    /^plata$/i.test(pal) && /\bdel\s*$/i.test(todo.slice(0, i) + pre) ? m : `${pre}<span class="${claseMed(pal)}">${pal}</span>`); // "Mar del Plata" no se pinta
+  const colorMed = pintaMed(new RegExp(`(^|[^${L}])(CAMPE(?:Ó|O)N(?:ES|AS|A)?|DORAD[AO]S?|ORO|PLATEAD[AO]S?|PLATA|BRONCES?)(?![${L}])`, "g"));
   // solo récords de verdad (argentino, mundial, "nuevo récord"…), no el récord de grupos de esgrima
   const RE_REC = /((?:(?:nuevo|nueva|bati[oó]|rompi[oó]|super[oó]|igual[oó]|estableci[oó]|marc[oó])\s+(?:el\s+|un\s+|su\s+)?)r[eé]cords?|r[eé]cords?(?=\s+(?:argentin|nacional|sudamerican|panamerican|american|continental|mundial|ol[ií]mpic|paral[ií]mpic|personal|juvenil|junior|del campeonato|de los juegos|hist[oó]ric|de la competencia|del torneo|de pista|de campeonato)))/gi;
   const conRecord = (h) => h.replace(RE_REC, (w) => w.replace(/r[eé]cords?/i, (r) => `<b class="g-record">${/s$/i.test(r) ? "RÉCORDS" : "RÉCORD"}</b>`));
   const br = (s) => conRecord(colorMed(esc(s))).replace(/\n/g, "<br>");
   // títulos: también con minúsculas ("¡Medalla dorada!", "Oro para Argentina") y CAMPEÓN/CAMPEONA, en el color de su medalla
-  const colorMedTit = (h) => h.replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(campe(?:ó|o)n(?:es|as|a)?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
-    .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(dorad[ao]s?|oro)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-oro">$2</span>')
-    .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(platead[ao]s?|plata)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-plata">$2</span>')
-    .replace(/(^|[^\wÁÉÍÓÚÑáéíóúñ])(bronces?)(?![\wÁÉÍÓÚÑáéíóúñ])/gi, '$1<span class="g-med-bronce">$2</span>');
+  const colorMedTit = pintaMed(new RegExp(`(^|[^${L}])(campe(?:ó|o)n(?:es|as|a)?|dorad[ao]s?|oro|platead[ao]s?|plata|bronces?)(?![${L}])`, "gi"));
   const tit = (s) => conRecord(colorMedTit(esc(s))).replace(/\n/g, "<br>");
   const TAM = { feed: [1080, 1350], story: [1080, 1920] };
   const LIBRERIA = "https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js";
