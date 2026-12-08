@@ -741,6 +741,24 @@
     const out = [];
     for (const f of frasesBio(html)) {
       if (/Juegos (Ol[ií]mpicos|Paral[ií]mpicos|Panamericanos|Parapanamericanos|Suramericanos|Sudamericanos|Odesur|Mundiales|de la Juventud|Bolivarianos)|\b(Tokio|R[ií]o|Londres|Par[ií]s|Pek[ií]n|Beijing|Atenas|Lima|Santiago|Toronto|Guadalajara) (19|20)\d{2}\b/i.test(f)) continue;
+      // Formato de AD: "<Evento> de <Ciudad> (<País>) en <año>: Medalla DORADA en <prueba> y medalla de BRONCE en <prueba>." → una fila por medalla
+      const cab = f.includes(":") ? f.slice(0, f.indexOf(":")).replace(/^[-•*–]\s*/, "") : "";
+      const lugar = cab.match(/^(.*?)\s+(?:de|en)\s+([A-ZÁÉÍÓÚÑ][^()]*?)\s*\(([^)]+)\)/);
+      const anioCab = cab.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+      const evCab = lugar ? lugar[1].trim() : cab.replace(/\s+(en\s+)?(19|20)\d{2}\b.*$/, "").trim();
+      const sedeCab = lugar ? `${lugar[2].trim()}, ${lugar[3].trim()}` : "";
+      const RE_MED = /medalla\s+(?:de\s+)?(oro|dorada|plata|plateada|bronce)(?:\s+en\s+(.+?))?(?=\s+y\s+(?:la\s+)?medalla|\s*[,;.]|$)/gi;
+      const meds = [...(cab ? f.slice(f.indexOf(":") + 1) : f).matchAll(RE_MED)];
+      if (meds.length && (cab || meds.length > 1)) {
+        const hallado = (cab || f).match(EVENTO)?.[0] || "";
+        const evento = evCab || hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").trim() || f.slice(0, 80);
+        const anio = anioCab || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+        for (const m of meds) {
+          const metal = { oro: "oro", dorada: "oro", plata: "plata", plateada: "plata", bronce: "bronce" }[m[1].toLowerCase()];
+          out.push({ metal, evento, anio, sede: sedeCab, prueba: (m[2] || "").trim(), fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
+        }
+        continue;
+      }
       let metal = "";
       if (/medalla de (oro|plata|bronce)|\b(oro|bronce|dorada)\b|(?<!del )\bplata\b/i.test(f)) metal = (f.match(/\b(oro|dorada|plata|bronce)\b/i)?.[1] || "oro").toLowerCase().replace("dorada", "oro");
       else if (/\b(campe[oó]n|campeona|bicampe[oó]n|tricampe[oó]n|conquist[oó]|gan[oó] (?:el|la|los|su)? ?(?:t[ií]tulo|torneo|copa|abierto|campeonato)|t[ií]tulos?)\b/i.test(f) && !/\bsub-?campe/i.test(f)) metal = "titulo";
@@ -749,7 +767,8 @@
       const hallado = f.match(EVENTO)?.[0] || "";
       const ev = hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").replace(/\s+(con|tras|donde|y|en la|en el|al vencer|ante|frente)\s.*$/i, "").trim();
       const anio = hallado.match(/\b(19|20)\d{2}\b/)?.[0] || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
-      out.push({ metal, evento: ev || f.slice(0, 80), anio, sede: "", prueba: "", fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
+      const prueba = (f.match(/medalla\s+(?:de\s+)?(?:oro|dorada|plata|plateada|bronce)\s+en\s+(.+?)(?=\s*[,;.]|$)/i)?.[1] || "").trim();
+      out.push({ metal, evento: evCab || ev || f.slice(0, 80), anio: anioCab || anio, sede: sedeCab, prueba: /juegos|campeonato|mundial|copa/i.test(prueba) ? "" : prueba, fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
     }
     return out;
   }
