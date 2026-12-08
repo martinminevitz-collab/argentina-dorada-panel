@@ -1,5 +1,33 @@
 [
  {
+  "id": "8be6e4b30839",
+  "titulo": "Los Pumas despiden al “Gato” Handley, todo un referente",
+  "resumen": "Los Pumas despiden al “Gato” Handley, todo un referente Diario El Día de La Plata",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckNkc3FhNXVURmRZaG10c2Y4TG9jMnBVMl9jc1FzUWM0NTlxczhOZEVQU3AyM3VJc0I5NEVnNXVHNjRTZkNIYVF5NnVDNzNlVWRwSEtXdHprLU1LbU9Nejd1Y3hzTVE3a2FTS1BJV20wYndocWtoRmJ4WXExOU5iTDZpUzVHTUw1WWx2bU5UdDFjc0ZOY3pCdUJKQk1wWHU4UnlsYjdR?oc=5",
+  "fuente": "Diario El Día de La Plata",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-08T06:57+00:00",
+  "encontrado": "2026-12-08T04:45-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "febc97d04aaf",
+  "titulo": "Beltranense campeón Argentino de Beach Voley",
+  "resumen": "Beltranense campeón Argentino de Beach Voley Hoy Valle Medio",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHBuVkhra1VUaVVVRWJ2Q2NwekEwUWkwM3REZjlsWG5PTGZlT3ZpR1Y2X1hKbmZtdW9ia0dNTlM5U09QRXhuY08tUzVPTXNqM283RDlCMG1fLVpyakFXUjQtT3JyN2NkNWdsVGlQeEtjWjhpTGZmZHhxLVNXbnNFMmxPLXptQTFiQW4wQmF3?oc=5",
+  "fuente": "Hoy Valle Medio",
+  "deporte": "Beach voley",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-08T04:57+00:00",
+  "encontrado": "2026-12-08T04:42-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "74593e2c76a5",
   "titulo": "Juan Estévez y Lucio Ratti definirán al campeón de la primera Next Gen Argentina",
   "resumen": "Juan Estévez y Lucio Ratti definirán al campeón de la primera Next Gen Argentina Infobae",
@@ -252,6 +280,20 @@
   "noticia": false
  },
  {
+  "id": "74f3a5d7fa52",
+  "titulo": "Con dos tucumanos en los seleccionados argentinos, comienza la Pro League en Córdoba",
+  "resumen": "Con dos tucumanos en los seleccionados argentinos, comienza la Pro League en Córdoba Tendencia de Noticias",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmVwRU12VVp5bTlGdVdxcHpjbXRJN1gwSms0MG9NaXBlYk1IVFhyeGVwUV9TSnB3SVVGUjdDM3ZfM0p5MHVEVlVicmNOTVhEZW1LSEdBLU5VSUY3cE9seTNUb3hxZ3NqNThod0J1S0RXUEdCOVlla0dDSWRMWnpZcnBzMnZlREk0YVhMdzZnM3FMR1Fob0dmM3BNNlpDcjFnb1dPNnVPdVA2c2NWUnZpem5FY1pJR3lZTGtNOTNmUVdRV0ZDa1E?oc=5",
+  "fuente": "Tendencia de Noticias",
+  "deporte": "Hockey",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-07T14:19+00:00",
+  "encontrado": "2026-12-08T04:43-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "ba5622985056",
   "titulo": "Murió Ricardo Handley, histórico exjugador de Los Pumas y dirigente del rugby argentino",
   "resumen": "Murió Ricardo Handley, histórico exjugador de Los Pumas y dirigente del rugby argentino ESPN Argentina",
@@ -374,6 +416,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-06T20:26+00:00",
   "encontrado": "2026-12-08T01:29-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "44b0baf36aaa",
+  "titulo": "Los Pumas 7s van por su primer título de la temporada tras superar a Francia",
+  "resumen": "Los Pumas 7s van por su primer título de la temporada tras superar a Francia https://www.lapapa.com.ar/",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3IyN1lIRFBna1JyTm8tWkRPYXFqU3ktWjZfcENpbmhUV3R2enA1RlEtSjgtaDI2QU1ZV1ROWmZRU3ExMHpzbDN0cnFlR0VGWTkxb3FNOE5Mek1JT0ZNdlJvdldZbGlSS293a2tnaU5ZUzhFUFhTV1czNm9uVzAzOUFoNV9wVzA4cHZyYkdFUUNUQ25Td2xleTZvcWxsY2lmd2xPSzJqcUNYVjVEaFE?oc=5",
+  "fuente": "https://www.lapapa.com.ar/",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-06T14:46+00:00",
+  "encontrado": "2026-12-08T04:44-03:00",
   "bot": "resultados",
   "noticia": false
  },
