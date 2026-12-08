@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-12-08T04:46-03:00",
-  "nuevos": 4,
-  "resultado": 1,
-  "agenda": 1,
-  "otro": 2,
-  "noticias": 0,
+  "cuando": "2026-12-08T18:30-03:00",
+  "nuevos": 49,
+  "resultado": 12,
+  "agenda": 3,
+  "otro": 34,
+  "noticias": 2,
   "en_buenos_aires": 0,
-  "revisadas": 3015,
-  "viejas": 356,
-  "no_argentinas": 758,
-  "excluidas": 29,
-  "repetidas": 415,
+  "revisadas": 3042,
+  "viejas": 362,
+  "no_argentinas": 791,
+  "excluidas": 31,
+  "repetidas": 314,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -29,7 +29,6 @@
    "olympics.com",
    "allsportdb.com",
    "totallympics.com",
-   "fih.hockey",
    "infinity.worldskate.org",
    "hyroxargentina.com",
    "uww.org",
@@ -41,10 +40,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 295
+  "segundos": 308
  },
  "doc": {
-  "cuando": "2026-12-08T15:12-03:00",
+  "cuando": "2026-12-08T18:30-03:00",
   "ok": true,
   "eventos": 54,
   "publicable": 20,
