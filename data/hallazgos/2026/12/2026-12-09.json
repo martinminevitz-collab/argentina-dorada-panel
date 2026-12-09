@@ -1,5 +1,33 @@
 [
  {
+  "id": "a5c25047030c",
+  "titulo": "Un tucumano de 12 años ganó una medalla de bronce para Argentina en el Panamericano de Judo",
+  "resumen": "Un tucumano de 12 años ganó una medalla de bronce para Argentina en el Panamericano de Judo tucumandigital.com.ar",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPXzMwam1leUMxTEJDck5UNzJnYnVkT2JIZUJSdjFBb1pVbUx2cW00dF9oeHpzT3RCMmlMX2Q1REYxWkpZSUV3dHZEZF83TUtlSncwa3lRc245bWNMcUI1d3c1TUVPM1RTSFViRkRqUl9GZUtCUndJM3ItajVGLUt2UUVqOXQ5RjhtZmFZMkRpenFmbDBhM3c0UGlxLWNnci1jaDFBNEdmYml4WEtua0UtcGx4YW4tUWxmMk9ZUWtKb3lSeV9CMEV6RXlNNkU5dw?oc=5",
+  "fuente": "tucumandigital.com.ar",
+  "deporte": "Judo",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-09T04:46+00:00",
+  "encontrado": "2026-12-09T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "34f7ec29d47f",
+  "titulo": "Agostina Hein hizo historia: ganó el bronce en Beijing y devolvió a la natación argentina al podio mundial tras 20 años",
+  "resumen": "Agostina Hein hizo historia: ganó el bronce en Beijing y devolvió a la natación argentina al podio mundial tras 20 años Radio y Televisión Riojana",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTTgwZjQ5TXRWS0RsVXczaXZkUFpHSWFJVmtVeDBGV2FMeUdjTW1iMy1vOFd4WHdLekRwVnBPenpCZ0pGbUtZeXpRZnMzNjhEMVBzVlFYWk5URUdrY00tSkVzWHo5RXp6RDZtOENCSkRQMFJ4djVRZExFRVBteUFMbmN0T2Q5WVhYM2d1ODhyd0g3UEY5WVV4eUNvWFhCZURmRU5NaVJuZk8weXNXUDVWcUZBbGdFcU92LWVyN1gzRjV4bC1zYkRxQnlvVF96QmN0Y3ZYWHdqQjhuZHBvUTIxMWh4aFZCUU9TWkpZMURHU2JqWmRKRHEzZE1vQ3FoYVU?oc=5",
+  "fuente": "Radio y Televisión Riojana",
+  "deporte": "Natacion",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-09T04:06+00:00",
+  "encontrado": "2026-12-09T03:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "60d9e2c5eef3",
   "titulo": "Los Leones ponen primera ante Francia",
   "resumen": "Los Leones ponen primera ante Francia El Esquiu",
@@ -10,6 +38,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-09T03:00+00:00",
   "encontrado": "2026-12-09T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "bfb5d9a3f16e",
+  "titulo": "Fuentes: Michigan mantiene charla inicial con Jake Dickert, coach de Wake Forest",
+  "resumen": "Fuentes: Michigan mantiene charla inicial con Jake Dickert, coach de Wake Forest ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczhrT3h6WEUybThYNzRfUm91d3JPeGFMeU93NUJBQVJLSk44UmhYaXpwOXJkbjY5QjQ4bFNEVkZ2YW9JMC11UkRLc3dUUTZEa1U5Z1R3VGp4ZlFCYlVVTkx2UkMxOWlFRkQyTkhXYWUxVmh4X1FzOGRjRU1xa0lKLWQ5b2NJN2ZuVV9QdXEyQ293di1qYWtobDhzZC1XaWxTNkN5YkcwU2tlS01TTUVKQmZYc3lGZXdrOFBNWWtn?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-09T01:45+00:00",
+  "encontrado": "2026-12-09T03:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -224,6 +266,20 @@
   "noticia": false
  },
  {
+  "id": "02bc44b48d67",
+  "titulo": "Planta química argentina que contaminó el Atlántico no tenía barreras permanentes",
+  "resumen": "Planta química argentina que contaminó el Atlántico no tenía barreras permanentes ABC Color",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTElsWWFHdXFfTy0wZW1zRkV5UUVCN05nalBsWU15SUFSVHlROEhvTklNdzQ1MV9ENmRWYjFfQ1VERTd4dkFDaWZ6eFVNQlJ6b1hSV3lBUWdBaHFfVGphR0g3WDNLbXZKc1pJMXhiX3FOM1NoLTNmVFo0Rmg3YU1IVW50Y2RCSDA1YTY2RHJNakdLU3RHaXlTU1VyVENONkZVZ3AxaDE2UzRCVmFZckFBUXZPbVpURVk4U2gzaG0xd0haYWJ5SjYtNTRtcndHUQ?oc=5",
+  "fuente": "ABC Color",
+  "deporte": "Tenis de mesa",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-08T21:45+00:00",
+  "encontrado": "2026-12-09T03:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "064f977cd4cc",
   "titulo": "Argentina se impuso 4-0 a Chile en el debut del Sudamericano",
   "resumen": "Argentina se impuso 4-0 a Chile en el debut del Sudamericano AFA",
@@ -402,6 +458,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-08T10:15+00:00",
   "encontrado": "2026-12-09T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a1b8ecbdcd4b",
+  "titulo": "El punzante comentario de un periodista español tras la derrota de Argentina en el Mundial Sub 17: “¿Qué dirán ahora?”",
+  "resumen": "El punzante comentario de un periodista español tras la derrota de Argentina en el Mundial Sub 17: “¿Qué dirán ahora?” airederadioweb.com.ar",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZHFkcU1xSzJPd1RWNVZsNkN3MTFOYmZJX3QwNVZTU2JzcjI3R1M4aUFnNDRxOUI4TkZKaWctZ2t5WDdpMWQ0bjFYVG5MZ2Z4U0NoZG9Ud2thTEpKdTQ1YUM3TVBCLWoxcUo0TmZvV3JlanBNdWpYRml6bFNZSXBsZlJoOUhyTmN4ZFFOZkdtaDZEZ3ByTDVOWWhXUWkxb2o5c1lmY3ZvUXotcWFybDdhVC1jT2F1SGZjYnNnWDZRQkh0UVJWYXFYelUxRV94SXk5T3IzdzlXQlZXcUhCTDN0TEhWZ0pqUmpZ?oc=5",
+  "fuente": "airederadioweb.com.ar",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-08T02:48+00:00",
+  "encontrado": "2026-12-09T03:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
