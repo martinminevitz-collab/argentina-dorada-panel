@@ -1152,6 +1152,9 @@ function sinPrevias(e) {
     return false;
   });
 }
+// copy para una gráfica hecha de cero (Gráficas → "✍️ Armar copy"): mismas reglas que el de los eventos (@, emojis, hashtags, tope 2200)
+window.copyLibre = ({ deporte = "", torneo = "", lineas = [] }) => textoIG({ deporte: nombreDeporte(deporte), evento: torneo || deporte || "Argentina Dorada", titulo: torneo,
+  bloques: lineas.map((t) => ({ tipo: "texto", partes: [{ t, b: /DORAD|PLATEAD|BRONCE|CAMPE[OÓ]N|R[EÉ]CORD/i.test(t) }] })) });
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
   e = { ...e, bloques: sinPrevias(e) };
   const lineas = [];

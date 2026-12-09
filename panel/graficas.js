@@ -185,6 +185,30 @@
   function guardar() {
     try { localStorage.setItem("ad-grafica", JSON.stringify({ ...G, paginas: G.paginas.map((p) => ({ ...p, foto: { ...p.foto, src: "", video: "" } })) })); } catch {}
   }
+  // texto del posteo: el que vino del evento o el armado desde la gráfica (cuando se empieza de cero)
+  const txtIG = () => G.origen?.textoIG || G.copyLibre || "";
+  const setTxtIG = (v) => { if (G.origen?.textoIG) G.origen.textoIG = v; else G.copyLibre = v; };
+  // arma el copy con lo escrito en las plantillas: deporte y torneo como cabecera, el resto de los textos como líneas
+  function copyDeGrafica() {
+    let deporte = "", torneo = "";
+    const lineas = [], vistos = new Set();
+    const sumar = (l) => { l = l.replace(/\s*\|\s*/g, " · ").trim(); if (l && !vistos.has(l.toLowerCase())) { vistos.add(l.toLowerCase()); lineas.push(l); } };
+    const MED = { oro: "Medalla DORADA", plata: "Medalla PLATEADA", bronce: "Medalla de BRONCE" };
+    // los textos de ejemplo que trae la plantilla (si no los cambiaron) no van al copy
+    const ejemplo = new Set();
+    try { for (const q of nuevo(G.plantilla).paginas) for (const v of Object.values(q.datos || {})) if (typeof v === "string" && v.trim()) ejemplo.add(v.trim()); } catch {}
+    for (const p of G.paginas) {
+      for (const c of TIPOS[p.tipo]?.campos || []) {
+        const k = typeof c === "string" ? c : c.k, v = String(p.datos?.[k] ?? "").trim();
+        if (!v || ejemplo.has(v) || ["credito", "tam", "fondo", "acento", "foto"].includes(k)) continue;
+        if (k === "deporte") { deporte ||= v; continue; }
+        if (k === "torneo" || k === "evento") { torneo ||= v; continue; }
+        if (typeof c === "object" && c.opciones) { if (k === "medalla" && MED[v]) sumar(MED[v]); continue; }
+        v.split("\n").forEach(sumar);
+      }
+    }
+    return window.copyLibre ? window.copyLibre({ deporte, torneo, lineas }) : [deporte && torneo ? `🇦🇷 ${deporte.toUpperCase()} | ${torneo.toUpperCase()}` : "", "", ...lineas].join("\n").trim();
+  }
   const formato = () => TIPOS[G.paginas[0].tipo].formato;
 
   // ---------- dibujo de cada página (tamaño real: 1080 de ancho) ----------
@@ -387,6 +411,10 @@
       ${G.origen ? `<details class="g-ref" open><summary>📄 Referencia: texto del posteo y datos del resultado</summary>
         <div class="g-ref-cajas">${G.origen.textoIG ? `<label>Texto del posteo (lo podés editar; se copia con "📋 Copiar texto para IG")<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.origen.textoIG.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
         <div><b>Datos del resultado</b><div class="g-ref-datos">${(G.origen.bloques || []).map((b) => { const t = limpio(b.partes || []); return !t ? "" : b.tipo === "sub" ? `<h4>${esc(t)}</h4>` : `<p>${br(t)}</p>`; }).join("") || "<p>—</p>"}</div></div></div></details>` : ""}
+      ${!G.origen?.textoIG ? `<details class="g-ref" open><summary>✍️ Texto del posteo</summary>
+        <div class="g-ref-cajas">${G.copyLibre ? `<label>Texto del posteo (armado con lo que escribiste en la gráfica; lo podés editar)<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.copyLibre.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
+        <div><button class="g-armar-copy">${G.copyLibre ? "↻ Volver a armar con la gráfica" : "✍️ Armar copy con la gráfica"}</button>
+        <p class="ayuda">Usa el deporte, el torneo y los textos de todas las páginas, con los @ de la planilla de etiquetas y los hashtags.</p></div></div></details>` : ""}
       <div class="g-trabajo"><div class="g-vista"></div><div class="g-campos"></div></div>
       <div class="g-acciones">${navigator.canShare ? `<button class="g-compartir principal">📲 Publicar (Instagram, X, WhatsApp…)</button>` : ""}
         <span class="g-bajar-grupo"><button class="g-bajar ${navigator.canShare ? "" : "principal"}">⬇ Descargar ▾</button>
@@ -395,7 +423,7 @@
         <span class="g-video-grupo"><button class="g-video">🎬 Video animado (página ${num(G.sel)})</button>
         <select class="g-entrada" aria-label="Cómo entran los textos">${[["mezcla", "Títulos del costado, resto de abajo"], ["abajo", "Todo desde abajo"], ["costado", "Todo desde el costado"]]
           .map(([v, t]) => `<option value="${v}" ${v === ENTRADA ? "selected" : ""}>${t}</option>`).join("")}</select></span>
-        ${G.origen?.textoIG ? `<button class="g-copiar-ig">📋 Copiar texto para IG</button>` : ""}
+        ${txtIG() ? `<button class="g-copiar-ig">📋 Copiar texto para IG</button>` : ""}
         ${window.Base?.activa?.() && window.Programar ? `<button class="g-programar">📅 Programar en IG</button>` : ""}
         <button class="g-reset">Volver a la plantilla</button></div>
       <p class="ayuda">🎬 Video animado: al terminar de grabar aparece abajo para verlo, descargarlo o publicarlo (en "Descargar" podés bajar todas o una sola página; las páginas con video se bajan como video). Los textos entran de a uno sobre la foto (o sobre el video, si subiste uno). Al terminar la animación queda 5 segundos quieta para que se pueda leer. Con video dura lo que dure el video (hasta 20 s). Se arma en el momento: no cierres la pantalla mientras graba.</p>
@@ -428,13 +456,17 @@
     const areaIG = raiz.querySelector(".g-ref-ig");
     const cuentaIG = () => { const c = areaIG?.parentElement.querySelector(".g-ig-cuenta"); if (c && areaIG) { c.textContent = `${areaIG.value.length} / 2200 (máximo de Instagram)`; c.classList.toggle("lleno", areaIG.value.length >= 2100); } };
     cuentaIG();
-    areaIG?.addEventListener("input", () => { G.origen.textoIG = areaIG.value; guardar(); cuentaIG(); });
+    areaIG?.addEventListener("input", () => { setTxtIG(areaIG.value); guardar(); cuentaIG(); });
+    raiz.querySelector(".g-armar-copy")?.addEventListener("click", () => {
+      if (G.copyLibre && !confirm("¿Volver a armar el texto? Se pierde lo que le cambiaste a mano.")) return;
+      G.copyLibre = copyDeGrafica(); guardar(); armar();
+    });
     raiz.querySelector(".g-copiar-ig")?.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(G.origen.textoIG); alertar("Texto copiado para Instagram"); } catch { alertar("No se pudo copiar"); }
+      try { await navigator.clipboard.writeText(txtIG()); alertar("Texto copiado para Instagram"); } catch { alertar("No se pudo copiar"); }
     });
     raiz.querySelector(".g-programar")?.addEventListener("click", async (ev) => {
       const archivos = await descargar(false, null, { soloArmar: true, boton: ev.currentTarget });
-      if (archivos?.length) window.Programar.abrir({ archivos, formato: TIPOS[G.paginas[0].tipo].formato, texto: G.origen?.textoIG || "" });
+      if (archivos?.length) window.Programar.abrir({ archivos, formato: TIPOS[G.paginas[0].tipo].formato, texto: txtIG() });
     });
     raiz.querySelector(".g-reset").onclick = () => { G = G.origen ? armarDesde(G.origen, G.plantilla) : nuevo(G.plantilla); guardar(); armar(); };
     raiz.querySelectorAll(".g-mini").forEach((m) => ajustar(m.querySelector(".g-pagina"), G.paginas[Number(m.dataset.i)]));
@@ -860,7 +892,7 @@
       ${ext === "webm" ? `<p class="ayuda">Salió en WebM: si Instagram no lo toma, armalo desde el celu (ahí sale en MP4).</p>` : ""}`;
     caja.querySelector(".v-compartir")?.addEventListener("click", () => navigator.share({ files: [archivo] }).catch(() => {}));
     caja.querySelector(".v-cerrar").onclick = () => caja.remove();
-    caja.querySelector(".v-programar")?.addEventListener("click", () => window.Programar.abrir({ archivos: [archivo], formato: TIPOS[G.paginas[0].tipo].formato, texto: G.origen?.textoIG || "" }));
+    caja.querySelector(".v-programar")?.addEventListener("click", () => window.Programar.abrir({ archivos: [archivo], formato: TIPOS[G.paginas[0].tipo].formato, texto: txtIG() }));
     raiz.querySelector(".g-acciones").after(caja);
     caja.scrollIntoView({ behavior: "smooth", block: "center" });
   }
