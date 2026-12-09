@@ -163,7 +163,13 @@ const SIGLAS = new Set(["BMX", "MMA", "ATP", "WTA", "HYROX", "3X3", "F1", "UCI",
 const SINONIMO = { "flag football": "flag fútbol", "basquetbol": "básquet", "basquet 3x3": "básquet 3x3", "voleibol": "vóley", "voley playa": "beach vóley",
   "futbol de playa": "fútbol playa", "softball": "sóftbol", "baseball": "béisbol", "equitacion": "equitación",
   "gimnasia en trampolin": "gimnasia trampolín", "orientatlon": "orientación", "rugby y rugby 7s": "rugby",
-  "rugby seven": "rugby 7s", "rugby sevens": "rugby 7s", "rugby 7": "rugby 7s", "seven": "rugby 7s", "sevens": "rugby 7s", "skatebording": "skate", "skateboarding": "skate" };
+  "rugby seven": "rugby 7s", "rugby sevens": "rugby 7s", "rugby 7": "rugby 7s", "seven": "rugby 7s", "sevens": "rugby 7s", "skatebording": "skate", "skateboarding": "skate",
+  // repetidos que aparecían dos veces (09/12): el general "Gimnasia" pasa a Gimnasia artística (la más común)
+  "gimnasia": "gimnasia artística", "gimnasia aristica": "gimnasia artística", "gimnasia artistica": "gimnasia artística", "gimnasia ritmica": "gimnasia rítmica",
+  "rugby 7's": "rugby 7s", "rugby7": "rugby 7s", "rugby 7 s": "rugby 7s", "seven de rugby": "rugby 7s",
+  "natacion adaptada": "para natación", "esqui alpino": "esquí alpino", "esqui cross country": "esquí cross country", "softbol": "sóftbol",
+  "flag futbol": "flag fútbol", "futbol de talla baja": "fútbol talla baja", "futbol talla baja": "fútbol talla baja", "ecuestre": "equitación", "para ecuestre": "para equitación",
+  "beach volley": "beach vóley", "voley de playa": "beach vóley", "basquet 3 x 3": "básquet 3x3" };
 function nombreDeporte(d) {
   let t = conTilde(String(d || "").trim().replace(/\s+/g, " ")).toLowerCase();
   t = SINONIMO[sinTildes(t)] || t;
@@ -180,7 +186,11 @@ const DEPORTES_BASE = ["Atletismo", "Bádminton", "Básquet", "Básquet 3x3", "B
   "Esquí alpino", "Esquí cross country", "Snowboard", "Biatlón", "Patinaje artístico sobre hielo", "Hockey sobre hielo", "Curling",
   "Boccia", "Goalball", "Fútbol para ciegos", "Básquet en silla de ruedas", "Tenis adaptado", "Tenis de mesa adaptado", "Natación adaptada",
   "Atletismo adaptado", "Para powerlifting", "Rugby en silla de ruedas", "Vóley sentado", "Para ciclismo", "Para triatlón", "Para canotaje", "Para remo"];
-function listaDeportes() { return [...new Set([...DEPORTES_BASE, ...estado.eventos.map((e) => e.deporte), ...estado.noticias.map((n) => n.deporte)].filter(Boolean).map(nombreDeporte))].sort((a, b) => a.localeCompare(b, "es")); }
+function listaDeportes() {
+  const m = new Map(); // clave sin tildes ni mayúsculas → un solo nombre (el de la lista base si está)
+  for (const d of [...DEPORTES_BASE, ...estado.eventos.map((e) => e.deporte), ...estado.noticias.map((n) => n.deporte)].filter(Boolean).map(nombreDeporte)) { const k = sinTildes(d.toLowerCase()); if (!m.has(k)) m.set(k, d); }
+  return [...m.values()].sort((a, b) => a.localeCompare(b, "es"));
+}
 
 function llenarDeportes() {
   const sel = $("#deporte"), actual = sel.value;
@@ -785,7 +795,7 @@ function tarjetaEvento(e, tpl) {
   else configurarPublicado(t.querySelector(".publicado"), t, e);
   t.querySelector(".copiar").onclick = () => copiarEvento(e);
   if (e.seccion === "resultados" && window.Graficas) {
-    const g = boton("🎨 Gráfica", () => { Graficas.desdeEvento(e, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
+    const g = boton("🎨 Gráfica", () => { Graficas.desdeEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
     t.querySelector(".pie").insertBefore(g, t.querySelector(".pie .publicado"));
   }
   // Puente a la web (tanda 16): resultados listos para publicar y eventos de agenda → borrador en la web.
@@ -1130,7 +1140,20 @@ function limiteIG(txt) {
   let out = vivos.map((x) => x.l).join("\n").replace(/\n{3,}/g, "\n\n");
   return out.length > TOPE_IG ? out.slice(0, TOPE_IG - 1).replace(/\s+\S*$/, "") + "…" : out;
 }
+// Evento PUBLICABLE (terminado): fuera las líneas de "previa" que dejó el Doc mientras se jugaba ("Compiten…", "X e Y arrancan en semis",
+// "juega mañana") y los subtítulos que quedan vacíos. Así el copy y la gráfica muestran solo los resultados.
+const RE_PREVIA = /^(compiten?|participan?|debutan?|arrancan?|juegan?|jugar[aá]n?|competir[aá]n?|estar[aá]n?|se presentan?|van? a |correr[aá]n?|disputar[aá]n?|pr[oó]xim[oa]s? (partido|ronda|serie|fecha)|se juegan?)\b|\barrancan? (en|desde) (la |las |los )?(semis|semifinal|cuartos|octavos|final|repechaje|ronda)/i;
+function sinPrevias(e) {
+  if (e.etiqueta !== "publicable" && e.estado !== "publicable") return e.bloques || [];
+  const bl = (e.bloques || []).filter((b) => !(b.tipo === "texto" && !b.agregado && RE_PREVIA.test((b.partes || []).map((p) => p.t).join("").trim())));
+  return bl.filter((b, i) => { // subtítulo sin texto debajo (hasta el próximo subtítulo) → afuera
+    if (b.tipo !== "sub") return true;
+    for (let j = i + 1; j < bl.length && bl[j].tipo !== "sub"; j++) if (bl[j].tipo === "texto") return true;
+    return false;
+  });
+}
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
+  e = { ...e, bloques: sinPrevias(e) };
   const lineas = [];
   lineas.push(cabecera || `🇦🇷 ${e.deporte ? e.deporte.toUpperCase() + " | " : ""}${(e.evento || e.titulo).toUpperCase()}`);
   if (e.fechas) lineas.push(`🗓️ ${e.fechas}`);

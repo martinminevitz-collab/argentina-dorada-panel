@@ -939,3 +939,5 @@ details.prox-multi summary b { text-transform: none; }
 .w-filtro-deporte { margin-top: 8px; max-width: 260px; }
 .aviso-version { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 9999; background: #0C1A2C; color: #fff; padding: 10px 14px; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.25); font-size: 14px; display: flex; gap: 10px; align-items: center; }
 .aviso-version button { background: #D4A72C; color: #0C1A2C; border: 0; border-radius: 8px; padding: 6px 12px; font-weight: 600; cursor: pointer; }
+/* los cuadros de texto solo se agrandan para arriba/abajo (antes se iban a los costados) */
+textarea { resize: vertical; max-width: 100%; }
