@@ -67,6 +67,7 @@ def main():
         guardar.escribir(ruta, nuevo)
     print(f"✅ Cargados a mano: {len(eventos)} en la base, {len(pendientes)} pendientes de pasar al Doc")
     agregados(refs)
+    publicados_panel()
 
 
 def agregados(refs):
@@ -206,6 +207,22 @@ def _hace_29_dias():
     from datetime import datetime, timedelta, timezone
     return (datetime.now(timezone.utc) - timedelta(days=29)).isoformat()
 
+
+
+def publicados_panel():
+    """Eventos marcados "Publicado" en el panel (últimos 15 días; solo título, sin mails) -> data/publicados-panel.json.
+    El agente los trata como si hubieran tildado la casilla del Doc."""
+    try:
+        filas = bajar_eventos("publicados_para_agente")
+    except Exception as e:  # función todavía no creada en Supabase, base dormida, etc.
+        print(f"⚠️  No se pudieron leer los publicados del panel: {e}")
+        return
+    lista = sorted(({"titulo": f.get("titulo") or "", "evento_id": f.get("evento_id"), "marcado_en": f.get("marcado_en")}
+                    for f in filas if f.get("titulo")), key=lambda f: f["marcado_en"] or "", reverse=True)
+    ruta = guardar.DATA / "publicados-panel.json"
+    if guardar.leer(ruta, {}).get("publicados") != lista:
+        guardar.escribir(ruta, {"_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
+                                "publicados": lista})
 
 if __name__ == "__main__":
     main()

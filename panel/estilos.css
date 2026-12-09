@@ -941,3 +941,7 @@ details.prox-multi summary b { text-transform: none; }
 .aviso-version button { background: #D4A72C; color: #0C1A2C; border: 0; border-radius: 8px; padding: 6px 12px; font-weight: 600; cursor: pointer; }
 /* los cuadros de texto solo se agrandan para arriba/abajo (antes se iban a los costados) */
 textarea { resize: vertical; max-width: 100%; }
+.w-repetidos { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--borde); border-radius: 10px; background: var(--suave); font-size: 14px; }
+.w-repetidos summary { cursor: pointer; font-weight: 600; }
+.w-repetidos .w-cambios { list-style: none; padding: 0; display: grid; gap: 6px; margin: 8px 0; }
+.w-repetidos select { max-width: 220px; }

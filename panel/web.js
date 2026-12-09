@@ -110,7 +110,7 @@
   async function apoyo() {
     if (est.ediciones) return;
     // Las tres a la vez (antes una después de la otra): la primera carga tarda la mitad.
-    const [cats, deps, eds] = await Promise.all([todo("categories?_fields=id,slug,name"), todo("deportes?_fields=id,name&orderby=name"), todo("ediciones?_fields=id,name,parent&orderby=name")]);
+    const [cats, deps, eds] = await Promise.all([todo("categories?_fields=id,slug,name"), todo("deportes?_fields=id,name,count&orderby=name&hide_empty=false"), todo("ediciones?_fields=id,name,parent&orderby=name")]);
     est.cat = Object.fromEntries(cats.map((c) => [c.slug, c]));
     est.deportes = deps.sort((a, b) => a.name.localeCompare(b.name, "es"));
     const padres = Object.fromEntries(eds.filter((e) => !e.parent).map((e) => [e.id, e.name]));
@@ -204,6 +204,57 @@
     return caja;
   }
 
+  // ---------- deportes repetidos en la web (Rugby 7 / Rugby 7s, Gimnasia / Gimnasia artística…) ----------
+  // Agrupa los deportes de WordPress con el mismo nombre normalizado del panel (nombreDeporte + SINONIMO de app.js)
+  const claveDep = (n) => (typeof nombreDeporte === "function" ? nombreDeporte(n) : n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  function deportesRepetidos() {
+    const grupos = new Map();
+    for (const d of est.deportes || []) { const k = claveDep(d.name); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(d); }
+    const sal = [];
+    for (const [k, ds] of grupos) {
+      if (ds.length < 2) continue;
+      const canon = typeof nombreDeporte === "function" ? nombreDeporte(ds[0].name) : ds[0].name;
+      const queda = ds.find((d) => d.name === canon) || [...ds].sort((a, b) => (b.count || 0) - (a.count || 0))[0];
+      for (const d of ds) if (d !== queda) sal.push({ sale: d, queda });
+    }
+    return sal;
+  }
+  function avisoRepetidos(reps, lista) {
+    const caja = document.createElement("div"); caja.className = "w-repetidos";
+    const opciones = (sel) => est.deportes.map((d) => `<option value="${d.id}"${d.id === sel ? " selected" : ""}>${esc(d.name)}</option>`).join("");
+    caja.innerHTML = `<details><summary>⚠️ Hay ${reps.length} deporte${reps.length > 1 ? "s" : ""} repetido${reps.length > 1 ? "s" : ""} en la web (${reps.map((r) => esc(r.sale.name)).join(", ")}). Tocá para juntarlos.</summary>
+      <p class="w-meta">Cada perfil, nota, medalla, evento y resultado del deporte de la izquierda pasa al de la derecha, y después se borra el de la izquierda. Destildá los que no quieras tocar.</p>
+      <ul class="w-cambios">${reps.map((r, i) => `<li><label><input type="checkbox" checked data-i="${i}"> <b>${esc(r.sale.name)}</b> (${r.sale.count || 0}) → </label>
+        <select data-i="${i}" aria-label="Pasar a">${opciones(r.queda.id)}</select></li>`).join("")}</ul>
+      <div class="pie"><button type="button" class="principal w-juntar">Juntar los tildados</button> <span class="w-meta w-juntar-estado"></span></div></details>`;
+    caja.querySelector(".w-juntar").onclick = async (ev) => {
+      const elegidos = reps.map((r, i) => ({ ...r, ok: caja.querySelector(`input[data-i="${i}"]`).checked, a: Number(caja.querySelector(`select[data-i="${i}"]`).value) }))
+        .filter((r) => r.ok && r.a && r.a !== r.sale.id);
+      if (!elegidos.length) return;
+      const nom = (id) => est.deportes.find((d) => d.id === id)?.name || id;
+      if (!confirm("Se van a juntar:\n" + elegidos.map((r) => `• ${r.sale.name} → ${nom(r.a)}`).join("\n") + "\n\nLos de la izquierda se borran de la web (lo que tenían pasa al de la derecha). ¿Seguimos?")) return;
+      const b = ev.currentTarget, estado = caja.querySelector(".w-juntar-estado"); b.disabled = true;
+      const rutas = [...new Set(Object.entries(SECCIONES).filter(([k]) => CAMPOS[k]?.some((c) => c[2] === "deporte")).map(([, v]) => v.ruta))];
+      try {
+        for (const r of elegidos) {
+          let movidos = 0;
+          for (const ruta of rutas) {
+            const items = await todo(`${ruta}?deportes=${r.sale.id}&status=publish,draft,pending,private,future&context=edit&_fields=id,deportes`).catch(() => []);
+            for (const it of items) {
+              const nuevos = [...new Set((it.deportes || []).map((x) => (x === r.sale.id ? r.a : x)))];
+              await api(`${ruta}/${it.id}`, { metodo: "POST", cuerpo: { deportes: nuevos } });
+              estado.textContent = `${r.sale.name}: ${++movidos} pasados…`;
+            }
+          }
+          await api(`deportes/${r.sale.id}?force=true`, { metodo: "DELETE" });
+        }
+        est.ediciones = null; est.deporte = ""; // vuelve a leer los deportes
+        alert("Listo: deportes juntados."); dibujar(lista);
+      } catch (e) { estado.textContent = "No se pudo terminar: " + e.message + " (lo que ya se pasó, quedó pasado; podés volver a tocar el botón)"; b.disabled = false; }
+    };
+    return caja;
+  }
+
   async function cargar() {
     const s = SECCIONES[est.seccion];
     const q = new URLSearchParams({ status: est.estado, context: "edit", per_page: 20, page: est.pagina, _embed: "wp:featuredmedia" });
@@ -261,6 +312,8 @@
         sd.onchange = () => { est.deporte = sd.value; est.pagina = 1; dibujar(lista); };
         $("form", barra)?.append(sd);
       }
+      const reps = deportesRepetidos();
+      if (reps.length) barra.append(avisoRepetidos(reps, lista));
       if (est.seccion === "medallas") {
         // Dos pasos: tipo de evento (Juegos Olímpicos, Paralímpicos…) y, al elegirlo, el año (edición).
         // Así no se confunden ediciones con el mismo nombre en dos competencias (Tokio 2020 olímpico y paralímpico).
