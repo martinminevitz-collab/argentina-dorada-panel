@@ -1496,13 +1496,28 @@
        "t": "El equipo argentino está conformado por Carla Sangermano (@carla_sangermano), Catalina Fontiveros (@catafontiveros), Ivan Olichowski (@ivanolichowski) y Facundo Gallini (@facu.gallini)"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina juega en el Grupo D, donde enfrenta a Estados Unidos (partido en YouTube: "
+      },
+      {
+       "t": "https://www.youtube.com/watch?v=Uk4vNLWnGoE",
+       "href": "https://www.youtube.com/watch?v=Uk4vNLWnGoE"
+      },
+      {
+       "t": ")"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "bb0dbb6d"
    ],
    "id": "41737440771b",
-   "version": "85e11cd046",
+   "version": "fbb812c50e",
    "publicado_en_doc": false,
    "visto": "2026-12-09"
   },
@@ -5898,13 +5913,39 @@
        "t": "Jueves 10/12: vs Kenia a las 10hs y vs Francia a las 18hs"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: YouTube de la WBSC. vs Tailandia "
+      },
+      {
+       "t": "https://www.youtube.com/watch?v=rDBeR0NCYr8",
+       "href": "https://www.youtube.com/watch?v=rDBeR0NCYr8"
+      },
+      {
+       "t": " / vs Kenia "
+      },
+      {
+       "t": "https://www.youtube.com/watch?v=_LY0AWSPVPk",
+       "href": "https://www.youtube.com/watch?v=_LY0AWSPVPk"
+      },
+      {
+       "t": " / vs Francia "
+      },
+      {
+       "t": "https://www.youtube.com/watch?v=DymCsqLGtH8",
+       "href": "https://www.youtube.com/watch?v=DymCsqLGtH8"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "d7644a6628",
+   "version": "bb75ad93ee",
    "publicado_en_doc": false,
    "visto": "2026-12-09"
   },
