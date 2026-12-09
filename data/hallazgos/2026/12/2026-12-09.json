@@ -1,5 +1,47 @@
 [
  {
+  "id": "3f2495071e42",
+  "titulo": "Las Leonas vuelven a la acción: calendario de partidos en la FIH Pro League",
+  "resumen": "Las Leonas vuelven a la acción: calendario de partidos en la FIH Pro League El Marplatense",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVdKRjNNTHMwMWJxTzAxVE9hc21ub3NDQm11eHk5RU4wNkI5TmpYVW5Uc1J2LUJzZHdiMGgyRXh1Zm9SN2R6Q1oxVnBYU0kzS2tlTHJhLWxZSzhmblZpTHp5WEk1TnFSYTNrblVhN2hTS3RqLXNxd1BiNVctWjI0cWlUd3RzZW9MVktzMGN4UlpRNGVsT2ZreG9rZV9tdG5NcHV5N250MA?oc=5",
+  "fuente": "El Marplatense",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-09T12:05+00:00",
+  "encontrado": "2026-12-09T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "61c646bd52ba",
+  "titulo": "La Garra consiguió su segundo triunfo en el Sur-Centro de Handball Femenino",
+  "resumen": "La Garra consiguió su segundo triunfo en el Sur-Centro de Handball Femenino El Marplatense",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaTlNbTdvRWpoZGh6ejFrSkVkTXJqeFlYOVhxcW5YVFhoMW1LUHNod3FpbDZNNmJ1OHVZbm9CMDhmQnhMMHFSSWQ5YUJMdTYwaTNReTNYdkdHVWVqbkxUYnBjVVd1WmNnYjRpZXpGOVE2U1hYWVg5a1ZfVHp3eGhEQWV4VmhiLXJNQjBnZXZxRk5PM2VDa0RoUExsU2JNcl8xVnpzNmJBdFY?oc=5",
+  "fuente": "El Marplatense",
+  "deporte": "Handball",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-09T11:58+00:00",
+  "encontrado": "2026-12-09T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "4a10b3887af4",
+  "titulo": "Las Leonas debutan en la FIH Pro League: hora, TV y rival del estreno en Córdoba",
+  "resumen": "Las Leonas debutan en la FIH Pro League: hora, TV y rival del estreno en Córdoba DeporTV",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkVBTlBkUUJTYmJMV1JLMGpMNkJqclFxSy1zNVMyVHY4RHRXZlFKX3VQaHZqWjgzeWpHTGFBeDd2MDlWdFd0ekpsN1ZZWXRwcnBGR1VGSHdDVEduY0NNSmNWT1R6d2xESFdneHJIYnUzc1JuVl9hMG9wVzZiUURPa1NBTVRnZzRZNGlwZTJ4NkUtLUxrNUVuOE9KLWZmMzZZ?oc=5",
+  "fuente": "DeporTV",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-09T11:56+00:00",
+  "encontrado": "2026-12-09T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "1c8f4be3faf3",
   "titulo": "Debut de Argentina en la Pro League: Las Leonas y Los Leones entran en acción este miércoles",
   "resumen": "Debut de Argentina en la Pro League: Las Leonas y Los Leones entran en acción este miércoles La Voz del Interior",
@@ -626,6 +668,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-07T19:04+00:00",
   "encontrado": "2026-12-09T00:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "7803887b7d2f",
+  "titulo": "Scioli: “Se vive un movimiento muy importante de turistas en todo el país”",
+  "resumen": "Scioli: “Se vive un movimiento muy importante de turistas en todo el país” Argentina.gob.ar",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOTVpS210LTc0WjBtNGI2cjNPVXY4YTdLSmgwNG85alh1TmFMV3YwdVNyaVAtRjR3S3ROSG9YbmVXdlE0b2prdFN5NmN2NEZCSDVoRl9wREhGU3RYZ0lSYkZ4QUhjTURpY0ozR1pFdTlwSW0xZmtqLXhUdjg3eDZsU2RjTGlWRUd4THUwOTkwNnRYNHBvaUVMQmI4WUs3bF9WX212TUZ4ZnV4SUp3U3c?oc=5",
+  "fuente": "Argentina.gob.ar",
+  "deporte": "Ciclismo de Montaña (MTB)",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-07T18:07+00:00",
+  "encontrado": "2026-12-09T09:17-03:00",
   "bot": "resultados",
   "noticia": false
  },

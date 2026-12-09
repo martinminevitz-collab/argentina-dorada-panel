@@ -1,16 +1,16 @@
 {
  "resultados": {
-  "cuando": "2026-12-09T08:40-03:00",
+  "cuando": "2026-12-09T09:22-03:00",
   "nuevos": 4,
-  "resultado": 2,
+  "resultado": 0,
   "agenda": 0,
-  "otro": 2,
+  "otro": 4,
   "noticias": 0,
   "en_buenos_aires": 0,
-  "revisadas": 2974,
-  "viejas": 364,
-  "no_argentinas": 773,
-  "excluidas": 33,
+  "revisadas": 2972,
+  "viejas": 365,
+  "no_argentinas": 772,
+  "excluidas": 34,
   "repetidas": 333,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
@@ -44,7 +44,7 @@
   "segundos": 300
  },
  "doc": {
-  "cuando": "2026-12-09T09:07-03:00",
+  "cuando": "2026-12-09T09:22-03:00",
   "ok": true,
   "eventos": 53,
   "publicable": 21,
