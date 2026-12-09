@@ -144,7 +144,7 @@
    "id": "066c3036061d",
    "version": "4bc4ec695f",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "0acb5e93acfa": {
    "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
@@ -706,7 +706,7 @@
    "version": "364a1f08f9",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "208855783ac0": {
    "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA",
@@ -812,7 +812,7 @@
    "version": "2f547b5ba7",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "23e04b456646": {
    "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
@@ -915,7 +915,7 @@
    "version": "d3f0a0d6c3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "26199b37b342": {
    "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ (6 al 12 de diciembre) - CLASIFICATORIO A LIMA 2027",
@@ -1034,7 +1034,7 @@
    "id": "26199b37b342",
    "version": "523ffa2858",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL (2 al 13 de diciembre)",
@@ -1427,270 +1427,7 @@
    "id": "293979ee6706",
    "version": "c8959bd5a2",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
-  },
-  "2c66086da0a9": {
-   "titulo": "GOLF - COPA LOS ANDES EN LIMA, PERÚ",
-   "deporte": "GOLF",
-   "evento": "COPA LOS ANDES EN LIMA, PERÚ",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 25 al 28/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.telediariodigital.com.ar/post/r%C3%ADo-cuarto-presente-en-la-copa-los-andes-ana-giuliano-y-mateo-pulcini-representan-a-la-argentina-en",
-       "href": "https://www.telediariodigital.com.ar/post/r%C3%ADo-cuarto-presente-en-la-copa-los-andes-ana-giuliano-y-mateo-pulcini-representan-a-la-argentina-en"
-      },
-      {
-       "t": " (Equipo)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es la 80° edición del Sudamericano por equipos, en el Lima Golf Club, con 10 países"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Equipo femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ana Giuliano, Mía Yaya, Mercedes Aldana, Malena Castro y María Cabanillas. Capitán: Diego Antonini"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Equipo masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mateo Pulcini, Leandro Mihaich, Manuel Lozada, Andrés Schönbaum (h) y Santiago Bailleres. Capitán: Francisco Alemán"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.abc.com.py/deportes/polideportivo/2026/11/26/paraguay-bien-arriba-en-la-copa-los-andes-de-golf-en-peru/",
-       "href": "https://www.abc.com.py/deportes/polideportivo/2026/11/26/paraguay-bien-arriba-en-la-copa-los-andes-de-golf-en-peru/"
-      },
-      {
-       "t": " (Posiciones día 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tras el 1° día: Argentina 4° en caballeros (punta compartida entre Brasil, Paraguay y Colombia) y 5° en damas (lidera Perú)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://fesgolf.org/brasil-y-colombia-solos-al-frente-de-la-copa-los-andes-tras-la-segunda-jornada/",
-       "href": "https://fesgolf.org/brasil-y-colombia-solos-al-frente-de-la-copa-los-andes-tras-la-segunda-jornada/"
-      },
-      {
-       "t": " (Posiciones día 2)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tras el 2° día (puntos de match play): en caballeros Argentina suma 5 puntos (lideran Brasil 8, Colombia 7 y Perú 6); en damas Argentina es 2° con 6, empatada con Brasil (lidera Colombia con 8)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Bailleres sigue invicto (5 triunfos y 1 empate). María Cabanillas ganó sus 4 partidos del 2° día, Ana Giuliano le ganó 8/7 a Helena Oviedo (PAR) y Mercedes Aldana 7/6 a Sofía Blanco (BOL)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.aag.org.ar/argentina-busca-un-nuevo-titulo-en-damas-en-la-copa-los-andes/",
-       "href": "https://www.aag.org.ar/argentina-busca-un-nuevo-titulo-en-damas-en-la-copa-los-andes/"
-      },
-      {
-       "t": " (Día 3, AAG)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://fesgolf.org/copa-los-andes-brasil-y-colombia-llegan-como-lideres-a-la-jornada-definitiva/",
-       "href": "https://fesgolf.org/copa-los-andes-brasil-y-colombia-llegan-como-lideres-a-la-jornada-definitiva/"
-      },
-      {
-       "t": " (Posiciones día 3)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Día 3 (viernes 27/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Damas: le ganó a Chile 2-0 (7-5 en puntos chicos) y a Venezuela 2-0 (8-4). Argentina es 2° con 10 puntos, a 2 de Colombia (12); 3° Perú con 9"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mercedes Aldana y Malena Castro ganaron sus foursomes vs Chile y Venezuela. Castro ganó sus dos individuales y Ana Giuliano le ganó 8/7 a Florencia Dufey (CHI) y 4/3 a Lucía Ramírez (VEN)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Caballeros: le ganó a Uruguay 2-0 (9-3) y perdió con Perú 0-2 (5-7). Argentina es 4° con 7 puntos (lideran Brasil 12, Colombia 11 y Perú 10)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://elcomercio.pe/deporte-total/copa-los-andes-2026-colombia-y-brasil-se-coronaron-campeones-mientras-que-peru-subio-al-podio-en-el-lima-golf-club-noticia/",
-       "href": "https://elcomercio.pe/deporte-total/copa-los-andes-2026-colombia-y-brasil-se-coronaron-campeones-mientras-que-peru-subio-al-podio-en-el-lima-golf-club-noticia/"
-      },
-      {
-       "t": " (Posiciones finales)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Posiciones finales",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Damas: Argentina terminó 4° con 10 puntos (55 puntos chicos), empatada en puntos con Brasil, que fue 3°. Campeón: Colombia"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Caballeros: Argentina terminó 5° con 7 puntos. Campeón: Brasil"
-      }
-     ]
-    }
-   ],
-   "id": "2c66086da0a9",
-   "version": "7b9b49e7e1",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29",
-   "visto": "2026-12-03"
-  },
-  "37884a6ee621": {
-   "titulo": "SKATEBOARDING - COPA DEL MUNDO EN UTSUNOMIYA, JAPÓN (fechas a confirmar)",
-   "deporte": "SKATEBOARDING",
-   "evento": "COPA DEL MUNDO EN UTSUNOMIYA, JAPÓN (fechas a confirmar)",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mauro Iglesias y Matías Dell Olio se clasificaron a los 4tos de final de Street"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan link de resultados y cómo siguieron"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "0c319bec"
-   ],
-   "id": "37884a6ee621",
-   "version": "ca183e7615",
-   "publicado_en_doc": false,
-   "visto": "2026-12-03"
+   "visto": "2026-12-09"
   },
   "3e8f2296794a": {
    "titulo": "MANU X GINÓBILI - ESTRENO DE LA DOCUSERIE EN DISNEY+",
@@ -1767,7 +1504,7 @@
    "id": "41737440771b",
    "version": "85e11cd046",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "42f3e9688119": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
@@ -2010,7 +1747,7 @@
    "version": "9f1b952860",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "46f539a98791": {
    "titulo": "TENIS - ITF W15 EN LIMA, PERÚ",
@@ -2060,129 +1797,7 @@
    "version": "ec06c24950",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-08",
-   "visto": "2026-12-08"
-  },
-  "4fbf664ae03e": {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
-   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
-   "evento": "COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 22 al 28/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://femepashidi.com.mx/resultados/mexcu2026/",
-       "href": "https://femepashidi.com.mx/resultados/mexcu2026/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Open de México",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Luana Beltran ("
-      },
-      {
-       "t": "https://www.instagram.com/luanatheartist/",
-       "href": "https://www.instagram.com/luanatheartist/"
-      },
-      {
-       "t": ") logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en el Solo Ice Dance"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Copa de México",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://femepashidi.com.mx/resultados/mexcu2026/CAT004RS.htm",
-       "href": "https://femepashidi.com.mx/resultados/mexcu2026/CAT004RS.htm"
-      },
-      {
-       "t": " (Resultados Junior Femenino)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En Junior Femenino, Stefaniia Soloveva ("
-      },
-      {
-       "t": "https://www.instagram.com/soloveva_s__/",
-       "href": "https://www.instagram.com/soloveva_s__/"
-      },
-      {
-       "t": ") terminó 16° con 75.00 puntos (12° en el programa corto y 25° en el largo)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Lola Ocampo ("
-      },
-      {
-       "t": "https://www.instagram.com/lolaocampoo/",
-       "href": "https://www.instagram.com/lolaocampoo/"
-      },
-      {
-       "t": ") terminó 28° con 50.70 puntos (28° en el corto y en el largo)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "fd34bcf0",
-    "c6e4bd1a"
-   ],
-   "id": "4fbf664ae03e",
-   "version": "dee2c7f29b",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29",
-   "visto": "2026-12-03"
+   "visto": "2026-12-09"
   },
   "52871f18efdc": {
    "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS",
@@ -2602,7 +2217,7 @@
    "version": "c089dfa1a0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-08",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "552ebfde46a3": {
    "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN",
@@ -2744,7 +2359,7 @@
    "version": "1b8643224d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "5a857672acf5": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
@@ -3689,7 +3304,7 @@
    "id": "7749c05218ce",
    "version": "2b295c6da3",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "78530b96ebb7": {
    "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
@@ -4348,7 +3963,7 @@
    "id": "80d2e8d9badb",
    "version": "5bc4538caf",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "8404f3a7d334": {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN KILLINGTON, ESTADOS UNIDOS",
@@ -4600,7 +4215,7 @@
    "version": "e724a9e6c2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "8cb13c0060f3": {
    "titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS",
@@ -4784,7 +4399,7 @@
    "version": "2765fe5bbe",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "8d69d5a1af90": {
    "titulo": "VELA - CAMPEONATO CENTRO Y SUDAMERICANO ILCA MASTER EN BÚZIOS, BRASIL",
@@ -5058,7 +4673,7 @@
    "version": "16ba258bf4",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-08",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "9038d47b7240": {
    "titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS",
@@ -5222,7 +4837,7 @@
    "version": "d81fe39e20",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "a3a1e029406d": {
    "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (5TA VENTANA) EN ZÁRATE, ARGENTINA",
@@ -5514,7 +5129,7 @@
    "version": "b019c7f16d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "afff718287ee": {
    "titulo": "GRAPPLING - ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
@@ -5584,7 +5199,7 @@
    "version": "43f09af99d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-08",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "b533ebd242c4": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS ALEMANIA EN LA PLATA, ARGENTINA",
@@ -5730,7 +5345,7 @@
    "id": "b541ef70ea17",
    "version": "194b9a82ec",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "b606a38a8d28": {
    "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
@@ -5899,7 +5514,7 @@
    "version": "6b51408eeb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "b7d50d18f33c": {
    "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
@@ -6228,7 +5843,7 @@
    "version": "e216a00284",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "b7eae01cc930": {
    "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
@@ -6291,7 +5906,7 @@
    "id": "b7eae01cc930",
    "version": "d7644a6628",
    "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "bf77771022ad": {
    "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
@@ -6476,7 +6091,7 @@
    "version": "0c0b977c93",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "c5e59897c0ef": {
    "titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ",
@@ -6717,7 +6332,7 @@
    "version": "6c85e4a5fd",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
@@ -6787,7 +6402,7 @@
    "version": "f0d4573e26",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "da9041c32bff": {
    "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
@@ -7107,364 +6722,7 @@
    "version": "25f6c2de5e",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-08",
-   "visto": "2026-12-08"
-  },
-  "daca2fda8556": {
-   "titulo": "TIRO - CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
-   "deporte": "TIRO",
-   "evento": "CAMPEONATO DE LAS AMÉRICAS EN LIMA, PERÚ",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 21/11 al 1/12"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://issf-sports.org/competitions/3524",
-       "href": "https://issf-sports.org/competitions/3524"
-      },
-      {
-       "t": " (Web oficial ISSF)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://issf-sports.org/competitions/3524/results",
-       "href": "https://issf-sports.org/competitions/3524/results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/",
-       "href": "https://www.infobae.com/america/agencias/2026/11/19/campeonato-de-las-americas-de-tiro-deportivo-otorgara-en-lima-12-cupos-a-los-angeles-2028/"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el 15° Campeonato de las Américas, en el Polígono Las Palmas: 359 tiradores de 22 países, 12 cupos directos a Los Ángeles 2028 y 208 plazas para Lima 2027. Pruebas de rifle, pistola y escopeta (fosa y skeet)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m Femenino (25/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/",
-       "href": "https://www.tiempopopular.com.ar/2026/11/25/fernanda-russo-gano-la-medalla-de-bronce-en-la-copa-de-las-americas-de-tiro/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fernanda Russo logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 226.1 en la final (había sido 5° en la clasificación con 625). Oro para Sagen Maddalena (USA) y plata para Alison Weisz (USA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m Masculino (26/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227",
-       "href": "https://www.airedesantafe.com.ar/alexis-eberhardt-el-santafesino-que-clasifico-los-juegos-olimpicos-los-angeles-2028-n678227"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt ganó la final con 247.5 y se consagró "
-      },
-      {
-       "t": "CAMPEÓN DE LAS AMÉRICAS",
-       "b": true
-      },
-      {
-       "t": " con la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": ". Además "
-      },
-      {
-       "t": "CLASIFICÓ A LOS JUEGOS OLÍMPICOS DE LOS ÁNGELES 2028",
-       "b": true
-      },
-      {
-       "t": ": es el primer argentino clasificado. Estaba 3°/4° y pasó adelante en las últimas series (10.7, 10.8 y 10.9). Plata para Edson Ramírez (MEX) con 246.2 y bronce para Carlos Quezada (MEX)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle 3 Posiciones 50m Masculino (24/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 341.4 en la final"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pistola de aire 10m Femenino (23/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Mella fue 5° en la final con 174.3 (había sido 9° en la clasificación con 565)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Victoria Luna Avellaneda fue 42° en la clasificación con 538"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle de aire 10m (clasificación)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Morena De La Fuente fue 20° con 615.5 y Lola Sánchez 28° con 611.4"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Marcelo Zoccali fue 6° con 621.0, Marcelo Julián Gutiérrez 10° con 619.3 y Bruno Álvarez 35° con 607.9"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pistola de aire 10m Masculino (27/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Germán Koukas fue 14° en la clasificación con 565, Luciano Quinteros 44° con 550 y Matías Martinho 51° con 543"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle Tendido 50m Masculino (28/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Marcelo Zoccali logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": ": fue 2° con 619.5"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": ": fue 3° con 616.7"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Gogorza fue 9° con 604.0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html",
-       "href": "https://www.ellitoral.com/deportes/alexiseberhardt-juegosolimpicos-losangeles2028-sancarlos-campeonatodelasamericasdetiro-lima-argentina_0_HrJYr6PKIK.html"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rifle 3 Posiciones 50m por Equipos Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alexis Eberhardt, Marcelo Julián Gutiérrez y Marcelo Zoccali lograron la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan las pruebas por equipos y mixtas, y fosa y skeet femenino"
-      }
-     ]
-    }
-   ],
-   "id": "daca2fda8556",
-   "version": "1c62f803bc",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-01",
-   "visto": "2026-12-03"
+   "visto": "2026-12-09"
   },
   "e3885911fb70": {
    "titulo": "ESQUÍ CROSS COUNTRY - FESA CUP EN GOMS, SUIZA",
@@ -7614,7 +6872,7 @@
    "version": "a1a3a12ad2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "eaa688035042": {
    "titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA",
@@ -7701,7 +6959,7 @@
    "version": "2dbbfa9cee",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
+   "visto": "2026-12-09"
   },
   "ed73ab76c383": {
    "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -7844,148 +7102,6 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-03",
    "visto": "2026-12-07"
-  },
-  "f3cfad5fd630": {
-   "titulo": "CLAVADOS - COPA CONSADA EN JOÃO PESSOA, BRASIL",
-   "deporte": "CLAVADOS",
-   "evento": "COPA CONSADA EN JOÃO PESSOA, BRASIL",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 23 al 28/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/consadaoficial/",
-       "href": "https://www.instagram.com/consadaoficial/"
-      },
-      {
-       "t": " (CONSADA)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Trampolín 1m Femenino Senior",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Azul Chiorazzo ("
-      },
-      {
-       "t": "https://www.instagram.com/azulchiorazzo/",
-       "href": "https://www.instagram.com/azulchiorazzo/"
-      },
-      {
-       "t": ") logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 221.50 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Trampolín 3m Sincronizado Femenino Senior",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Azul Chiorazzo ("
-      },
-      {
-       "t": "https://www.instagram.com/azulchiorazzo/",
-       "href": "https://www.instagram.com/azulchiorazzo/"
-      },
-      {
-       "t": ") y Auka Sosa ("
-      },
-      {
-       "t": "https://www.instagram.com/aukasosa/",
-       "href": "https://www.instagram.com/aukasosa/"
-      },
-      {
-       "t": ") lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Trampolín 3m Femenino Senior",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Azul Chiorazzo ("
-      },
-      {
-       "t": "https://www.instagram.com/azulchiorazzo/",
-       "href": "https://www.instagram.com/azulchiorazzo/"
-      },
-      {
-       "t": ") logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "e5b34f6a",
-    "82b660f2",
-    "6e9be882",
-    "d614a160"
-   ],
-   "id": "f3cfad5fd630",
-   "version": "5bc2aefd8c",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-29",
-   "visto": "2026-12-03"
   },
   "f6c6acb70e43": {
    "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
@@ -8545,96 +7661,7 @@
    "version": "e9b6da83b0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
-   "visto": "2026-12-08"
-  },
-  "fd616fd33d8c": {
-   "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",
-   "deporte": "JUDO",
-   "evento": "EUROPEAN OPEN DE ROMA, ITALIA",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.ijf.org/index.php/country/arg",
-       "href": "https://www.ijf.org/index.php/country/arg"
-      },
-      {
-       "t": " (Inscriptos ARG)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió el 28 y 29/11"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina tenía 3 judokas inscriptos (2 varones y 1 mujer)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results",
-       "href": "https://judoinside.com/event/18321/2026_European_Open_Rome/judo-results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "-70kg Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Belén Tittarelli fue 7°"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En los resultados de JudoInside solo figura Belén Tittarelli (7° compartida con Lien Meeuwssen, BEL): no aparecen los 2 judokas varones inscriptos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan los combates de Tittarelli y confirmar si los varones compitieron"
-      }
-     ]
-    }
-   ],
-   "id": "fd616fd33d8c",
-   "version": "751156aafb",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-11-30",
-   "visto": "2026-12-03"
+   "visto": "2026-12-09"
   }
  }
 }
