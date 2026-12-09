@@ -290,6 +290,18 @@
    "creado_en": "2026-11-27T14:52:52.739389+00:00"
   },
   {
+   "ref": "07f7a78c",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "BMX street",
+   "titulo": "Red Bull Rodando",
+   "fechas": "06/12",
+   "lugar": "Parque Sarmiento, Buenos Aires",
+   "detalle": "Primero hay una bicicleteada de 7,5km por la ciudad y despues competencia de 14 a 18hs en el parque. Van a estar Dani Dhers y Gaby Chaves haciendo exhibición.",
+   "link": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5&gwpx=ZjU0dDQ2ZTg1bGxr",
+   "creado_en": "2026-11-27T14:55:07.701377+00:00"
+  },
+  {
    "ref": "c4ef77e2",
    "seccion": "resultados",
    "estado": "en_curso",
@@ -411,40 +423,40 @@
    "creado_en": "2026-12-03T20:20:30.420855+00:00"
   },
   {
-   "ref": "2cc454bf",
+   "ref": "8cebb25d",
    "seccion": "agenda",
    "estado": "agenda",
-   "deporte": "Vela",
-   "titulo": "Mundial Juvenil",
-   "fechas": "11 al 19/12",
-   "lugar": "Vilamoura, Portugal",
-   "detalle": "**ILCA 6**\nJulieta Benedetto (@julietaabenedetto)\n\n**49er FX**\nClara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio)\n\n**470**\nJuliana Magnani (@magnaniii_)\n\n**WINDSURF**\nValentina Maestri (@valenmaestri_)\n\n**ILCA 7**\nLucas Vogt (@lucasvogtt_)\n\n**WINDSURF**\nAgustín Hoffmann Breustedt (@agus.hoffmann_)\n\n**49er**\nFélix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_)\n\n**470 masculino/mixto**\nJoaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)",
-   "link": "https://www.vilamourasailing.com/2026yswc",
-   "creado_en": "2026-12-08T15:18:00.683151+00:00"
+   "deporte": "Tenis de mesa",
+   "titulo": "Abierto de la República",
+   "fechas": "05 al 08/12",
+   "lugar": "CeNARD, Buenos Aires",
+   "detalle": "También hay competencia en el Romero Brest",
+   "link": null,
+   "creado_en": "2026-12-03T20:45:01.570262+00:00"
   },
   {
-   "ref": "e3d2b588",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "MMA",
-   "titulo": "Mundial de Artes Marciales Mixtas",
-   "fechas": "02 al 08/12",
-   "lugar": "Turquía",
-   "detalle": "https://www.instagram.com/faamm.argentina/\n\n**U16 Boys -54 kg MMA**\nPedro Abait Celadilla (@pedro_abait) perdió en 1ra ronda vs Aaron Sherin (IRL) por 2-1\n\n**U18 Boys -56,7 kg MMA**\nRamon Abait Celadilla (@rama_abait) perdió en 1ra ronda vs Richard Zadina (CZE) por 3-0\n\n**U14 Boys -62 kg MMA**\nGino Marcos Altamirano (@gino_alt) se consagró **CAMPEÓN** tras vencer en la final a Madiyar Muratbek (KAZ)\n\n**Women -61,2 kg MMA**\nCamila Canut (@camicanut) logró la medalla **PLATEADA** tras caer en la final vs Nebbach Melissa 8ALG)\n\n**Men -74,9 kg MMA**\nDavid Comelato (@david.comelato) perdió en 1ra ronda vs Paul Ouedraogo Wamanegba (BUR)\n\n**Women -56,7 kg MMA**\nCintia Candela Faria (@cintiacandela.faria) perdió en 2da ronda vs Yusni Hutasoit (INA) por 3-0\n\n**Men -70,3 kg MMA**\nFranco Amesa (@franco_amesa) perdió en 1ra ronda vs Ma Ye (CHN) por 3-0",
-   "link": null,
-   "creado_en": "2026-12-08T15:51:14.081376+00:00"
+   "ref": "978192e2",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Judo",
+   "titulo": "Grand Slam",
+   "fechas": "05 al 06/12",
+   "lugar": "Tokio, Japón",
+   "detalle": "Compiten:\n- Iván Ferreyra en -81kg\n- Karim Adarvez en -73kg",
+   "link": "https://ijf.org/events/gs_jpn2026",
+   "creado_en": "2026-12-03T20:47:16.789147+00:00"
   },
   {
-   "ref": "46ec00af",
+   "ref": "4329b034",
    "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "Tenis",
-   "titulo": "ITF W15",
-   "fechas": "30/11 al 06/12",
-   "lugar": "Lima, Perú",
-   "detalle": "Luciana Moyano (@luli_moyanoo) se consagró **CAMPEONA** al ganarle en la final a Yuliana Lizarazo (COL) por 6-2 y 7-5. Este es su 3er títuo de W15. Había ganado en Eldorado, Misiones en 2022 y este año en marzo había ganado en Santiago.\nAhora comienza un nuevo W15 en Lima también en el que estara debutando vs Judith Hernandez Miranda (ESP)",
-   "link": null,
-   "creado_en": "2026-12-08T16:06:27.097871+00:00"
+   "estado": "en_curso",
+   "deporte": "Esquí alpino",
+   "titulo": "Copa del Mundo",
+   "fechas": "01 al 06/12",
+   "lugar": "Beaver Creek, Estados Unidos",
+   "detalle": "Compiten: Nicolás Quintero en Giant Slalom y Tiziano Gravier en Downhill, Super-G y Giant Slalom",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
+   "creado_en": "2026-12-04T02:15:49.113587+00:00"
   }
  ]
 }

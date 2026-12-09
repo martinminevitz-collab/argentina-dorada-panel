@@ -1208,6 +1208,37 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/12/07/keelboat-ssl-gold-cup-quarter-finals-day-1-results/",
+       "href": "https://www.sailweb.co.uk/2026/12/07/keelboat-ssl-gold-cup-quarter-finals-day-1-results/"
+      },
+      {
+       "t": " (Día 1 de 4tos)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En la 1° regata de 4tos (lunes 7/12) Argentina fue 4° (ganó Gran Bretaña)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras las 2 primeras regatas de 4tos, Argentina va 4° del Grupo A con 2 puntos (Gran Bretaña 7, Dinamarca 6 y Suiza 4). Los 4tos siguen hasta el jueves 10/12"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -1394,7 +1425,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "e7aebac3d2",
+   "version": "c8959bd5a2",
    "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
@@ -1981,6 +2012,56 @@
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-08"
   },
+  "46f539a98791": {
+   "titulo": "TENIS - ITF W15 EN LIMA, PERÚ",
+   "deporte": "TENIS",
+   "evento": "ITF W15 EN LIMA, PERÚ",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 30/11 al 6/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Luciana Moyano (@luli_moyanoo) se consagró "
+      },
+      {
+       "t": "CAMPEONA",
+       "b": true
+      },
+      {
+       "t": " al ganarle en la final a Yuliana Lizarazo (COL) por 6-2 y 7-5. Este es su 3er título de W15. Había ganado en Eldorado, Misiones en 2022 y este año en marzo había ganado en Santiago"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ahora comienza un nuevo W15 en Lima también en el que estará debutando vs Judith Hernandez Miranda (ESP)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "46ec00af"
+   ],
+   "id": "46f539a98791",
+   "version": "ec06c24950",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08",
+   "visto": "2026-12-08"
+  },
   "4fbf664ae03e": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
    "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
@@ -2332,6 +2413,196 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-11-30",
    "visto": "2026-12-04"
+  },
+  "53cb3400bb17": {
+   "titulo": "MMA - MUNDIAL DE ARTES MARCIALES MIXTAS EN TURQUÍA",
+   "deporte": "MMA",
+   "evento": "MUNDIAL DE ARTES MARCIALES MIXTAS EN TURQUÍA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/faamm.argentina/",
+       "href": "https://www.instagram.com/faamm.argentina/"
+      },
+      {
+       "t": " (FAAMM)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compitió del 2 al 8/12"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U16 Boys -54 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pedro Abait Celadilla (@pedro_abait) perdió en 1ra ronda vs Aaron Sherin (IRL) por 2-1"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U18 Boys -56,7 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ramon Abait Celadilla (@rama_abait) perdió en 1ra ronda vs Richard Zadina (CZE) por 3-0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "U14 Boys -62 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gino Marcos Altamirano (@gino_alt) se consagró "
+      },
+      {
+       "t": "CAMPEÓN",
+       "b": true
+      },
+      {
+       "t": " tras vencer en la final a Madiyar Muratbek (KAZ)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Women -61,2 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Camila Canut (@camicanut) logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " tras caer en la final vs Nebbach Melissa (ALG)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Men -74,9 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "David Comelato (@david.comelato) perdió en 1ra ronda vs Paul Ouedraogo Wamanegba (BUR)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Women -56,7 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cintia Candela Faria (@cintiacandela.faria) perdió en 2da ronda vs Yusni Hutasoit (INA) por 3-0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Men -70,3 kg MMA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Amesa (@franco_amesa) perdió en 1ra ronda vs Ma Ye (CHN) por 3-0"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "e3d2b588"
+   ],
+   "id": "53cb3400bb17",
+   "version": "c089dfa1a0",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-08",
+   "visto": "2026-12-08"
   },
   "552ebfde46a3": {
    "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN",
@@ -3394,13 +3665,29 @@
        "t": "El equipo juvenil (con Juan Cabello) fue 9° en el SERC (Simulated Emergency Response Competition) con 227.70 puntos"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.liveheats.com/ils",
+       "href": "https://www.liveheats.com/ils"
+      },
+      {
+       "t": " (Nueva página de resultados para revisar todo y actualizar)"
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "8466d36a"
+    "8466d36a",
+    "7c956fdf"
    ],
    "id": "7749c05218ce",
-   "version": "9ce6e7a0d8",
+   "version": "2b295c6da3",
    "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
@@ -3896,7 +4183,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Fecha 2 vs Chile el martes 8/12 a las 18hs",
+       "t": "Fecha 2 vs Chile (martes 8/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/12/sur-centro-adulto-femenino-mariana-brasil-2026/",
+       "href": "https://handballargentina.org/cah/2026/12/sur-centro-adulto-femenino-mariana-brasil-2026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 33-22 a Chile"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fecha 3 vs Uruguay el miércoles 9/12 a las 18hs",
        "b": true
       }
      ]
@@ -3941,7 +4257,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Viernes 10 - 17:50hs vs Guatemala"
+       "t": "Viernes 11 - 17:50hs vs Guatemala"
       }
      ]
     },
@@ -4030,7 +4346,7 @@
     "1cb79b88"
    ],
    "id": "80d2e8d9badb",
-   "version": "b2ec079aff",
+   "version": "5bc4538caf",
    "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
@@ -5319,10 +5635,10 @@
    "visto": "2026-12-04"
   },
   "b541ef70ea17": {
-   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS (7 al 10 de diciembre)",
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS (7 al 11 de diciembre)",
    "deporte": "ESQUÍ ALPINO",
    "evento": "NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
-   "fechas": "7 al 10 de diciembre",
+   "fechas": "7 al 11 de diciembre",
    "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
@@ -5346,13 +5662,73 @@
        "t": "Compiten Tiziano Gravier, Nicole Begue y Nicolás Quintero en Descenso y Super-G"
       }
      ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Descenso Femenino (martes 8/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132543",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132543"
+      },
+      {
+       "t": " (Resultados 1° descenso)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicole Begue fue 7° con 1:32.84 en el primer descenso (ganó A J Hurt, USA, con 1:30.27)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132542",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132542"
+      },
+      {
+       "t": " (Resultados 2° descenso)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicole Begue fue 10° con 1:33.19 en el segundo descenso (ganó A J Hurt, USA, con 1:30.37)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 9/12: dos descensos masculinos. Jueves 10/12: dos Super-G femeninos. Viernes 11/12: dos Super-G masculinos"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "8d28cda9"
    ],
    "id": "b541ef70ea17",
-   "version": "2ce408dda5",
+   "version": "194b9a82ec",
    "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
@@ -5830,6 +6206,14 @@
        "t": " con 11.57 puntos en la final"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@tatososamnti (IG: Thaiel Sosa)"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -5837,10 +6221,11 @@
     "16f415e2",
     "f5dbd4a1",
     "67996b3e",
-    "2f16bf1e"
+    "2f16bf1e",
+    "039c8291"
    ],
    "id": "b7d50d18f33c",
-   "version": "54b369559d",
+   "version": "e216a00284",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-08"
@@ -5881,13 +6266,30 @@
        "t": "Equipo: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodríguez y Luca Annovazzi"
       }
      ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Tailandia el miércoles 9/12 a las 13:30hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 10/12: vs Kenia a las 10hs y vs Francia a las 18hs"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "2f1ab146ad",
+   "version": "d7644a6628",
    "publicado_en_doc": false,
    "visto": "2026-12-08"
   },
