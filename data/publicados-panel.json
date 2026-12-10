@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Neuquén fue sede de los Premios Obrar Federal 2026, del Consejo Publicitario Argentino",
+   "evento_id": "n:1585f9a76d01",
+   "marcado_en": "2026-12-10T21:40:06.118+00:00"
+  },
+  {
    "titulo": "Olmos logró nuevo récord argentino U18 en Brasil",
    "evento_id": "n:0def81697f45",
    "marcado_en": "2026-12-10T15:43:59.902+00:00"
