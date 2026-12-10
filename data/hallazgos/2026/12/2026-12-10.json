@@ -1,5 +1,47 @@
 [
  {
+  "id": "487aa403546f",
+  "titulo": "La \"crisis\" del boxeo argentino: sin campeones del mundo por primera vez en 25 años, pero con esperanza amateur",
+  "resumen": "La \"crisis\" del boxeo argentino: sin campeones del mundo por primera vez en 25 años, pero con esperanza amateur El Destape",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcjlWQTdBMXU1dFA3SXRMRVhRdzg5eDZodHpLaU1lTFAxVmJBUWxtZXVOVzBUZ2t0X252YUFaOEJWNzlmVFFHNVNUZkw5ZFlRaXVYV3BpT3lSWUZPWVhOTGYtUHdXdjdCckM4eElvQ2NxMXJGLTZzdEd1Z20yZ3Y5WVREQ0NNRzNEclc1Mi14dlJyUm5ReFN0czRlMWlBN19kX2plZGNTcmR4U0lxVTFmVEpEcl8zNlpabEtqdlRQWVhIMHg1LW1BSjJoblJVbE53Y1NKZnZtOGtDaG53RnRN0gHzAUFVX3lxTE10bEJiQWcwTm5yWVVjSVYwRDQ1eWlnX005S0ZFaHB2Z1I0aEFlV1ZZMmUtbHZBNm1qT0IwdzZkOGNXeGVUMjVsY3VTN0p4SnFLSTk0cEdCNXc0OGtzSm5pejNtOUdpZVg1aWdELV9QT1kwQ2drdXN3RkJBR1AxOHVrUXhLQ0xXZnppNThrcGV5WDhTc1FZWm1lbGxaMGcwV0NIUzJpeFpEdVFleExJTXhHb1oxRHNpUW5zOG5kR1B2MWFxUXd5SzJKem1Td0VVdGg2VEdiYUQ5OHhsZVdoMkFMTThsR1ZrRmFGN29kU0p1UDhRaw?oc=5",
+  "fuente": "El Destape",
+  "deporte": "Boxeo",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-10T09:01+00:00",
+  "encontrado": "2026-12-10T06:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "e6f66fd7b496",
+  "titulo": "El efecto Colapinto impulsa el karting, los simuladores y el turismo deportivo en Argentina",
+  "resumen": "El efecto Colapinto impulsa el karting, los simuladores y el turismo deportivo en Argentina CRprensa.com",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SSU1aLUlES29uM0lNNEtNcFZLZkFlSUJRWWFvekotblRQSjkzbFhoT2pjMW1OUy1EWmM4cmRNRmtmWFdud051TFZDcDBaZmgzSElkSHZRZERSUlJQcWF2V29UQVdXM0p1UDAya1hGMUsySkYwSUt0RGZMRGx2Zw?oc=5",
+  "fuente": "CRprensa.com",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-10T07:51+00:00",
+  "encontrado": "2026-12-10T06:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "388d7d118ada",
+  "titulo": "Maurizio Pochettino, el hijo del técnico argentino que amenaza al Getafe: \"Estamos para soñar y pensar en grande\"",
+  "resumen": "Maurizio Pochettino, el hijo del técnico argentino que amenaza al Getafe: \"Estamos para soñar y pensar en grande\" MARCA",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUVSRmwzNnU3Mmdmd2RjX21PdGZua0o5REhFQ0RZWDE1T1VPckpDeXVlbC04d1JMQWxxRGZoSkd5bGRsR1h4RzVreFJuTEpEZ1pSTTJlbl9FcDRHUWhSMjJ3WWpNZXpUQnRyNXdzS1d0ZU9wVU1DY3ZoZDhzdEpMa1F1dk9pbWpTYkJBNlM1Qjk3YjBjWkxGZFBfdmxtX1VqaUNxcnR1Q2tTWW9OYzZWbVoySUh2c25pZmRCZV930gG-AUFVX3lxTE1FZXZlTFBfQmhwODBlNUxhNHZFSExjVmg2OTVCTlRQTjMwNTBPSDlvUDR4b3dVTExSUDVGTVNIT2d0ZlcxUWpZOWFlUktpMFFZb2c2NHNHdk9jYjRCaDFPYXBySmtJT3VBU2kySXJ3RHdUeS1HbWhnZUQ2UjRsMGtWNHYwUjAwLW5GTHNIWG1LQ3Z2OF9GN0diVVJEekVZdFVnV3NVMnh1OTlDTjI2ekdTRjN2TktxM1g3ZEZORHc?oc=5",
+  "fuente": "MARCA",
+  "deporte": "Natacion",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-10T07:51+00:00",
+  "encontrado": "2026-12-10T06:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "dafb2b13af9f",
   "titulo": "Comunidad, IA y aprendizaje compartido: El balance de un 2026 histórico para MMA en Argentina",
   "resumen": "Comunidad, IA y aprendizaje compartido: El balance de un 2026 histórico para MMA en Argentina produ",
@@ -108,6 +150,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-10T01:22+00:00",
   "encontrado": "2026-12-10T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "4c8df13bff31",
+  "titulo": "Milton Giménez, el 9 argentino que quiere Jorge Bava",
+  "resumen": "Milton Giménez, el 9 argentino que quiere Jorge Bava Diario Deportes",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelFyVzN5OGJCWVRZZWU3RFVONnlZSzhCbTUtN3ZJRW84R1paTVpjSmZja2lndDFiRXVkd1lYUnl2TTI0N3dvdlFDUkZnQXBmUWxMV2dMNXY0bTRmVkpDcUo4bGRZaWRKY09hVVA0enJnT2tkRmJuQkJ6NENnNmM0WEVVSTNoeldGb3lGMGRpLWdGRnFMQXNhTmJEWVJUNnBONHA0OElzYUY?oc=5",
+  "fuente": "Diario Deportes",
+  "deporte": "Beisbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-10T01:00+00:00",
+  "encontrado": "2026-12-10T06:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
