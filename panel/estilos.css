@@ -1210,3 +1210,4 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 /* tarjetas de eventos: cerradas muestran solo lo principal; los botones bajan de renglón en vez de salirse */
 .evento .pie { flex-wrap: wrap; }
 .evento:not(.abierto) .pie .secundario { display: none; }
+.w-importar { cursor: pointer; display: inline-flex; width: fit-content; }

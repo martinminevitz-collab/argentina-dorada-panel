@@ -347,6 +347,7 @@
     };
     cont.innerHTML = `<p class="ayuda">${est.total} ${est.estado === "draft" ? "para revisar" : "publicados"}</p>`;
     if (est.seccion === "medallas" && est.estado === "draft") cont.prepend(herramientaNombres(lista));
+    if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista));
     if (!est.items.length) cont.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá.</p>`);
     for (const it of est.items) cont.append(tarjeta(it, lista));
     if (est.items.length < est.total) {
@@ -431,6 +432,95 @@
           est.pagina = 1; setTimeout(() => dibujar(lista), 1500);
         };
       } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo: ${esc(e.message)}</p>`; btn.disabled = false; }
+    };
+    return caja;
+  }
+
+  // ---------- 📥 Crear perfiles desde un Excel (se lee en el navegador, no se sube a ningún lado) ----------
+  // Columnas (como "Perfiles para crear - unificado.xlsx"): DEPORTE, DEPORTISTA, FECHA DE NACIMIENTO, LUGAR DE NACIMIENTO,
+  // INSTAGRAM, TÍTULOS / MEDALLAS, ORIGEN, NOTA DE CLAUDE, FUENTE. Todos quedan DESACTIVADOS (borrador) para completar foto y datos.
+  const XLSX_CDN = "https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js";
+  function cargarXLSX() {
+    if (window.XLSX) return Promise.resolve();
+    return new Promise((ok, mal) => { const sc = document.createElement("script"); sc.src = XLSX_CDN; sc.onload = ok; sc.onerror = () => mal(new Error("no se pudo cargar el lector de Excel")); document.head.append(sc); });
+  }
+  const PARTICULAS = /^(de|del|della|dal|la|las|los|di|da|van|von|dos|san|mc)$/i;
+  // segundos nombres comunes: "María José Bravo" = nombre doble; si no, "Victoria Michel Tosi" = apellido doble
+  const NOMBRES = new Set("jose maria paz alicia segundo pablo ignacio belen sol luz agustin agustina manuel martin cruz emilia victoria ines ana laura cecilia florencia lucia sofia valentina camila julieta milagros pilar candela rocio guadalupe josefina catalina juan francisco javier andres tomas nicolas santiago matias lucas joaquin gabriel ezequiel sebastian alejandro alejandra fernando fernanda daniel daniela emanuel emmanuel bautista facundo gonzalo leandro luis carlos david diego eduardo esteban federico gaston german hernan hugo jorge julian julio leonardo marcelo mariano mauro maximiliano miguel octavio pedro rafael ramiro ricardo roberto rodrigo sergio thiago valentin augusto antonio angel benjamin bruno cristian dario elias emiliano enzo franco gerardo gustavo ivan lautaro lisandro lorenzo marcos mateo nahuel patricio renzo ruben simon teo tobias abril antonella aylen azul bianca carolina celeste clara constanza delfina eugenia gabriela isabel jazmin juana lara lourdes luciana magdalena malena mara mariana marina martina melina mercedes micaela natalia noelia paula paulina priscila romina rosario sabrina silvina sonia tamara trinidad vanesa veronica virginia ximena yanina".split(" "));
+  function partirNombre(completo) {
+    const w = String(completo || "").replace(/\s+/g, " ").trim().split(" ");
+    if (w.length < 2) return { nombre: w[0] || "", apellido: "" };
+    let i = w.length - 1; // el apellido arranca en la última palabra… o antes, si hay partículas (De la Fuente, Di María, Della Torre)
+    while (i > 1 && PARTICULAS.test(w[i - 1])) i--;
+    if (i === w.length - 1 && w.length >= 3 && !NOMBRES.has(sinT(w[i - 1]))) i--; // apellido doble (Giménez Losso)
+    return { nombre: w.slice(0, i).join(" "), apellido: w.slice(i).join(" ") };
+  }
+  function fechaISO(v) {
+    if (v instanceof Date && !isNaN(v)) return v.toISOString().slice(0, 10);
+    if (typeof v === "number") { const d = new Date(Math.round((v - 25569) * 864e5)); return isNaN(d) ? "" : d.toISOString().slice(0, 10); } // número de serie de Excel
+    const m = String(v || "").trim().match(/^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})$/);
+    return m ? `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}` : "";
+  }
+  function herramientaImportar(lista) {
+    const caja = document.createElement("div"); caja.className = "w-herramienta";
+    caja.innerHTML = `<label class="btn-crear w-importar">📥 Crear perfiles desde un Excel<input type="file" accept=".xlsx,.xls,.csv" hidden></label>
+      <p class="ayuda">Se crean todos <b>desactivados</b>, con nombre, deporte, nacimiento, ciudad, Instagram y los títulos en la biografía. Después les agregás la foto y los activás. Los que ya existen se saltean.</p><div class="w-vista"></div>`;
+    const inp = $("input", caja), vista = $(".w-vista", caja);
+    inp.onchange = async () => {
+      const archivo = inp.files[0]; if (!archivo) return;
+      vista.innerHTML = `<p class="vacio">Leyendo el Excel…</p>`;
+      try {
+        await cargarXLSX(); await apoyo();
+        const libro = XLSX.read(await archivo.arrayBuffer(), { type: "array", cellDates: true });
+        const hoja = libro.Sheets[libro.SheetNames[0]];
+        const filas = XLSX.utils.sheet_to_json(hoja, { defval: "", raw: true });
+        const col = (f, ...nombres) => { for (const k of Object.keys(f)) if (nombres.some((n) => sinT(k).startsWith(n))) return f[k]; return ""; };
+        // los que ya existen (publicados o no)
+        const existentes = new Set();
+        for (let pag = 1; ; pag++) {
+          const { datos, total } = await api(`atletas?status=any&context=edit&per_page=100&page=${pag}&_fields=id,title`);
+          datos.forEach((a) => existentes.add(sinT(a.title?.raw || ""))); vista.innerHTML = `<p class="vacio">Revisando perfiles que ya están… ${existentes.size}</p>`;
+          if (existentes.size >= total || !datos.length) break;
+        }
+        const nuevos = [], repetidos = [];
+        for (const f of filas) {
+          const quien = String(col(f, "deportista", "nombre", "atleta")).trim(); if (!quien) continue;
+          if (existentes.has(sinT(quien))) { repetidos.push(quien); continue; }
+          existentes.add(sinT(quien));
+          const { nombre, apellido } = partirNombre(quien);
+          let dep = String(col(f, "deporte")).trim(); if (typeof nombreDeporte === "function" && dep) dep = nombreDeporte(dep);
+          if (typeof noCubrimos === "function" && noCubrimos(dep)) continue;
+          const ig = String(col(f, "instagram")).trim();
+          const titulos = String(col(f, "titulos", "medallas")).trim(), nota = String(col(f, "nota")).trim(), fuente = String(col(f, "fuente")).trim();
+          nuevos.push({ quien, nombre, apellido, dep, nac: fechaISO(col(f, "fecha de nac", "nacimiento")), ciudad: String(col(f, "lugar", "ciudad")).trim(),
+            ig: ig && !/^https?:/i.test(ig) ? "https://instagram.com/" + ig.replace(/^@/, "") : ig, titulos, nota, fuente });
+        }
+        const depsFaltan = [...new Set(nuevos.map((n) => n.dep).filter((d) => d && !est.deportes.some((x) => sinT(x.name) === sinT(d))))];
+        vista.innerHTML = `<p><b>${nuevos.length} perfiles para crear</b> (desactivados)${repetidos.length ? ` · ${repetidos.length} ya existían y se saltean` : ""}.</p>
+          ${depsFaltan.length ? `<p class="ayuda">Deportes que no están en la web y se van a crear: ${depsFaltan.map(esc).join(", ")}.</p>` : ""}
+          <ul class="w-cambios">${nuevos.slice(0, 30).map((n) => `<li><b>${esc(n.nombre)}</b> ${esc(n.apellido)} · ${esc(n.dep || "sin deporte")}${n.nac ? " · " + n.nac.split("-").reverse().join("/") : ""}${n.ciudad ? " · " + esc(n.ciudad) : ""}</li>`).join("")}${nuevos.length > 30 ? `<li>… y ${nuevos.length - 30} más</li>` : ""}</ul>
+          <p class="ayuda">Nombre y apellido se separan solos (la última palabra es el apellido, con De/Di/Del): revisalos al completar cada perfil.</p>
+          <div class="pie"><button type="button" class="principal w-ok">Crear los ${nuevos.length} perfiles</button><button type="button" class="cancelar">Cancelar</button></div>`;
+        $(".cancelar", vista).onclick = () => { vista.innerHTML = ""; inp.value = ""; };
+        $(".w-ok", vista).onclick = async (ev) => {
+          const b = ev.currentTarget; b.disabled = true;
+          // deportes que faltan
+          for (const d of depsFaltan) {
+            try { const { datos } = await api("deportes", { metodo: "POST", cuerpo: { name: d } }); if (datos?.id) est.deportes.push({ id: datos.id, name: datos.name || d }); } catch { /* queda sin deporte */ }
+          }
+          let ok = 0; const fallas = [];
+          for (const n of nuevos) {
+            const dep = est.deportes.find((x) => sinT(x.name) === sinT(n.dep));
+            const bio = [n.titulos && `Títulos / medallas: ${n.titulos}`, n.nota && `Nota: ${n.nota}`, n.fuente && `Fuente: ${n.fuente}`].filter(Boolean);
+            const cuerpo = { title: n.quien, status: "draft", content: bio.map((l) => `<p>${esc(l)}</p>`).join(""),
+              meta: { ad_nombre: n.nombre, ad_apellido: n.apellido, ad_nacimiento: n.nac, ad_ciudad: n.ciudad, ad_instagram: n.ig }, deportes: dep ? [dep.id] : [] };
+            try { await api("atletas", { metodo: "POST", cuerpo }); ok++; } catch (e) { fallas.push(`${n.quien} (${e.message})`); }
+            if (ok % 5 === 0) b.textContent = `Creando… ${ok} de ${nuevos.length}`;
+          }
+          vista.innerHTML = `<p class="w-hecho"><b>Listo: ${ok} perfiles creados, desactivados</b> (están en "Para revisar").</p>${fallas.length ? `<p class="ayuda">No se pudieron crear ${fallas.length}: ${fallas.slice(0, 10).map(esc).join("; ")}${fallas.length > 10 ? "…" : ""}</p>` : ""}`;
+          inp.value = ""; est.pagina = 1; setTimeout(() => dibujar(lista), 2500);
+        };
+      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo leer: ${esc(e.message)}</p>`; inp.value = ""; }
     };
     return caja;
   }
