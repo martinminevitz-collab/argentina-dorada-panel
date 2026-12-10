@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Panel Argentina Dorada</title>
-  <meta name="theme-color" content="#F6F3EC">
+  <meta name="theme-color" content="#0A1626">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="iconos/icono-192.png">
@@ -13,27 +13,56 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Bebas+Neue&family=Montserrat:wght@400;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <script>
     // modo noche: se aplica antes de dibujar para que no "parpadee" en blanco
-    try { const t = localStorage.getItem("ad-tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    // diseño 2026: noche (azul de la web) salvo que se elija el modo día a mano
+    let t = "dark"; try { t = localStorage.getItem("ad-tema") || "dark"; } catch (e) {}
+    document.documentElement.dataset.theme = t;
   </script>
-  <link rel="stylesheet" href="estilos.css?v=120">
+  <link rel="stylesheet" href="estilos.css?v=121">
 </head>
 <body>
-  <header class="top">
-    <div class="marca" id="ir-inicio" role="link" tabindex="0" title="Ir a Resultados" style="cursor:pointer">
-      <img src="iconos/icono.svg" alt="" width="40" height="40">
-      <div>
-        <h1>ARGENTINA DORADA</h1>
-        <p class="sub">Panel de bots</p>
-      </div>
-    </div>
-    <div class="botones-top">
-      <button id="tema" class="icono-btn" title="Modo noche" aria-label="Cambiar modo claro/noche">🌙</button>
-      <button id="recargar" class="icono-btn" title="Actualizar" aria-label="Actualizar">↻</button>
-    </div>
-  </header>
-
-  <div class="cuerpo">
+  <div class="app">
     <aside class="lateral">
+      <header class="top">
+        <div class="marca" id="ir-inicio" role="link" tabindex="0" title="Ir a Resultados" style="cursor:pointer">
+          <img src="iconos/icono.svg" alt="" width="36" height="36">
+          <div>
+            <h1>Panel AD</h1>
+            <p class="sub">Argentina Dorada</p>
+          </div>
+        </div>
+        <div class="botones-top">
+          <button id="tema" class="icono-btn" title="Modo día" aria-label="Cambiar modo claro/noche"></button>
+          <button id="recargar" class="icono-btn" title="Actualizar" aria-label="Actualizar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35Z"/></svg></button>
+        </div>
+      </header>
+
+      <nav class="pestanas" aria-label="Secciones del panel">
+        <span id="tabs-multi"></span>
+        <p class="lateral__grupo">Redes</p>
+        <p class="lateral__sub">Eventos</p>
+        <button role="tab" data-tab="resultados" class="activa en-sub">Resultados <span class="n"></span></button>
+        <button role="tab" data-tab="agenda" class="en-sub">Agenda <span class="n"></span></button>
+        <button role="tab" data-tab="ba" class="en-sub">Bs. As. <span class="n"></span></button>
+        <button role="tab" data-tab="m:prox" class="en-sub" hidden>Multideportivos <span class="n"></span></button>
+        <p class="lateral__sub">Contenido</p>
+        <button role="tab" data-tab="noticias" class="en-sub">Noticias <span class="n"></span></button>
+        <button role="tab" data-tab="marcas" class="en-sub">Marcas cercanas <span class="n"></span></button>
+        <button role="tab" data-tab="dias" class="en-sub">Días del… <span class="n"></span></button>
+        <button role="tab" data-tab="graficas">Gráficas <span class="n"></span></button>
+        <button role="tab" data-tab="clasif">LA 2028 <span class="n"></span></button>
+        <button role="tab" data-tab="numeros">Números <span class="n"></span></button>
+        <button role="tab" data-tab="programados">Programados <span class="n"></span></button>
+        <button role="tab" data-tab="radar" hidden>Radar del bot <span class="n"></span></button>
+        <p class="lateral__grupo">Web</p>
+        <button role="tab" data-tab="web" data-web="notas">Notas <span class="n"></span></button>
+        <button role="tab" data-tab="web" data-web="entrevistas">Entrevistas <span class="n"></span></button>
+        <button role="tab" data-tab="web" data-web="investigaciones">Investigaciones <span class="n"></span></button>
+        <button role="tab" data-tab="web" data-web="atletas">Atletas <span class="n"></span></button>
+        <button role="tab" data-tab="web" data-web="medallas">Medallas <span class="n"></span></button>
+        <button role="tab" data-tab="web" data-web="agenda">Agenda <span class="n"></span></button>
+        <button role="tab" data-tab="web" data-web="resultados">Resultados <span class="n"></span></button>
+      </nav>
+
       <section id="estado" class="estado" aria-live="polite">Cargando…</section>
 
       <section id="cuenta" class="cuenta" hidden>
@@ -50,44 +79,10 @@
         <p id="cuenta-msj" class="ayuda" aria-live="polite"></p>
       </section>
 
-      <nav class="pestanas" role="tablist">
-        <span id="tabs-multi"></span>
-        <div class="menu" data-menu="eventos">
-          <button type="button" class="menu-boton" aria-expanded="false" aria-haspopup="true">Eventos <span class="menu-actual"></span> ▾</button>
-          <div class="menu-lista" hidden>
-            <button role="tab" data-tab="resultados" class="activa">Resultados <span class="n"></span></button>
-            <button role="tab" data-tab="agenda">Agenda <span class="n"></span></button>
-            <button role="tab" data-tab="ba">📍 Bs. As. <span class="n"></span></button>
-            <button role="tab" data-tab="m:prox" hidden>Multideportivos <span class="n"></span></button>
-          </div>
-        </div>
-        <div class="menu" data-menu="contenido">
-          <button type="button" class="menu-boton" aria-expanded="false" aria-haspopup="true">Contenido <span class="menu-actual"></span> ▾</button>
-          <div class="menu-lista" hidden>
-            <button role="tab" data-tab="noticias">📰 Noticias <span class="n"></span></button>
-            <button role="tab" data-tab="marcas">📈 Marcas cercanas <span class="n"></span></button>
-            <button role="tab" data-tab="dias">📅 Días del <span class="n"></span></button>
-          </div>
-        </div>
-        <button role="tab" data-tab="graficas" class="pestana-directa">🎨 Gráficas <span class="n"></span></button>
-        <button role="tab" data-tab="clasif" class="pestana-directa">🎯 LA 2028 <span class="n"></span></button>
-        <button role="tab" data-tab="numeros" class="pestana-directa">📊 Números <span class="n"></span></button>
-        <button role="tab" data-tab="programados" class="pestana-directa">📅 Programados <span class="n"></span></button>
-        <button role="tab" data-tab="radar" hidden>Radar del bot <span class="n"></span></button>
-        <div class="menu" data-menu="web">
-          <button type="button" class="menu-boton" aria-expanded="false" aria-haspopup="true">🌐 Web <span class="menu-actual"></span> ▾</button>
-          <div class="menu-lista" hidden>
-            <button role="tab" data-tab="web" data-web="notas">Notas <span class="n"></span></button>
-            <button role="tab" data-tab="web" data-web="entrevistas">Entrevistas <span class="n"></span></button>
-            <button role="tab" data-tab="web" data-web="investigaciones">Investigaciones <span class="n"></span></button>
-            <button role="tab" data-tab="web" data-web="atletas">Atletas <span class="n"></span></button>
-            <button role="tab" data-tab="web" data-web="medallas">Medallas <span class="n"></span></button>
-            <button role="tab" data-tab="web" data-web="agenda">Agenda <span class="n"></span></button>
-            <button role="tab" data-tab="web" data-web="resultados">Resultados <span class="n"></span></button>
-          </div>
-        </div>
-      </nav>
+    </aside>
 
+    <div class="principal">
+      <header class="pant-cab"><h1 id="titulo-pantalla">Resultados</h1></header>
       <section class="filtros">
         <div class="chips-filtro" id="filtro-estado" data-para="resultados">
           <button data-v="" class="activo">Todos</button>
@@ -114,9 +109,8 @@
         <p class="ayuda" data-para="radar" hidden>Noticias sueltas que junta el bot. Son la materia prima del agente: lo que sirve aparece después en Resultados.</p>
         <p class="ayuda" data-para="noticias" hidden>Nominaciones, premios, convocatorias, lesiones, récords. Tocá "Publicada" o "Descartar" y sale de la lista.</p>
       </section>
-    </aside>
-
-    <main id="lista" class="lista"><div class="relleno"></div><div class="relleno"></div><div class="relleno"></div><div class="relleno"></div></main>
+      <main id="lista" class="lista"><div class="relleno"></div><div class="relleno"></div><div class="relleno"></div><div class="relleno"></div></main>
+    </div>
   </div>
 
   <template id="tpl-evento">
@@ -145,13 +139,14 @@
 
   <div id="aviso" class="aviso" hidden></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.min.js"></script>
-  <script src="config.js?v=120"></script>
-  <script src="base.js?v=120"></script>
-  <script src="graficas.js?v=120"></script>
-  <script src="web.js?v=120"></script>
-  <script src="numeros.js?v=120"></script>
-  <script src="programar.js?v=120"></script>
-  <script src="menus.js?v=120"></script>
-  <script src="app.js?v=120"></script>
+  <script src="config.js?v=121"></script>
+  <script src="base.js?v=121"></script>
+  <script src="graficas.js?v=121"></script>
+  <script src="web.js?v=121"></script>
+  <script src="numeros.js?v=121"></script>
+  <script src="programar.js?v=121"></script>
+  <script src="menus.js?v=121"></script>
+  <script src="app.js?v=121"></script>
+  <script src="flechas.js?v=121"></script>
 </body>
 </html>

@@ -216,7 +216,7 @@
     const f = p.foto;
     const img = f.src ? `<img src="${f.src}" style="object-position:${f.x}% ${f.y}%;transform:scale(${f.z});transform-origin:${f.x}% ${f.y}%">`
       : `<div class="g-sinfoto">Foto (tocá "Subir foto")</div>`;
-    return `<div class="g-foto ${clase}">${img}${f.video ? `<span class="g-es-video">🎬 Video</span>` : ""}</div>`;
+    return `<div class="g-foto ${clase}">${img}${f.video ? `<span class="g-es-video">Video</span>` : ""}</div>`;
   }
   // "Foto:" o "Video:" según lo que tenga la página (si escriben "PH:", "Foto:" o "Video:" adelante, queda lo que pusieron)
   let pagConVideo = false;
@@ -388,6 +388,25 @@
     return `<div class="g-escala" style="width:${ancho}px;height:${Math.round(h * s)}px"><div style="transform:scale(${s});transform-origin:0 0">${paginaHTML(p, i)}</div></div>`;
   }
 
+  // ---------- Diseño 2026: "Contador de marca" (el número grande es lo que falta para el récord), feed e historia ----------
+  TIPOS.contador = { formato: "feed", nombre: "Contador de marca", campos: ["deporte",
+    { k: "nombre", label: "Deportista", ej: "Nombre Apellido" }, { k: "que", label: "Qué récord", ej: "Récord argentino de tries en el Circuito Mundial" },
+    { k: "actual", label: "Tiene", ej: "204" }, { k: "record", label: "Récord", ej: "230" }, { k: "unidad", label: "Unidad", ej: "tries" },
+    { k: "poseedor", label: "Dueño del récord", ej: "Nombre Apellido" }, "credito"] };
+  DIBUJO.contador = (p) => { const d = p.datos, a = parseFloat(String(d.actual).replace(",", ".")) || 0, r = parseFloat(String(d.record).replace(",", ".")) || 0;
+    const falta = r > a ? String(Math.round((r - a) * 100) / 100).replace(".", ",") : "0", pct = r ? Math.min(100, a / r * 100) : 0;
+    return `${foto(p, "g-ct-foto")}<div class="g-ct-degrade"></div>${logoAD()}
+      <div class="g-ct-arriba">${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}<div class="g-ct-etq">Marca cercana</div></div>
+      <div class="g-ct-cuerpo"><div class="g-ct-falta"><b>${esc(falta)}</b><span>${esc(d.unidad)}<br>para el récord</span></div>
+        <div class="g-ct-que">${esc(d.que)}</div>
+        <div class="g-ct-barra"><i style="width:${pct}%"></i></div>
+        <div class="g-ct-num"><span><b>${esc(d.actual)}</b>${esc(d.nombre)}</span><span class="der"><b>${esc(d.record)} <small>récord</small></b>${esc(d.poseedor)}</span></div></div>
+      ${credito(d, "g-ct-cred")}`; };
+  TIPOS["s-contador"] = { ...TIPOS.contador, formato: "story", nombre: "Historia contador de marca" };
+  DIBUJO["s-contador"] = DIBUJO.contador;
+  PLANTILLAS["s-contador"] = { nombre: "Historia contador de marca", paginas: () => [pag("s-contador", { deporte: "Rugby 7s", nombre: "Nombre Apellido", que: "Récord argentino de tries en el Circuito Mundial", actual: "204", record: "230", unidad: "tries", poseedor: "Nombre Apellido", credito: "" })] };
+  PLANTILLAS.contador = { nombre: "Contador de marca", paginas: () => [pag("contador", { deporte: "Rugby 7s", nombre: "Nombre Apellido", que: "Récord argentino de tries en el Circuito Mundial", actual: "204", record: "230", unidad: "tries", poseedor: "Nombre Apellido", credito: "" })] };
+
   // ---------- editor ----------
   let raiz = null;
   function dibujar(lista) {
@@ -398,38 +417,49 @@
     armar();
   }
 
+  function formatosCelu() {
+    const pl = PLANTILLAS[G.plantilla], f = pl ? TIPOS[pl.paginas()[0].tipo].formato : "";
+    return `<div class="g-formatos">${[["feed", "Feed"], ["story", "Historia"]].map(([k, t]) =>
+      `<button type="button" data-fmt="${k}" aria-expanded="false" class="${f === k ? "elegido" : ""}"><b>${t}</b><span>${f === k ? esc(pl.nombre) : "Elegí una plantilla"}</span></button>`).join("")}</div>`;
+  }
   function armar() {
     if (G.sel >= G.paginas.length) G.sel = 0;
     const otros = Object.entries(TIPOS).filter(([k, t]) => !APAGADAS.has(k) && t.formato === formato());
     raiz.innerHTML = `
       ${G.origen ? `<p class="g-origen">Con los datos de <b>${esc(G.origen.evento || G.origen.deporte)}</b>. Tocá otra plantilla para pasarlos (feed o historia). <button class="g-soltar">Empezar de cero</button></p>` : ""}
-      <div class="g-plantillas-grupos">${[["feed", "Feed"], ["story", "Historias"]].map(([f, titulo]) => `<div class="g-grupo"><span>${titulo}</span>
+      <div class="g-plantillas-grupos">${formatosCelu()}${[["feed", "Feed"], ["story", "Historias"]].map(([f, titulo]) => `<div class="g-grupo" data-fmt="${f}"><span>${titulo}</span>
         <div class="g-plantillas" role="tablist">${Object.entries(PLANTILLAS).filter(([id, pl]) => !APAGADAS.has(id) && TIPOS[pl.paginas()[0].tipo].formato === f).map(([id, pl]) =>
         `<button data-p="${id}" class="${id === G.plantilla ? "activo" : ""}">${esc(pl.nombre)}</button>`).join("")}</div></div>`).join("")}</div>
       <div class="g-tira">${G.paginas.map((p, i) => `<button class="g-mini ${i === G.sel ? "activo" : ""}" data-i="${i}">${escalada(p, i, 92)}<span>${num(i)}</span></button>`).join("")}
         <div class="g-agregar"><select aria-label="Agregar página">${otros.map(([k, t]) => `<option value="${k}">${esc(t.nombre)}</option>`).join("")}</select><button class="g-mas">+ Página</button></div></div>
-      ${G.origen ? `<details class="g-ref" open><summary>📄 Referencia: texto del posteo y datos del resultado</summary>
-        <div class="g-ref-cajas">${G.origen.textoIG ? `<label>Texto del posteo (lo podés editar; se copia con "📋 Copiar texto para IG")<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.origen.textoIG.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
+      ${G.origen ? `<details class="g-ref" open><summary>Referencia: texto del posteo y datos del resultado</summary>
+        <div class="g-ref-cajas">${G.origen.textoIG ? `<label>Texto del posteo (lo podés editar; se copia con "Copiar texto para IG")<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.origen.textoIG.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
         <div><b>Datos del resultado</b><div class="g-ref-datos">${(G.origen.bloques || []).map((b) => { const t = limpio(b.partes || []); return !t ? "" : b.tipo === "sub" ? `<h4>${esc(t)}</h4>` : `<p>${br(t)}</p>`; }).join("") || "<p>—</p>"}</div></div></div></details>` : ""}
-      ${!G.origen?.textoIG ? `<details class="g-ref" open><summary>✍️ Texto del posteo</summary>
+      ${!G.origen?.textoIG ? `<details class="g-ref" open><summary>Texto del posteo</summary>
         <div class="g-ref-cajas">${G.copyLibre ? `<label>Texto del posteo (armado con lo que escribiste en la gráfica; lo podés editar)<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.copyLibre.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
-        <div><button class="g-armar-copy">${G.copyLibre ? "↻ Volver a armar con la gráfica" : "✍️ Armar copy con la gráfica"}</button>
+        <div><button class="g-armar-copy">${G.copyLibre ? "Volver a armar con la gráfica" : "Armar copy con la gráfica"}</button>
         <p class="ayuda">Usa el deporte, el torneo y los textos de todas las páginas, con los @ de la planilla de etiquetas y los hashtags.</p></div></div></details>` : ""}
       <div class="g-trabajo"><div class="g-vista"></div><div class="g-campos"></div></div>
-      <div class="g-acciones">${navigator.canShare ? `<button class="g-compartir principal">📲 Publicar (Instagram, X, WhatsApp…)</button>` : ""}
-        <span class="g-bajar-grupo"><button class="g-bajar ${navigator.canShare ? "" : "principal"}">⬇ Descargar ▾</button>
+      <div class="g-acciones">${navigator.canShare ? `<button class="g-compartir principal">Publicar (Instagram, X, WhatsApp…)</button>` : ""}
+        <span class="g-bajar-grupo"><button class="g-bajar ${navigator.canShare ? "" : "principal"}">Descargar ▾</button>
           <span class="g-bajar-menu" hidden>${G.paginas.length > 1 ? `<button data-bajar="todas">Todas las páginas (${G.paginas.length})</button>` : ""}
             <button data-bajar="una">Solo la página ${num(G.sel)}${G.paginas[G.sel].foto?.video ? " (video)" : ""}</button></span></span>
-        <span class="g-video-grupo"><button class="g-video">🎬 Video animado (página ${num(G.sel)})</button>
+        <span class="g-video-grupo"><button class="g-video">Video animado (página ${num(G.sel)})</button>
         <select class="g-entrada" aria-label="Cómo entran los textos">${[["mezcla", "Títulos del costado, resto de abajo"], ["abajo", "Todo desde abajo"], ["costado", "Todo desde el costado"]]
           .map(([v, t]) => `<option value="${v}" ${v === ENTRADA ? "selected" : ""}>${t}</option>`).join("")}</select></span>
-        ${txtIG() ? `<button class="g-copiar-ig">📋 Copiar texto para IG</button>` : ""}
-        ${window.Base?.activa?.() && window.Programar ? `<button class="g-programar">📅 Programar en IG</button>` : ""}
+        ${txtIG() ? `<button class="g-copiar-ig">Copiar texto para IG</button>` : ""}
+        ${window.Base?.activa?.() && window.Programar ? `<button class="g-programar">Programar en IG</button>` : ""}
         <button class="g-reset">Volver a la plantilla</button></div>
-      <p class="ayuda">🎬 Video animado: al terminar de grabar aparece abajo para verlo, descargarlo o publicarlo (en "Descargar" podés bajar todas o una sola página; las páginas con video se bajan como video). Los textos entran de a uno sobre la foto (o sobre el video, si subiste uno). Al terminar la animación queda 5 segundos quieta para que se pueda leer. Con video dura lo que dure el video (hasta 20 s). Se arma en el momento: no cierres la pantalla mientras graba.</p>
-      ${navigator.canShare ? `<p class="ayuda">📲 Publicar abre la lista de apps del celu: elegí Instagram → Publicación y ya va con las ${G.paginas.length} imágenes en orden, sin guardarlas.
+      <p class="ayuda">Video animado: al terminar de grabar aparece abajo para verlo, descargarlo o publicarlo (en "Descargar" podés bajar todas o una sola página; las páginas con video se bajan como video). Los textos entran de a uno sobre la foto (o sobre el video, si subiste uno). Al terminar la animación queda 5 segundos quieta para que se pueda leer. Con video dura lo que dure el video (hasta 20 s). Se arma en el momento: no cierres la pantalla mientras graba.</p>
+      ${navigator.canShare ? `<p class="ayuda">Publicar abre la lista de apps del celu: elegí Instagram → Publicación y ya va con las ${G.paginas.length} imágenes en orden, sin guardarlas.
         Si Instagram las muestra cuadradas, tocá el ícono de las flechitas (abajo a la izquierda de la foto) para que queden 4:5.</p>` : ""}
       <p class="ayuda">Las fotos quedan solo en este dispositivo. Los textos se guardan como borrador acá mismo.</p>`;
+    // celu: Feed / Historia; el elegido despliega sus plantillas
+    raiz.querySelectorAll(".g-formatos button").forEach((b) => (b.onclick = () => {
+      const abrir = b.getAttribute("aria-expanded") !== "true";
+      raiz.querySelectorAll(".g-formatos button").forEach((x) => x.setAttribute("aria-expanded", String(abrir && x === b)));
+      raiz.querySelectorAll(".g-grupo").forEach((g) => g.classList.toggle("abierta", abrir && g.dataset.fmt === b.dataset.fmt));
+    }));
     raiz.querySelectorAll(".g-plantillas button").forEach((b) => (b.onclick = () => {
       // fotos ya subidas: se conservan en el mismo orden
       const fotos = G.paginas.map((p) => p.foto);
@@ -488,11 +518,11 @@
     const caja = raiz.querySelector(".g-campos");
     const lista = t.campos.map((c) => (typeof c === "string" ? { k: c, ...C[c] } : c));
     caja.innerHTML = `<h3>${esc(t.nombre)} <small>${num(G.sel)}</small></h3>
-      ${t.sinFoto ? "" : `<div class="g-foto-ctrl"><label class="g-subir">📷 ${p.foto.src ? "Cambiar foto o video" : "Subir foto o video"}<input type="file" accept="image/*,video/*" hidden></label>
+      ${t.sinFoto ? "" : `<div class="g-foto-ctrl"><label class="g-subir">${p.foto.src ? "Cambiar foto o video" : "Subir foto o video"}<input type="file" accept="image/*,video/*" hidden></label>
         ${p.foto.src ? `<label>Zoom<input type="range" data-f="z" min="1" max="3" step="0.05" value="${p.foto.z}"></label>
         <label>↔<input type="range" data-f="x" min="0" max="100" value="${p.foto.x}"></label>
         <label>↕<input type="range" data-f="y" min="0" max="100" value="${p.foto.y}"></label>` : ""}</div>`}
-      ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">🏅 ${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
+      ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
         ${LOGO ? `<button class="g-sin-logo">Quitar logo</button>` : ""}<small>Queda guardado en este celu/compu.</small></div>` : ""}
       ${lista.map((c) => {
         const v = p.datos[c.k] ?? "";
@@ -587,7 +617,7 @@
     return fuentesCSS;
   }
 
-  // { soloArmar: true } = devuelve los archivos sin bajarlos (para "📅 Programar en IG")
+  // { soloArmar: true } = devuelve los archivos sin bajarlos (para "Programar en IG")
   async function descargar(compartir, cuales = null, { soloArmar = false, boton = null } = {}) {
     const b = boton || raiz.querySelector(compartir ? ".g-compartir" : ".g-bajar"); const txt = b.textContent;
     b.disabled = true; b.textContent = "Armando las imágenes…";
@@ -884,10 +914,10 @@
     raiz.querySelector(".g-video-listo")?.remove();
     const caja = document.createElement("div"); caja.className = "g-video-listo";
     const puede = navigator.canShare?.({ files: [archivo] });
-    caja.innerHTML = `<h3>🎬 Video listo</h3><video src="${url}" controls playsinline loop autoplay muted></video>
-      <div class="g-acciones">${puede ? `<button class="principal v-compartir">📲 Publicar / compartir</button>` : ""}
-        <a class="boton ${puede ? "" : "principal"} v-bajar" href="${url}" download="${archivo.name}">⬇ Descargar video</a>
-        ${window.Base?.activa?.() && window.Programar ? `<button class="v-programar">📅 Programar en IG</button>` : ""}
+    caja.innerHTML = `<h3>Video listo</h3><video src="${url}" controls playsinline loop autoplay muted></video>
+      <div class="g-acciones">${puede ? `<button class="principal v-compartir">Publicar / compartir</button>` : ""}
+        <a class="boton ${puede ? "" : "principal"} v-bajar" href="${url}" download="${archivo.name}">Descargar video</a>
+        ${window.Base?.activa?.() && window.Programar ? `<button class="v-programar">Programar en IG</button>` : ""}
         <button class="v-cerrar">Cerrar</button></div>
       ${ext === "webm" ? `<p class="ayuda">Salió en WebM: si Instagram no lo toma, armalo desde el celu (ahí sale en MP4).</p>` : ""}`;
     caja.querySelector(".v-compartir")?.addEventListener("click", () => navigator.share({ files: [archivo] }).catch(() => {}));

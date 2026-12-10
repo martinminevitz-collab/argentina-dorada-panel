@@ -222,7 +222,7 @@
   function avisoRepetidos(reps, lista) {
     const caja = document.createElement("div"); caja.className = "w-repetidos";
     const opciones = (sel) => est.deportes.map((d) => `<option value="${d.id}"${d.id === sel ? " selected" : ""}>${esc(d.name)}</option>`).join("");
-    caja.innerHTML = `<details><summary>⚠️ Hay ${reps.length} deporte${reps.length > 1 ? "s" : ""} repetido${reps.length > 1 ? "s" : ""} en la web (${reps.map((r) => esc(r.sale.name)).join(", ")}). Tocá para juntarlos.</summary>
+    caja.innerHTML = `<details><summary>Ojo: hay ${reps.length} deporte${reps.length > 1 ? "s" : ""} repetido${reps.length > 1 ? "s" : ""} en la web (${reps.map((r) => esc(r.sale.name)).join(", ")}). Tocá para juntarlos.</summary>
       <p class="w-meta">Cada perfil, nota, medalla, evento y resultado del deporte de la izquierda pasa al de la derecha, y después se borra el de la izquierda. Destildá los que no quieras tocar.</p>
       <ul class="w-cambios">${reps.map((r, i) => `<li><label><input type="checkbox" checked data-i="${i}"> <b>${esc(r.sale.name)}</b> (${r.sale.count || 0}) → </label>
         <select data-i="${i}" aria-label="Pasar a">${opciones(r.queda.id)}</select></li>`).join("")}</ul>
@@ -287,8 +287,8 @@
       <div class="chips-filtro">
         <button type="button" class="${est.estado === "draft" ? "activo" : ""}" data-estado="draft">Para revisar</button>
         <button type="button" class="${est.estado === "publish" ? "activo" : ""}" data-estado="publish">Publicados</button>
-        ${est.seccion === "investigaciones" ? `<button type="button" class="${est.estado === "ideas" ? "activo" : ""}" data-estado="ideas">💡 Ideas</button>` : ""}
-        ${est.estado !== "ideas" ? `<button type="button" class="w-orden" title="Cambiar el orden por fecha">${est.orden === "asc" ? "📅 Más viejas primero ↑" : "📅 Más nuevas primero ↓"}</button>` : ""}
+        ${est.seccion === "investigaciones" ? `<button type="button" class="${est.estado === "ideas" ? "activo" : ""}" data-estado="ideas">Ideas</button>` : ""}
+        ${est.estado !== "ideas" ? `<button type="button" class="w-orden" title="Cambiar el orden por fecha">${est.orden === "asc" ? "Más viejas primero" : "Más nuevas primero"}</button>` : ""}
       </div>
       <form><input type="search" placeholder="Buscar por nombre o título" value="${esc(est.buscar)}"></form>`;
     barra.querySelectorAll("[data-estado]").forEach((b) => (b.onclick = () => { est.estado = b.dataset.estado; est.pagina = 1; dibujar(lista); }));
@@ -381,7 +381,7 @@
   }
   function herramientaNombres(lista) {
     const caja = document.createElement("div"); caja.className = "w-herramienta";
-    caja.innerHTML = `<button type="button" class="btn-crear">↔ Dar vuelta nombres (Apellido Nombre → Nombre Apellido)</button>
+    caja.innerHTML = `<button type="button" class="btn-crear">Dar vuelta nombres (Apellido Nombre → Nombre Apellido)</button>
       <p class="ayuda">Cambia "Deportistas (texto original)" de todas las medallas para revisar, menos Panamericanos. Primero baja una copia y te muestra cómo queda.</p><div class="w-vista"></div>`;
     const btn = $("button", caja), vista = $(".w-vista", caja);
     btn.onclick = async () => {
@@ -474,7 +474,7 @@
   }
 
   // ---------- 💡 Ideas de investigaciones: no se publican, solo las ve el equipo (Supabase) ----------
-  const ESTADOS_IDEA = [["idea", "💡 Idea"], ["investigando", "🔎 Investigando"], ["lista", "✅ Lista para nota"], ["hecha", "📰 Hecha"]];
+  const ESTADOS_IDEA = [["idea", "Idea"], ["investigando", "Investigando"], ["lista", "Lista para nota"], ["hecha", "Hecha"]];
   async function dibujarIdeas(lista) {
     const cont = document.createElement("div"); cont.className = "w-lista w-ideas";
     lista.append(cont);
@@ -505,7 +505,7 @@
     const art = document.createElement("article"); art.className = "tarjeta w-idea";
     const est_ = ESTADOS_IDEA.find(([k]) => k === i.estado)?.[1] || i.estado;
     const abierta = est.ideaAbierta === i.id;
-    art.innerHTML = `<div class="cabeza"><div class="chips"><span class="chip">${esc(est_)}</span>${i.deporte ? `<span class="chip">${esc(i.deporte)}</span>` : ""}${i.encargado ? `<span class="chip">👤 ${esc(i.encargado)}</span>` : ""}</div>
+    art.innerHTML = `<div class="cabeza"><div class="chips"><span class="chip">${esc(est_)}</span>${i.deporte ? `<span class="chip">${esc(i.deporte)}</span>` : ""}${i.encargado ? `<span class="chip">${esc(i.encargado)}</span>` : ""}</div>
       <h3>${esc(i.titulo)}</h3><small class="meta">Actualizada ${new Date(i.actualizado_en).toLocaleDateString("es-AR")}</small></div>`;
     $(".cabeza", art).onclick = () => { est.ideaAbierta = abierta ? null : i.id; art.replaceWith(tarjetaIdea(i, lista)); };
     if (!abierta) return art;
@@ -517,7 +517,7 @@
       <label>Notas (lo que van averiguando: datos, fuentes, a quién entrevistar…)<textarea name="notas" rows="8">${esc(i.notas)}</textarea></label>
       <label>Links (uno por renglón)<textarea name="links" rows="3">${esc(i.links)}</textarea></label>
       <div class="links-idea">${(i.links || "").split(/\s+/).filter((l) => /^https?:\/\//.test(l)).map((l) => `<a href="${esc(l)}" target="_blank" rel="noopener">${esc(l.replace(/^https?:\/\/(www\.)?/, "").slice(0, 50))}</a>`).join(" · ")}</div>
-      <div class="fila"><button class="btn-crear">Guardar</button><button type="button" class="w-a-nota">📝 Pasar a nota</button><button type="button" class="w-borrar-idea">🗑 Borrar</button></div>`;
+      <div class="fila"><button class="btn-crear">Guardar</button><button type="button" class="w-a-nota">Pasar a nota</button><button type="button" class="w-borrar-idea">Borrar</button></div>`;
     const datos = () => { const d = new FormData(f); return { titulo: d.get("titulo").trim(), deporte: d.get("deporte").trim() || null, encargado: d.get("encargado").trim() || null, estado: d.get("estado"), notas: d.get("notas"), links: d.get("links") }; };
     f.onsubmit = async (ev) => { ev.preventDefault(); try { await Base.cambiarIdea(i.id, datos()); dibujar(lista); } catch (e) { alert("No se pudo guardar: " + e.message); } };
     let borrar = false;
@@ -552,9 +552,9 @@
         <button type="button" data-cmd="insertUnorderedList" title="Lista">• Lista</button>
         <button type="button" data-bloque="blockquote" title="Cita destacada">“ Cita</button>
         <button type="button" data-link title="Link">Link</button>
-        <button type="button" data-video title="Video de YouTube en el texto">▶ Video</button>
+        <button type="button" data-video title="Video de YouTube en el texto">Video de YouTube</button>
         <label class="w-subir-img" title="Foto en el texto">Foto<input type="file" accept="image/*" hidden></label>
-        <label class="w-subir-video" title="Subir un video propio (sin YouTube)">🎬 Subir video<input type="file" accept="video/mp4,video/webm,video/quicktime" hidden></label>
+        <label class="w-subir-video" title="Subir un video propio (sin YouTube)">Subir video<input type="file" accept="video/mp4,video/webm,video/quicktime" hidden></label>
       </div>
       <div class="w-editor" contenteditable="true"></div>`;
     const ed = $(".w-editor", caja);
@@ -609,7 +609,7 @@
       ed.querySelectorAll(".w-foto-ctrl").forEach((x) => x.remove());
       const fig = ev.target.closest("figure"); if (!fig) return;
       const c = document.createElement("span"); c.className = "w-foto-ctrl"; c.contentEditable = "false";
-      c.innerHTML = `<button type="button" data-m="arriba">↑ Subir</button><button type="button" data-m="abajo">↓ Bajar</button><button type="button" data-m="sacar">✕ Sacar</button>`;
+      c.innerHTML = `<button type="button" data-m="arriba">↑ Subir</button><button type="button" data-m="abajo">↓ Bajar</button><button type="button" data-m="sacar">Sacar</button>`;
       c.onclick = (e2) => { e2.stopPropagation(); const m = e2.target.dataset.m; c.remove();
         if (m === "arriba" && fig.previousElementSibling) fig.previousElementSibling.before(fig);
         if (m === "abajo" && fig.nextElementSibling) fig.nextElementSibling.after(fig);
@@ -635,7 +635,7 @@
       try {
         const { datos: media } = await api("media", { metodo: "POST", archivo });
         insertarBloque(`<figure class="wp-block-video"><video controls preload="metadata" src="${esc(media.source_url)}"></video></figure>`, donde);
-      } catch (e) { alert("No se pudo subir el video: " + e.message + (archivo.size > 60 * 1048576 ? "\nPuede ser muy pesado para la web: probá uno más corto o subilo a YouTube como «no listado» y usá ▶ Video." : "")); }
+      } catch (e) { alert("No se pudo subir el video: " + e.message + (archivo.size > 60 * 1048576 ? "\nPuede ser muy pesado para la web: probá uno más corto o subilo a YouTube como «no listado» y usá «Video de YouTube»." : "")); }
       etiqueta.firstChild.textContent = txt;
       ev.target.value = "";
     };
@@ -690,7 +690,7 @@
     const tieneFoto = campos.some((c) => c[2] === "foto");
     const meta = (k) => it.meta?.[k] ?? "";
     const chips = [
-      est.seccion === "medallas" && meta("ad_metal") ? `<span class="chip w-metal-${esc(meta("ad_metal"))}">${esc(meta("ad_metal"))}</span>` : "",
+      est.seccion === "medallas" && meta("ad_metal") ? `<span class="chip w-metal-${esc(meta("ad_metal"))}">${esc({ oro: "Dorada", plata: "Plateada", bronce: "Bronce" }[meta("ad_metal")] || meta("ad_metal"))}</span>` : "",
       tieneFoto && it.id && !mini ? `<span class="chip w-sinfoto">Sin foto</span>` : "",
       !it.id ? `<span class="chip manual">Nuevo</span>` : "",
     ].join("");
@@ -717,13 +717,30 @@
     return art;
   }
 
+  // Perfil de atleta en pestañas: cada campo va a su parte; "Guardar" guarda todo junto.
+  function partesAtleta(form) {
+    const PARTES = [["datos", "Datos y foto"], ["otras", "Otras medallas y títulos"], ["otros", "Otros resultados"]];
+    const campos = [...form.children];
+    campos.forEach((el) => { el.dataset.parte = el.querySelector(".w-otras") ? (el.textContent.startsWith("Otras medallas") ? "otras" : "otros") : "datos"; });
+    const nav = document.createElement("div"); nav.className = "w-partes"; nav.setAttribute("role", "tablist");
+    nav.innerHTML = PARTES.map(([k, t], i) => `<button type="button" role="tab" data-parte="${k}" aria-selected="${i === 0}">${t}</button>`).join("");
+    nav.onclick = (ev) => {
+      const b = ev.target.closest("button[data-parte]"); if (!b) return;
+      nav.querySelectorAll("button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      campos.forEach((el) => (el.hidden = el.dataset.parte !== b.dataset.parte));
+      nav.scrollTo({ left: nav.scrollLeft + b.getBoundingClientRect().left - nav.getBoundingClientRect().left - (nav.clientWidth - b.offsetWidth) / 2, behavior: "smooth" });
+    };
+    form.prepend(nav);
+    campos.forEach((el) => (el.hidden = el.dataset.parte !== "datos"));
+  }
+
   // "Otras medallas" del atleta (meta ad_otras_medallas): una fila por medalla; se manda la lista entera
   function otrasMedallas(filas, bio = "") {
     const caja = document.createElement("div"); caja.className = "w-otras";
     const lista = document.createElement("div");
     const fila = (m = {}) => {
       const d = document.createElement("div"); d.className = "w-otra";
-      d.innerHTML = `<select data-c="metal" aria-label="Medalla"><option value="">Medalla</option><option value="oro">Oro</option><option value="plata">Plata</option><option value="bronce">Bronce</option><option value="titulo">🏆 Título</option></select>
+      d.innerHTML = `<select data-c="metal" aria-label="Medalla"><option value="">Medalla</option><option value="oro">Dorada</option><option value="plata">Plateada</option><option value="bronce">Bronce</option><option value="titulo">Título</option></select>
         <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="Año" aria-label="Año">
         <input data-c="sede" placeholder="Sede" aria-label="Sede"><input data-c="prueba" placeholder="Prueba (opcional)" aria-label="Prueba">
         <input data-c="fuente" type="url" placeholder="Link de la fuente (opcional)" aria-label="Link de la fuente"><button type="button" class="borrar">Borrar</button>`;
@@ -735,7 +752,7 @@
     const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Agregar medalla" });
     mas.onclick = () => { fila(); lista.lastChild.querySelector("select").focus(); };
     caja.append(lista, mas);
-    const METAL = { oro: "🥇 Oro", plata: "🥈 Plata", bronce: "🥉 Bronce", titulo: "🏆 Título" };
+    const METAL = { oro: "Dorada", plata: "Plateada", bronce: "Bronce", titulo: "Título" };
     botonBio(caja, lista, fila, bio, propuestasMedallasBio, (m) => `<b>${METAL[m.metal]}</b> · ${esc(m.evento)}${m.anio ? " · " + m.anio : ""}`, "metal", "No encontré medallas ni títulos fuera de los Juegos en la biografía.");
     caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
       .filter((m) => m.metal && m.evento)
@@ -771,7 +788,7 @@
   // Botón "✨ Sacar de la biografía" (Otras medallas y Otros resultados): propone filas leídas de la biografía guardada, sin IA
   function botonBio(caja, lista, fila, bio, proponer, linea, clave, vacio) {
     if (!bio.trim()) return;
-    const sacar = Object.assign(document.createElement("button"), { type: "button", textContent: "✨ Sacar de la biografía" });
+    const sacar = Object.assign(document.createElement("button"), { type: "button", textContent: "Sacar de la biografía" });
     const vista = document.createElement("div");
     sacar.onclick = () => {
       const ya = new Set([...lista.children].map((d) => (d.querySelector(`[data-c="${clave}"]`).value + "|" + d.querySelector('[data-c="evento"]').value).toLowerCase()));
@@ -876,7 +893,7 @@
       const img = marco.querySelector("img"); if (img) { img.style.objectPosition = oculto.value; img.style.transformOrigin = oculto.value; img.style.transform = z > 1.001 ? `scale(${z})` : ""; }
       if (rango) { rango.value = z; rangoTxt.textContent = `${Math.round(z * 100)}%`; } };
     const zoomCaja = document.createElement("div"); zoomCaja.className = "w-zoom-foto";
-    zoomCaja.innerHTML = `<span>🔍 Zoom</span><input type="range" min="1" max="3" step="0.05" aria-label="Zoom de la foto"><span class="w-zoom-txt"></span>`;
+    zoomCaja.innerHTML = `<span>Zoom</span><input type="range" min="1" max="3" step="0.05" aria-label="Zoom de la foto"><span class="w-zoom-txt"></span>`;
     const rango = zoomCaja.querySelector("input"), rangoTxt = zoomCaja.querySelector(".w-zoom-txt");
     rango.addEventListener("input", () => { z = Number(rango.value); pintar(); });
     rango.addEventListener("click", (ev) => ev.stopPropagation());
@@ -922,12 +939,12 @@
       let control;
       if (tipo === "foto") {
         label.innerHTML = `${etiqueta}<div class="w-foto">${mini ? `<img src="${esc(mini)}" alt="">` : `<span>Sin foto</span>`}</div><input type="file" name="foto" accept="image/*">
-          ${mini ? `<button type="button" class="w-sacar-foto">✕ Sacar foto</button>` : ""}`;
+          ${mini ? `<button type="button" class="w-sacar-foto">Sacar foto</button>` : ""}`;
         const bSacar = label.querySelector(".w-sacar-foto");
         if (bSacar) bSacar.onclick = (ev) => { ev.preventDefault();
           extras.sacarFoto = !extras.sacarFoto;
           label.querySelector(".w-foto").innerHTML = extras.sacarFoto ? `<span>Sin foto (se saca al guardar)</span>` : `<img src="${esc(mini)}" alt="">`;
-          bSacar.textContent = extras.sacarFoto ? "↩ Dejar la foto" : "✕ Sacar foto"; };
+          bSacar.textContent = extras.sacarFoto ? "Dejar la foto" : "Sacar foto"; };
         label.querySelector('input[type="file"]').addEventListener("change", () => { if (extras.sacarFoto) bSacar?.click(); });
         if (campos.some((c) => c[2] === "fotopos")) acomodarFoto(label, it.meta?.ad_foto_pos, it.meta?.ad_foto_zoom);
         form.append(label); continue;
@@ -948,7 +965,7 @@
       else if (tipo === "otras") { control = otrasMedallas(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
       else if (tipo === "otrosres") { control = otrosResultados(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
       else if (tipo === "nota") { control = selector(k, "posts", it.meta?.[k] ? [Number(it.meta[k])] : [], false); extras[k] = control; }
-      else if (tipo === "metal") control = sel("ad_metal", [["oro", "Oro"], ["plata", "Plata"], ["bronce", "Bronce"]], it.meta?.ad_metal);
+      else if (tipo === "metal") control = sel("ad_metal", [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]], it.meta?.ad_metal);
       else if (tipo === "seccion") control = sel("seccion", ["notas", "entrevistas", "investigaciones"].map((c) => [est.cat[c]?.id, est.cat[c]?.name]).filter((o) => o[0]), it.categories?.[0] || est.cat[s.categoria]?.id);
       else if (tipo === "deporte") control = selectorDeporte(it.deportes?.[0]);
       else if (tipo === "edicion") control = selectorEdicion(it.ediciones?.[0]); else control = Object.assign(document.createElement("input"), { name: k, type: tipo === "fecha" ? "date" : tipo === "url" ? "url" : "text", value: it.meta?.[k] ?? "" });
@@ -963,6 +980,7 @@
         <small class="ayuda">${it.id ? "Queda la que tiene. Cambiala solo si querés otra." : "Vacía = la fecha y hora en que se publique."}</small>`;
       form.append(lf);
     }
+    if (est.seccion === "atletas") partesAtleta(form);
     const pie = document.createElement("div");
     pie.className = "pie";
     pie.innerHTML = `
@@ -1106,7 +1124,7 @@
   }
 
   async function desdeDoc(e) {
-    if (!conexion()) throw new Error("Primero conectá tu usuario en el menú 🌐 Web.");
+    if (!conexion()) throw new Error("Primero conectá tu usuario en el menú Web.");
     await apoyo();
     const agenda = e.seccion === "agenda";
     const seccion = agenda ? "agenda" : "resultados";

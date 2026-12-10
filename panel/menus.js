@@ -1,55 +1,34 @@
-// Pestañas agrupadas en dos desplegables: "Redes" (lo de siempre: resultados, agenda, noticias, gráficas…)
-// y "Web" (secciones de argentinadorada.com.ar). Los botones siguen siendo los mismos [data-tab] que maneja app.js.
+// Menú de la izquierda (diseño 2026): grupos "Redes" y "Web" con las mismas pestañas [data-tab] que maneja app.js.
+// Las de la Web comparten data-tab="web": acá se marca solo la sección elegida (data-web) y se pone el título de la pantalla.
 (function () {
-  const menus = () => document.querySelectorAll(".pestanas .menu");
-  const cerrar = (salvo) => menus().forEach((m) => { if (m !== salvo) { m.querySelector(".menu-lista").hidden = true; m.querySelector(".menu-boton").setAttribute("aria-expanded", "false"); } });
+  const nav = document.querySelector(".pestanas");
+  const titulo = document.getElementById("titulo-pantalla");
+  const nombre = (b) => [...b.childNodes].filter((n) => !(n.classList && (n.classList.contains("n") || n.classList.contains("vivo")))).map((n) => n.textContent).join("").trim();
 
-  function etiquetas() {
-    for (const m of menus()) {
-      const web = m.dataset.menu === "web";
-      if (web) m.querySelectorAll("[data-web]").forEach((b) => b.classList.toggle("activa", b.classList.contains("activa") && b.dataset.web === window.Web?.actual()));
-      const activo = m.querySelector(".menu-lista button.activa");
-      const boton = m.querySelector(".menu-boton");
-      boton.classList.toggle("activa", Boolean(activo));
-      boton.querySelector(".menu-actual").textContent = activo ? activo.firstChild.textContent.trim() : "";
+  let ultimo = null;
+  function marcar() {
+    nav.querySelectorAll("[data-web]").forEach((b) => b.classList.toggle("activa", b.classList.contains("activa") && b.dataset.web === window.Web?.actual()));
+    const activo = nav.querySelector("button.activa");
+    if (titulo && activo) {
+      const t = nombre(activo);
+      if (titulo.textContent !== t) titulo.textContent = t;
+      document.title = t + " · Panel AD";
     }
+    // celu: el menú es una fila que se desliza; la sección elegida queda a la vista
+    if (activo && activo !== ultimo && getComputedStyle(nav).flexDirection !== "column") {
+      nav.scrollTo({ left: nav.scrollLeft + activo.getBoundingClientRect().left - nav.getBoundingClientRect().left - (nav.clientWidth - activo.offsetWidth) / 2, behavior: "smooth" });
+    }
+    ultimo = activo;
   }
 
-  // La lista flota sobre todo (la columna de la izquierda recorta lo que sobresale): va justo debajo del botón,
-  // o arriba si abajo no entra. Si la página se mueve, la acompaña.
-  function ubicar(m) {
-    const lista = m.querySelector(".menu-lista");
-    if (lista.hidden) return;
-    const r = m.querySelector(".menu-boton").getBoundingClientRect(), alto = lista.offsetHeight;
-    lista.style.left = r.left + "px";
-    lista.style.top = (r.bottom + 6 + alto > innerHeight && r.top - 6 - alto > 0 ? r.top - 6 - alto : r.bottom + 6) + "px";
-  }
-  const reubicar = () => menus().forEach(ubicar);
-
-  document.addEventListener("click", (ev) => {
-    const boton = ev.target.closest(".menu-boton");
-    if (boton) {
-      const m = boton.closest(".menu"), lista = m.querySelector(".menu-lista");
-      cerrar(m);
-      lista.hidden = !lista.hidden;
-      ubicar(m);
-      boton.setAttribute("aria-expanded", String(!lista.hidden));
-      return;
-    }
-    const opcion = ev.target.closest(".menu-lista button[data-tab]");
-    if (opcion) {
-      if (opcion.dataset.web) window.Web?.irA(opcion.dataset.web); // antes de que app.js dibuje
-      cerrar();
-      setTimeout(etiquetas, 0);
-      return;
-    }
-    if (!ev.target.closest(".menu")) cerrar();
+  // Elegir una sección de la Web: avisarle a web.js antes de que app.js dibuje.
+  nav.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button[data-web]");
+    if (b) window.Web?.irA(b.dataset.web);
+    if (ev.target.closest("button[data-tab]")) setTimeout(marcar, 0);
   }, true);
-  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") cerrar(); });
-  addEventListener("scroll", reubicar, true);
-  addEventListener("resize", reubicar);
 
-  // Cada vez que el panel redibuja las pestañas (clases "activa"), actualizar los nombres de los menús.
-  new MutationObserver(() => etiquetas()).observe(document.querySelector(".pestanas"), { subtree: true, attributes: true, attributeFilter: ["class"] });
-  etiquetas();
+  // Cada vez que el panel redibuja las pestañas (clases "activa"), se actualizan la marca y el título.
+  new MutationObserver(marcar).observe(nav, { subtree: true, attributes: true, attributeFilter: ["class"], childList: true });
+  marcar();
 })();
