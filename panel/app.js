@@ -832,7 +832,9 @@ function tarjetaEvento(e, tpl) {
   }
   // Tarjeta cerrada: solo lo principal (Copiar, Gráfica, Publicado, Pasar a Publicable). Transmisión, Estado, Eliminar,
   // A la web y Borrar aparecen al abrirla (antes eran 5-6 botones por tarjeta y se desarmaba la grilla).
-  if (!abierto) for (const b of t.querySelector(".pie")?.children || []) if (!b.matches(".copiar, .publicado, .b-grafica, .pasar-publicable")) b.classList.add("secundario");
+  // En Agenda todavía no hay resultados para copiar: a la vista queda la transmisión y Copiar pasa a "al abrir".
+  const principales = e.seccion === "agenda" ? ".b-tv, .publicado" : ".copiar, .publicado, .b-grafica, .pasar-publicable";
+  if (!abierto) for (const b of t.querySelector(".pie")?.children || []) if (!b.matches(principales)) b.classList.add("secundario");
 
   return t;
 }
@@ -862,6 +864,7 @@ function botonTransmision(e, t) {
       setTimeout(() => nueva.querySelector(".link-dato")?.focus(), 0);
     }
   });
+  b.classList.add("b-tv");
   if (link) b.classList.add("con-tv");
   t.querySelector(".pie")?.insertBefore(b, t.querySelector(".pie .publicado") || null);
 }
