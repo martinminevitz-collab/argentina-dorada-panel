@@ -261,7 +261,7 @@ function combinar() {
       titulo: d.titulo || a.evento_titulo, link: d.link || "", deporte: d.deporte || "", resumen: d.resumen || "",
       fuente: "Cargada a mano", publicado: a.creado_en, encontrado: a.creado_en };
   }).filter((n) => n.titulo);
-  const bajas = todos.filter((a) => esMarca(a, "ELIMINAR")); // "🗑 Eliminar": se oculta para todos y el agente lo saca del Doc
+  const bajas = todos.filter((a) => esMarca(a, "ELIMINAR")); // "Eliminar": se oculta para todos y el agente lo saca del Doc
   const listos = todos.filter((a) => esMarca(a, "PUBLICABLE")); // "Falta info" que ya completaron: pasa a Publicable
   const cambios = todos.filter((a) => esMarca(a, "ESTADO")); // "Estado ▾": Publicable / Falta info / En curso (el último manda)
   // lo que el agente ya sacó del Doc por publicado: queda 5 días para "Mostrar los que ya publiqué"
@@ -301,7 +301,7 @@ function cajaAgregarDato(e, t) {
     }));
     return caja;
   }
-  caja.innerHTML = `<select aria-label="Tipo"><option value="dato">Dato nuevo</option><option value="correccion">Corrección</option><option value="clasificado">🎯 Clasificó a LA 2028</option><option value="transmision">📺 Transmisión (dónde se ve)</option></select>
+  caja.innerHTML = `<select aria-label="Tipo"><option value="dato">Dato nuevo</option><option value="correccion">Corrección</option><option value="clasificado">Clasificó a LA 2028</option><option value="transmision">Transmisión (dónde se ve)</option></select>
     <textarea rows="3" maxlength="1700" placeholder="Ej: Juana Pérez ganó la medalla de **BRONCE** en -57kg"></textarea>
     <input type="url" class="link-dato" maxlength="290" placeholder="Link de la fuente (opcional): así el agente lo puede seguir">
     <div class="fila-btns"><button class="principal">Guardar</button><button class="cancelar">Cancelar</button></div>
@@ -324,14 +324,14 @@ function cajaAgregarDato(e, t) {
     if (texto.length < 2 && !soloLink) return ta.focus();
     if (link && !/^https?:\/\//i.test(link)) link = "https://" + link;
     if (link && !/^https?:\/\/[^\s.]+\.[^\s]+$/i.test(link)) { avisar("Ese link no parece válido"); return li.focus(); }
-    if (sel.value === "transmision") { // "Transmisión: YouTube de la federación https://..." (el agente lo pasa al Doc y el botón 📺 lo abre)
+    if (sel.value === "transmision") { // "Transmisión: YouTube de la federación https://..." (el agente lo pasa al Doc y el botón lo abre)
       texto = "Transmisión: " + texto.replace(/^transmisi[oó]n:?\s*/i, "") + (link ? " " + link : "");
     } else if (soloLink) texto = `Resultados: ${link} (cargar los resultados de los argentinos desde este link)`;
     else if (link) texto += ` (Fuente: ${link})`;
     ev.target.disabled = true;
     try {
       estado.agregandoEn = null;
-      if (sel.value === "clasificado") { // va a la pestaña 🎯 (no al Doc)
+      if (sel.value === "clasificado") { // va a la pestaña (no al Doc)
         const quien = (texto.match(/^(.+?)\s+(?:se\s+)?(?:clasific|consigui|obtuv|asegur|logr|gan)/i) || [])[1] || texto.split(/[.,]/)[0];
         texto = "[CLASIFICADO] " + JSON.stringify({ quien: quien.replace(/\*\*/g, "").slice(0, 200), texto: texto.replace(/\*\*/g, "").slice(0, 400),
           deporte: e.deporte || "", evento: e.evento || e.titulo, juegos: /paral[ií]mpic/i.test(texto) ? "Paralímpicos LA 2028" : "Los Ángeles 2028" });
@@ -391,8 +391,8 @@ function dibujarBA(lista) {
 }
 
 // ---------- acreditaciones (Bs. As.) ----------
-// "🙋 Voy a pedir" (armando, los demás se suman) → "📨 Ya la pedí" (abre mail / WhatsApp / formulario con el texto) → ✅ / ✕
-const ESTADOS_ACRED = { armando: "🙋 Armando pedido", pedida: "📨 Pedida", confirmada: "✅ Confirmada", rechazada: "✕ Rechazada" };
+// "Voy a pedir" (armando, los demás se suman) → "Ya la pedí" (abre mail / WhatsApp / formulario con el texto) → ✅ / ✕
+const ESTADOS_ACRED = { armando: "Armando pedido", pedida: "Pedida", confirmada: "✅ Confirmada", rechazada: "✕ Rechazada" };
 function tipoContacto(c) {
   c = (c || "").trim();
   if (/^https?:\/\//i.test(c)) return { tipo: "link", url: c };
@@ -448,18 +448,18 @@ function cajaAcreditacion(e) {
     const pie = document.createElement("div"); pie.className = "acred-pie";
     const estoy = a.personas.some((p) => sinTildes(p) === sinTildes(yo));
     if (a.estado === "armando") {
-      pie.append(boton(estoy ? "Me bajo" : "🙋 Me sumo", () => guardar(() => Base.cambiarAcred(a.id, { personas: estoy ? a.personas.filter((p) => sinTildes(p) !== sinTildes(yo)) : [...a.personas, yo] }), estoy ? "Te bajaste" : "Te sumaste")));
+      pie.append(boton(estoy ? "Me bajo" : "Me sumo", () => guardar(() => Base.cambiarAcred(a.id, { personas: estoy ? a.personas.filter((p) => sinTildes(p) !== sinTildes(yo)) : [...a.personas, yo] }), estoy ? "Te bajaste" : "Te sumaste")));
       pie.append(boton("+ Otra persona", () => {
         const n = prompt("¿A quién sumás? (nombre y, si querés, rol: foto, prensa, video)");
         if (n && n.trim()) guardar(() => Base.cambiarAcred(a.id, { personas: [...a.personas, n.trim().slice(0, 80)] }), "Sumado");
       }));
-      pie.append(boton("📨 Ya la pido", () => abrirPedido(e, a, contactos, caja)));
+      pie.append(boton("Ya la pido", () => abrirPedido(e, a, contactos, caja)));
     } else if (a.estado === "pedida") {
       pie.append(boton("✅ Confirmada", () => guardar(() => Base.cambiarAcred(a.id, { estado: "confirmada" }), "¡Confirmada!")));
       pie.append(boton("✕ Rechazada", () => guardar(() => Base.cambiarAcred(a.id, { estado: "rechazada" }), "Anotado")));
       pie.append(boton("Ver texto", () => abrirPedido(e, a, contactos, caja, true)));
     } else {
-      pie.append(boton("↩ Volver a pedida", () => guardar(() => Base.cambiarAcred(a.id, { estado: "pedida" }))));
+      pie.append(boton("Volver a pedida", () => guardar(() => Base.cambiarAcred(a.id, { estado: "pedida" }))));
     }
     const del = boton("Borrar", () => {
       if (del.dataset.ok !== "1") { del.dataset.ok = "1"; del.textContent = "¿Seguro?"; setTimeout(() => { del.dataset.ok = ""; del.textContent = "Borrar"; }, 4000); return; }
@@ -469,7 +469,7 @@ function cajaAcreditacion(e) {
     f.append(pie); caja.append(f);
   }
   if (!contactoBase) return caja; // sin link ni contacto no hay a quién pedirle: no aparece "Voy a pedir"
-  const nuevo = boton("🙋 Voy a pedir", () => {
+  const nuevo = boton("Voy a pedir", () => {
     const nota = prompt("¿Querés dejar una nota? (ej: \"la pido el lunes, avisen si se suman\"). Podés dejarlo vacío.") ?? null;
     if (nota === null) return;
     guardar(() => Base.crearAcred({ evento_id: e.id, evento_titulo: e.titulo, personas: [yo], nota: nota.trim().slice(0, 300) || null, contacto: contactoBase || null }),
@@ -725,7 +725,7 @@ function pestanasMulti() {
   const activos = multiActivos();
   // durante la competencia, cada multideportivo tiene su pestaña propia arriba; los que vienen están en Eventos → Multideportivos
   const tabs = activos.map((e) => ({ tab: "m:" + e.id, txt: e.multi.nombre, en_vivo: true }));
-  const bProx = document.querySelector('.menu-lista [data-tab="m:prox"]'); if (bProx) bProx.hidden = !multiProximo();
+  const bProx = document.querySelector('.pestanas [data-tab="m:prox"]'); if (bProx) bProx.hidden = !multiProximo();
   caja.innerHTML = tabs.map((t) =>
     `<button role="tab" data-tab="${t.tab}" class="multi">${t.en_vivo ? '<span class="vivo">●</span> ' : ""}${escapar(t.txt)} <span class="n"></span></button>`).join("");
   caja.querySelectorAll("button[data-tab]").forEach((b) => (b.onclick = () => { estado.tab = b.dataset.tab; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); }));
@@ -795,7 +795,7 @@ function tarjetaEvento(e, tpl) {
   else configurarPublicado(t.querySelector(".publicado"), t, e);
   t.querySelector(".copiar").onclick = () => copiarEvento(e);
   if (e.seccion === "resultados" && window.Graficas) {
-    const g = boton("🎨 Gráfica", () => { Graficas.desdeEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
+    const g = boton("Gráfica", () => { Graficas.desdeEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
     t.querySelector(".pie").insertBefore(g, t.querySelector(".pie .publicado"));
   }
   // Puente a la web (tanda 16): resultados listos para publicar y eventos de agenda → borrador en la web.
@@ -816,7 +816,7 @@ function tarjetaEvento(e, tpl) {
   if (!e.archivado && e.etiqueta !== "agenda") selectorEstado(e, t);
   if (e.seccion === "agenda" || e.etiqueta === "en_curso") botonTransmision(e, t);
   if (e.manual) {
-    const chip = document.createElement("span"); chip.className = "chip manual"; chip.textContent = "✍️ A mano";
+    const chip = document.createElement("span"); chip.className = "chip manual"; chip.textContent = "A mano";
     if (e.esMulti) { const m = document.createElement("span"); m.className = "chip manual"; m.textContent = "🏅 Multideportivo"; t.querySelector(".chips").append(m); }
     chip.title = "Lo cargó alguien desde el panel. Cuando el agente lo pase al Doc, queda el del Doc.";
     t.querySelector(".chips").append(chip);
@@ -833,7 +833,7 @@ function tarjetaEvento(e, tpl) {
 }
 
 // "Falta info" que ya completaron con "+ Agregar dato": se pasa a Publicable para todos (el agente cambia el título en el Doc)
-// 📺 dónde se ve: si el evento ya tiene un link de transmisión lo abre; si no, busca en Google y abre "+ Agregar dato" → 📺 Transmisión para pegar el link
+// dónde se ve: si el evento ya tiene un link de transmisión lo abre; si no, busca en Google y abre "+ Agregar dato" → Transmisión para pegar el link
 const ES_TRANSMISION = /youtube\.com|youtu\.be|twitch\.tv|olympics\.com\/.*(live|en-vivo|directo)|\btv\b|dsports|espn|tyc|deportv|disney|star\+|stream|en vivo|directo|transmisi/i;
 function linkTransmision(e) {
   for (const b of e.bloques || []) {
@@ -846,10 +846,10 @@ function linkTransmision(e) {
 }
 function botonTransmision(e, t) {
   const link = linkTransmision(e);
-  const b = boton(link ? "📺 Ver transmisión" : "📺 Buscar transmisión", () => {
+  const b = boton(link ? "Ver transmisión" : "Buscar transmisión", () => {
     const q = `${e.evento || e.titulo.replace(/\s*\([^)]*\)\s*$/, "")} transmisión en vivo`;
     window.open(link || "https://www.google.com/search?q=" + encodeURIComponent(q), "_blank", "noopener");
-    // si no había link: además abre "+ Agregar dato" en 📺 Transmisión para pegar el que encontraron (queda para todos)
+    // si no había link: además abre "+ Agregar dato" en Transmisión para pegar el que encontraron (queda para todos)
     if (!link && window.Base?.activa()) {
       estado.agregandoEn = e.id;
       estado.borradorDato[e.id] = { ...(estado.borradorDato[e.id] || {}), tipo: "transmision" };
@@ -898,7 +898,7 @@ function botonPublicable(e, t) {
   if (!window.Base?.activa()) return;
   const volver = !!e.pasadoAPublicable;
   const antes = volver ? e.pasadoAPublicable.antes : e.etiqueta;
-  const b = boton(volver ? `↩ Volver a ${ETIQUETAS[antes] || "Falta info"}` : "✓ Pasar a Publicable", async () => {
+  const b = boton(volver ? `Volver a ${ETIQUETAS[antes] || "Falta info"}` : "✓ Pasar a Publicable", async () => {
     b.disabled = true;
     try {
       if (volver) {
@@ -918,20 +918,20 @@ function botonPublicable(e, t) {
   pie.insertBefore(b, pie.firstChild);
 }
 
-// "🗑 Eliminar" (eventos del Doc): se oculta para todos y el agente lo saca del Doc en la próxima vuelta
+// "Eliminar" (eventos del Doc): se oculta para todos y el agente lo saca del Doc en la próxima vuelta
 function botonEliminar(e, t) {
   if (e.eliminado) {
-    const chip = document.createElement("span"); chip.className = "chip eliminado"; chip.textContent = "🗑 Eliminado";
+    const chip = document.createElement("span"); chip.className = "chip eliminado"; chip.textContent = "Eliminado";
     t.querySelector(".chips").append(chip); t.classList.add("ya-publicado");
   }
   if (!window.Base?.activa()) return;
-  const b = boton(e.eliminado ? "↩ Recuperar" : "🗑 Eliminar", async () => {
+  const b = boton(e.eliminado ? "Recuperar" : "Eliminar", async () => {
     if (e.eliminado) {
       if (!e.eliminado.idBase) return avisar("El agente ya lo está sacando del Doc");
       try { await Base.borrarDato(e.eliminado.idBase); avisar("Recuperado"); } catch { avisar("No se pudo recuperar"); }
       return;
     }
-    if (b.dataset.ok !== "1") { b.dataset.ok = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.ok = ""; b.textContent = "🗑 Eliminar"; }, 4000); return; }
+    if (b.dataset.ok !== "1") { b.dataset.ok = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.ok = ""; b.textContent = "Eliminar"; }, 4000); return; }
     b.disabled = true;
     try { await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: "[ELIMINAR] Sacar este evento del Doc" }); avisar("Eliminado (se puede recuperar con \"Mostrar publicados y eliminados\")"); }
     catch (err) { b.disabled = false; avisar(/check constraint|violates|does not exist/.test(err.message || "") ? "Falta activar esto en la base (avisale a Martín)" : "No se pudo eliminar. Probá de nuevo"); }
@@ -1152,7 +1152,7 @@ function sinPrevias(e) {
     return false;
   });
 }
-// copy para una gráfica hecha de cero (Gráficas → "✍️ Armar copy"): mismas reglas que el de los eventos (@, emojis, hashtags, tope 2200)
+// copy para una gráfica hecha de cero (Gráficas → "Armar copy"): mismas reglas que el de los eventos (@, emojis, hashtags, tope 2200)
 window.copyLibre = ({ deporte = "", torneo = "", lineas = [] }) => textoIG({ deporte: nombreDeporte(deporte), evento: torneo || deporte || "Argentina Dorada", titulo: torneo,
   bloques: lineas.map((t) => ({ tipo: "texto", partes: [{ t, b: /DORAD|PLATEAD|BRONCE|CAMPE[OÓ]N|R[EÉ]CORD/i.test(t) }] })) });
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
@@ -1196,7 +1196,7 @@ function dibujarMulti(lista) {
     todos.forEach((e, i) => {
       const nombre = e.titulo.replace(/\s*\([^)]*\)\s*$/, "");
       const c = document.createElement("details"); c.className = "prox-multi"; if (i === 0) c.open = true;
-      c.innerHTML = `<summary><b>${escapar(nombre)}</b><span class="fechas">${escapar(e.fechas || "")}</span>${e.manual ? `<span class="chip manual">✍️ A mano · el agente lo pasa al Doc en la próxima vuelta</span>` : ""}</summary>`;
+      c.innerHTML = `<summary><b>${escapar(nombre)}</b><span class="fechas">${escapar(e.fechas || "")}</span>${e.manual ? `<span class="chip manual">A mano · el agente lo pasa al Doc en la próxima vuelta</span>` : ""}</summary>`;
       if (e.bloques.length) { const d = document.createElement("div"); d.className = "detalle suelto"; d.append(...renderBloques(e.bloques)); c.append(d); }
       lista.append(c);
     });
@@ -1477,7 +1477,7 @@ function cajaMulti(e, clave, titulo, bloques, { sub = "", cerrada = false, sinPu
   const bPub = t.querySelector(".publicado");
   if (!sinPublicar && window.Graficas) {
     const deporte = sub && !/^d[ií]a/i.test(sub) ? sub : titulo;
-    bPub.before(boton("🎨 Gráfica", () => {
+    bPub.before(boton("Gráfica", () => {
       Graficas.desdeEvento({ deporte, evento: e.multi.nombre, bloques }, { medalla: tipoMedalla, textoIG: textoIG(mini, optsIG) });
       estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
     }));
@@ -1508,7 +1508,7 @@ function cajaResumen(e, dia) {
   pie.append(boton("Copiar destacados", () => copiarEvento(mini, {
     cabecera: `🇦🇷 ${e.multi.nombre.toUpperCase()} | RESUMEN ${dia.titulo.toUpperCase()}`, incluirGris: false,
     hashtags: hashtagsEvento({ titulo: e.titulo }, [hashtag(e.multi.nombre)]) })));
-  if (window.Graficas && dia.resumen.destacados.length) pie.append(boton("🎨 Gráfica", () => {
+  if (window.Graficas && dia.resumen.destacados.length) pie.append(boton("Gráfica", () => {
     // portada "Resumen día X" + placas de a 4 destacados
     const lineas = dia.resumen.destacados.filter((b) => b.partes && b.tipo !== "link");
     const bloques = [];
@@ -1558,7 +1558,7 @@ function cajaFinal(e) {
   const pie = document.createElement("div"); pie.className = "pie";
   pie.append(boton("Copiar posteo para IG", () =>
     copiarTexto(`${e.multi.resumen_final}\n\n${hashtagsEvento({ titulo: e.titulo }, [hashtag(e.multi.nombre)]).join(" ")}`)));
-  if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
+  if (window.Graficas) pie.append(boton("Gráfica", () => {
     // portada "Resumen final" + placas de a 2 oraciones (+ medallero si está)
     const oraciones = e.multi.resumen_final.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g)?.map((s) => s.trim()).filter(Boolean) || [];
     const bloques = [];
@@ -1603,7 +1603,7 @@ function dibujarRadar(lista) {
 function miniNoticia(n) { return { id: "n:" + n.id, titulo: n.titulo, bloques: [], version: "1" }; }
 // "✓ Publicada" guarda la versión "1"; "✕ Descartar" guarda "descartada". Las dos salen de la lista (se ven 7 días tildando "Mostrar publicados y eliminados")
 function estadoNoticia(n) { const m = estado.publicados["n:" + n.id]; return !m ? "" : m.v === "descartada" ? "descartada" : "publicada"; }
-// "✏️ Editar" en una noticia (del bot o a mano): se guarda como [NOTICIA-EDIT] {id, ...} y se aplica encima;
+// "Editar" en una noticia (del bot o a mano): se guarda como [NOTICIA-EDIT] {id, ...} y se aplica encima;
 // como va por id, sobrevive a cada pasada del bot. La última edición manda.
 function edicionesNoticias() {
   const m = new Map();
@@ -1674,7 +1674,7 @@ function tarjetaNoticia(n, tpl, iguales = []) {
     queueMicrotask(() => t.querySelector(".pie")?.before(d));
   }
   t.querySelector(".deporte").textContent = n.deporte || "—";
-  const tipo = t.querySelector(".tipo"); tipo.textContent = n.manual ? "✍️ A mano" : "📰 Noticia"; tipo.classList.add(n.manual ? "manual" : "otro");
+  const tipo = t.querySelector(".tipo"); tipo.textContent = n.manual ? "A mano" : "📰 Noticia"; tipo.classList.add(n.manual ? "manual" : "otro");
   t.querySelector(".ba").hidden = !n.en_buenos_aires;
   // plegada como los resultados: solo el título; al tocarlo se abre el detalle y el link va abajo
   const clave = "n:" + n.id, abierta = estado.abiertos.has(clave);
@@ -1683,7 +1683,7 @@ function tarjetaNoticia(n, tpl, iguales = []) {
   bt.innerHTML = `<span></span><span class="flecha" aria-hidden="true">${abierta ? "▴" : "▾"}</span>`; bt.firstChild.textContent = n.titulo;
   bt.onclick = () => { abierta ? estado.abiertos.delete(clave) : estado.abiertos.add(clave); dibujar(); };
   h2.append(bt);
-  t.querySelector(".meta").textContent = `${n.fuente || ""} · ${haceCuanto(n.publicado || n.encontrado)}${n.editada ? " · ✏️ editada" : ""}`;
+  t.querySelector(".meta").textContent = `${n.fuente || ""} · ${haceCuanto(n.publicado || n.encontrado)}${n.editada ? " · editada" : ""}`;
   t.classList.toggle("plegada", !abierta);
   if (!abierta) return t;
   if (n.resumen && !n.resumen.startsWith(n.titulo.slice(0, 30))) { const r = document.createElement("p"); r.className = "resumen-noticia"; r.textContent = n.resumen; t.append(r); }
@@ -1691,9 +1691,9 @@ function tarjetaNoticia(n, tpl, iguales = []) {
   if (n.link) { const l = document.createElement("a"); l.href = n.link; l.target = "_blank"; l.rel = "noopener"; l.className = "btn-link link-noticia"; l.textContent = "Abrir la nota ↗"; t.append(l); }
   if (estado.editandoNoticia === n.id) t.append(formEditarNoticia(n));
   const pie = document.createElement("div"); pie.className = "pie";
-  if (window.Base?.activa() && estado.editandoNoticia !== n.id) pie.append(boton("✏️ Editar / agregar info", () => { estado.editandoNoticia = n.id; dibujar(); }));
+  if (window.Base?.activa() && estado.editandoNoticia !== n.id) pie.append(boton("Editar / agregar info", () => { estado.editandoNoticia = n.id; dibujar(); }));
   pie.append(boton("Copiar", () => copiarTexto(`${n.titulo}${n.link ? "\n" + n.link : ""}`, "Copiado")));
-  if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
+  if (window.Graficas) pie.append(boton("Gráfica", () => {
     // portada con el deporte + el título de la noticia; placa con el resumen (si trae algo más que el título)
     const extra = n.resumen && !n.resumen.startsWith(n.titulo.slice(0, 30)) ? n.resumen.slice(0, 400) : "";
     const bloques = [{ tipo: "sub", partes: [{ t: "Noticia" }] }, { tipo: "texto", partes: [{ t: n.titulo + (extra ? "\n" + extra : "") }] }];
@@ -1725,9 +1725,9 @@ function tarjetaNoticia(n, tpl, iguales = []) {
       avisar(sacar ? "Volvió a la lista" : txt);
     } catch { for (const [id, v] of Object.entries(antes)) { if (v) estado.publicados[id] = v; else delete estado.publicados[id]; } dibujar(); avisar("No se pudo guardar. Probá de nuevo"); }
   };
-  const bPub = boton(ahora === "publicada" ? "↩ Volver a la lista" : "✓ Publicada", marcar("1", "Marcada como publicada"));
+  const bPub = boton(ahora === "publicada" ? "Volver a la lista" : "✓ Publicada", marcar("1", "Marcada como publicada"));
   bPub.className = "publicado" + (ahora === "publicada" ? " marcado" : "");
-  const bDes = boton(ahora === "descartada" ? "↩ Volver a la lista" : "✕ Descartar", marcar("descartada", "Descartada"));
+  const bDes = boton(ahora === "descartada" ? "Volver a la lista" : "✕ Descartar", marcar("descartada", "Descartada"));
   bDes.className = "borrar";
   if (ahora !== "descartada") pie.append(bPub);
   if (ahora !== "publicada") pie.append(bDes);
@@ -1801,8 +1801,8 @@ function barraNoticia() {
   return barra;
 }
 
-// ---------- 🎯 clasificados a los Juegos (LA 2028) ----------
-// del Doc (lo detecta el lector) + a mano ("Agregar dato" → 🎯 Clasificó) - los que alguien quitó
+// ---------- clasificados a los Juegos (LA 2028) ----------
+// del Doc (lo detecta el lector) + a mano ("Agregar dato" → Clasificó) - los que alguien quitó
 function listaClasif() {
   const base = estado.agregadosBase ?? [];
   const leer = (a) => { try { return JSON.parse(String(a.texto).replace(/^\[CLASIFICADO\]\s*/, "")); } catch { return null; } };
@@ -1899,14 +1899,14 @@ function dibujarClasif(lista) {
   lista.append(formClasif(lista)); // el botón arriba de todo; la lista de clasificados queda al fondo
   lista.append(cabeceraLA28());
   const cs = listaClasif();
-  if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay clasificados. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → 🎯 en un evento)."; lista.append(p); }
+  if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay clasificados. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → en un evento)."; lista.append(p); }
   const porJuegos = {};
   for (const c of cs) (porJuegos[c.juegos || "Los Ángeles 2028"] ||= []).push(c);
   for (const [juegos, grupo] of Object.entries(porJuegos)) {
     const cab = document.createElement("div"); cab.className = "clasif-cab";
-    cab.innerHTML = `<h3>🎯 ${escapar(juegos)} <small>${grupo.length} ${grupo.length === 1 ? "clasificado" : "clasificados"}</small></h3>`;
+    cab.innerHTML = `<h3>${escapar(juegos)} <small>${grupo.length} ${grupo.length === 1 ? "clasificado" : "clasificados"}</small></h3>`;
     const pieCab = document.createElement("div"); pieCab.className = "pie"; cab.append(pieCab);
-    if (window.Graficas) pieCab.append(boton("🎨 Gráfica con todos", () => {
+    if (window.Graficas) pieCab.append(boton("Gráfica con todos", () => {
       const orden = [...grupo].sort((a, b) => (a.deporte || "").localeCompare(b.deporte || "", "es"));
       Graficas.conDatos("clasificados", { titulo: `Clasificados a ${juegos}`, etiqueta: grupo.length === 1 ? "plaza asegurada" : "plazas aseguradas",
         lista: orden.map((c) => `${c.deporte || ""} | ${c.quien}`).join("\n"), nuevo: [grupo.at(-1).deporte, grupo.at(-1).quien].filter(Boolean).join(" · ") });
@@ -1915,7 +1915,7 @@ function dibujarClasif(lista) {
     lista.append(cab);
     for (const c of [...grupo].sort((a, b) => (a.deporte || "").localeCompare(b.deporte || "", "es") || (a.desde || "").localeCompare(b.desde || ""))) {
       const t = document.createElement("article"); t.className = "noticia";
-      t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${c.mano ? `<span class="chip manual">✍️ A mano</span>` : ""}</div><h2></h2><span class="meta"></span>`;
+      t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${c.mano ? `<span class="chip manual">A mano</span>` : ""}</div><h2></h2><span class="meta"></span>`;
       t.querySelector(".deporte").textContent = c.deporte || "—";
       t.querySelector("h2").textContent = c.quien;
       t.querySelector(".meta").textContent = [c.evento, c.desde ? "desde " + c.desde.split("-").reverse().join("/") : ""].filter(Boolean).join(" · ");
@@ -1926,7 +1926,7 @@ function dibujarClasif(lista) {
         Graficas.conDatos(plantilla, { deporte: c.deporte || "", titulo: `¡Clasificó a ${juegos}!`, nombre: c.quien, detalle: c.texto && c.texto !== c.quien ? c.texto.slice(0, 120) : "", plaza: c.plaza || "" });
         estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
       };
-      if (window.Graficas) pie.append(boton("🎨 Gráfica", abrir("clasificado")), boton("📱 Historia", abrir("s-clasificado")));
+      if (window.Graficas) pie.append(boton("Gráfica", abrir("clasificado")), boton("📱 Historia", abrir("s-clasificado")));
       if (window.Base?.activa()) pie.append(boton("Quitar", async () => {
         try {
           for (const x of [c, ...(c.otros || [])]) await (x.idBase ? Base.borrarDato(x.idBase) : Base.agregarDato({ evento_id: "clasif:" + x.id, evento_titulo: x.quien.slice(0, 200), tipo: "dato", texto: "[QUITAR-CLASIFICADO] " + x.id }));
@@ -1937,7 +1937,7 @@ function dibujarClasif(lista) {
       t.append(pie); lista.append(t);
     }
   }
-  lista.insertAdjacentHTML("beforeend", `<p class="ayuda clasif-ayuda">Se arma con lo que detecta el Doc y con lo que cargan acá («+ Agregar clasificado») o desde un resultado («+ Agregar dato» → «🎯 Clasificó a LA 2028»).</p>`);
+  lista.insertAdjacentHTML("beforeend", `<p class="ayuda clasif-ayuda">Se arma con lo que detecta el Doc y con lo que cargan acá («+ Agregar clasificado») o desde un resultado («+ Agregar dato» → «Clasificó a LA 2028»).</p>`);
 }
 
 // ---------- 📈 marcas cercanas (récords al alcance de argentinos) ----------
@@ -2013,7 +2013,7 @@ function dibujarMarcas(lista) {
   for (const m of ms) {
     const falta = m.record - m.actual, pct = m.record ? Math.max(0, Math.min(100, (m.actual / m.record) * 100)) : 0;
     const t = document.createElement("article"); t.className = "noticia marca-cercana";
-    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">✍️ A mano</span>` : ""}</div>
+    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">A mano</span>` : ""}</div>
       <h2></h2><p class="mc-que"></p>
       <div class="mc-numeros"><b class="mc-falta"></b><span class="mc-de"></span></div>
       <div class="mc-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct.toFixed(1)}%"></i></div>
@@ -2025,7 +2025,7 @@ function dibujarMarcas(lista) {
     t.querySelector(".mc-de").textContent = `${fmtNum(m.actual)} de ${fmtNum(m.record)}${m.poseedor ? ` · récord de ${m.poseedor}` : ""}`;
     t.querySelector(".meta").textContent = [m.proxima ? "Próxima chance: " + m.proxima : "", m.al_dia ? "al " + m.al_dia.split("-").reverse().join("/") : ""].filter(Boolean).join(" · ");
     const pie = document.createElement("div"); pie.className = "pie";
-    if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
+    if (window.Graficas) pie.append(boton("Gráfica", () => {
       const u = m.unidad || "";
       const titulo = m.logrado || falta <= 0 ? "¡Récord histórico!" : `A ${fmtNum(falta)} ${u} de la historia`.replace(/\s+/g, " ");
       const texto = m.logrado || falta <= 0 ? `${m.deportista} ya es ${m.que.charAt(0).toLowerCase() + m.que.slice(1)}${m.poseedor ? `: superó a ${m.poseedor}` : ""}.`
@@ -2108,13 +2108,13 @@ function dibujarDias(lista) {
   const fmt = (f) => f.toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long" });
   for (const d of ds) {
     const t = document.createElement("article"); t.className = "noticia dia-del" + (d.tipo === "oro" ? " dia-oro" : "");
-    t.innerHTML = `<div class="chips"><span class="chip falta"></span>${d.tipo === "oro" ? `<span class="chip logrado">Aniversario</span>` : ""}${d.mano ? `<span class="chip manual">✍️ A mano</span>` : ""}</div><h2></h2><p class="mc-que"></p><span class="meta"></span>`;
+    t.innerHTML = `<div class="chips"><span class="chip falta"></span>${d.tipo === "oro" ? `<span class="chip logrado">Aniversario</span>` : ""}${d.mano ? `<span class="chip manual">A mano</span>` : ""}</div><h2></h2><p class="mc-que"></p><span class="meta"></span>`;
     t.querySelector(".falta").textContent = d.falta === 0 ? "Hoy" : d.falta === 1 ? "Mañana" : `En ${d.falta} días`;
     t.querySelector("h2").textContent = d.nombre;
     t.querySelector(".mc-que").textContent = d.nota || "";
     t.querySelector(".meta").textContent = fmt(d.fecha);
     const pie = document.createElement("div"); pie.className = "pie";
-    if (window.Graficas) pie.append(boton("🎨 Gráfica", () => {
+    if (window.Graficas) pie.append(boton("Gráfica", () => {
       if (d.tipo === "oro") Graficas.conDatos("marca", { titulo: `Hace ${d.anios} años`, texto: `${d.o.quien} ganaba la medalla DORADA en ${d.o.juegos}${d.o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}: ${d.o.prueba}.`, credito: "" });
       else Graficas.conDatos("marca", { titulo: d.nombre, texto: d.nota || "", credito: "" });
       estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
@@ -2152,13 +2152,14 @@ $("#rango").addEventListener("change", dibujar);
 $("#recargar").onclick = cargar;
 // modo noche: el botón alterna claro/noche; si nunca se tocó, sigue lo que tenga el celu/compu
 function temaActual() {
-  return document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  return document.documentElement.dataset.theme || "dark";
 }
 function pintarBotonTema() {
   const noche = temaActual() === "dark";
-  $("#tema").textContent = noche ? "☀️" : "🌙";
+  // sol o luna, dibujados (sin emojis)
+  $("#tema").innerHTML = noche ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0-5 1 3h-2l1-3Zm0 20-1-3h2l-1 3ZM2 12l3-1v2l-3-1Zm20 0-3 1v-2l3 1ZM4.9 4.9l2.8 1.4-1.4 1.4-1.4-2.8Zm14.2 14.2-2.8-1.4 1.4-1.4 1.4 2.8ZM4.9 19.1l1.4-2.8 1.4 1.4-2.8 1.4ZM19.1 4.9l-1.4 2.8-1.4-1.4 2.8-1.4Z"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.3A8.5 8.5 0 0 1 8.7 4 8.5 8.5 0 1 0 20 15.3Z"/></svg>';
   $("#tema").title = noche ? "Modo día" : "Modo noche";
-  document.querySelector('meta[name="theme-color"]').content = noche ? "#0E1622" : "#F6F3EC";
+  document.querySelector('meta[name="theme-color"]').content = noche ? "#0A1626" : "#F6F3EC";
 }
 $("#tema").onclick = () => {
   const nuevo = temaActual() === "dark" ? "light" : "dark";

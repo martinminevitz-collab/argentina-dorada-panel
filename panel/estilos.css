@@ -22,12 +22,12 @@
 /* Modo noche: sigue al celu/compu, salvo que se elija a mano con el botón 🌙 */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-  --fondo: #0E1622;
-  --tarjeta: #16212F;
-  --suave: #1C2938;
-  --borde: #2A3A4D;
-  --texto: #E8EDF3;
-  --texto-2: #9AA6B5;
+  --fondo: #0A1626;
+  --tarjeta: #12253B;
+  --suave: #0E1E32;
+  --borde: #24405F;
+  --texto: #E6EDF5;
+  --texto-2: #A7B7CA;
   --oro: #D4AE5C;
   --oro-fondo: #3A2F18;
   --celeste: #8EC3EE;
@@ -44,12 +44,12 @@
   }
 }
 :root[data-theme="dark"] {
-  --fondo: #0E1622;
-  --tarjeta: #16212F;
-  --suave: #1C2938;
-  --borde: #2A3A4D;
-  --texto: #E8EDF3;
-  --texto-2: #9AA6B5;
+  --fondo: #0A1626;
+  --tarjeta: #12253B;
+  --suave: #0E1E32;
+  --borde: #24405F;
+  --texto: #E6EDF5;
+  --texto-2: #A7B7CA;
   --oro: #D4AE5C;
   --oro-fondo: #3A2F18;
   --celeste: #8EC3EE;
@@ -945,3 +945,228 @@ textarea { resize: vertical; max-width: 100%; }
 .w-repetidos summary { cursor: pointer; font-weight: 600; }
 .w-repetidos .w-cambios { list-style: none; padding: 0; display: grid; gap: 6px; margin: 8px 0; }
 .w-repetidos select { max-width: 220px; }
+
+/* =====================================================================
+   Diseño 2026: el panel con el azul noche, el dorado y las letras de la web.
+   Menú a la izquierda (en la compu), título de cada pantalla arriba, sin emojis en el menú.
+   El modo día (crema) sigue disponible con el botón de arriba.
+   ===================================================================== */
+:root { --f-titulo: "Bebas Neue", sans-serif; --f-texto: "Montserrat", system-ui, sans-serif; --lateral: #08121F; --radio: 10px; --borde-suave: rgba(142, 195, 238, .14); }
+:root[data-theme="light"] { --lateral: #EFEAE0; --borde-suave: var(--borde); }
+body { max-width: none; margin: 0; padding: 0 0 env(safe-area-inset-bottom); font: 400 14px/1.5 var(--f-texto); }
+h1, .titulo, .pestanas button, .chip, .noticia h2 { font-family: var(--f-texto); }
+.multi-cab h2, .selector button, .cabeza-fija .titulo { font-family: var(--f-titulo); font-weight: 400; letter-spacing: .04em; }
+:focus-visible { outline: 2px solid var(--celeste); outline-offset: 2px; }
+
+/* marca y botones de arriba */
+.top { padding: 0; margin: 0; border: 0; gap: 10px; }
+.marca { gap: 10px; }
+.marca h1 { font: 400 24px/1 var(--f-titulo); letter-spacing: .03em; font-weight: 400; }
+.sub { margin: 3px 0 0; font-size: 11px; font-weight: 600; letter-spacing: .06em; color: var(--texto-2); }
+.icono-btn { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; background: none; color: var(--texto-2); border: 1px solid var(--borde); }
+.icono-btn svg { width: 18px; height: 18px; fill: currentColor; }
+
+/* menú */
+.lateral__grupo { margin: 14px 0 2px; padding: 0 10px; font: 400 15px/1 var(--f-titulo); letter-spacing: .08em; color: var(--oro); }
+.lateral__sub { margin: 8px 0 0; padding: 0 10px; font-size: 12px; font-weight: 600; color: #6F86A0; }
+.pestanas .n { min-width: 22px; margin: 0; padding: 1px 7px; border-radius: 999px; background: var(--oro); color: #0C1A2C; font-size: 12px; font-weight: 700; text-align: center; opacity: 1; }
+.pestanas .n:empty { display: none; }
+.pestanas button.multi { background: none; color: var(--oro); }
+.pestanas button.multi.activa { background: var(--oro); color: #0C1A2C; }
+
+/* título de la pantalla */
+.pant-cab h1 { margin: 0; font: 400 44px/1 var(--f-titulo); letter-spacing: .02em; color: var(--texto); }
+
+/* filtros */
+.chips-filtro button { height: 34px; padding: 0 14px; border: 1px solid var(--borde); border-radius: 999px; font: 600 13px var(--f-texto); color: var(--texto-2); }
+.chips-filtro button.activo { background: var(--oro); border-color: var(--oro); color: #0C1A2C; font-weight: 600; }
+input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--borde); background: var(--suave); font: 500 14px var(--f-texto); }
+.check { font-size: 13px; font-weight: 600; }
+.check input { accent-color: var(--oro); width: 16px; height: 16px; }
+
+/* tarjetas */
+.evento, .noticia, .multi-cab, .detalle.suelto { border-color: var(--borde-suave); border-radius: var(--radio); box-shadow: none; }
+.cabeza { padding: 14px 16px 8px; }
+.cabeza .titulo { font: 700 16px/1.3 var(--f-texto); letter-spacing: 0; }
+.cabeza .fechas, .noticia .meta { font-size: 12.5px; font-weight: 600; }
+.chip { padding: 2px 8px; border-radius: 4px; font: 700 11px/1.5 var(--f-texto); letter-spacing: .02em; }
+.chip.deporte { padding: 0; background: none; font: 400 15px/1.2 var(--f-titulo); letter-spacing: .06em; color: var(--celeste); }
+.chip.publicable { background: var(--oro-fondo); color: var(--oro); }
+.chip.en_curso { background: var(--celeste-fondo); color: var(--celeste); }
+.noticia h2 { font-size: 15.5px; font-weight: 700; line-height: 1.3; }
+.pie { padding: 0 16px 14px; }
+.pie button { border-radius: 6px; font: 600 13px var(--f-texto); }
+.pie .publicado.marcado { color: #0C1A2C; }
+.aviso { font-family: var(--f-texto); }
+
+/* compu: menú fijo a la izquierda y la pantalla a la derecha */
+@media (min-width: 1000px) {
+  body { padding-inline: 0; }
+  .app { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+  .lateral { position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 14px;
+    margin: 0; padding: 18px 12px; border: 0; border-right: 1px solid var(--borde); background: var(--lateral); }
+  .top { padding: 0 6px; }
+  .pestanas { display: flex; flex-direction: column; flex: none; gap: 2px; padding: 0; overflow: visible; position: static; background: none; }
+  .pestanas button { width: 100%; height: auto; justify-content: space-between; padding: 7px 10px; border-radius: 6px; background: none; color: var(--texto-2); font: 500 14px var(--f-texto); letter-spacing: 0; }
+  .pestanas button.en-sub { padding-left: 20px; }
+  .pestanas button.activa { background: var(--tarjeta); color: var(--texto); font-weight: 600; box-shadow: inset 0 0 0 1px var(--borde); }
+  .pestanas button.multi.activa { background: var(--oro); color: #0C1A2C; box-shadow: none; }
+  .estado { margin-top: auto; }
+  .estado, .cuenta { flex: none; font-size: 12.5px; }
+  .principal { min-width: 0; max-width: 1360px; padding: 26px 32px 64px; }
+  .pant-cab { margin-bottom: 20px; }
+  .filtros { margin-bottom: 18px; }
+  .lista { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
+  @media (hover: hover) { .pestanas button:not(.activa):hover { color: var(--oro); } }
+}
+
+/* celu y tablet: arriba la marca, el estado y el menú en una fila que se desliza (sin los títulos de grupo) */
+@media (max-width: 999px) {
+  .app { display: flex; flex-direction: column; }
+  .top { order: 0; padding: 14px 16px 8px; }
+  .estado { order: 1; } .cuenta { order: 2; }
+  .pestanas { order: 3; flex-direction: row; }
+  .principal { order: 4; }
+  .lateral__grupo, .lateral__sub { display: none; }
+  .pestanas button { background: var(--suave); color: var(--texto-2); border-radius: 999px; font: 600 14px var(--f-texto); }
+  .pestanas button.activa { background: var(--oro); color: #0C1A2C; }
+  .pant-cab { padding: 14px 16px 2px; }
+  .pant-cab h1 { font-size: 32px; }
+}
+.sub { white-space: nowrap; }
+.pie button { white-space: nowrap; }
+@media (min-width: 1000px) { .lista { grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); } }
+@media (min-width: 1000px) { .lateral { overflow-x: hidden; } .top .marca { min-width: 0; } .marca h1 { white-space: nowrap; } }
+
+/* ---------- Diseño 2026: sección Web ---------- */
+/* botones de crear y principales: dorado con letra oscura, como en la web */
+.btn-crear, .crear .principal, .g-acciones .principal { background: var(--oro); border: 1px solid var(--oro); color: #0C1A2C; border-radius: 6px; padding: 0 16px; height: 38px; font: 600 14px var(--f-texto); cursor: pointer; }
+.crear input, .crear textarea, .crear select { border-radius: 6px; background: var(--suave); font: 500 14px var(--f-texto); }
+.crear input:not([type=checkbox]):not([type=range]):not([type=file]), .crear select { min-height: 40px; }
+.crear label, .crear .w-campo { font-size: 12px; }
+/* el nombre de la sección ya está en el título grande de arriba */
+.modo-web .w-cabeza-seccion h2 { display: none; }
+.modo-web .w-cabeza-seccion { justify-content: flex-end; }
+.modo-web .w-barra { display: grid; gap: 12px; }
+.modo-web .w-barra form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.modo-web .w-barra form input[type=search] { flex: 1 1 260px; max-width: 420px; }
+.w-filtro-deporte { margin: 0; flex: 0 1 240px; }
+.w-cuenta-web { font-size: 12.5px; }
+/* listas: una fila por nota, atleta o medalla; al abrir, el editor ocupa todo el ancho */
+.lista.modo-web { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.w-item .cabeza { grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 4px 14px; padding: 12px 16px; }
+.w-item .cabeza .chips { grid-column: 1; grid-row: 1; }
+.w-item .cabeza .chips:empty { display: none; }
+.w-item .cabeza .titulo { grid-column: 2; grid-row: 1; font-size: 15px; font-weight: 600; }
+.w-item .cabeza .chips:empty + .titulo { grid-column: 1 / 3; }
+.w-item .cabeza .fechas { grid-column: 3; grid-row: 1; white-space: nowrap; }
+.w-item .cabeza .flecha { grid-column: 4; grid-row: 1; }
+.w-item.abierto { border-color: var(--oro); }
+.w-item .detalle { font-family: var(--f-texto); padding: 16px; }
+.chip.w-metal-oro { background: rgba(212, 174, 92, .16); color: #E8C15A; }
+.chip.w-metal-plata { background: rgba(199, 208, 218, .14); color: #C7D0DA; }
+.chip.w-metal-bronce { background: rgba(204, 140, 88, .16); color: #D58B4A; }
+:root[data-theme="light"] .chip.w-metal-oro { color: #8A6A1F; } :root[data-theme="light"] .chip.w-metal-plata { color: #5B6873; } :root[data-theme="light"] .chip.w-metal-bronce { color: #9A5B2E; }
+/* editor: dos columnas en la compu; lo largo (foto, texto, buscadores, botones) ocupa todo el ancho */
+.w-editar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
+.w-editar > .w-campo, .w-editar > label:has(textarea), .w-editar > label:has(input[type=file]), .w-editar > label.check, .w-editar > .pie, .w-editar > .w-msj, .w-editar > .w-partes { grid-column: 1 / -1; }
+.w-editar > .pie { padding-top: 6px; border-top: 1px solid var(--borde); }
+.w-editar .pie button { height: 38px; padding: 0 16px; }
+.w-foto { border: 1px dashed var(--borde); }
+.w-herramientas { background: var(--tarjeta); }
+.w-herramientas button, .w-subir-img, .w-subir-video { background: none; font: 600 13px var(--f-texto); }
+.w-texto { background: var(--suave); }
+.w-editor { font: 400 16px/1.7 var(--f-texto); }
+/* perfil de atleta: pestañas */
+.w-partes { display: flex; gap: 4px; margin-bottom: 4px; border-bottom: 1px solid var(--borde); overflow-x: auto; scrollbar-width: none; }
+.w-partes::-webkit-scrollbar { display: none; }
+.w-partes button { flex: none; padding: 10px 14px; margin-bottom: -1px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--texto-2); font: 500 14px var(--f-texto); white-space: nowrap; cursor: pointer; }
+.w-partes button[aria-selected="true"] { border-bottom-color: var(--oro); color: var(--texto); font-weight: 600; }
+@media (hover: hover) { .w-partes button[aria-selected="false"]:hover { color: var(--oro); } }
+.w-otra { grid-template-columns: 130px minmax(0, 2fr) 90px minmax(0, 1fr); gap: 8px; padding: 12px; background: var(--suave); }
+.w-otra input, .w-otra select { background: var(--tarjeta); }
+.w-otras > button { height: 36px; padding: 0 14px; border: 1px solid var(--borde); border-radius: 6px; background: none; color: var(--texto); font: 600 13px var(--f-texto); cursor: pointer; }
+@media (max-width: 999px) {
+  .w-editar { grid-template-columns: minmax(0, 1fr); }
+  .w-item .cabeza { grid-template-columns: minmax(0, 1fr) auto; }
+  .w-item .cabeza .chips { grid-column: 1; grid-row: 1; }
+  .w-item .cabeza .titulo, .w-item .cabeza .chips:empty + .titulo { grid-column: 1; grid-row: 2; }
+  .w-item .cabeza .fechas { grid-column: 1; grid-row: 3; }
+  .w-item .cabeza .flecha { grid-column: 2; grid-row: 1 / span 3; }
+  .lista.modo-web { padding-inline: 16px; }
+}
+/* flechas para deslizar listas en el celu (flechas.js) */
+.pestanas .flecha-desliza, .w-partes .flecha-desliza { position: sticky; z-index: 2; flex: none; display: flex; align-items: center; width: 40px; height: auto; min-height: 36px; margin: 0; padding: 0; border: 0; border-radius: 0; color: var(--texto); cursor: pointer; align-self: stretch; }
+.pestanas .flecha-desliza[hidden], .w-partes .flecha-desliza[hidden] { display: flex; visibility: hidden; }
+.flecha-desliza svg { width: 22px; height: 22px; fill: currentColor; }
+.pestanas .flecha-desliza--izq, .w-partes .flecha-desliza--izq { left: 0; margin-right: -40px; justify-content: flex-start; background: linear-gradient(90deg, var(--fondo) 50%, transparent); }
+.pestanas .flecha-desliza--der, .w-partes .flecha-desliza--der { right: 0; margin-left: -40px; justify-content: flex-end; background: linear-gradient(270deg, var(--fondo) 50%, transparent); }
+.w-partes .flecha-desliza--izq { background: linear-gradient(90deg, var(--tarjeta) 50%, transparent); }
+.w-partes .flecha-desliza--der { background: linear-gradient(270deg, var(--tarjeta) 50%, transparent); }
+@media (min-width: 1000px) { .pestanas .flecha-desliza { display: none !important; } }
+.w-otra .borrar { height: 40px; padding: 0 14px; border: 1px solid var(--borde); border-radius: 6px; background: none; color: var(--rojo); font: 600 13px var(--f-texto); cursor: pointer; }
+.w-editar .w-sacar-foto { justify-self: start; }
+.w-editar input[type=file] { justify-self: start; width: auto; max-width: 100%; background: none; border: 0; padding: 4px 0; }
+.w-editar .pie button:not(.principal):not(.w-eliminar) { border: 1px solid var(--borde); border-radius: 6px; background: none; color: var(--texto); font: 600 13px var(--f-texto); }
+
+/* ---------- Diseño 2026: gráficas con el estilo de la web (mismo armado, solo colores, línea dorada, etiquetas y créditos) ---------- */
+.g-pagina { --navy: #0A1626; background: linear-gradient(180deg, #0A1626 0%, #10223A 100%); }
+.g-placa:not(.claro) { background: transparent; }
+/* la pestaña dorada arriba a la izquierda, como la foto de las notas */
+.g-pagina::after { content: ""; position: absolute; left: 60px; top: 0; z-index: 6; width: 150px; height: 12px; background: var(--oro); }
+/* la línea de los títulos: corta y gruesa, como en la web */
+.g-pt-titulo .g-linea, .g-pl-cuerpo .g-linea, .g-lat-cuerpo .g-linea, .g-sd-abajo .g-linea { width: 150px; height: 10px; }
+/* degradé de las fotos con el azul noche de la web */
+.g-degrade { background: linear-gradient(to top, rgba(10, 22, 38, .97) 0%, rgba(10, 22, 38, .78) 32%, rgba(10, 22, 38, 0) 62%); }
+.g-degrade.story { background: linear-gradient(to top, rgba(10, 22, 38, .98) 0%, rgba(10, 22, 38, .82) 30%, rgba(10, 22, 38, 0) 55%); }
+/* etiquetas: la dorada llena; la celeste solo con borde, como las etiquetas de deporte de la web */
+.g-pill { border-radius: 10px; padding: 6px 32px; letter-spacing: 3px; }
+.g-pill.celeste { background: transparent; color: var(--cel); box-shadow: inset 0 0 0 4px var(--cel); }
+/* crédito sin recuadro, más discreto */
+.g-credito.caja { border: 0; padding: 0; min-width: 0; color: rgba(255, 255, 255, .7); }
+/* número de página en dorado */
+.g-pl-num.celeste { color: var(--oro); }
+.g-desliza span { color: var(--oro); }
+
+/* ---------- contador de marca cercana ---------- */
+.g-ct-foto { left: 0; right: 0; top: 0; height: 760px; }
+.g-ct-degrade { position: absolute; left: 0; right: 0; top: 0; height: 780px; background: linear-gradient(to top, #0E1E33 0%, rgba(14, 30, 51, .6) 30%, rgba(14, 30, 51, 0) 60%); }
+.g-ct-arriba { position: absolute; left: 60px; top: 60px; display: grid; gap: 14px; justify-items: start; }
+.g-ct-etq { font: 400 44px/1 "Bebas Neue", sans-serif; letter-spacing: 4px; color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .6); }
+.g-ct-cuerpo { position: absolute; left: 60px; right: 60px; top: 600px; bottom: 120px; display: flex; flex-direction: column; justify-content: flex-end; gap: 26px; }
+.g-ct-falta { display: flex; align-items: flex-end; gap: 34px; }
+.g-ct-falta b { font: 400 440px/.78 "Bebas Neue", sans-serif; color: var(--oro); letter-spacing: -4px; }
+.g-ct-falta span { padding-bottom: 14px; font: 400 92px/.92 "Bebas Neue", sans-serif; color: #fff; text-transform: uppercase; }
+.g-ct-que { font-size: 44px; line-height: 1.25; font-weight: 600; color: #d5dde7; }
+.g-ct-barra { height: 30px; border-radius: 15px; background: rgba(142, 195, 238, .18); overflow: hidden; }
+.g-ct-barra i { display: block; height: 100%; border-radius: 15px; background: var(--oro); }
+.g-ct-num { display: flex; justify-content: space-between; gap: 40px; font-size: 32px; font-weight: 600; color: #d5dde7; }
+.g-ct-num span { display: grid; gap: 4px; } .g-ct-num .der { text-align: right; }
+.g-ct-num b { font: 400 76px/1 "Bebas Neue", sans-serif; color: #fff; }
+.g-ct-cred { left: 60px; bottom: 50px; font-size: 24px; color: rgba(255, 255, 255, .7); }
+.g-ct-num b small { font: 400 40px/1 "Bebas Neue", sans-serif; letter-spacing: 2px; color: var(--oro); }
+/* historia (1080 × 1920): más foto y el contador más abajo */
+.g-s-contador .g-ct-foto { height: 1100px; }
+.g-s-contador .g-ct-degrade { height: 1120px; }
+.g-s-contador .g-ct-arriba { top: 220px; }
+.g-s-contador .g-ct-cuerpo { top: 900px; bottom: 220px; gap: 34px; }
+.g-s-contador .g-ct-falta b { font-size: 520px; }
+.g-s-contador .g-ct-falta span { font-size: 104px; }
+.g-s-contador .g-ct-cred { bottom: 120px; }
+/* Gráficas: en la compu se ven las dos listas; en el celu, dos botones (Feed / Historia) que despliegan sus plantillas */
+.g-formatos { display: none; }
+.g-plantillas button { border-radius: 6px; font: 600 13px var(--f-texto); }
+.g-plantillas button.activo { background: var(--oro); border-color: var(--oro); color: #0C1A2C; }
+.g-grupo > span { font: 400 16px/1 var(--f-titulo); letter-spacing: .06em; color: var(--oro); }
+@media (max-width: 700px) {
+  .g-formatos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .g-formatos button { display: grid; gap: 2px; padding: 10px 12px; border: 1px solid var(--borde); border-radius: 8px; background: var(--suave); color: var(--texto); text-align: left; font: 500 12px var(--f-texto); cursor: pointer; min-width: 0; }
+  .g-formatos button b { font: 400 22px/1 var(--f-titulo); letter-spacing: .04em; }
+  .g-formatos button span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--texto-2); }
+  .g-formatos button.elegido, .g-formatos button[aria-expanded="true"] { border-color: var(--oro); }
+  .g-grupo { display: none; }
+  .g-grupo.abierta { display: block; padding: 10px; border: 1px solid var(--borde); border-radius: 8px; background: var(--tarjeta); }
+  .g-grupo > span { display: none; }
+  .g-grupo .g-plantillas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .g-grupo .g-plantillas button { white-space: normal; text-align: left; }
+}
