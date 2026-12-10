@@ -98,6 +98,18 @@
    "creado_en": "2026-11-19T22:20:55.391558+00:00"
   },
   {
+   "ref": "3e10a17f",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "FUTBOL",
+   "titulo": "Amistoso vs Uruguay",
+   "fechas": "04/12",
+   "lugar": "Estadio de Barracas Central",
+   "detalle": "19hs",
+   "link": null,
+   "creado_en": "2026-11-19T22:21:40.393972+00:00"
+  },
+  {
    "ref": "a86ca35a",
    "seccion": "agenda",
    "estado": "agenda",
@@ -180,6 +192,18 @@
    "detalle": null,
    "link": "https://consugi.consugisoft.com/Artistica/151?subdivision=1&categoria=SENIOR&ver=resultados&concurso=I&modalidad=SUELO&genero=MASCULINO",
    "creado_en": "2026-11-19T23:32:49.471798+00:00"
+  },
+  {
+   "ref": "397df877",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "ATLETISMO",
+   "titulo": "Maraton de Valencia",
+   "fechas": "06-12-2026",
+   "lugar": "Valencia, España",
+   "detalle": "Joaquin Arbe participará",
+   "link": null,
+   "creado_en": "2026-11-23T15:22:28.328723+00:00"
   },
   {
    "ref": "8c841a02",
@@ -314,6 +338,18 @@
    "creado_en": "2026-11-27T15:01:35.739725+00:00"
   },
   {
+   "ref": "15c3fda3",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Atletismo",
+   "titulo": "Sudamericano de Cross Country",
+   "fechas": "06/12",
+   "lugar": "Paraguay",
+   "detalle": "Categorías de Mayores, U20 y U18",
+   "link": null,
+   "creado_en": "2026-11-27T17:30:47.313933+00:00"
+  },
+  {
    "ref": "eb07ac63",
    "seccion": "resultados",
    "estado": "en_curso",
@@ -324,6 +360,18 @@
    "detalle": "Compite Jonatan Mattos (@jonatanmattos9)",
    "link": null,
    "creado_en": "2026-11-27T17:51:35.834373+00:00"
+  },
+  {
+   "ref": "9685d5ce",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Beach handball",
+   "titulo": "Sur-Centro Juvenil",
+   "fechas": "2 al 5/12",
+   "lugar": "Punta Rocas, Perú",
+   "detalle": "El equipo masculino todavia no tiene lista de convocados\n\nEl equipo femenino (@kamikazesbh) esta conformado por:\nVictoria Trebini, Abril Pacheco, Emma Bernasconi, Uma Hachlovsky, Chiara Lombardi, Catalina Cassolini, Milena Escalier, Carolina Casalderrey, Sofia Robledo y Lúa Hernández. La Dt es Celeste Meccia",
+   "link": null,
+   "creado_en": "2026-11-27T18:08:14.581392+00:00"
   },
   {
    "ref": "fd34bcf0",
@@ -398,6 +446,18 @@
    "creado_en": "2026-12-01T03:53:56.730356+00:00"
   },
   {
+   "ref": "4ce14279",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Skate",
+   "titulo": "STU Pro Tour - Etapa de Rio de Janeiro",
+   "fechas": "4 al 6/12",
+   "lugar": "Rio de Janeiro, Brasil",
+   "detalle": "**PARK**:\nCompite Valentino Damico\n\n**STREET**:\nCompite Mauro Iglesias",
+   "link": "https://stuskateboard.com/",
+   "creado_en": "2026-12-01T13:15:15.985178+00:00"
+  },
+  {
    "ref": "7ef1139c",
    "seccion": "resultados",
    "estado": "publicable",
@@ -421,6 +481,18 @@
    "detalle": "Buscar resultados en el link",
    "link": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
    "creado_en": "2026-12-03T20:20:30.420855+00:00"
+  },
+  {
+   "ref": "2920abb2",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Racquetball",
+   "titulo": "Christmas Classic",
+   "fechas": "03 al 06/12",
+   "lugar": "Maryland, Estados Unidos",
+   "detalle": "Compiten: \n**SINGLES**\nMaria Jose Vargas, Natalia Mendez y Valeria Centellas\n**DOBLES**\nMaria Jose Vargas con Valeria Centellas y Natalia Mendez con Brenda Laime (COL)",
+   "link": "https://www.r2sports.com/website/event-results.asp?TID=54416",
+   "creado_en": "2026-12-03T20:42:12.681243+00:00"
   },
   {
    "ref": "8cebb25d",
@@ -457,6 +529,126 @@
    "detalle": "Compiten: Nicolás Quintero en Giant Slalom y Tiziano Gravier en Downhill, Super-G y Giant Slalom",
    "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
    "creado_en": "2026-12-04T02:15:49.113587+00:00"
+  },
+  {
+   "ref": "6ec31c5c",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí alpino",
+   "titulo": "Copa Europea",
+   "fechas": "05 al 06/12",
+   "lugar": "Mayrhofer / Hippach, Austria",
+   "detalle": "Compite: Francesca baruzzi en Slalom y Giant Slalom",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62981&seasoncode=2027",
+   "creado_en": "2026-12-04T02:18:03.300466+00:00"
+  },
+  {
+   "ref": "9681f15d",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "Copa del Mundo",
+   "fechas": "04 al 06/12",
+   "lugar": "Trondheim, Noruega",
+   "detalle": "Compite: Franco Dal Farra",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
+   "creado_en": "2026-12-04T02:21:32.634896+00:00"
+  },
+  {
+   "ref": "a1a7b41c",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "FESA - CUP",
+   "fechas": "04 al 06/12",
+   "lugar": "Goms, Suiza",
+   "detalle": "Compiten: Agustina Groetzner, Nahiara Díaz González y Mateo Sauma",
+   "link": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=64225&seasoncode=2027",
+   "creado_en": "2026-12-04T02:22:54.360047+00:00"
+  },
+  {
+   "ref": "5e2d5ab6",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "Esgrima",
+   "titulo": "Grand Prix de Sable",
+   "fechas": "03 al 05/12",
+   "lugar": "Orleans, Francia",
+   "detalle": "Femenino:\nCandela Belen Espinosa Veloso terminó con récord 2-4 en la fase de grupos\nCatalina Borrelli terminó con récord 3-3 en la fase de grupos, despues en los cruces le ganó a Louise Klein (FRA) por 15-13, despues a Jolien Corteyn (BEL) por 15-11  y está en Tabla de 64\nAlicia Perroni terminó con récord 3-3 en la fase de grupos y perdió en Tabla de 128 vs Jiayi Wei (CHN) por 15-11\n\nMasculino:\nPietro Jose Di Martino terminó la fase de grupos con récord de 3-3\nJuan Bacha está compitiendo ahora.",
+   "link": "https://www.fencingtimelive.com/tournaments/eventSchedule/30D42C98A88346069A5DD33634E5A4D6#today",
+   "creado_en": "2026-12-04T12:17:57.455734+00:00"
+  },
+  {
+   "ref": "38925d18",
+   "seccion": "resultados",
+   "estado": "en_curso",
+   "deporte": "Pentatlón moderno",
+   "titulo": "Panamericano y NORCECA de categorias juveniles",
+   "fechas": "03 al 05/12",
+   "lugar": "Guatemala",
+   "detalle": "Compiten: Catalina Serio y Valdir Fernandez",
+   "link": "https://www.uipmworld.org/event/2026-panamerican-norceca-championships-u13-u15-u17-u19-junior",
+   "creado_en": "2026-12-04T14:52:06.517324+00:00"
+  },
+  {
+   "ref": "3b34e09a",
+   "seccion": "resultados",
+   "estado": "publicable",
+   "deporte": null,
+   "titulo": "hein medalla de bronce en el mundial de pileta corta",
+   "fechas": null,
+   "lugar": null,
+   "detalle": "gostina Hein ganó el bronce con récord sudamericano en el Mundial de pileta corta\nLa nadadora argentina se quedó con el tercer puesto de la final de los 400 metros combinados en el Mundial de China y batió una nueva plusmarca sudamericana. La australiana Jenna Forrester se quedó con la prueba\nAgostina Hein ganó la medalla de bronce en los 400 metros combinados del Mundial de Pileta Corta 2026, que se desarrolla en Pekín, China. La nadadora de 18 años finalizó en el tercer lugar y registró una nueva plusmarca a nivel sudamericano gracias a su tiempo de 4m22s66.\n\nTras haber sido la más rápida en la clasificación, la argentina largó desde el andarivel número 4. Pasó cuarta los primeros 100 metros de mariposa, cayó al quinto lugar al completar el tramo de espalda y recuperó el cuarto puesto en el sector de pecho.\nLa australiana Jenna Forrester fue la ganadora de la prueba de este sábado y la china Zidi Yu se quedó con la presea de plata.",
+   "link": null,
+   "creado_en": "2026-12-05T18:27:06.488785+00:00"
+  },
+  {
+   "ref": "419da269",
+   "seccion": "resultados",
+   "estado": "mas_info",
+   "deporte": "Lucha",
+   "titulo": "Sudamericano",
+   "fechas": "02/12",
+   "lugar": "Macae, Brasil",
+   "detalle": "Alvaro Miranda - Grecorromana 57kg  Dorada y Libre 57kg Plateada (@alvaro.mirandd)\nCriado Natanael (@cria2.wg) - Supuestamente una plateada y una de bronce\nAntonio Martínez\tSub-15 — Libre 68 kg\tBronce (3.º puesto)\nClaudio Vázquez\tSub-17 — Grecorromana 60 kg\tBronce (3.º puesto)\nJazmín Coronado\tSub-17 — Libre femenina 49 kg\tCuartos de final\n\nhttps://www.instagram.com/p/DgiakGKmz0e/?gwpx=MXdtdTc1NGRvaHFvZg%3D%3D (FOTOS)",
+   "link": "https://www.cbw.org.br/evento/261/campeonato-sul-americano-2026",
+   "creado_en": "2026-12-06T05:09:02.540318+00:00"
+  },
+  {
+   "ref": "6538048e",
+   "seccion": "resultados",
+   "estado": "publicable",
+   "deporte": "Vela",
+   "titulo": "ILCA Master - Centro y Sudamericano",
+   "fechas": "03 al 06/12",
+   "lugar": "Buzios, Brasil",
+   "detalle": "@ilcaargentina\nCLASE ILCA 7\nMaster Apprentice:\nFranco Riquelme Antonetti (@francoriquelmeantonetti) logró la medalla **DORADA** con 8\tpuntos\n\nMaster:\n6th\tLars Fauszleger con 29 puntos\t\n7th\tSebastián Dávalos con 30 puntos\n\n\nCLASE ILCA 6\nMaster Apprentice:\n6th\tSebastián Clua Dalessandro con 23 puntos\n14th Agustín Solano\tcon 71 puntos\n\nMaster:\n15th Martin Alemano con 72 puntos\n\nGrand Master:\n1st\tEduardo Santambrogio logró la medalla **DORADA** con 8\tpuntos\n4th\tLuís Cerrato\tcon 21 puntos\n5th\tAdrian Pis con 21 puntos\n8th\tHernan Jose Burde con 38 puntos\n13th Alejandro Capizzano con 55 puntos\n19th Martin Agnoletti con 98 puntos\n21st Javier Geiman con 104 puntos\n27th Luis Mirabelli con 140 puntos\n\nGreat Grand Master:\n10th Edy Branz con 41 puntos\n16th Martin Ferreyra\tcon 72 puntos\n\nLegend:\n20th Alberto Jorge Nago con 102 puntos",
+   "link": null,
+   "creado_en": "2026-12-07T16:51:36.855185+00:00"
+  },
+  {
+   "ref": "e3d2b588",
+   "seccion": "resultados",
+   "estado": "publicable",
+   "deporte": "MMA",
+   "titulo": "Mundial de Artes Marciales Mixtas",
+   "fechas": "02 al 08/12",
+   "lugar": "Turquía",
+   "detalle": "https://www.instagram.com/faamm.argentina/\n\n**U16 Boys -54 kg MMA**\nPedro Abait Celadilla (@pedro_abait) perdió en 1ra ronda vs Aaron Sherin (IRL) por 2-1\n\n**U18 Boys -56,7 kg MMA**\nRamon Abait Celadilla (@rama_abait) perdió en 1ra ronda vs Richard Zadina (CZE) por 3-0\n\n**U14 Boys -62 kg MMA**\nGino Marcos Altamirano (@gino_alt) se consagró **CAMPEÓN** tras vencer en la final a Madiyar Muratbek (KAZ)\n\n**Women -61,2 kg MMA**\nCamila Canut (@camicanut) logró la medalla **PLATEADA** tras caer en la final vs Nebbach Melissa 8ALG)\n\n**Men -74,9 kg MMA**\nDavid Comelato (@david.comelato) perdió en 1ra ronda vs Paul Ouedraogo Wamanegba (BUR)\n\n**Women -56,7 kg MMA**\nCintia Candela Faria (@cintiacandela.faria) perdió en 2da ronda vs Yusni Hutasoit (INA) por 3-0\n\n**Men -70,3 kg MMA**\nFranco Amesa (@franco_amesa) perdió en 1ra ronda vs Ma Ye (CHN) por 3-0",
+   "link": null,
+   "creado_en": "2026-12-08T15:51:14.081376+00:00"
+  },
+  {
+   "ref": "46ec00af",
+   "seccion": "resultados",
+   "estado": "publicable",
+   "deporte": "Tenis",
+   "titulo": "ITF W15",
+   "fechas": "30/11 al 06/12",
+   "lugar": "Lima, Perú",
+   "detalle": "Luciana Moyano (@luli_moyanoo) se consagró **CAMPEONA** al ganarle en la final a Yuliana Lizarazo (COL) por 6-2 y 7-5. Este es su 3er títuo de W15. Había ganado en Eldorado, Misiones en 2022 y este año en marzo había ganado en Santiago.\nAhora comienza un nuevo W15 en Lima también en el que estara debutando vs Judith Hernandez Miranda (ESP)",
+   "link": null,
+   "creado_en": "2026-12-08T16:06:27.097871+00:00"
   }
  ]
 }

@@ -66,6 +66,14 @@
    "creado_en": "2026-11-19T20:08:31.793848+00:00"
   },
   {
+   "ref": "3156086f",
+   "evento_id": "manual:3e10a17f",
+   "evento_titulo": "Amistoso vs Uruguay",
+   "tipo": "correccion",
+   "texto": "El partido es 20:15hs",
+   "creado_en": "2026-11-19T22:21:54.416692+00:00"
+  },
+  {
    "ref": "bd1103ad",
    "evento_id": "manual:50809f8d",
    "evento_titulo": "Campeonato FIS",
@@ -104,6 +112,14 @@
    "tipo": "dato",
    "texto": "Compiten Nicolas Oliva, Santiago Otero, Iona Gualdi, Ailen Oliva (Fuente: https://bwfbadminton.com/tournament/5755/guatemala-international-series-2026/draws/)",
    "creado_en": "2026-11-25T00:05:06.120034+00:00"
+  },
+  {
+   "ref": "6abf4e6c",
+   "evento_id": "manual:9685d5ce",
+   "evento_titulo": "Sur-Centro Juvenil",
+   "tipo": "dato",
+   "texto": "El equipo masculino (@kamikazesbh) esta conformado por:\nFelipe Álvarez, Nicolás Santa Cruz, Demian Goñi, Juan Bautista DIrr, Julían Martínez, Matías Lamas, Victorio DAmore, Daian Kwit, Lucas Sossich y Felipe González Rivero. El Dt es Andrés Bueno",
+   "creado_en": "2026-11-28T00:07:06.070646+00:00"
   },
   {
    "ref": "82b660f2",
@@ -202,6 +218,30 @@
    "creado_en": "2026-12-01T02:34:45.244266+00:00"
   },
   {
+   "ref": "8111ebf9",
+   "evento_id": "c5e59897c0ef",
+   "evento_titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
+   "tipo": "dato",
+   "texto": "Dejo link de resultados (Fuente: https://handballargentina.org/cah/2026/12/sur-centro-juvenil-de-beach-handball-lima-peru-2026/)",
+   "creado_en": "2026-12-03T20:08:19.964595+00:00"
+  },
+  {
+   "ref": "8552104b",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "dato",
+   "texto": "En ese link estan los competidores argentinos (Fuente: https://dukesurf.com/estas-son-las-series-y-el-cronograma-del-surfest-pro-league-by-sofia-mulanovich/)",
+   "creado_en": "2026-12-03T20:14:00.408777+00:00"
+  },
+  {
+   "ref": "4cc0d8f3",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "La delegación argentina estará integrada por Germán Vega, Natacha Castaño, Valentina Velárdez, Julio Ledesma, Agustín Bandiera y Zoé Gorski.",
+   "creado_en": "2026-12-03T20:27:08.507901+00:00"
+  },
+  {
    "ref": "3cd28f37",
    "evento_id": "manual:135cf3ac",
    "evento_titulo": "Copa del Mundo y Panamericano",
@@ -242,6 +282,238 @@
    "creado_en": "2026-12-05T03:30:41.615779+00:00"
   },
   {
+   "ref": "ff799ec0",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "María José Vargas y Valeria Centellas se enfrentan en la final de singles. Natalia Mendez logró la medalla de **BRONCE** al perder en semis vs Centellas por 14-15, 15-11, 11-4\n\nMaría José Vargas y Valeria Centellas están en la final de dobles vs Gabriela Martinez / Jessica Parrilla. Natalia Mendez con Brenda Laime (COL) lograron la medalla de **BRONCE** al perder en semis vs Vargas y Centellas (Fuente: https://www.r2sports.com/website/bracket.asp?TID=54416&divID=34&combinedID=0&print=&fromPage=&leftFrame=&highlightMatchNum=&drawVar=&message=)",
+   "creado_en": "2026-12-05T14:00:25.136095+00:00"
+  },
+  {
+   "ref": "085b5268",
+   "evento_id": "c5e59897c0ef",
+   "evento_titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
+   "tipo": "dato",
+   "texto": "¡Medalla de BRONCE para la Selección femenina! \n\nEn el partido por el tercer puesto del Sur-Centro Juvenil de Punta Rocas, el conjunto argentino derrotó a Chile por 2 a 0 y cerró su participación en el certamen subiéndose al podio.",
+   "creado_en": "2026-12-05T21:17:45.658559+00:00"
+  },
+  {
+   "ref": "6d9147c1",
+   "evento_id": "23e04b456646",
+   "evento_titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-06T01:02:28.802395+00:00"
+  },
+  {
+   "ref": "15260080",
+   "evento_id": "23e04b456646",
+   "evento_titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA (3 al 5 de diciembre)",
+   "tipo": "dato",
+   "texto": "Catalina Serio logró 3 medallas **DORADAS** en la categoria U17. Ganó el Abierto Panamericano con 1459 puntos, el campeonato de Obstaculos con un tiempo de 31.82 y el Obstaculos-Laser Run con 815 puntos.\nValdir Fernández fue 8º en el abierto Panamericano y Norceca con 1377 puntos",
+   "creado_en": "2026-12-06T01:02:29.165357+00:00"
+  },
+  {
+   "ref": "767eb04a",
+   "evento_id": "9038d47b7240",
+   "evento_titulo": "FÓRMULA 1 - GRAN PREMIO DE ABU DABI EN YAS MARINA, EMIRATOS ÁRABES UNIDOS (4 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "En la su última carrera, Franco Colapinto terminó en el puesto 11° en la puerta de los puntos. \nMientras que su compañero de equipo, Piere Gasly, quedo noveno. (Fuente: https://lat.motorsport.com/f1/news/colapinto-lamenta-peor-largada-del-ano-tras-terminar-cerca-de-los-puntos-en-abu-dhabi/10881055/)",
+   "creado_en": "2026-12-06T17:40:28.560235+00:00"
+  },
+  {
+   "ref": "a6256855",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "María José Vargas venció a Valeria Centellas en la final,en dos sets, y logró consagrarse bicampeona consecutiva del Christmas Classic. (Fuente: https://www.instagram.com/p/Dgltb6UkcLR/?hl=es&img_index=3)",
+   "creado_en": "2026-12-06T20:01:31.561273+00:00"
+  },
+  {
+   "ref": "952bff5c",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Sábado 5/12\nEn la final de dobles, la dupla argentina integrada por María José Vargas/ Valeria Centellas se consagraron campeonas.",
+   "creado_en": "2026-12-06T20:04:54.97522+00:00"
+  },
+  {
+   "ref": "d66b3430",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Categoría U20:\nValentina Velardez se impuso en los 6 kilómetros con un tiempo de 22:27.31 y aventajó por más de 36 segundos a la brasileña Thaylane da Silva Mota, quien terminó segunda con 23:03.32. El tercer puesto también fue para Brasil, con Yasmin Nogueira Ferreira (23:45.52).\n\nCategoría U18: \nZoé Gorski se consagró campeona en los 4 kilómetros U18 con un registro de 13:58.81. La brasileña Samira Santana de Souza (15:21.82) y la paraguaya Lenys Benítez Arzamendia (15:40.72) completaron el podio. (Fuente: https://deportv.gob.ar/polideportivo/argentina-gano-titulos-sudamericano-cross-country-nid:19556)",
+   "creado_en": "2026-12-06T20:15:37.132753+00:00"
+  },
+  {
+   "ref": "a7859f66",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Mayores: \nEl atleta argentino, Germán Vega, ganó la medalla plateada en la prueba de 10 kilómetros con un tiempo de 32:29.08. El podio lo completaron dos atletas brasileños: Gilberto Silvestre Lopes, con el primer puesto (32:23.21) y Juliano de Araujo con el bronce (32:38.68).",
+   "creado_en": "2026-12-06T20:24:33.049351+00:00"
+  },
+  {
+   "ref": "5db7c5b8",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "dato",
+   "texto": "U20 varones (8 km)\nEn la categoría U20 varones sobre 8 kilómetros, el argentino Julio Leonel Ledesma se subió al podio al conseguir la medalla de bronce con un tiempo de 27:13.55. Por delante suyo finalizaron los brasileños Vinicius de Oliveira Pereira da Silva, quien se consagró campeón con 26:48.62, y Valdir de Sousa Rocha Junior, que obtuvo la medalla de plata al registrar 27:05.87.\nU18 varones (6 km)\nPor su parte, en la prueba de U18 varones sobre 6 kilómetros, el representante argentino Agustín Bandiera también logró el tercer puesto y se quedó con el bronce tras cruzar la meta en 21:09.99. El podio lo completaron en los primeros lugares dos corredores de Brasil: Emanuel Rodrigues Garcia, ganador del oro con 20:16.51, y Kaio Marques Assis, medallista de plata con 20:18.05. (Fuente: https://www.runningtime.org)",
+   "creado_en": "2026-12-06T20:33:17.688878+00:00"
+  },
+  {
+   "ref": "7e42193c",
+   "evento_id": "b606a38a8d28",
+   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-06T20:34:02.253503+00:00"
+  },
+  {
+   "ref": "16f415e2",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "dato",
+   "texto": "Resultados: https://alaslatintour.com/envivo.asp?EventoId=8179 (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-06T23:17:19.259832+00:00"
+  },
+  {
+   "ref": "f5dbd4a1",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "dato",
+   "texto": "https://www.instagram.com/p/Dgnr2zpI3RD/?lqvp=MWFieTUwZjRxOHRrZg%3D%3D (videos de Passeri campeon Sub 18)",
+   "creado_en": "2026-12-06T23:18:57.554854+00:00"
+  },
+  {
+   "ref": "c4ba0b51",
+   "evento_id": "eaa688035042",
+   "evento_titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA (5 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] mas_info — en el título poner (Necesito más info) en vez de PUBLICABLE: faltan datos, buscalos vos",
+   "creado_en": "2026-12-07T00:08:43.33698+00:00"
+  },
+  {
+   "ref": "d46cab8f",
+   "evento_id": "f6c6acb70e43",
+   "evento_titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
+   "tipo": "dato",
+   "texto": "Cecilia Dieleke fue 19° en 200m espalda con un tiempo de 2:08.97",
+   "creado_en": "2026-12-07T00:28:41.014921+00:00"
+  },
+  {
+   "ref": "222a6c8f",
+   "evento_id": "f6c6acb70e43",
+   "evento_titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:28:43.873565+00:00"
+  },
+  {
+   "ref": "3f2d7f28",
+   "evento_id": "8cb13c0060f3",
+   "evento_titulo": "RACQUETBALL - CHRISTMAS CLASSIC EN MARYLAND, ESTADOS UNIDOS (3 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:33:29.890762+00:00"
+  },
+  {
+   "ref": "7c771ecd",
+   "evento_id": "d7a34971c3d9",
+   "evento_titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Mauro Iglesias fue 4º en la final con un puntaje de 88.28 (a 1.72 del podio). En su heat de semifinal habia pasado 3º con 83.40 y en la primera fase había ganado su heat con 77.07 para pasar directo a la semis.\n\nValentino Damico fue 4º en su heat de primera fase con 80.15 puntos y en la 2da fase también fue 4º en su heat con 82.70 y quedó eliminado.",
+   "creado_en": "2026-12-07T00:39:20.40434+00:00"
+  },
+  {
+   "ref": "87ca8530",
+   "evento_id": "d7a34971c3d9",
+   "evento_titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL (4 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:39:23.474598+00:00"
+  },
+  {
+   "ref": "67996b3e",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T02:39:08.129844+00:00"
+  },
+  {
+   "ref": "2f16bf1e",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
+   "tipo": "dato",
+   "texto": "**SHORTBOARD MASCULINO**\nThiago Passeri quedó eliminado en semis con 7.9 puntos\nJoaquin Muñoz quedó eliminado en 4ta Ronda con 6.1\nFacundo Ruggiero quedó eliminado en 4ta Ronda con 7.8 (a 0.53 de la semis)\nMartin Passeri quedó eliminado en 2da Ronda con 6.27\nThaiel Sosa quedó eliminado en 1ra Ronda con 7.63\n\n**SHORTBOARD FEMENINO**\nVictoria Muñoz fue 4ª en la final con 4.57\n\n**SHORTBOARD MASCULINO SUB 18**\nThiago Passeri se consagró **CAMPEÓN** con un puntaje de 10.4 en la final\nFacundo Ruggiero quedó eliminado en 3ra Ronda con 10.4\nThaiel Sosa quedó eliminado en 2da Ronda con 9.93\n\n**SHORTBOARD FEMENINO SUB 18**\nVictoria Muñoz logró la medalla **PLATEADA** con 11.3 puntos en la final\n\n**SHORTBOARD MASCULINO SUB 16**\nThaiel Sosa se consagró **CAMPEÓN** con un puntaje de 10.4 en la final\nFacundo Ruggiero quedó eliminado en 3ra ronda con 8.9\n\n**LONGBOARD MASCULINO**\nMatias Maturano logró la medalla de **BRONCE** con 11.57 puntos en la final",
+   "creado_en": "2026-12-07T02:39:11.693876+00:00"
+  },
+  {
+   "ref": "ed1a619a",
+   "evento_id": "208855783ac0",
+   "evento_titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA (4 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "10km Interval Start Classic: Fue 70º con un tiempo de 29:48.4\n1.4km Sprint: Fue 72º con un tiempo de 2:46.46\n20km Skiathlon: Fue 70º con un tiempo de 52:05.6",
+   "creado_en": "2026-12-07T02:41:52.118705+00:00"
+  },
+  {
+   "ref": "bc12c66c",
+   "evento_id": "208855783ac0",
+   "evento_titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN TRONDHEIM, NORUEGA (4 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T02:41:54.958949+00:00"
+  },
+  {
+   "ref": "d4aded60",
+   "evento_id": "e3885911fb70",
+   "evento_titulo": "ESQUÍ CROSS COUNTRY - FESA CUP EN GOMS, SUIZA (4 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "1.4km Sprint Masculino:\nMateo Sauma fue 85º con un tiempo de 3:10.06\n\n1.4km Sprint Femenino:\nNahiara Díaz González fue 44ª con un tiempo de 3:23.16\nAgustina Groetzner fue 51ª con 3:32.84\n\n10km Interval Start Free Femenino:\nNahiara Díaz González fue 37ª con un tiempo de 27:30.4\nAgustina Groetzner fue 44ª con 28:04.8\n\n10km Interval Start Classic Femenino:\nNahiara Díaz González fue 44ª con un tiempo de 30:53.9\nAgustina Groetzner fue 46ª con 31:24.7",
+   "creado_en": "2026-12-07T02:48:05.049099+00:00"
+  },
+  {
+   "ref": "4e29bc3d",
+   "evento_id": "e3885911fb70",
+   "evento_titulo": "ESQUÍ CROSS COUNTRY - FESA CUP EN GOMS, SUIZA (4 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T02:48:08.134833+00:00"
+  },
+  {
+   "ref": "f512a4b7",
+   "evento_id": "18966b3a208e",
+   "evento_titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+   "tipo": "dato",
+   "texto": "Bacha terminó la fase de grupos con 2-4. Despues perdió en Tabla de 256 vs Schiffer (GER) por 15-12\nDi Martino le ganó en Tabla de 256 a Kafataridis (GRE) por 15-10 y perdió en Tabla de 128 con Dragomir (ROU) por 15--11\n\nBorrelli terminó 62ª al perder en Tabla de 64 vs Battai (HUN) por 15-5. Primera vez que llega a Tabla de 64 en un Grand Prix",
+   "creado_en": "2026-12-07T02:53:12.099558+00:00"
+  },
+  {
+   "ref": "9cbd994a",
+   "evento_id": "18966b3a208e",
+   "evento_titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T02:53:14.919732+00:00"
+  },
+  {
+   "ref": "0f1906d8",
+   "evento_id": "eaa688035042",
+   "evento_titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA (5 al 6 de diciembre)",
+   "tipo": "dato",
+   "texto": "Slalom Gigante: Fue 11ª con un tiempo total de 1:38.45\nSlalom: No pudo completar su segunda pasada. Había hecho un tiempo de 46.34 en la primera.",
+   "creado_en": "2026-12-07T02:55:56.245274+00:00"
+  },
+  {
+   "ref": "f6668ea7",
+   "evento_id": "eaa688035042",
+   "evento_titulo": "ESQUÍ ALPINO - COPA EUROPEA EN MAYRHOFEN / HIPPACH, AUSTRIA (5 al 6 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T02:55:58.891993+00:00"
+  },
+  {
    "ref": "5f3ff825",
    "evento_id": "ed73ab76c383",
    "evento_titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
@@ -256,6 +528,54 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-07T03:14:03.727286+00:00"
+  },
+  {
+   "ref": "391e0d52",
+   "evento_id": "c471c37fbe7a",
+   "evento_titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
+   "tipo": "dato",
+   "texto": "Confirmado el BRONCE de Natanael Criado. Fue en Grecorromana\nClaudio es Velasquez, no Vazquez",
+   "creado_en": "2026-12-07T03:31:10.823324+00:00"
+  },
+  {
+   "ref": "df2310d7",
+   "evento_id": "c471c37fbe7a",
+   "evento_titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
+   "tipo": "dato",
+   "texto": "Lo de Alvaro Miranda es en U15\nNatanael Criado en U15 y 68kg\nVelasquez en U17\nSantino Morales logró la medalla **PLATEADA** en Grecorromana 75kg U17",
+   "creado_en": "2026-12-07T03:37:35.083531+00:00"
+  },
+  {
+   "ref": "9408689e",
+   "evento_id": "c471c37fbe7a",
+   "evento_titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T03:37:46.857163+00:00"
+  },
+  {
+   "ref": "66fc4283",
+   "evento_id": "da9041c32bff",
+   "evento_titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "Argentina quedó eliminado en 4tos vs España. Estaban arriba 2-0 y en los ultimos 10 minutos lo empato España. En los penales cayeron 4-3.",
+   "creado_en": "2026-12-07T18:08:50.334318+00:00"
+  },
+  {
+   "ref": "6984ff28",
+   "evento_id": "da9041c32bff",
+   "evento_titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T18:08:53.985566+00:00"
+  },
+  {
+   "ref": "039c8291",
+   "evento_id": "b7d50d18f33c",
+   "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
+   "tipo": "dato",
+   "texto": "@tatososamnti (IG: Thaiel Sosa)",
+   "creado_en": "2026-12-08T16:02:25.633156+00:00"
   }
  ],
  "noticias": [
