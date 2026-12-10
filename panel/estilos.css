@@ -1170,3 +1170,40 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
   .g-grupo .g-plantillas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
   .g-grupo .g-plantillas button { white-space: normal; text-align: left; }
 }
+
+/* ---------- Diseño 2026: LA 2028 y Números con las mismas cajas, títulos y tablas que el resto del panel ---------- */
+.nu-kpi, .nu-caja, .la28-cuenta > div, .la28-bloque, .clasif-cab + .evento { background: var(--tarjeta); border: 1px solid var(--borde-suave); border-radius: var(--radio); }
+.nu-caja, .la28-bloque { padding: 18px 20px; }
+.nu-caja h3, .la28-bloque summary, .clasif-cab h3 { margin: 0 0 12px; font: 400 24px/1 var(--f-titulo); letter-spacing: .03em; color: var(--texto); }
+.la28-bloque summary { margin: 0; list-style: none; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.la28-bloque summary::-webkit-details-marker { display: none; }
+.la28-bloque summary::after { content: "▾"; font: 400 16px var(--f-texto); color: var(--texto-2); transition: transform .2s; }
+.la28-bloque[open] summary { margin-bottom: 12px; }
+.la28-bloque[open] summary::after { transform: rotate(180deg); }
+.la28-bloque summary small, .clasif-cab h3 small, .clasif-cab small { font: 500 12.5px var(--f-texto); letter-spacing: 0; color: var(--texto-2); }
+/* números grandes: Bebas Neue, como el medallero de la web */
+.nu-kpi { padding: 16px 18px; }
+.nu-kpi b { font: 400 44px/1 var(--f-titulo); letter-spacing: .02em; color: var(--texto); }
+.nu-kpi span { font-size: 13px; color: var(--texto); }
+.la28-cuenta > div { border-top: 1px solid var(--borde-suave); padding: 16px 18px; gap: 14px; }
+.la28-cuenta b { font: 400 52px/1 var(--f-titulo); color: var(--oro); }
+.la28-cuenta span { font-size: 13px; color: var(--texto-2); }
+.la28-cuenta span b, .la28-cuenta strong { color: var(--texto); }
+/* barras y gráfico en dorado */
+.nu-barra { height: 8px; }
+.nu-barra i, .nu-spark i { background: var(--oro); }
+.nu-et, .nu-val { font-size: 13px; }
+.nu-ideas b { color: var(--oro); font-weight: 600; }
+.nu-ideas ul, .la28-lista { font-size: 13.5px; line-height: 1.5; }
+.nu-mejor { border-top-color: var(--borde); }
+.nu-boton { background: var(--oro); color: #0C1A2C; border-radius: 6px; height: 38px; display: inline-flex; align-items: center; padding: 0 16px; font: 600 14px var(--f-texto); }
+.nu-alerta { border-radius: var(--radio); font-size: 13.5px; }
+/* tablas como las de la sección Web */
+.la28-tabla { margin-top: 0; font-size: 13px; }
+.la28-tabla th { padding: 10px 12px; font-size: 12px; font-weight: 600; color: var(--texto-2); border-bottom: 1px solid var(--borde); white-space: nowrap; }
+.la28-tabla td { padding: 9px 12px; border-bottom: 1px solid rgba(36, 64, 95, .6); }
+.la28-tabla tr:last-child td { border-bottom: 0; }
+.la28-tabla tr.con-arg td:first-child { color: var(--texto); }
+.la28-tabla td small { color: var(--texto-2); font-weight: 400; }
+.la28-scroll thead th { background: var(--tarjeta); }
+.la28-lista b, .la28-lista strong { color: var(--texto); }

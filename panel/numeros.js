@@ -150,8 +150,8 @@
         ${kpi(num(ps.filter((p) => dias(p) <= 7).length), "posteos esta semana")}
       </div>
       ${lineaSeg}
-      <section class="nu-caja nu-ideas"><h3>💡 Ideas de esta semana</h3><ul>${ideas(ps, formatos, temas, franjas, deps, hist).map((t) => `<li>${t}</li>`).join("") || "<li>Hacen falta más posteos para sacar conclusiones.</li>"}</ul></section>
-      ${mejor ? `<section class="nu-caja"><h3>🏆 Mejor posteo ${semana[0] ? "de la semana" : "reciente"}</h3>
+      <section class="nu-caja nu-ideas"><h3>Ideas de esta semana</h3><ul>${ideas(ps, formatos, temas, franjas, deps, hist).map((t) => `<li>${t}</li>`).join("") || "<li>Hacen falta más posteos para sacar conclusiones.</li>"}</ul></section>
+      ${mejor ? `<section class="nu-caja"><h3>Mejor posteo ${semana[0] ? "de la semana" : "reciente"}</h3>
         <a class="nu-mejor" href="${escapar(mejor.permalink)}" target="_blank" rel="noopener"><span>${escapar((mejor.caption || "(sin texto)").split("\n")[0].slice(0, 140))}</span>
         <small>${fecha(mejor.timestamp)} · ${mejor.formato} · ${num(mejor.a)} de alcance · ${num(mejor.i)} interacciones${mejor.saved ? ` · ${num(mejor.saved)} guardados` : ""}${mejor.shares ? ` · ${num(mejor.shares)} compartidos` : ""}</small></a></section>` : ""}
       <div class="nu-grilla">
@@ -160,11 +160,11 @@
         ${barras("Mejor horario para publicar", franjas, "Según cómo rindieron los posteos publicados en cada franja (hora argentina).")}
         ${barras("Deportes que más mueven", deps, "El deporte sale del texto o los hashtags del posteo.")}
       </div>
-      <section class="nu-caja"><h3>🐆 Mascota</h3>${mascota.length ? mascota.map((p) => `<a class="nu-mejor" href="${escapar(p.permalink)}" target="_blank" rel="noopener"><span>${escapar((p.caption || "").split("\n")[0].slice(0, 120))}</span>
+      <section class="nu-caja"><h3>Mascota</h3>${mascota.length ? mascota.map((p) => `<a class="nu-mejor" href="${escapar(p.permalink)}" target="_blank" rel="noopener"><span>${escapar((p.caption || "").split("\n")[0].slice(0, 120))}</span>
         <small>${fecha(p.timestamp)} · ${num(p.a)} de alcance · ${num(p.like_count)} me gusta · ${num(p.comments_count)} comentarios (votos)</small></a>`).join("") : `<p class="ayuda">Todavía no se detectó ningún posteo de la mascota (se reconocen por "mascota" o el nombre en el texto).</p>`}</section>
       ${seccionFacebook(datos.facebook, seg, base)}
       ${seccionThreads(datos.threads, base)}
-      <section class="nu-caja"><h3>📄 Media kit</h3><p class="ayuda">PDF con los números de AD para mandarle a marcas, federaciones u organizadores. Se actualiza solo todos los lunes.</p>
+      <section class="nu-caja"><h3>Media kit</h3><p class="ayuda">PDF con los números de AD para mandarle a marcas, federaciones u organizadores. Se actualiza solo todos los lunes.</p>
         <a class="nu-boton" href="data/media-kit.pdf" target="_blank" rel="noopener" download="Media kit Argentina Dorada.pdf">Descargar media kit</a></section>
       <p class="nu-pie">@${escapar(datos.cuenta.username)} · actualizado ${new Date(datos.actualizado).toLocaleString("es-AR", { dateStyle: "short", timeStyle: "short" })} · últimos ${ps.length} posteos · ${nunca ? "llave de página (no vence)" : `la llave vence aprox. el ${vence.toLocaleDateString("es-AR")}`}</p>`;
     lista.append(caja);
