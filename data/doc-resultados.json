@@ -1,76 +1,7 @@
 {
- "leido": "2026-12-10T00:07-03:00",
- "actualizado_doc": "09/12/2026 23:04",
+ "leido": "2026-12-10T11:07-03:00",
+ "actualizado_doc": "10/12/2026 11:00",
  "eventos": [
-  {
-   "titulo": "GRAPPLING - ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
-   "deporte": "GRAPPLING",
-   "evento": "ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DglaqYbncRv/",
-       "href": "https://www.instagram.com/p/DglaqYbncRv/"
-      },
-      {
-       "t": " (Fotos)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se hizo el sábado 5/12"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "170lb Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Wendler ("
-      },
-      {
-       "t": "https://www.instagram.com/nicolaswendler/",
-       "href": "https://www.instagram.com/nicolaswendler/"
-      },
-      {
-       "t": ") logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " después de ganarle a Collins (USA) en 4tos y caer en semis vs Reed Hall (USA). Además tuvo la finalización más rápida del torneo"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "88981410"
-   ],
-   "id": "afff718287ee",
-   "version": "43f09af99d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-08"
-  },
   {
    "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
    "deporte": "RACQUETBALL",
@@ -850,7 +781,28 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Argentina ganó la 3° regata de 4tos y va 3° del Grupo A con 7 puntos, a 1 de Gran Bretaña (8) y a 2 de Dinamarca (9). Pasan a semis los 2 primeros (Creo). Falta la 4° regata"
+       "t": "Argentina ganó la 3° regata de 4tos y va 3° del Grupo A con 7 puntos, a 1 de Gran Bretaña (8) y a 2 de Dinamarca (9). Pasan a semis los 2 primeros. Falta la 4° regata"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "La 4° regata (puntos dobles) se corre el jueves 10/12 cerca de las 15:20hs y define los 2 clasificados a semis",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: en vivo por streaming "
+      },
+      {
+       "t": "https://www.livesaildie.com/watch-live-ssl-gold-cup-rio-quarter-finals-day-4-decides-the-semis",
+       "href": "https://www.livesaildie.com/watch-live-ssl-gold-cup-rio-quarter-finals-day-4-decides-the-semis"
       }
      ]
     },
@@ -1044,7 +996,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "e08e96a9b7",
+   "version": "a66689207c",
    "publicado_en_doc": false
   },
   {
@@ -1298,6 +1250,18 @@
        "t": "Mixto: con Estados Unidos, Canadá, Escocia y Alemania"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: Dodgeball.LIVE "
+      },
+      {
+       "t": "https://dodgeball.live",
+       "href": "https://dodgeball.live"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -1306,7 +1270,7 @@
     "c41fd507"
    ],
    "id": "066c3036061d",
-   "version": "4bc4ec695f",
+   "version": "387590f1d8",
    "publicado_en_doc": false
   },
   {
@@ -1982,7 +1946,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leonas vs China (miércoles 9/12 a las 21:30hs)",
+       "t": "Leonas vs China (miércoles 9/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820",
+       "href": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 1-0 a China con gol de Valentina Raposo de córner corto en el 2° cuarto"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs Gran Bretaña el jueves 10/12 a las 21:30hs",
        "b": true
       }
      ]
@@ -1991,13 +1984,17 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta el resultado"
+       "t": "Transmisión: ESPN 2 y Disney+ (partidos de las Leonas) "
+      },
+      {
+       "t": "https://es-us.noticias.yahoo.com/deportes/partidos-leonas-cu%C3%A1ndo-juegan-pro-182052307.html",
+       "href": "https://es-us.noticias.yahoo.com/deportes/partidos-leonas-cu%C3%A1ndo-juegan-pro-182052307.html"
       }
      ]
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "941a34def7",
+   "version": "309b4a4eb4",
    "publicado_en_doc": false
   },
   {
