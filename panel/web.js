@@ -1122,7 +1122,9 @@
       const fechaPub = f.get("fecha_pub");
       if (fechaPub) cuerpo.date = fechaPub.length === 16 ? fechaPub + ":00" : fechaPub;
       // si no tocaron la fecha, se manda también la fecha GMT original (con las dos, WordPress no la "recalcula")
-      if (fechaPub && it.id && it.date && fechaPub.slice(0, 16) === it.date.slice(0, 16) && it.date_gmt && !/^0000/.test(it.date_gmt)) cuerpo.date_gmt = it.date_gmt;
+      // Siempre se manda con su GMT: un borrador sin GMT tiene "fecha flotante" y WordPress le pone la de hoy en cada guardado.
+      if (cuerpo.date) cuerpo.date_gmt = (it.id && it.date && it.date_gmt && !/^0000/.test(it.date_gmt) && fechaPub.slice(0, 16) === it.date.slice(0, 16))
+        ? it.date_gmt : new Date(Date.parse(cuerpo.date + "-03:00")).toISOString().slice(0, 19); // Argentina = GMT-3
       if (accion === "publish" || accion === "draft") cuerpo.status = accion;
       else if (!it.id) cuerpo.status = "draft";
       botones(false);
