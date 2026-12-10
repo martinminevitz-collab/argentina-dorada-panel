@@ -1115,6 +1115,8 @@
       if (!it.id && !cuerpo.title && est.seccion === "medallas") cuerpo.title = "Medalla"; // la web le arma el título solo
       const fechaPub = f.get("fecha_pub");
       if (fechaPub) cuerpo.date = fechaPub.length === 16 ? fechaPub + ":00" : fechaPub;
+      // si no tocaron la fecha, se manda también la fecha GMT original (con las dos, WordPress no la "recalcula")
+      if (fechaPub && it.id && it.date && fechaPub.slice(0, 16) === it.date.slice(0, 16) && it.date_gmt && !/^0000/.test(it.date_gmt)) cuerpo.date_gmt = it.date_gmt;
       if (accion === "publish" || accion === "draft") cuerpo.status = accion;
       else if (!it.id) cuerpo.status = "draft";
       botones(false);
@@ -1125,7 +1127,14 @@
           cuerpo.featured_media = (await api("media", { metodo: "POST", archivo })).datos.id;
         } else if (extras.sacarFoto) cuerpo.featured_media = 0; // sin foto de portada
         msj.textContent = "Guardando…";
-        const { datos } = await api(it.id ? `${s.ruta}/${it.id}?context=edit` : `${s.ruta}?context=edit`, { metodo: "POST", cuerpo });
+        let { datos } = await api(it.id ? `${s.ruta}/${it.id}?context=edit` : `${s.ruta}?context=edit`, { metodo: "POST", cuerpo });
+        // control: si la web igual le puso otra fecha (pasa con notas viejas o al publicar un borrador), se le vuelve a mandar la buena
+        if (cuerpo.date && datos?.date && datos.date.slice(0, 16) !== cuerpo.date.slice(0, 16)) {
+          const arreglo = { date: cuerpo.date }; if (cuerpo.date_gmt) arreglo.date_gmt = cuerpo.date_gmt;
+          datos = (await api(`${s.ruta}/${datos.id}?context=edit`, { metodo: "POST", cuerpo: arreglo })).datos || datos;
+          if (datos?.date && datos.date.slice(0, 16) !== cuerpo.date.slice(0, 16))
+            alert(`Ojo: la web le cambió la fecha (quedó ${datos.date.slice(0, 16).replace("T", " ")} en vez de ${cuerpo.date.slice(0, 16).replace("T", " ")}). Puede ser un ajuste de la web: avisale a Code.`);
+        }
         const escrito = (f.get("credito") ?? credito).trim();
         // foto nueva con el campo vacío: se conserva el crédito que ya tenía (no se borra)
         const nuevoCredito = cuerpo.featured_media && !escrito ? credito : escrito;
