@@ -394,7 +394,7 @@
         for (let pag = 1; ; pag++) {
           const { datos, total } = await api(`medallas?status=draft&context=edit&per_page=100&page=${pag}&_fields=id,title,meta,ediciones`);
           todas.push(...datos); vista.innerHTML = `<p class="vacio">Leyendo… ${todas.length} de ${total}</p>`;
-          if (todas.length >= total || !datos.length) break;
+          if (todas.length >= total || datos.length < 100) break;
         }
         const aCambiar = todas.filter((m) => !(m.ediciones || []).some((id) => pana.has(id)) && String(m.meta?.ad_deportistas_txt || "").trim());
         // atletas vinculados (para apellidos dobles)
@@ -477,10 +477,11 @@
         const col = (f, ...nombres) => { for (const k of Object.keys(f)) if (nombres.some((n) => sinT(k).startsWith(n))) return f[k]; return ""; };
         // los que ya existen (publicados o no)
         const existentes = new Set();
-        for (let pag = 1; ; pag++) {
+        for (let pag = 1, leidos = 0; ; pag++) { // (se cuentan los leídos, no los nombres: si hay dos con el mismo nombre, pedía una página de más)
           const { datos, total } = await api(`atletas?status=any&context=edit&per_page=100&page=${pag}&_fields=id,title`);
-          datos.forEach((a) => existentes.add(sinT(a.title?.raw || ""))); vista.innerHTML = `<p class="vacio">Revisando perfiles que ya están… ${existentes.size}</p>`;
-          if (existentes.size >= total || !datos.length) break;
+          datos.forEach((a) => existentes.add(sinT(a.title?.raw || ""))); leidos += datos.length;
+          vista.innerHTML = `<p class="vacio">Revisando perfiles que ya están… ${leidos} de ${total}</p>`;
+          if (leidos >= total || datos.length < 100) break;
         }
         const nuevos = [], repetidos = [];
         for (const f of filas) {
@@ -537,7 +538,7 @@
       const todas = [];
       for (let pag = 1; ; pag++) {
         const { datos, total } = await api(`medallas?status=any&context=edit&per_page=100&page=${pag}&_fields=id,title,status,meta`);
-        todas.push(...datos); if (todas.length >= total || !datos.length) break;
+        todas.push(...datos); if (todas.length >= total || datos.length < 100) break;
       }
       const tiene = (m) => [].concat(m.meta?.ad_atleta || []).map(Number);
       const hallazgos = todas.filter((m) => !tiene(m).includes(atl.id) && String(m.meta?.ad_deportistas_txt || "").split(",").some((p) => {
