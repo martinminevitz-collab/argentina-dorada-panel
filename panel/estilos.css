@@ -1211,3 +1211,9 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .evento .pie { flex-wrap: wrap; }
 .evento:not(.abierto) .pie .secundario { display: none; }
 .w-importar { cursor: pointer; display: inline-flex; width: fit-content; }
+
+/* v128 caja conectar web */
+.w-pasos { margin: 8px 0 10px; padding-left: 20px; font-size: 13.5px; color: var(--texto); display: grid; gap: 6px; }
+.w-pasos .ayuda { display: inline; }
+.w-abrir { display: inline-block; padding: 4px 10px; border: 1px solid var(--celeste); border-radius: 8px; color: var(--celeste); text-decoration: none; font-weight: 500; }
+.w-abrir:hover, .w-abrir:focus-visible { background: color-mix(in srgb, var(--celeste) 12%, transparent); }

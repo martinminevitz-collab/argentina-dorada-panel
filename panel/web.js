@@ -80,12 +80,18 @@
       return caja;
     }
     caja.innerHTML = `
-      <label><b>Conectá tu usuario de la web</b> (una sola vez por equipo)</label>
-      <p class="ayuda">1. Entrá a tu <a href="${WEB}/wp-admin/profile.php#application-passwords-section" target="_blank" rel="noopener">perfil de la web</a>. 2. Abajo de todo, en <em>Contraseñas de aplicación</em>, escribí <b>Panel</b> y tocá <em>Añadir</em>. 3. Copiá la contraseña (se muestra una sola vez) y pegala acá.</p>
+      <label><b>Conectá la web</b> · no es tu Gmail</label>
+      <p class="ayuda">Con el Gmail ya entraste al panel. Para editar la web hace falta un segundo paso, una sola vez por celu o compu.</p>
+      <ol class="w-pasos">
+        <li><a class="w-abrir" href="${WEB}/wp-admin/profile.php#application-passwords-section" target="_blank" rel="noopener">Abrir mi perfil de la web ↗</a> <span class="ayuda">(se abre en otra pestaña; si pide entrar, usá tu usuario y contraseña de WordPress)</span></li>
+        <li>Bajá hasta <em>Contraseñas de aplicación</em>, escribí <b>Panel</b> y tocá <em>Añadir nueva contraseña de aplicación</em>.</li>
+        <li>Copiá la contraseña larga que aparece (se muestra una sola vez), volvé a esta pestaña y completá abajo.</li>
+      </ol>
       <form class="w-conectar">
-        <div class="fila-entrar"><input name="usuario" required autocomplete="username" placeholder="Tu usuario de la web"></div>
-        <div class="fila-entrar"><input name="clave" required autocomplete="off" placeholder="Contraseña de aplicación"><button>Conectar</button></div>
+        <div class="fila-entrar"><input name="usuario" required autocomplete="username" placeholder="Tu usuario de WordPress (no el mail)"></div>
+        <div class="fila-entrar"><input name="clave" required autocomplete="off" placeholder="Contraseña de aplicación (la larga)"><button>Conectar</button></div>
         <p class="ayuda w-msj" role="status"></p>
+        <p class="ayuda">¿No te acordás tu usuario o contraseña de WordPress? Pedíselo a quien administra la web. No mandes contraseñas por chat.</p>
       </form>`;
     $("form", caja).onsubmit = async (ev) => {
       ev.preventDefault();
