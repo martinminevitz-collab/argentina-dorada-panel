@@ -796,6 +796,7 @@ function tarjetaEvento(e, tpl) {
   t.querySelector(".copiar").onclick = () => copiarEvento(e);
   if (e.seccion === "resultados" && window.Graficas) {
     const g = boton("Gráfica", () => { Graficas.desdeEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
+    g.classList.add("b-grafica");
     t.querySelector(".pie").insertBefore(g, t.querySelector(".pie .publicado"));
   }
   // Puente a la web (tanda 16): resultados listos para publicar y eventos de agenda → borrador en la web.
@@ -829,6 +830,10 @@ function tarjetaEvento(e, tpl) {
       t.querySelector(".pie").append(borrar);
     }
   }
+  // Tarjeta cerrada: solo lo principal (Copiar, Gráfica, Publicado, Pasar a Publicable). Transmisión, Estado, Eliminar,
+  // A la web y Borrar aparecen al abrirla (antes eran 5-6 botones por tarjeta y se desarmaba la grilla).
+  if (!abierto) for (const b of t.querySelector(".pie")?.children || []) if (!b.matches(".copiar, .publicado, .b-grafica, .pasar-publicable")) b.classList.add("secundario");
+
   return t;
 }
 

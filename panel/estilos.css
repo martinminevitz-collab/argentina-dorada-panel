@@ -1207,3 +1207,6 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .la28-tabla td small { color: var(--texto-2); font-weight: 400; }
 .la28-scroll thead th { background: var(--tarjeta); }
 .la28-lista b, .la28-lista strong { color: var(--texto); }
+/* tarjetas de eventos: cerradas muestran solo lo principal; los botones bajan de renglón en vez de salirse */
+.evento .pie { flex-wrap: wrap; }
+.evento:not(.abierto) .pie .secundario { display: none; }
