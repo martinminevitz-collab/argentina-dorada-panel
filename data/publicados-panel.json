@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "GRAPPLING - ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
+   "evento_id": "afff718287ee",
+   "marcado_en": "2026-12-10T12:28:09.215+00:00"
+  },
+  {
    "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
    "evento_id": "b7d50d18f33c",
    "marcado_en": "2026-12-09T03:07:37.826+00:00"
