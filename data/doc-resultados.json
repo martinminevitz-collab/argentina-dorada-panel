@@ -1,128 +1,7 @@
 {
- "leido": "2026-12-10T23:07-03:00",
- "actualizado_doc": "10/12/2026 23:00",
+ "leido": "2026-12-11T11:07-03:00",
+ "actualizado_doc": "11/12/2026 11:00",
  "eventos": [
-  {
-   "titulo": "VELA - CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
-   "deporte": "VELA",
-   "evento": "CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Catalina Turienzo (@catalinaturienzo_) se consagró "
-      },
-      {
-       "t": "CAMPEONA",
-       "b": true
-      },
-      {
-       "t": " sudamericana"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Federico Aguilar (@paranakite) logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "d86d2a53"
-   ],
-   "id": "221faefeff54",
-   "version": "f7768fcc6c",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-10"
-  },
-  {
-   "titulo": "GIMNASIA RÍTMICA - SKY GRACE CUP EN UZBEKISTÁN",
-   "deporte": "GIMNASIA RÍTMICA",
-   "evento": "SKY GRACE CUP EN UZBEKISTÁN",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Celeste D'Arcangelo (@celedarcangelo1)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fue 24° en el All Around con 98.25"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Agostina Vargas Re (@agos.vargass)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fue 32° en el All Around con 89.50"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Equipo",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina terminó 8° con 12.55 en 5 pelotas y después fue 7° en 3 aros y 2 mazas con 19.90 puntos. El equipo estaba conformado por Pilar Cattaneo (@pili.cattaneo), Camila Schaffer (@cami__schaffer), Milena Lopez (@milenaloppez_), Franca Miravet (@franmiravett) y Lara Aimeri (@laraaimeri)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "45b4cda2",
-    "98e1ef63"
-   ],
-   "id": "90ea6a49075a",
-   "version": "40ca551fc7",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-10"
-  },
   {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
    "deporte": "SALVAMENTO ACUÁTICO",
@@ -396,7 +275,7 @@
        "b": true
       },
       {
-       "t": " en lanzamiento de soga"
+       "t": " en lanzamiento de soga (con Alfonsina Gómez)"
       }
      ]
     },
@@ -450,7 +329,116 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Son integrantes de la Escuela Municipal de Salvamento de San Antonio Oeste; falta confirmar en qué categoría compitieron (Creo: Máster)"
+       "t": "Son integrantes de la Escuela Municipal de Salvamento de San Antonio Oeste y compitieron en la categoría Máster"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.demedios.com.ar/la-escuela-municipal-de-san-antonio-y-las-grutas-se-destaco-en-el-mundial-de-salvamento/",
+       "href": "https://www.demedios.com.ar/la-escuela-municipal-de-san-antonio-y-las-grutas-se-destaco-en-el-mundial-de-salvamento/"
+      },
+      {
+       "t": " (Más resultados Máster y juveniles)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariela Aliborton logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en Beach Sprint individual"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariela Aliborton logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en Beach Flags"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariela Aliborton logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en 2 km individual"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariela Aliborton logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la posta de sprint 3x70m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariela Aliborton logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en el Board Relay. En total se consagró 5 veces "
+      },
+      {
+       "t": "CAMPEONA DEL MUNDO",
+       "b": true
+      },
+      {
+       "t": " Máster"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Guillermo Pérez logró otra medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en relevos de pileta (en total 2 bronces)"
       }
      ]
     },
@@ -561,6 +549,22 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Piero Bustos batió el récord argentino en 100m socorrista"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El relevo combinado con Sofía Vdovitchenko y Sofía Gabetta logró un nuevo récord argentino"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -581,7 +585,7 @@
     "7c956fdf"
    ],
    "id": "7749c05218ce",
-   "version": "2b295c6da3",
+   "version": "6e420ad719",
    "publicado_en_doc": false
   },
   {
@@ -1694,10 +1698,50 @@
      "tipo": "espacio"
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Super-G Femenino (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132547",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132547"
+      },
+      {
+       "t": " (Resultados 1° Super-G)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 10/12: dos Super-G femeninos. Viernes 11/12: dos Super-G masculinos"
+       "t": "Nicole Begue fue 7° con 1:00.51 en el primer Super-G"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado del segundo Super-G femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 11/12: dos Super-G masculinos"
       }
      ]
     }
@@ -1706,7 +1750,7 @@
     "8d28cda9"
    ],
    "id": "b541ef70ea17",
-   "version": "cf1adbc2e4",
+   "version": "32db480997",
    "publicado_en_doc": false
   },
   {
@@ -1767,8 +1811,57 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "vs Kenia el jueves 10/12 a las 10hs y vs Francia a las 18hs",
+       "t": "vs Kenia (jueves 10/12)",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
+       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-1 con Kenia"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Francia (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/standings",
+       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/standings"
+      },
+      {
+       "t": " (Posiciones)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado vs Francia"
       }
      ]
     },
@@ -1803,7 +1896,7 @@
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "d04e40ded8",
+   "version": "ec658622a9",
    "publicado_en_doc": false
   },
   {
@@ -1849,13 +1942,64 @@
        "t": ")"
       }
      ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Grupo D",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "3-0 vs Estados Unidos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2-1 vs Puerto Rico"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "0-3 vs Francia"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina terminó 2° en el Grupo D"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos de final vs Italia el viernes 11/12",
+       "b": true
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "bb0dbb6d"
+    "bb0dbb6d",
+    "98ae66e0"
    ],
    "id": "41737440771b",
-   "version": "fbb812c50e",
+   "version": "eaca384c93",
    "publicado_en_doc": false
   },
   {
@@ -2031,7 +2175,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leonas vs Gran Bretaña el jueves 10/12 a las 21:30hs",
+       "t": "Leonas vs Gran Bretaña (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46",
+       "href": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 4-1 a Gran Bretaña con goles de Juana Castellaro, Chiara Ambrosini, Eugenia Trinchinetti y Emma Knobl. Con 6 puntos quedaron 1° de la Pro League"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs China el sábado 12/12 a las 21:30hs",
        "b": true
       }
      ]
@@ -2050,7 +2223,7 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "1c9202fd14",
+   "version": "fb83e7c34a",
    "publicado_en_doc": false
   },
   {
