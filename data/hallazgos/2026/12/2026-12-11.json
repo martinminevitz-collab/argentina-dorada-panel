@@ -1,5 +1,47 @@
 [
  {
+  "id": "21e6fd458e1d",
+  "titulo": "El Mundial femenino de 2027 sortea este viernes sus grupos: Argentina va en el bombo 3 y ya tiene posibles rivales",
+  "resumen": "El Mundial femenino de 2027 sortea este viernes sus grupos: Argentina va en el bombo 3 y ya tiene posibles rivales ADNSUR",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTmpLVkZ1dUNWd3RzSVREeXh5WGt5R3dpN2NWTm52b0ZYT01JaFB6TnM5cW50RDhYbzNWVHlHYW9MUDFjaWs1U2JiM2tiOGRvWXJRbUhEQXc2QlNWR2RsSlJTMEJGVFRtTVhYNHdXenF3NWtIcldWM1cwOHZsdG5DSFRLVjViaXExV082Ull0enFjekJEN3hXR005YnNnWXRYRzNRcF96ZktDY2QtVVNoZTFMZHRFZHJWS3I5Nld3QVVQVzUwYUNFanhGV0xiemVDMzJhN292Ulpqd3dsVXcxUFVDazJfd2FUeFpXMWdHaUJiVUdiZHJNLVpaMkFmMExfWklETXV3?oc=5",
+  "fuente": "ADNSUR",
+  "deporte": "Futbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T10:19+00:00",
+  "encontrado": "2026-12-11T07:57-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "c49061d18d2a",
+  "titulo": "Segunda victoria al hilo para Las Leonas",
+  "resumen": "Segunda victoria al hilo para Las Leonas InfoRegión",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkRIUFFHS05MS3ZMMFBwSWc1ejZDUnZ0SWptMGRTN1c5XzZ0bG9ER1dyUVFHdEJxSXVyRV9HdjRCeGxyM2k4dEJ5aDFncFEzVjlmeVBuOWIzVnhtVFhkd3pvclVTU1V2T1ZPT2hRd2syVWJvbTBEZEJZN0JMejlMWXJiZ0U5VDNUNnc?oc=5",
+  "fuente": "InfoRegión",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T10:03+00:00",
+  "encontrado": "2026-12-11T07:57-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "bcc85e48790b",
+  "titulo": "Faustino Oro, a los 13 años, 101º campeón absoluto de Argentina",
+  "resumen": "Faustino Oro, a los 13 años, 101º campeón absoluto de Argentina MARCA",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUt1VDlSd3hadll1RUUwU0VEbVRkWkNVMjhCSk1oa3ZReHdkSlc1OFlzUGVCa1F1bUU1TVFldHEwRkJtRzlJR1lYNzV2QlVmWDIxbmJiMktHV2g5ZGhiN1RPMW8xMVQ3a004N3N0M3lHYllYc0F5ODVTbzhuZ3VPOXdCWVhNTnk2Vzh6MEV3bVVrUEJJWWRRVEhZMk9Nd9IBngFBVV95cUxQMnptS29GWmRSbW1nNlVNd3dIWUpJT0NZRFlGd0dneWJidElwWXhfb3F4dGdscjNXVUhxYXNub3dmRFY1X0tfekJlRVh4cTNaS1FhX3FzdTlYbFQzMjRpQWhVRWZaVDNWMjMwd1k5emtBdEZJN2d6WHdaQ0NUc3JUVm5xbGhtT21zNnNCRldxNXRZNUlicVRueW1fVHpDQQ?oc=5",
+  "fuente": "MARCA",
+  "deporte": "Natacion",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T09:22+00:00",
+  "encontrado": "2026-12-11T07:57-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "edc3469c9432",
   "titulo": "LOLA MONTENEGRO A ITALIA: CONVOCADA POR LA CONFEDERACIÓN ARGENTINA Y EL ALTO RENDIMIENTO DEPORTIVO",
   "resumen": "LOLA MONTENEGRO A ITALIA: CONVOCADA POR LA CONFEDERACIÓN ARGENTINA Y EL ALTO RENDIMIENTO DEPORTIVO Dato Posta",
@@ -150,6 +192,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-11T01:29+00:00",
   "encontrado": "2026-12-11T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "79ce4e8e36b5",
+  "titulo": "Cuyo se prepara para recibir el Campeonato Argentino de Pruebas Combinadas 2026-2027",
+  "resumen": "Cuyo se prepara para recibir el Campeonato Argentino de Pruebas Combinadas 2026-2027 MediaMendoza",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc2d4ckxqWVB2RS13eUVzZ3VJR2dudkpoNl85bWNOaGFTWDAxUng1REVMdkNYMV80SlkwcjFWempwZjVRWWEwMHhoRmJkLWdHTFpaQ0tJZlY2WUw4UkVkOWFaeUJ5YW5nUkd5SEZMT1NvMnhlRXptUXFBQUpmOU5WYURLbzFBUVFUWW03RDU4UDFlTnhhOW5jT3lSRV9Td2RWd3M2U2llOFU3anhlYzRUOG4wTUMtRGhUYnhTTF85aXBTS0hyZWs1Y0ZhQQ?oc=5",
+  "fuente": "MediaMendoza",
+  "deporte": "Pentatlon",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T01:28+00:00",
+  "encontrado": "2026-12-11T07:58-03:00",
   "bot": "resultados",
   "noticia": false
  },
