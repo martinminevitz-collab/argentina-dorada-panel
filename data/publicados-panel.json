@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Dos jugadoras de El Tala vuelven a ser convocadas a la Selección Argentina Sub 17",
+   "evento_id": "n:50cab6864c94",
+   "marcado_en": "2026-12-11T22:24:01.241+00:00"
+  },
+  {
    "titulo": "GIMNASIA RÍTMICA - SKY GRACE CUP EN UZBEKISTÁN",
    "evento_id": "90ea6a49075a",
    "marcado_en": "2026-12-11T11:28:20.484+00:00"
