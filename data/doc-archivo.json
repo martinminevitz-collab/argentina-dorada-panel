@@ -156,404 +156,7 @@
    "id": "066c3036061d",
    "version": "387590f1d8",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
-  },
-  "0acb5e93acfa": {
-   "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
-   "deporte": "GIMNASIA ARTÍSTICA",
-   "evento": "SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 26 al 29/11 (GAM y GAF)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina terminó con 17 medallas: 6 "
-      },
-      {
-       "t": "DORADAS",
-       "b": true
-      },
-      {
-       "t": ", 7 "
-      },
-      {
-       "t": "PLATEADAS",
-       "b": true
-      },
-      {
-       "t": " y 4 de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": ". Los equipos subieron al podio en las cuatro ramas que tuvieron competencia por equipos y hubo dos campeones del all around"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Junior Masculino (3 oros, 1 plata, 2 bronces)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Fernández de Landa ganó el all around con 75.736 y logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Fernández de Landa logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en arzones (12.350)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Fernández de Landa logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en paralelas (13.450)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Fernández de Landa logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en anillas (11.900)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Fernández de Landa logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en salto (13.125). Además fue 4° en barra y 7° en suelo"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 284.374, a 2 puntos de Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Matías Demarco fue 4° en paralelas y 5° en anillas y barra. Joaquín Britos fue 6° en arzones y en suelo, y 6° en el all around"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Infantil Masculino (2 oros, 2 platas, 1 bronce)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentino Taurozzi ganó el all around con 67.969 (apenas 0.034 por encima del brasileño Pinheiro) y logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentino Taurozzi logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en arzones (11.550)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentino Taurozzi logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en anillas (11.300). Además fue 4° en suelo, 5° en salto y 5° en paralelas"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santino Martos logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en salto (11.975). Fue 7° en suelo y 7° en el all around"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": ", detrás de Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Junior Femenino (1 oro, 2 platas, 1 bronce)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "María Luz Navarro logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en viga (12.467) y fue 5° en el all around, la mejor argentina"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Eugenia García Berbel logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en salto (12.817)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sofía Chimenti logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en salto (12.651)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 185.571, detrás de Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Micaela Marchesi Usai fue 4° en asimétricas, 6° en suelo y 9° en el all around"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Infantil Femenino (2 platas)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": ", detrás de Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Raffaella Bullorini logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en viga (11.700) y fue 5° en asimétricas"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La mejor argentina en el all around fue Catalina Morán, 6°. Delfina Mónaco fue 4° en salto, Camila Gubetti 4° en suelo y Camila Sara 4° en viga y 5° en suelo"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pre-infantil Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "No hubo finales por aparato. El equipo terminó 4° y Marlia Guillermina fue la mejor argentina en el all around (6° con 42.735); además ganó la viga dentro del all around"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "bd709d06"
-   ],
-   "id": "0acb5e93acfa",
-   "version": "566ca02b52",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-01",
-   "visto": "2026-12-05"
+   "visto": "2026-12-11"
   },
   "13756cd98568": {
    "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
@@ -870,7 +473,7 @@
    "version": "f7768fcc6c",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-10",
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "23e04b456646": {
    "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
@@ -1092,7 +695,7 @@
    "id": "26199b37b342",
    "version": "523ffa2858",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL (2 al 13 de diciembre)",
@@ -1526,7 +1129,7 @@
    "id": "293979ee6706",
    "version": "dc56a58813",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "29f0b33f9c60": {
    "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
@@ -1568,7 +1171,7 @@
    "id": "29f0b33f9c60",
    "version": "2c49086bd2",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "3e8f2296794a": {
    "titulo": "MANU X GINÓBILI - ESTRENO DE LA DOCUSERIE EN DISNEY+",
@@ -1660,7 +1263,7 @@
    "id": "41737440771b",
    "version": "fbb812c50e",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "42f3e9688119": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
@@ -2617,7 +2220,7 @@
    "id": "61326fe2ad0f",
    "version": "1c9202fd14",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "6be24051b46d": {
    "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
@@ -3187,7 +2790,7 @@
    "id": "7749c05218ce",
    "version": "2b295c6da3",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "78b397fb3996": {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
@@ -3806,85 +3409,7 @@
    "id": "80d2e8d9badb",
    "version": "db747b5571",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
-  },
-  "85460b79514f": {
-   "titulo": "POOL - MUNDIAL JUVENIL DE BOLA 9 EN SAN ANTONIO, ESTADOS UNIDOS",
-   "deporte": "POOL",
-   "evento": "MUNDIAL JUVENIL DE BOLA 9 EN SAN ANTONIO, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 23 al 25/11"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "U19",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mateo Bucella ("
-      },
-      {
-       "t": "https://www.instagram.com/_bucce.pool/",
-       "href": "https://www.instagram.com/_bucce.pool/"
-      },
-      {
-       "t": ") quedó eliminado al perder vs Harrison Leinen (USA) por 7-3 en la ronda previa a 4tos de final"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "U17",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago López ("
-      },
-      {
-       "t": "https://www.instagram.com/santiago_l10_/",
-       "href": "https://www.instagram.com/santiago_l10_/"
-      },
-      {
-       "t": ") quedó eliminado en 1ra ronda al perder vs Kaito Okumura (USA) por 7-3"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "cf088772"
-   ],
-   "id": "85460b79514f",
-   "version": "c4eea6a46c",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-01",
-   "visto": "2026-12-05"
+   "visto": "2026-12-11"
   },
   "86a834f665cb": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
@@ -4658,7 +4183,7 @@
    "version": "40ca551fc7",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-10",
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "aede30d42142": {
    "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL (9 al 13 de diciembre)",
@@ -4755,7 +4280,7 @@
    "id": "aede30d42142",
    "version": "273a322e31",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "af6e0389ce6c": {
    "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
@@ -5091,7 +4616,7 @@
    "id": "b541ef70ea17",
    "version": "cf1adbc2e4",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "b606a38a8d28": {
    "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
@@ -5687,7 +5212,7 @@
    "id": "b7eae01cc930",
    "version": "d04e40ded8",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "bf77771022ad": {
    "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
@@ -6328,7 +5853,7 @@
    "id": "ccf51a09eabf",
    "version": "9dc52b1c87",
    "publicado_en_doc": false,
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
