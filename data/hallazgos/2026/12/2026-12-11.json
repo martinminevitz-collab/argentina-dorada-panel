@@ -1,5 +1,47 @@
 [
  {
+  "id": "edc3469c9432",
+  "titulo": "LOLA MONTENEGRO A ITALIA: CONVOCADA POR LA CONFEDERACIÓN ARGENTINA Y EL ALTO RENDIMIENTO DEPORTIVO",
+  "resumen": "LOLA MONTENEGRO A ITALIA: CONVOCADA POR LA CONFEDERACIÓN ARGENTINA Y EL ALTO RENDIMIENTO DEPORTIVO Dato Posta",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ2kyODR5cERXMk9yU2MyZTN4QW9OVDNlWklkMFBRY09GeUNLdzUtOXhySUhWOVo4dHNtMEo3UzNHOWtId3JLV1lmaHJWMXM1MWxDOVptbTJvcHByaFFTb0stbmNleEd5eUk2TnlWRVhBb2lwamIybllWcWFOWXZMdmFDNk5jcTZlQXVOQ3o1UUJPWEtrVUZJOTFXSlZLSGdwMVlwNi02bE9pcG1YT0thdkUtWlFnM0xTUmczNDdIT1J2QQ?oc=5",
+  "fuente": "Dato Posta",
+  "deporte": "Patin artistico",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T09:00+00:00",
+  "encontrado": "2026-12-11T06:19-03:00",
+  "bot": "resultados",
+  "noticia": true
+ },
+ {
+  "id": "747b3da985f3",
+  "titulo": "Ranking ACTUAL para Inscripciones",
+  "resumen": "+ Mision-Vison-Valores Institucional + CV Dr. Jose Garcia Maañon Comision Directiva Datos Institucionales Comisiones FAK Federaciones Provinciales Asociacion de Estilos Clubes y Asociaciones Calendario Ranking + Ranking Actual Sistema de Ranking Atletas Rankeados Registros + Consejo de Arbitros FAK ",
+  "link": "https://drive.google.com/file/d/1WhscP5_dna1Ibtb74lm3qBOcRI2XBFhm/view?usp=drive_link",
+  "fuente": "karatefak.com.ar",
+  "deporte": "Karate",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": null,
+  "encontrado": "2026-12-11T06:22-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "b111c498ac73",
+  "titulo": "Los seleccionados argentinos de hockey comenzaron su camino en la Pro League",
+  "resumen": "Los seleccionados argentinos de hockey comenzaron su camino en la Pro League Diario Castellanos",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRzFYVGhEZEdNYnZ5M3RnVlA3eUNDUzRlbExnZzgzTEZybGxMWXZvUy1ySmF2Z0x2NEpVenNSMlFsSmh4Z1NwYzNoUFE5X1l3aFg0ZEZNT0ZZaTRMRl9xV0FVeWtIdDd3Yk9vaFJRR0NxVkdGNjlDWjJxLU85RFRZVTRzMkpLUGtCcHUyNEoxNVEtNHdnYWtFZzBaNTBKZkJBelZUa2czOHJpUHEtOEZteWU3SS1JTmVfSERjUEhxaXhScS1CR0hiY1M0d3ZKQQ?oc=5",
+  "fuente": "Diario Castellanos",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T06:22+00:00",
+  "encontrado": "2026-12-11T06:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "8bd50b02fb82",
   "titulo": "Cerro Catedral refuerza su apoyo al seleccionado argentino de esquí para la temporada 2027 en Bariloche",
   "resumen": "Cerro Catedral refuerza su apoyo al seleccionado argentino de esquí para la temporada 2027 en Bariloche Diario Río Negro",
@@ -24,6 +66,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-11T02:59+00:00",
   "encontrado": "2026-12-11T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ba61086d9408",
+  "titulo": "Polémica deportiva en Argentina tras aparecer nadadores adolescentes con símbolo ofensivo hacia mujeres",
+  "resumen": "Polémica deportiva en Argentina tras aparecer nadadores adolescentes con símbolo ofensivo hacia mujeres El Canal de las Noticias",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1hsTkZNX25IQjdHZW1Bb3ZCclBzbjYwV1N4MThtbFl0aWpJMXZ4WE5vSThLendIWGlvQmx1bzR2WVR1cC1rNDdSVFI2anRfV0FDNXZHelUtc0p6NUxaOVNvUnV2c1VKbkZ6bkd5V1ZaWVBlSVpzbjVKekdsbFJLblF6VnU?oc=5",
+  "fuente": "El Canal de las Noticias",
+  "deporte": "Natacion",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-11T02:37+00:00",
+  "encontrado": "2026-12-11T06:19-03:00",
   "bot": "resultados",
   "noticia": false
  },
