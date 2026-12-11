@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "VELA - CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
+   "evento_id": "221faefeff54",
+   "marcado_en": "2026-12-11T10:48:02.857+00:00"
+  },
+  {
    "titulo": "Récord de lluvias en Corrientes: una localidad registró el mayor acumulado de la Argentina - El Litoral",
    "evento_id": "n:ef05c07d0aa3",
    "marcado_en": "2026-12-11T02:44:37.361+00:00"
