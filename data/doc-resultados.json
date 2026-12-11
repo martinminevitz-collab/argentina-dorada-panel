@@ -1,42 +1,28 @@
 {
- "leido": "2026-12-10T11:07-03:00",
- "actualizado_doc": "10/12/2026 11:00",
+ "leido": "2026-12-10T23:07-03:00",
+ "actualizado_doc": "10/12/2026 23:00",
  "eventos": [
   {
-   "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
-   "deporte": "RACQUETBALL",
-   "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
+   "titulo": "VELA - CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
+   "deporte": "VELA",
+   "evento": "CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "link",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder",
-       "href": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder"
+       "t": "Catalina Turienzo (@catalinaturienzo_) se consagró "
       },
       {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Lautaro Cufré (Singles 16 and Under A, Singles 14 and Under Gold y Dobles Mixto 14 and Under con Rafaela Páez Bejarano) y Rafaela Páez Bejarano (Singles 14 and Under, Singles 12 and Under y el Dobles Mixto 14 and Under)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Lautaro Cufré",
+       "t": "CAMPEONA",
        "b": true
+      },
+      {
+       "t": " sudamericana"
       }
      ]
     },
@@ -44,78 +30,98 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Singles 16 and Under A: terminó 1-1 en la fase de grupos y quedó eliminado en 4tos vs Han-Yang Huang (TPE) por 11-3, 10-12, 8-11, 11-7 y 11-9"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
+       "t": "Federico Aguilar (@paranakite) logró la medalla de "
+      },
       {
-       "t": "Singles 14 and Under Gold: perdió en 2da ronda y después quedó eliminado en 4tos de la tabla azul (por posiciones) vs Emilio Haro (ECU) por 11-1, 11-9 y 11-4"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rafaela Páez Bejarano",
+       "t": "BRONCE",
        "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Singles 14 and Under: perdió en 4tos vs Valentina Villarroel Garzón (BOL) por 11-6, 11-4 y 11-8"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Singles 12 and Under: perdió en 4tos vs Fernanda Vargas Vidal (BOL) por 11-8, 11-2 y 11-8"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto 14 and Under",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Lautaro Cufré y Rafaela Páez Bejarano terminaron 1-1 en la fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7 y 11-6"
       }
      ]
     }
    ],
    "refs_panel": [
-    "ff30977a",
-    "3d034047",
-    "6ac28816",
-    "00895ac1",
-    "ca106c1a"
+    "d86d2a53"
    ],
-   "id": "af6e0389ce6c",
-   "version": "b019c7f16d",
+   "id": "221faefeff54",
+   "version": "f7768fcc6c",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-07"
+   "terminado_desde": "2026-12-10"
+  },
+  {
+   "titulo": "GIMNASIA RÍTMICA - SKY GRACE CUP EN UZBEKISTÁN",
+   "deporte": "GIMNASIA RÍTMICA",
+   "evento": "SKY GRACE CUP EN UZBEKISTÁN",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Celeste D'Arcangelo (@celedarcangelo1)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue 24° en el All Around con 98.25"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Agostina Vargas Re (@agos.vargass)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue 32° en el All Around con 89.50"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Equipo",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina terminó 8° con 12.55 en 5 pelotas y después fue 7° en 3 aros y 2 mazas con 19.90 puntos. El equipo estaba conformado por Pilar Cattaneo (@pili.cattaneo), Camila Schaffer (@cami__schaffer), Milena Lopez (@milenaloppez_), Franca Miravet (@franmiravett) y Lara Aimeri (@laraaimeri)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "45b4cda2",
+    "98e1ef63"
+   ],
+   "id": "90ea6a49075a",
+   "version": "40ca551fc7",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-10"
   },
   {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
@@ -786,10 +792,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://copadomundodavela.com/",
+       "href": "https://copadomundodavela.com/"
+      },
+      {
+       "t": " (Programa)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "La 4° regata (puntos dobles) se corre el jueves 10/12 cerca de las 15:20hs y define los 2 clasificados a semis",
+       "t": "La 4° regata (puntos dobles) se postergó por el clima: se corre el viernes 11/12 a las 16hs y define los 2 clasificados a semis",
        "b": true
       }
      ]
@@ -996,7 +1014,7 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "a66689207c",
+   "version": "dc56a58813",
    "publicado_en_doc": false
   },
   {
@@ -1975,6 +1993,44 @@
      "tipo": "sub",
      "partes": [
       {
+       "t": "Leones vs Gran Bretaña (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/",
+       "href": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-2 a Gran Bretaña con goles de Tomás Domene (de penal), Nicolás Della Torre y Bautista Capurro. Con 5 puntos quedaron 1° de la Pro League"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Francia el sábado 12/12 a las 19hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
        "t": "Leonas vs Gran Bretaña el jueves 10/12 a las 21:30hs",
        "b": true
       }
@@ -1994,7 +2050,7 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "309b4a4eb4",
+   "version": "1c9202fd14",
    "publicado_en_doc": false
   },
   {
@@ -2040,10 +2096,14 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Nicolás Capogrosso y Tomás Capogrosso juegan el cuadro principal"
+       "t": "https://www.lacapital.com.ar/ovacion/voley-playa-los-hermanos-capogrosso-debutaron-una-ajustada-derrota-n10296911.html",
+       "href": "https://www.lacapital.com.ar/ovacion/voley-playa-los-hermanos-capogrosso-debutaron-una-ajustada-derrota-n10296911.html"
+      },
+      {
+       "t": " (Resultados)"
       }
      ]
     },
@@ -2051,7 +2111,24 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Juan Bautista Amieva y Maciel Bueno arrancan en la qualy"
+       "t": "Nicolás Capogrosso y Tomás Capogrosso perdieron en su debut en el Grupo A vs Wickler / Pfretzschner (GER) por 2-1 (25-18, 13-25 y 13-15)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juan Bautista Amieva y Maciel Bueno pasaron la qualy y en el cuadro principal perdieron vs Andersson / Hölting Nilsson (SWE) por 2-0 (21-10 y 21-18)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "El viernes 11/12 los Capogrosso juegan vs Henning / Wust (GER) y Amieva / Bueno vs George / Pedro (BRA): si ganan, pasan al repechaje",
+       "b": true
       }
      ]
     },
@@ -2069,7 +2146,262 @@
     }
    ],
    "id": "aede30d42142",
-   "version": "24f62f071a",
+   "version": "273a322e31",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
+   "deporte": "VELA",
+   "evento": "MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
+   "fechas": "11 al 19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.vilamourasailing.com/2026yswc",
+       "href": "https://www.vilamourasailing.com/2026yswc"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Equipos mixtos ILCA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julieta Benedetto y Lucas Vogt se consagraron "
+      },
+      {
+       "t": "CAMPEONES",
+       "b": true
+      },
+      {
+       "t": " en la competencia por equipos mixtos de ILCA"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julieta Benedetto (@julietaabenedetto)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "49er FX",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Clara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "470",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juliana Magnani (@magnaniii_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "WINDSURF",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentina Maestri (@valenmaestri_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 7",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucas Vogt (@lucasvogtt_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "WINDSURF",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustín Hoffmann Breustedt (@agus.hoffmann_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "49er",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Félix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "470 masculino/mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2cc454bf",
+    "f91830c6"
+   ],
+   "id": "ccf51a09eabf",
+   "version": "9dc52b1c87",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "deporte": "ESGRIMA",
+   "evento": "CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
+   "fechas": "8 al 14 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F",
+       "href": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DgtH0jQJaax/",
+       "href": "https://www.instagram.com/p/DgtH0jQJaax/"
+      },
+      {
+       "t": " (Foto de podio de Argentina)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "02f6efb1"
+   ],
+   "id": "29f0b33f9c60",
+   "version": "2c49086bd2",
    "publicado_en_doc": false
   },
   {
@@ -2088,13 +2420,22 @@
        "t": "Sorteo del Mundial de Brasil 2027"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Horario: 13:30hs"
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "d2eb3bd9"
+    "d2eb3bd9",
+    "3a1d4209"
    ],
    "id": "ad2d495bfcec",
-   "version": "52e2e2d7ef",
+   "version": "28ab1800f7",
    "publicado_en_doc": false
   },
   {
@@ -2322,192 +2663,6 @@
    ],
    "id": "97985d40049c",
    "version": "9512dcf582",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
-   "deporte": "VELA",
-   "evento": "MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
-   "fechas": "11 al 19 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.vilamourasailing.com/2026yswc",
-       "href": "https://www.vilamourasailing.com/2026yswc"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "ILCA 6",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Julieta Benedetto (@julietaabenedetto)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "49er FX",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Clara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "470",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Juliana Magnani (@magnaniii_)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "WINDSURF",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentina Maestri (@valenmaestri_)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "ILCA 7",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Lucas Vogt (@lucasvogtt_)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "WINDSURF",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agustín Hoffmann Breustedt (@agus.hoffmann_)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "49er",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Félix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "470 masculino/mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "2cc454bf"
-   ],
-   "id": "ccf51a09eabf",
-   "version": "57750f4961",
    "publicado_en_doc": false
   },
   {
@@ -3396,6 +3551,43 @@
     "dias": [],
     "deportes": []
    },
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "SPORTS SUMMIT 2027 EN EL CEC, BUENOS AIRES, ARGENTINA (17 al 18 de marzo de 2027)",
+   "deporte": "",
+   "evento": "SPORTS SUMMIT 2027 EN EL CEC, BUENOS AIRES, ARGENTINA",
+   "fechas": "17 al 18 de marzo de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/sports_summit/",
+       "href": "https://www.instagram.com/sports_summit/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El COA será parte del Summit"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "c7fcb1af"
+   ],
+   "id": "1aa5db5b91c3",
+   "version": "8c64f6bb17",
    "publicado_en_doc": false
   },
   {

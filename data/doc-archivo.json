@@ -826,6 +826,52 @@
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-09"
   },
+  "221faefeff54": {
+   "titulo": "VELA - CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
+   "deporte": "VELA",
+   "evento": "CAMPEONATO SUDAMERICANO DE KITE EN PARACAS, PERÚ",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Catalina Turienzo (@catalinaturienzo_) se consagró "
+      },
+      {
+       "t": "CAMPEONA",
+       "b": true
+      },
+      {
+       "t": " sudamericana"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Federico Aguilar (@paranakite) logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "d86d2a53"
+   ],
+   "id": "221faefeff54",
+   "version": "f7768fcc6c",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-10",
+   "visto": "2026-12-10"
+  },
   "23e04b456646": {
    "titulo": "PENTATLÓN MODERNO - CAMPEONATO PANAMERICANO Y NORCECA DE CATEGORÍAS JUVENILES EN CIUDAD DE GUATEMALA, GUATEMALA",
    "deporte": "PENTATLÓN MODERNO",
@@ -1256,10 +1302,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://copadomundodavela.com/",
+       "href": "https://copadomundodavela.com/"
+      },
+      {
+       "t": " (Programa)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "La 4° regata (puntos dobles) se corre el jueves 10/12 cerca de las 15:20hs y define los 2 clasificados a semis",
+       "t": "La 4° regata (puntos dobles) se postergó por el clima: se corre el viernes 11/12 a las 16hs y define los 2 clasificados a semis",
        "b": true
       }
      ]
@@ -1466,7 +1524,49 @@
     "f7d1b4d1"
    ],
    "id": "293979ee6706",
-   "version": "a66689207c",
+   "version": "dc56a58813",
+   "publicado_en_doc": false,
+   "visto": "2026-12-10"
+  },
+  "29f0b33f9c60": {
+   "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "deporte": "ESGRIMA",
+   "evento": "CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
+   "fechas": "8 al 14 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F",
+       "href": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/DgtH0jQJaax/",
+       "href": "https://www.instagram.com/p/DgtH0jQJaax/"
+      },
+      {
+       "t": " (Foto de podio de Argentina)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "02f6efb1"
+   ],
+   "id": "29f0b33f9c60",
+   "version": "2c49086bd2",
    "publicado_en_doc": false,
    "visto": "2026-12-10"
   },
@@ -2458,6 +2558,44 @@
      "tipo": "sub",
      "partes": [
       {
+       "t": "Leones vs Gran Bretaña (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/",
+       "href": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-2 a Gran Bretaña con goles de Tomás Domene (de penal), Nicolás Della Torre y Bautista Capurro. Con 5 puntos quedaron 1° de la Pro League"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Francia el sábado 12/12 a las 19hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
        "t": "Leonas vs Gran Bretaña el jueves 10/12 a las 21:30hs",
        "b": true
       }
@@ -2477,7 +2615,7 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "309b4a4eb4",
+   "version": "1c9202fd14",
    "publicado_en_doc": false,
    "visto": "2026-12-10"
   },
@@ -4445,6 +4583,83 @@
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-09"
   },
+  "90ea6a49075a": {
+   "titulo": "GIMNASIA RÍTMICA - SKY GRACE CUP EN UZBEKISTÁN",
+   "deporte": "GIMNASIA RÍTMICA",
+   "evento": "SKY GRACE CUP EN UZBEKISTÁN",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Celeste D'Arcangelo (@celedarcangelo1)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue 24° en el All Around con 98.25"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Agostina Vargas Re (@agos.vargass)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fue 32° en el All Around con 89.50"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Equipo",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina terminó 8° con 12.55 en 5 pelotas y después fue 7° en 3 aros y 2 mazas con 19.90 puntos. El equipo estaba conformado por Pilar Cattaneo (@pili.cattaneo), Camila Schaffer (@cami__schaffer), Milena Lopez (@milenaloppez_), Franca Miravet (@franmiravett) y Lara Aimeri (@laraaimeri)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "45b4cda2",
+    "98e1ef63"
+   ],
+   "id": "90ea6a49075a",
+   "version": "40ca551fc7",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-10",
+   "visto": "2026-12-10"
+  },
   "aede30d42142": {
    "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL (9 al 13 de diciembre)",
    "deporte": "BEACH VÓLEY",
@@ -4488,10 +4703,14 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Nicolás Capogrosso y Tomás Capogrosso juegan el cuadro principal"
+       "t": "https://www.lacapital.com.ar/ovacion/voley-playa-los-hermanos-capogrosso-debutaron-una-ajustada-derrota-n10296911.html",
+       "href": "https://www.lacapital.com.ar/ovacion/voley-playa-los-hermanos-capogrosso-debutaron-una-ajustada-derrota-n10296911.html"
+      },
+      {
+       "t": " (Resultados)"
       }
      ]
     },
@@ -4499,7 +4718,24 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Juan Bautista Amieva y Maciel Bueno arrancan en la qualy"
+       "t": "Nicolás Capogrosso y Tomás Capogrosso perdieron en su debut en el Grupo A vs Wickler / Pfretzschner (GER) por 2-1 (25-18, 13-25 y 13-15)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juan Bautista Amieva y Maciel Bueno pasaron la qualy y en el cuadro principal perdieron vs Andersson / Hölting Nilsson (SWE) por 2-0 (21-10 y 21-18)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "El viernes 11/12 los Capogrosso juegan vs Henning / Wust (GER) y Amieva / Bueno vs George / Pedro (BRA): si ganan, pasan al repechaje",
+       "b": true
       }
      ]
     },
@@ -4517,7 +4753,7 @@
     }
    ],
    "id": "aede30d42142",
-   "version": "24f62f071a",
+   "version": "273a322e31",
    "publicado_en_doc": false,
    "visto": "2026-12-10"
   },
@@ -5878,6 +6114,221 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-05",
    "visto": "2026-12-09"
+  },
+  "ccf51a09eabf": {
+   "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
+   "deporte": "VELA",
+   "evento": "MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
+   "fechas": "11 al 19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.vilamourasailing.com/2026yswc",
+       "href": "https://www.vilamourasailing.com/2026yswc"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Equipos mixtos ILCA",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julieta Benedetto y Lucas Vogt se consagraron "
+      },
+      {
+       "t": "CAMPEONES",
+       "b": true
+      },
+      {
+       "t": " en la competencia por equipos mixtos de ILCA"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 6",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julieta Benedetto (@julietaabenedetto)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "49er FX",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Clara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "470",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juliana Magnani (@magnaniii_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "WINDSURF",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentina Maestri (@valenmaestri_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "ILCA 7",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucas Vogt (@lucasvogtt_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "WINDSURF",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agustín Hoffmann Breustedt (@agus.hoffmann_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "49er",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Félix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "470 masculino/mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2cc454bf",
+    "f91830c6"
+   ],
+   "id": "ccf51a09eabf",
+   "version": "9dc52b1c87",
+   "publicado_en_doc": false,
+   "visto": "2026-12-10"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",

@@ -234,6 +234,14 @@
    "creado_en": "2026-12-03T20:14:00.408777+00:00"
   },
   {
+   "ref": "3d034047",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
+   "tipo": "dato",
+   "texto": "Ese link es de resultados.\nCompiten: \n- Lautaro Cufre en Junior Mixed Doubles: 14 and Under con Rafaela Paez Bejarano, Boy's Singles: 16 and Under A, Boy's Singles: 14 and Under Gold\n- Rafaela Paez Bejarano en Girl's Singles: 14 and Under, Girl's Singles: 12 and Under, Junior Mixed Doubles: 14 and Under con Lautaro Cufre (Fuente: https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder)",
+   "creado_en": "2026-12-03T20:16:57.835075+00:00"
+  },
+  {
    "ref": "4cc0d8f3",
    "evento_id": "b606a38a8d28",
    "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY (6 de diciembre)",
@@ -434,6 +442,22 @@
    "creado_en": "2026-12-07T00:39:23.474598+00:00"
   },
   {
+   "ref": "6ac28816",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
+   "tipo": "dato",
+   "texto": "**Lautaro Cufré**\nSingles 16 and Under A: Terminó 1-1 en la fase de grupos y quedó eliminado en 4tos vs Han-Yang Huang (TPI) por 11-3, 10-12, 8-11, 11-7, 11-9.\nSingles 14 and Under Gold: Perdió en 2da ronda y despues quedó eliminado en 4tos de la tabla azul (por posiciones) vs Emilio Haro (ECU) por 11-1, 11-9, 11-4\nDobles Mixto 14 and Under con Rafaela Páez Bejarano: Terminaron 1-1 en fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7, 11-6\n\n**Rafaela Páez Bejarano**\nSingles 14 and Under: Perdió en 4tos vs Valentina Villarroel Garzon (BOL) por 11-6, 11-4, 11-8\nSingles 12 and Under: Perdió en 4tos vs Fernanda Vargas Vidal (BOL) por 11-8, 11-2, 11-8\nDobles Mixto 14 and Under con Lautaro Cufré: Terminaron 1-1 en fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7, 11-6",
+   "creado_en": "2026-12-07T00:54:32.654281+00:00"
+  },
+  {
+   "ref": "00895ac1",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA (4 al 12 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-07T00:54:53.30512+00:00"
+  },
+  {
    "ref": "67996b3e",
    "evento_id": "b7d50d18f33c",
    "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU (03 al 06 de diciembre)",
@@ -554,6 +578,14 @@
    "creado_en": "2026-12-07T03:37:46.857163+00:00"
   },
   {
+   "ref": "ca106c1a",
+   "evento_id": "af6e0389ce6c",
+   "evento_titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] mas_info — en el título poner (Necesito más info) en vez de PUBLICABLE: faltan datos, buscalos vos",
+   "creado_en": "2026-12-07T04:25:32.747751+00:00"
+  },
+  {
    "ref": "66fc4283",
    "evento_id": "da9041c32bff",
    "evento_titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR (19 de noviembre al 13 de diciembre)",
@@ -578,28 +610,12 @@
    "creado_en": "2026-12-08T16:02:25.633156+00:00"
   },
   {
-   "ref": "3a1d4209",
-   "evento_id": "ad2d495bfcec",
-   "evento_titulo": "FÚTBOL - SORTEO DEL MUNDIAL FEMENINO BRASIL 2027 (11 de diciembre)",
+   "ref": "98ae66e0",
+   "evento_id": "41737440771b",
+   "evento_titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
    "tipo": "dato",
-   "texto": "13:30hs",
-   "creado_en": "2026-12-10T19:05:02.933279+00:00"
-  },
-  {
-   "ref": "f91830c6",
-   "evento_id": "ccf51a09eabf",
-   "evento_titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
-   "tipo": "dato",
-   "texto": "Se hizo una competencia de equpos mixto de ILCA. Julieta Benedetto y Lucas Vogt se consagrarón **CAMPEONES**",
-   "creado_en": "2026-12-10T20:18:22.938739+00:00"
-  },
-  {
-   "ref": "98e1ef63",
-   "evento_id": "manual:45b4cda2",
-   "evento_titulo": "Sky Grace Cup",
-   "tipo": "dato",
-   "texto": "El 8° puesto del equipo fue en 5 pelotas y despues fueron 7° en 3 aros y 2 mazas con 19.90 puntos",
-   "creado_en": "2026-12-10T20:35:41.141821+00:00"
+   "texto": "Argentina terminó 2º en el Grupo D y estará en 4tos de final vs Italia (Viernes 11).\nEn el grupo:\n3-0 vs EEUU\n2-1 vs Puerto Rico\n0-3 vs Francia",
+   "creado_en": "2026-12-11T02:01:09.713912+00:00"
   }
  ],
  "noticias": [

@@ -350,6 +350,18 @@
    "creado_en": "2026-11-27T17:30:47.313933+00:00"
   },
   {
+   "ref": "ff30977a",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Racquetball",
+   "titulo": "XXXVII Mundial Junior",
+   "fechas": "4 al 12/12",
+   "lugar": "Cochabamba, Bolivia",
+   "detalle": null,
+   "link": null,
+   "creado_en": "2026-11-27T17:34:12.210544+00:00"
+  },
+  {
    "ref": "eb07ac63",
    "seccion": "resultados",
    "estado": "en_curso",
@@ -661,54 +673,6 @@
    "detalle": "Luciana Moyano (@luli_moyanoo) se consagró **CAMPEONA** al ganarle en la final a Yuliana Lizarazo (COL) por 6-2 y 7-5. Este es su 3er títuo de W15. Había ganado en Eldorado, Misiones en 2022 y este año en marzo había ganado en Santiago.\nAhora comienza un nuevo W15 en Lima también en el que estara debutando vs Judith Hernandez Miranda (ESP)",
    "link": null,
    "creado_en": "2026-12-08T16:06:27.097871+00:00"
-  },
-  {
-   "ref": "c7fcb1af",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": null,
-   "titulo": "Sports Summit 2027",
-   "fechas": "17 al 18/03/2027",
-   "lugar": "CEC - Buenos Aires",
-   "detalle": "El COA será parte del Summit",
-   "link": "https://www.instagram.com/sports_summit/",
-   "creado_en": "2026-12-10T20:27:25.934453+00:00"
-  },
-  {
-   "ref": "45b4cda2",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "Gimnasia rítmica",
-   "titulo": "Sky Grace Cup",
-   "fechas": "05 al 06/12",
-   "lugar": "Uzbekistan",
-   "detalle": "**Celeste D'Arcangelo** @celedarcangelo1\n24° en el All Around con 98.25, \n\n**Agostina Vargas Re** @agos.vargass\n32° en el All Around con 89.50\n\n**Equipo**\nArgentina terminó 8° con 12.55. El equipo estaba conformado por Pilar Cattaneo @pili.cattaneo, Camila Schaffer @cami__schaffer, Milena Lopez @milenaloppez_, Franca Miravet @franmiravett y Lara Aimeri @laraaimeri",
-   "link": null,
-   "creado_en": "2026-12-10T20:34:47.486392+00:00"
-  },
-  {
-   "ref": "02f6efb1",
-   "seccion": "resultados",
-   "estado": "en_curso",
-   "deporte": "Esgrima",
-   "titulo": "Campeonato Sudamericano Infantil y Veteranos",
-   "fechas": "8 al 14/12",
-   "lugar": "Luque, Paraguay",
-   "detalle": "https://www.instagram.com/p/DgtH0jQJaax/?avpt=dzhnM2NyaXE3aHRn (Foto de podio de Argentina)",
-   "link": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F#today",
-   "creado_en": "2026-12-10T20:41:41.467442+00:00"
-  },
-  {
-   "ref": "d86d2a53",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "Vela",
-   "titulo": "Campeonato Sudamericano de Kite",
-   "fechas": "04 al 08/12",
-   "lugar": "Paracas, Perú",
-   "detalle": "Catalina Turienzo (@catalinaturienzo_) se consagró **CAMPEONA**  y Federico Aguilar (@paranakite) logró la medalla de **BRONCE**",
-   "link": null,
-   "creado_en": "2026-12-10T21:46:53.27194+00:00"
   }
  ]
 }
