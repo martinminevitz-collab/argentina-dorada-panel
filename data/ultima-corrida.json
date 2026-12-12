@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-12-11T21:22-03:00",
-  "nuevos": 10,
-  "resultado": 1,
+  "cuando": "2026-12-12T00:22-03:00",
+  "nuevos": 34,
+  "resultado": 5,
   "agenda": 0,
-  "otro": 9,
-  "noticias": 0,
+  "otro": 29,
+  "noticias": 2,
   "en_buenos_aires": 0,
-  "revisadas": 3150,
-  "viejas": 362,
-  "no_argentinas": 879,
-  "excluidas": 30,
-  "repetidas": 362,
+  "revisadas": 3161,
+  "viejas": 360,
+  "no_argentinas": 895,
+  "excluidas": 29,
+  "repetidas": 342,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -43,7 +43,7 @@
   "segundos": 294
  },
  "doc": {
-  "cuando": "2026-12-12T00:07-03:00",
+  "cuando": "2026-12-12T00:22-03:00",
   "ok": true,
   "eventos": 36,
   "publicable": 4,
