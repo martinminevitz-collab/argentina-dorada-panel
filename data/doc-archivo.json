@@ -156,7 +156,7 @@
    "id": "066c3036061d",
    "version": "387590f1d8",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "0f81e02bc706": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
@@ -223,7 +223,7 @@
    "version": "14084471e3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "13756cd98568": {
    "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
@@ -762,7 +762,7 @@
    "id": "26199b37b342",
    "version": "523ffa2858",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
@@ -1176,7 +1176,7 @@
    "version": "dad860af6f",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "29f0b33f9c60": {
    "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
@@ -1218,46 +1218,7 @@
    "id": "29f0b33f9c60",
    "version": "2c49086bd2",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
-  },
-  "3e8f2296794a": {
-   "titulo": "MANU X GINÓBILI - ESTRENO DE LA DOCUSERIE EN DISNEY+",
-   "deporte": "MANU X GINÓBILI",
-   "evento": "ESTRENO DE LA DOCUSERIE EN DISNEY+",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanueva.com/nota/2026-12-1-9-35-0-se-viene-manu-x-ginobili-la-produccion-sobre-la-vida-y-trayectoria-de-emanuel-ginobili",
-       "href": "https://www.lanueva.com/nota/2026-12-1-9-35-0-se-viene-manu-x-ginobili-la-produccion-sobre-la-vida-y-trayectoria-de-emanuel-ginobili"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El 16 de diciembre se estrena en Disney+ Manu por Ginobili, la docuserie del astro del básquet argentino"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "7ef1139c"
-   ],
-   "id": "3e8f2296794a",
-   "version": "318fcca2fe",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-02",
-   "visto": "2026-12-06"
+   "visto": "2026-12-12"
   },
   "41737440771b": {
    "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
@@ -1361,7 +1322,7 @@
    "id": "41737440771b",
    "version": "eaca384c93",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "42f3e9688119": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
@@ -2347,7 +2308,7 @@
    "id": "61326fe2ad0f",
    "version": "fb83e7c34a",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "6be24051b46d": {
    "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
@@ -3141,7 +3102,7 @@
    "id": "7749c05218ce",
    "version": "8b6c7027da",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "78b397fb3996": {
    "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
@@ -3816,7 +3777,7 @@
    "id": "80d2e8d9badb",
    "version": "9973fa6c3a",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "8324cfaaf2da": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
@@ -3867,7 +3828,7 @@
    "version": "93898205c7",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "86a834f665cb": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
@@ -5008,7 +4969,7 @@
    "id": "97985d40049c",
    "version": "acd748b195",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "aede30d42142": {
    "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL (9 al 13 de diciembre)",
@@ -5105,7 +5066,7 @@
    "id": "aede30d42142",
    "version": "273a322e31",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "af6e0389ce6c": {
    "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
@@ -5527,7 +5488,7 @@
    "version": "b19cb69048",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "b606a38a8d28": {
    "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO DE CROSS COUNTRY EN PARAGUAY",
@@ -6172,7 +6133,7 @@
    "id": "b7eae01cc930",
    "version": "ec658622a9",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "bf77771022ad": {
    "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
@@ -6709,7 +6670,7 @@
    "id": "c6e70dfca252",
    "version": "4a4bab06ba",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "ccf51a09eabf": {
    "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
@@ -6924,7 +6885,7 @@
    "id": "ccf51a09eabf",
    "version": "9dc52b1c87",
    "publicado_en_doc": false,
-   "visto": "2026-12-11"
+   "visto": "2026-12-12"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
