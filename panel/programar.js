@@ -23,7 +23,7 @@
     if (!f.type.startsWith("image") || f.type === "image/jpeg") return f;
     const bmp = await createImageBitmap(f);
     const c = document.createElement("canvas"); c.width = bmp.width; c.height = bmp.height;
-    const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(bmp, 0, 0);
+    const x = c.getContext("2d"); x.fillStyle = "#0A1626"; // azul noche: lo transparente no queda blanco (texto claro sobre blanco no se lee) x.fillRect(0, 0, c.width, c.height); x.drawImage(bmp, 0, 0);
     const blob = await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.92));
     return new File([blob], f.name.replace(/\.\w+$/, "") + ".jpg", { type: "image/jpeg" });
   }

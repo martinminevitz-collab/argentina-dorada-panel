@@ -636,7 +636,8 @@
         ajustar(nodo, p);
         await Promise.all([...nodo.querySelectorAll("img")].map((im) => im.decode().catch(() => {})));
         const [w, h] = TAM[TIPOS[p.tipo].formato];
-        const blob = await htmlToImage.toBlob(nodo, { width: w, height: h, pixelRatio: 1, fontEmbedCSS });
+        // fondo azul noche de base: si el degradé no se copia (pasa en algunos celus), la imagen no queda transparente
+        const blob = await htmlToImage.toBlob(nodo, { width: w, height: h, pixelRatio: 1, fontEmbedCSS, backgroundColor: "#0A1626" });
         archivos.push(new File([blob], `argentina-dorada-${G.plantilla}-${num(i)}.png`, { type: "image/png" }));
       }
       if (soloArmar) return archivos;
