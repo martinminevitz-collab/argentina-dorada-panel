@@ -72,8 +72,7 @@
     "s-posicion": { formato: "story", nombre: "Historia posición y marca", campos: ["deporte", "torneo", "instancia",
       { k: "prueba", label: "Prueba", ej: "Lanzamiento de jabalina" }, { k: "nombre", label: "Deportista", ej: "Nombre Apellido" },
       { k: "posicion", label: "Posición", ej: "3°" }, { k: "marca", label: "Marca", ej: "78,45 m" },
-      { k: "record", label: "Récord (opcional, si hizo uno)", ej: "Récord argentino" },
-      { k: "medalla", label: "Medalla (sticker sobre la foto)", opciones: [["", "Sin medalla"], ["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] }, "credito"] },
+      { k: "record", label: "Récord (opcional, si hizo uno)", ej: "Récord argentino" }, "credito"] },
     convocados: { formato: "feed", nombre: "Convocados", campos: ["deporte", "torneo",
       { k: "titulo", label: "Título", ej: "Convocadas" },
       { k: "lista", label: "Lista (una persona por línea: número de camiseta, nombre y, con \" - \", club o puesto. El número es opcional)", ej: "10 Nombre Apellido - Club", area: true, filas: 10 },
@@ -269,7 +268,6 @@
       ${d.goleadores ? `<div class="g-sm-gol"><span class="g-pill celeste">Goleadores</span><p data-fs>${esc(d.goleadores)}</p></div>` : ""}<h1 class="g-sm-frase" data-fs data-ancho>${esc(d.frase)}</h1></div>`; },
     "s-posicion": (p) => { const d = p.datos; return `${marcaAD("g-s-head")}<div class="g-spo-cab">${d.deporte ? `<span class="g-pill celeste">${esc(d.deporte)}</span>` : ""}
       <div><b data-lineas="2">${esc(d.torneo)}</b><span>${esc(d.instancia)}</span></div></div>${foto(p, "g-spo-foto")}${credito(d, "g-spo-cred")}
-      ${STICKER[d.medalla] ? `<div class="g-sticker ${d.medalla}"><span>Medalla</span><b>${STICKER[d.medalla]}</b></div>` : ""}
       <h2 class="g-spo-prueba" data-ancho>${esc(d.prueba)}</h2><div class="g-spo-nombre">${esc(d.nombre)}</div>
       <div class="g-spo-cajas${d.record ? " con-record" : ""}"><div class="pos"><span>Posición</span><b>${esc(d.posicion)}</b></div><div class="mar"><span>Marca</span><b>${esc(d.marca)}</b></div></div>
       ${d.record ? `<div class="g-spo-record" data-ancho>${esc(d.record)}</div>` : ""}`; },
@@ -327,6 +325,18 @@
   DIBUJO["s-convocados"] = (p) => DIBUJO.convocados(p).replace(logoAD(), marcaAD("g-s-head"));
   DIBUJO["s-grupos"] = DIBUJO.grupos;
   const STICKER = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
+  // sticker de medalla: se agrega con los botones del editor y se ubica arrastrándolo sobre la gráfica (centro en stk_x / stk_y)
+  function lugarSticker(p, w, h) {
+    const story = h > 1500, def = p.tipo === "s-posicion" ? [880, 830] : [w - 190, story ? 800 : 560];
+    const x = Number(p.datos.stk_x) || def[0], y = Number(p.datos.stk_y) || def[1];
+    const [y0, y1] = story ? [250 + 140, 1620 - 140] : [150, h - 150]; // en historias, fuera de las zonas que tapa IG
+    return [Math.min(w - 140, Math.max(140, x)), Math.min(y1, Math.max(y0, y))];
+  }
+  function stickerHTML(p, w, h) {
+    const m = p.datos.sticker; if (!STICKER[m]) return "";
+    const [x, y] = lugarSticker(p, w, h);
+    return `<div class="g-sticker ${m}" style="left:${x}px;top:${y}px"><span>Medalla</span><b>${STICKER[m]}</b></div>`;
+  }
   // placa con la foto vertical a la izquierda y el texto a la derecha
   DIBUJO.lateral = (p, i) => { const d = p.datos; return `<div class="g-placa g-lat">${foto(p, "g-lat-foto")}${credito(d, "g-lat-cred")}
       <div class="g-lat-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
@@ -385,7 +395,7 @@
   function paginaHTML(p, i) {
     const [w, h] = TAM[TIPOS[p.tipo].formato];
     pagConVideo = !!p.foto?.video;
-    return `<div class="g-pagina g-${p.tipo}" style="width:${w}px;height:${h}px">${DIBUJO[p.tipo](p, i)}</div>`;
+    return `<div class="g-pagina g-${p.tipo}" style="width:${w}px;height:${h}px">${DIBUJO[p.tipo](p, i)}${stickerHTML(p, w, h)}</div>`;
   }
   function escalada(p, i, ancho) {
     const [w, h] = TAM[TIPOS[p.tipo].formato], s = ancho / w;
@@ -513,6 +523,17 @@
     const p = G.paginas[G.sel];
     v.innerHTML = escalada(p, G.sel, ancho);
     ajustar(v.querySelector(".g-pagina"), p);
+    const stk = v.querySelector(".g-sticker");
+    if (stk) stk.onpointerdown = (ev) => {
+      ev.preventDefault(); stk.setPointerCapture(ev.pointerId);
+      const pg = v.querySelector(".g-pagina"), [w, h] = TAM[TIPOS[p.tipo].formato], k = w / pg.getBoundingClientRect().width;
+      const x0 = ev.clientX, y0 = ev.clientY, [sx, sy] = lugarSticker(p, w, h);
+      stk.onpointermove = (e) => {
+        p.datos.stk_x = Math.round(sx + (e.clientX - x0) * k); p.datos.stk_y = Math.round(sy + (e.clientY - y0) * k);
+        const [x, y] = lugarSticker(p, w, h); stk.style.left = x + "px"; stk.style.top = y + "px";
+      };
+      stk.onpointerup = () => { stk.onpointermove = stk.onpointerup = null; guardar(); vista(); };
+    };
     const mini = raiz.querySelector(`.g-mini[data-i="${G.sel}"]`);
     if (mini) { mini.querySelector(".g-escala").outerHTML = escalada(p, G.sel, 92); ajustar(mini.querySelector(".g-pagina"), p); }
   }
@@ -528,6 +549,8 @@
         <label>↕<input type="range" data-f="y" min="0" max="100" value="${p.foto.y}"></label>` : ""}</div>`}
       ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
         ${LOGO ? `<button class="g-sin-logo">Quitar logo</button>` : ""}<small>Queda guardado en este celu/compu.</small></div>` : ""}
+      <div class="g-stk-ctrl"><span>Sticker de medalla</span>${Object.entries(STICKER).map(([k, t]) => `<button type="button" data-stk="${k}" class="${p.datos.sticker === k ? "activo" : ""}">${t}</button>`).join("")}
+        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button><small>Arrastralo sobre la gráfica para ubicarlo.</small>` : ""}</div>
       ${lista.map((c) => {
         const v = p.datos[c.k] ?? "";
         if (c.rango) return `<label>${esc(c.label)}<input type="range" data-k="${c.k}" min="${c.rango[0]}" max="${c.rango[1]}" step="${c.rango[2]}" value="${v || 100}"></label>`;
@@ -537,6 +560,7 @@
       <div class="g-pag-acc">${G.sel > 0 ? `<button class="g-izq">◀ Mover</button>` : ""}${G.sel < G.paginas.length - 1 ? `<button class="g-der">Mover ▶</button>` : ""}
         ${G.paginas.length > 1 ? `<button class="g-quitar">Quitar página</button>` : ""}</div>`;
     caja.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { p.datos[el.dataset.k] = el.value; vista(); guardar(); }));
+    caja.querySelectorAll("[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
     caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); }));
     const subirLogo = caja.querySelector("input[data-logo]");
     if (subirLogo) subirLogo.onchange = (ev) => {

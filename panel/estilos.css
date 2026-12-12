@@ -1251,7 +1251,7 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-sm-abajo { top: 910px; bottom: 230px; justify-content: space-evenly; }
 .g-sm-frase { font-size: 150px; }
 /* v131: medalla tipo sticker en historia posición */
-.g-sticker { position: absolute; right: 70px; top: 820px; z-index: 5; width: 300px; height: 300px; border-radius: 50%; display: grid; place-content: center; text-align: center; transform: rotate(-10deg);
+.g-sticker { position: absolute; z-index: 7; translate: -50% -50%; cursor: grab; touch-action: none; width: 300px; height: 300px; border-radius: 50%; display: grid; place-content: center; text-align: center; transform: rotate(-10deg);
   border: 10px solid #fff; box-shadow: 0 14px 30px rgba(0, 0, 0, .45), inset 0 0 0 10px rgba(255, 255, 255, .25); color: #0A1626; }
 .g-sticker span { font: 700 34px/1 Montserrat, sans-serif; text-transform: uppercase; letter-spacing: 3px; }
 .g-sticker b { font: 400 92px/.95 "Bebas Neue", sans-serif; text-transform: uppercase; }
@@ -1259,3 +1259,85 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-sticker.plata { background: radial-gradient(circle at 35% 30%, #F4F7FA, #C2CBD4 55%, #8A96A2); }
 .g-sticker.bronce { background: radial-gradient(circle at 35% 30%, #F0BE8E, #C9844A 55%, #8E5428); }
 .g-sticker b { font-size: 84px; } .g-sticker.plata b { font-size: 70px; }
+
+/* ---------- v132: zona segura de las historias de Instagram ----------
+   Arriba (0-250 px) IG pone la barra de progreso, la foto y el nombre de la cuenta; abajo (los últimos 300 px) va "Enviar mensaje".
+   Ahí solo queda el fondo (foto, degradé, pestaña dorada): todo texto, logo o recuadro va entre 250 y 1620 px. */
+.g-pagina img.g-ad-logo.g-s-head, .g-s-grupos img.g-ad-logo.g-gr-head { top: 262px; width: 104px; height: 104px; }
+.g-pagina .g-s-head:not(img) { top: 270px; font-size: 64px; }
+.g-s-linea-top { top: 380px; }
+.g-pagina .g-s-cred-abajo { bottom: 306px; font-size: 24px; }
+/* portada */
+.g-s-portada .g-sp-caja { top: 390px; }
+.g-s-portada .g-sp-zona { top: 640px; bottom: 350px; }
+.g-s-portada .g-sp-titulo { font-size: 230px; }
+/* con texto */
+.g-s-texto .g-st-pill { top: 390px; }
+.g-s-texto .g-st-foto { top: 470px; height: 520px; }
+.g-s-texto .g-st-cred { top: 1000px; }
+.g-s-texto .g-st-caja { top: 940px; }
+.g-s-texto .g-st-abajo { top: 1150px; bottom: 300px; gap: 30px; }
+.g-s-texto .g-st-titulo { font-size: 190px; }
+.g-s-texto .g-st-texto p { font-size: 44px; }
+/* por sets */
+.g-s-sets .g-ss-cab { top: 390px; }
+.g-s-sets .g-ss-cred { top: 935px; right: 50px; }
+.g-s-sets .g-ss-foto { top: 500px; height: 470px; }
+.g-s-sets .g-ss-abajo { top: 990px; bottom: 300px; gap: 24px; }
+.g-s-sets .g-sets { font-size: 96px; } .g-s-sets .g-sets td:first-child { font-size: 56px; padding: 16px 22px; }
+.g-s-sets .g-ss-abajo h1 { font-size: 104px; line-height: 1; }
+/* partido */
+.g-s-partido .g-sm-pill { top: 390px; }
+.g-s-partido .g-sm-foto { top: 470px; height: 420px; }
+.g-s-partido .g-sm-cred { top: 850px; }
+.g-s-partido .g-sm-abajo { top: 910px; bottom: 300px; }
+.g-s-partido .g-sm-caja b { font-size: 58px; } .g-s-partido .g-sm-caja span { font-size: 36px; }
+.g-s-partido .g-marcador { flex-basis: 230px; height: 230px; }
+.g-s-partido .g-marcador .eq { font-size: 120px; } .g-s-partido .g-marcador .res { font-size: 230px; } .g-s-partido .g-marcador .res i { font-size: 120px; }
+.g-s-partido .g-sm-frase { font-size: 130px; }
+.g-s-partido .g-sm-gol p { font-size: 36px; padding: 10px 24px; }
+/* posición y marca */
+.g-s-posicion .g-spo-cab { top: 390px; padding: 14px 26px; }
+.g-s-posicion .g-spo-cab b { font-size: 54px; } .g-s-posicion .g-spo-cab span { font-size: 34px; }
+.g-s-posicion .g-spo-foto { top: 550px; height: 420px; }
+.g-s-posicion .g-spo-cred { top: 930px; }
+.g-s-posicion .g-sticker { width: 260px; height: 260px; }
+.g-s-posicion .g-sticker span { font-size: 30px; } .g-s-posicion .g-sticker b { font-size: 74px; } .g-s-posicion .g-sticker.plata b { font-size: 62px; }
+.g-s-posicion .g-spo-prueba { top: 995px; font-size: 96px; }
+.g-s-posicion .g-spo-nombre { top: 1110px; font-size: 64px; }
+.g-s-posicion .g-spo-cajas { top: 1215px; height: 300px; }
+.g-s-posicion .g-spo-cajas b { font-size: 170px; } .g-s-posicion .g-spo-cajas .mar b { font-size: 130px; } .g-s-posicion .g-spo-cajas span { font-size: 40px; }
+.g-s-posicion .g-spo-cajas.con-record { height: 250px; }
+.g-s-posicion .g-spo-record { top: 1490px; height: 90px; }
+/* convocados */
+.g-s-convocados .g-cv-foto { height: 860px; } .g-s-convocados .g-cv-degrade { height: 900px; }
+.g-s-convocados .g-pt-arriba { top: 390px; }
+.g-s-convocados .g-cv-cuerpo { top: 760px; bottom: 350px; }
+.g-s-convocados .g-cv-cuerpo h1 { font-size: 140px; }
+.g-s-convocados .g-cv-cred { bottom: 306px; }
+/* grupos */
+.g-s-grupos .g-gr-cab { top: 390px; }
+.g-s-grupos .g-gr-torneo { font-size: 96px; }
+.g-s-grupos .g-gr-zona { top: 680px; bottom: 300px; }
+.g-s-grupos .g-gr-titulo { font-size: 104px; margin-bottom: 30px; }
+/* sede */
+.g-s-sede .g-sd-abajo.story { top: 640px; bottom: 350px; }
+/* fixture y agenda */
+.g-fixture .g-fx-cab, .g-agenda .g-ag-cab { top: 390px; }
+.g-fixture .g-fx-titulo { top: 560px; font-size: 170px; } .g-agenda .g-ag-titulo { top: 560px; font-size: 140px; }
+.g-fixture .g-fx-zona, .g-agenda .g-ag-zona { top: 760px; bottom: 300px; }
+/* clasificado */
+.g-s-clasificado .g-logo-evento, .g-pagina:has(.g-sc1) .g-logo-evento { top: 270px; max-height: 130px; }
+.g-s-clasificado .g-c1-abajo { bottom: 350px; }
+.g-s-clasificado .g-credito { bottom: 306px !important; top: auto !important; }
+/* contador de marca */
+.g-s-contador .g-ct-arriba { top: 390px; }
+.g-s-contador .g-ct-cuerpo { top: 900px; bottom: 350px; gap: 26px; }
+.g-s-contador .g-ct-falta b { font-size: 440px; }
+.g-s-contador .g-ct-cred { bottom: 306px; }
+.g-s-clasificado .g-logo-ad, .g-s-contador .g-logo-ad { top: 262px; width: 110px; height: 110px; }
+.g-stk-ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 8px; }
+.g-stk-ctrl > span { font-weight: 600; font-size: 13px; width: 100%; }
+.g-stk-ctrl button { height: 34px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 8px; background: none; color: var(--texto); font: 500 13px var(--f-texto); cursor: pointer; }
+.g-stk-ctrl button.activo { border-color: var(--oro); color: var(--oro); }
+.g-stk-ctrl small { width: 100%; color: var(--texto-2); font-size: 12px; }
