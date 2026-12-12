@@ -1333,7 +1333,6 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-stk-ctrl small { width: 100%; color: var(--texto-2); font-size: 12px; }
 
 /* v133: sticker de medalla (PNG en panel/stickers/) */
-.g-sticker { position: absolute; z-index: 7; translate: -50% -50%; rotate: -6deg; cursor: grab; touch-action: none; line-height: 0; filter: drop-shadow(6px 12px 14px rgba(0, 0, 0, .45)); }
+.g-sticker { position: absolute; z-index: 7; translate: -50% -50%; rotate: -6deg; line-height: 0; width: 170px; filter: drop-shadow(6px 12px 14px rgba(0, 0, 0, .45)); }
 .g-sticker img { width: 100%; height: auto; display: block; pointer-events: none; user-select: none; }
-.g-stk-tam { display: flex; align-items: center; gap: 8px; width: 100%; font-size: 13px; }
-.g-stk-tam input { flex: 1; }
+.g-stk-est { display: flex; align-items: center; gap: 8px; width: 100%; font-size: 13px; color: var(--texto-2); }

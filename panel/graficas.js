@@ -325,20 +325,47 @@
   DIBUJO["s-convocados"] = (p) => DIBUJO.convocados(p).replace(logoAD(), marcaAD("g-s-head"));
   DIBUJO["s-grupos"] = DIBUJO.grupos;
   const STICKER = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
-  // sticker de medalla: se agrega con los botones del editor y se ubica arrastrándolo sobre la gráfica (centro en stk_x / stk_y)
-  const ESTILO_STK = "sol"; // archivos en panel/stickers/ (también están los "banda-…" por si se cambia)
-  const anchoStk = (p, h) => Math.round((h > 1500 ? 270 : 230) * (Number(p.datos.stk_t) || 100) / 100);
-  function lugarSticker(p, w, h) {
-    const story = h > 1500, def = p.tipo === "s-posicion" ? [880, 830] : [w - 190, story ? 800 : 560];
-    const x = Number(p.datos.stk_x) || def[0], y = Number(p.datos.stk_y) || def[1];
-    const aw = anchoStk(p, h), ah = aw * 1.45, mx = aw / 2, my = ah / 2;
-    const [y0, y1] = story ? [250 + my, 1620 - my] : [my, h - my]; // en historias, fuera de las zonas que tapa IG
-    return [Math.min(w - mx, Math.max(mx, x)), Math.min(Math.max(y0, y1), Math.max(y0, y))];
+  // sticker de medalla (botones del editor): imágenes en panel/stickers/<estilo>-<metal>.png
+  // sticker de medalla: el panel lo ubica solo (arriba a la derecha de la foto, o arriba a la derecha de la página) en ajustar()
+  const STK_ESTILOS = { sol: { nombre: "Sol", prop: 275 / 190, ancho: 1 }, banda: { nombre: "Banda", prop: 274 / 248, ancho: 1.3 } };
+  const estiloStk = (p) => (STK_ESTILOS[p.datos.stk_estilo] ? p.datos.stk_estilo : "sol");
+  function ubicarSticker(pagina) {
+    const stk = pagina.querySelector(".g-sticker"); if (!stk) return;
+    const W = parseFloat(pagina.style.width), H = parseFloat(pagina.style.height), story = H > 1500;
+    const R = pagina.getBoundingClientRect(), k = W / (R.width || W);
+    const caja = (r) => ({ x0: (r.left - R.left) * k, y0: (r.top - R.top) * k, x1: (r.right - R.left) * k, y1: (r.bottom - R.top) * k });
+    const est = STK_ESTILOS[stk.dataset.estilo] || STK_ESTILOS.sol;
+    const aw = (story ? 170 : 150) * est.ancho, ah = aw * est.prop;
+    // lo que no hay que tapar: cada texto (medido justo, no la caja entera) y los logos
+    const esFoto = (el) => el.closest('[class*="-foto"], .g-full');
+    const ocupado = [];
+    const tw = document.createTreeWalker(pagina, NodeFilter.SHOW_TEXT);
+    while (tw.nextNode()) {
+      const n = tw.currentNode; if (!n.textContent.trim() || n.parentElement.closest(".g-sticker") || esFoto(n.parentElement)) continue;
+      const rg = document.createRange(); rg.selectNodeContents(n);
+      for (const r of rg.getClientRects()) if (r.width && r.height) ocupado.push(caja(r));
+    }
+    for (const im of pagina.querySelectorAll("img")) if (!im.closest(".g-sticker") && !esFoto(im)) ocupado.push(caja(im.getBoundingClientRect()));
+    const choque = (x, y) => { const a = { x0: x - aw / 2 - 12, y0: y - ah / 2 - 12, x1: x + aw / 2 + 12, y1: y + ah / 2 + 12 }; let t = 0;
+      for (const o of ocupado) { const w = Math.min(a.x1, o.x1) - Math.max(a.x0, o.x0), h = Math.min(a.y1, o.y1) - Math.max(a.y0, o.y0); if (w > 0 && h > 0) t += w * h; } return t; };
+    const yMin = (story ? 250 : 30) + ah / 2 + 10, yMax = (story ? 1620 : H - 30) - ah / 2 - 10;
+    const xDer = W - aw / 2 - 40, xIzq = aw / 2 + 40, prueba = [];
+    // 1° arriba a la derecha de la foto (si hay foto chica), después columna derecha de arriba a abajo, después la izquierda
+    const foto = [...pagina.querySelectorAll('[class*="-foto"]')].find((el) => !el.classList.contains("g-full") && el.getBoundingClientRect().height > 0);
+    if (foto) { const f = caja(foto.getBoundingClientRect()); prueba.push([f.x1 - aw / 2 - 26, f.y0 + ah / 2 + 20], [f.x1 - aw / 2 - 26, f.y1 - ah / 2 - 50]); }
+    for (let y = yMin; y <= yMax; y += 30) prueba.push([xDer, y]);
+    for (let y = yMin; y <= yMax; y += 30) prueba.push([xIzq, y]);
+    let mejor = null, menor = Infinity;
+    for (let [x, y] of prueba) {
+      x = Math.min(W - aw / 2 - 20, Math.max(aw / 2 + 20, x)); y = Math.min(yMax, Math.max(yMin, y));
+      const c = choque(x, y); if (c < menor) { menor = c; mejor = [x, y]; } if (c === 0) break;
+    }
+    stk.style.width = aw + "px"; stk.style.left = mejor[0] + "px"; stk.style.top = mejor[1] + "px";
   }
-  function stickerHTML(p, w, h) {
+  function stickerHTML(p) {
     const m = p.datos.sticker; if (!STICKER[m]) return "";
-    const [x, y] = lugarSticker(p, w, h);
-    return `<div class="g-sticker" style="left:${x}px;top:${y}px;width:${anchoStk(p, h)}px"><img src="stickers/${ESTILO_STK}-${m}.png" alt="Medalla ${STICKER[m]}" draggable="false"></div>`;
+    const e = estiloStk(p);
+    return `<div class="g-sticker" data-estilo="${e}"><img src="stickers/${e}-${m}.png" alt="Medalla ${STICKER[m]}"></div>`;
   }
   // placa con la foto vertical a la izquierda y el texto a la derecha
   DIBUJO.lateral = (p, i) => { const d = p.datos; return `<div class="g-placa g-lat">${foto(p, "g-lat-foto")}${credito(d, "g-lat-cred")}
@@ -365,6 +392,9 @@
   // si el texto no entra en su lugar, se achica la letra de a poco hasta que entre (y se aplica el "Tamaño de letra")
   function ajustar(pagina, p) {
     if (!pagina) return;
+    ajustarTextos(pagina, p); ubicarSticker(pagina);
+  }
+  function ajustarTextos(pagina, p) {
     for (const el of pagina.querySelectorAll("[data-ancho]")) {
       el.style.fontSize = "";
       const celda = el.tagName === "SPAN" ? el.closest("td") || el.parentElement : el;
@@ -398,7 +428,7 @@
   function paginaHTML(p, i) {
     const [w, h] = TAM[TIPOS[p.tipo].formato];
     pagConVideo = !!p.foto?.video;
-    return `<div class="g-pagina g-${p.tipo}" style="width:${w}px;height:${h}px">${DIBUJO[p.tipo](p, i)}${stickerHTML(p, w, h)}</div>`;
+    return `<div class="g-pagina g-${p.tipo}" style="width:${w}px;height:${h}px">${DIBUJO[p.tipo](p, i)}${stickerHTML(p)}</div>`;
   }
   function escalada(p, i, ancho) {
     const [w, h] = TAM[TIPOS[p.tipo].formato], s = ancho / w;
@@ -526,17 +556,6 @@
     const p = G.paginas[G.sel];
     v.innerHTML = escalada(p, G.sel, ancho);
     ajustar(v.querySelector(".g-pagina"), p);
-    const stk = v.querySelector(".g-sticker");
-    if (stk) stk.onpointerdown = (ev) => {
-      ev.preventDefault(); stk.setPointerCapture(ev.pointerId);
-      const pg = v.querySelector(".g-pagina"), [w, h] = TAM[TIPOS[p.tipo].formato], k = w / pg.getBoundingClientRect().width;
-      const x0 = ev.clientX, y0 = ev.clientY, [sx, sy] = lugarSticker(p, w, h);
-      stk.onpointermove = (e) => {
-        p.datos.stk_x = Math.round(sx + (e.clientX - x0) * k); p.datos.stk_y = Math.round(sy + (e.clientY - y0) * k);
-        const [x, y] = lugarSticker(p, w, h); stk.style.left = x + "px"; stk.style.top = y + "px";
-      };
-      stk.onpointerup = () => { stk.onpointermove = stk.onpointerup = null; guardar(); vista(); };
-    };
     const mini = raiz.querySelector(`.g-mini[data-i="${G.sel}"]`);
     if (mini) { mini.querySelector(".g-escala").outerHTML = escalada(p, G.sel, 92); ajustar(mini.querySelector(".g-pagina"), p); }
   }
@@ -553,7 +572,7 @@
       ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
         ${LOGO ? `<button class="g-sin-logo">Quitar logo</button>` : ""}<small>Queda guardado en este celu/compu.</small></div>` : ""}
       <div class="g-stk-ctrl"><span>Sticker de medalla</span>${Object.entries(STICKER).map(([k, t]) => `<button type="button" data-stk="${k}" class="${p.datos.sticker === k ? "activo" : ""}">${t}</button>`).join("")}
-        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button><label class="g-stk-tam">Tamaño<input type="range" data-stk-t min="50" max="200" step="5" value="${p.datos.stk_t || 100}"></label><small>Arrastralo sobre la gráfica para ubicarlo.</small>` : ""}</div>
+        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button><span class="g-stk-est">Estilo ${Object.entries(STK_ESTILOS).map(([k, e]) => `<button type="button" data-stk-e="${k}" class="${estiloStk(p) === k ? "activo" : ""}">${e.nombre}</button>`).join("")}</span>` : ""}</div>
       ${lista.map((c) => {
         const v = p.datos[c.k] ?? "";
         if (c.rango) return `<label>${esc(c.label)}<input type="range" data-k="${c.k}" min="${c.rango[0]}" max="${c.rango[1]}" step="${c.rango[2]}" value="${v || 100}"></label>`;
@@ -563,7 +582,7 @@
       <div class="g-pag-acc">${G.sel > 0 ? `<button class="g-izq">◀ Mover</button>` : ""}${G.sel < G.paginas.length - 1 ? `<button class="g-der">Mover ▶</button>` : ""}
         ${G.paginas.length > 1 ? `<button class="g-quitar">Quitar página</button>` : ""}</div>`;
     caja.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { p.datos[el.dataset.k] = el.value; vista(); guardar(); }));
-    caja.querySelector("[data-stk-t]")?.addEventListener("input", (ev) => { p.datos.stk_t = Number(ev.target.value); vista(); guardar(); });
+    caja.querySelectorAll("button[data-stk-e]").forEach((b) => (b.onclick = () => { p.datos.stk_estilo = b.dataset.stkE; guardar(); vista(); campos(); }));
     caja.querySelectorAll("button[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
     caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); }));
     const subirLogo = caja.querySelector("input[data-logo]");
