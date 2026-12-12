@@ -136,6 +136,29 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://infociudad.com.ar/deporte/una-gilense-en-el-mundial-de-dodgeball-julieta-farola-representa-a-la-argentina-en-tailandia/",
+       "href": "https://infociudad.com.ar/deporte/una-gilense-en-el-mundial-de-dodgeball-julieta-farola-representa-a-la-argentina-en-tailandia/"
+      },
+      {
+       "t": " (Nota)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina tiene equipos en las 6 categorías. Julieta Farola (San Andrés de Giles) es capitana de uno de los equipos"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -154,7 +177,7 @@
     "c41fd507"
    ],
    "id": "066c3036061d",
-   "version": "387590f1d8",
+   "version": "620ba9a960",
    "publicado_en_doc": false,
    "visto": "2026-12-12"
   },
@@ -754,13 +777,33 @@
        "t": "Masculino: Adrián Astorga e Ignacio Mernes"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.chihuahuaenred.com/archivos/147189",
+       "href": "https://www.chihuahuaenred.com/archivos/147189"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La representante argentina en Frontball femenino perdió en semis vs Paola Reyes (MEX) por 10-4 y 10-1"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "778b1f3f"
    ],
    "id": "26199b37b342",
-   "version": "523ffa2858",
+   "version": "2358904312",
    "publicado_en_doc": false,
    "visto": "2026-12-12"
   },
@@ -6101,6 +6144,35 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "8vos de final vs Cuba (viernes 11/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.escambray.cu/2026/cuba-avanza-sin-fisuras-a-cuartos-de-final-del-mundial-de-beisbol5/",
+       "href": "https://www.escambray.cu/2026/cuba-avanza-sin-fisuras-a-cuartos-de-final-del-mundial-de-beisbol5/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Cuba (15-0 y 16-6), el bicampeón defensor, y pasa a la ronda de clasificación"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -6131,7 +6203,7 @@
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "ec658622a9",
+   "version": "d10b843a6e",
    "publicado_en_doc": false,
    "visto": "2026-12-12"
   },
@@ -8215,6 +8287,44 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-06",
    "visto": "2026-12-09"
+  },
+  "fd2d0c4be2fa": {
+   "titulo": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA (12 y 13 de diciembre)",
+   "deporte": "",
+   "evento": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
+   "fechas": "12 y 13 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportesalternativos.com/tona26",
+       "href": "https://deportesalternativos.com/tona26"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hace en Colón (provincia de Buenos Aires), junto con el Simposio Internacional de Deportes Alternativos. Participan Argentina, España y Uruguay"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "203e80b2"
+   ],
+   "id": "fd2d0c4be2fa",
+   "version": "2d623f9bc7",
+   "publicado_en_doc": false,
+   "visto": "2026-12-12"
   }
  }
 }
