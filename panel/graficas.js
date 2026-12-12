@@ -326,16 +326,19 @@
   DIBUJO["s-grupos"] = DIBUJO.grupos;
   const STICKER = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
   // sticker de medalla: se agrega con los botones del editor y se ubica arrastrándolo sobre la gráfica (centro en stk_x / stk_y)
+  const ESTILO_STK = "sol"; // archivos en panel/stickers/ (también están los "banda-…" por si se cambia)
+  const anchoStk = (p, h) => Math.round((h > 1500 ? 270 : 230) * (Number(p.datos.stk_t) || 100) / 100);
   function lugarSticker(p, w, h) {
     const story = h > 1500, def = p.tipo === "s-posicion" ? [880, 830] : [w - 190, story ? 800 : 560];
     const x = Number(p.datos.stk_x) || def[0], y = Number(p.datos.stk_y) || def[1];
-    const [y0, y1] = story ? [250 + 140, 1620 - 140] : [150, h - 150]; // en historias, fuera de las zonas que tapa IG
-    return [Math.min(w - 140, Math.max(140, x)), Math.min(y1, Math.max(y0, y))];
+    const aw = anchoStk(p, h), ah = aw * 1.45, mx = aw / 2, my = ah / 2;
+    const [y0, y1] = story ? [250 + my, 1620 - my] : [my, h - my]; // en historias, fuera de las zonas que tapa IG
+    return [Math.min(w - mx, Math.max(mx, x)), Math.min(Math.max(y0, y1), Math.max(y0, y))];
   }
   function stickerHTML(p, w, h) {
     const m = p.datos.sticker; if (!STICKER[m]) return "";
     const [x, y] = lugarSticker(p, w, h);
-    return `<div class="g-sticker ${m}" style="left:${x}px;top:${y}px"><span>Medalla</span><b>${STICKER[m]}</b></div>`;
+    return `<div class="g-sticker" style="left:${x}px;top:${y}px;width:${anchoStk(p, h)}px"><img src="stickers/${ESTILO_STK}-${m}.png" alt="Medalla ${STICKER[m]}" draggable="false"></div>`;
   }
   // placa con la foto vertical a la izquierda y el texto a la derecha
   DIBUJO.lateral = (p, i) => { const d = p.datos; return `<div class="g-placa g-lat">${foto(p, "g-lat-foto")}${credito(d, "g-lat-cred")}
@@ -550,7 +553,7 @@
       ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
         ${LOGO ? `<button class="g-sin-logo">Quitar logo</button>` : ""}<small>Queda guardado en este celu/compu.</small></div>` : ""}
       <div class="g-stk-ctrl"><span>Sticker de medalla</span>${Object.entries(STICKER).map(([k, t]) => `<button type="button" data-stk="${k}" class="${p.datos.sticker === k ? "activo" : ""}">${t}</button>`).join("")}
-        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button><small>Arrastralo sobre la gráfica para ubicarlo.</small>` : ""}</div>
+        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button><label class="g-stk-tam">Tamaño<input type="range" data-stk-t min="50" max="200" step="5" value="${p.datos.stk_t || 100}"></label><small>Arrastralo sobre la gráfica para ubicarlo.</small>` : ""}</div>
       ${lista.map((c) => {
         const v = p.datos[c.k] ?? "";
         if (c.rango) return `<label>${esc(c.label)}<input type="range" data-k="${c.k}" min="${c.rango[0]}" max="${c.rango[1]}" step="${c.rango[2]}" value="${v || 100}"></label>`;
@@ -560,7 +563,8 @@
       <div class="g-pag-acc">${G.sel > 0 ? `<button class="g-izq">◀ Mover</button>` : ""}${G.sel < G.paginas.length - 1 ? `<button class="g-der">Mover ▶</button>` : ""}
         ${G.paginas.length > 1 ? `<button class="g-quitar">Quitar página</button>` : ""}</div>`;
     caja.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { p.datos[el.dataset.k] = el.value; vista(); guardar(); }));
-    caja.querySelectorAll("[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
+    caja.querySelector("[data-stk-t]")?.addEventListener("input", (ev) => { p.datos.stk_t = Number(ev.target.value); vista(); guardar(); });
+    caja.querySelectorAll("button[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
     caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); }));
     const subirLogo = caja.querySelector("input[data-logo]");
     if (subirLogo) subirLogo.onchange = (ev) => {

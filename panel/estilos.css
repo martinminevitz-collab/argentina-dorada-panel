@@ -1251,14 +1251,6 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-sm-abajo { top: 910px; bottom: 230px; justify-content: space-evenly; }
 .g-sm-frase { font-size: 150px; }
 /* v131: medalla tipo sticker en historia posición */
-.g-sticker { position: absolute; z-index: 7; translate: -50% -50%; cursor: grab; touch-action: none; width: 300px; height: 300px; border-radius: 50%; display: grid; place-content: center; text-align: center; transform: rotate(-10deg);
-  border: 10px solid #fff; box-shadow: 0 14px 30px rgba(0, 0, 0, .45), inset 0 0 0 10px rgba(255, 255, 255, .25); color: #0A1626; }
-.g-sticker span { font: 700 34px/1 Montserrat, sans-serif; text-transform: uppercase; letter-spacing: 3px; }
-.g-sticker b { font: 400 92px/.95 "Bebas Neue", sans-serif; text-transform: uppercase; }
-.g-sticker.oro { background: radial-gradient(circle at 35% 30%, #F6DE96, #D4AE5C 55%, #A8801F); }
-.g-sticker.plata { background: radial-gradient(circle at 35% 30%, #F4F7FA, #C2CBD4 55%, #8A96A2); }
-.g-sticker.bronce { background: radial-gradient(circle at 35% 30%, #F0BE8E, #C9844A 55%, #8E5428); }
-.g-sticker b { font-size: 84px; } .g-sticker.plata b { font-size: 70px; }
 
 /* ---------- v132: zona segura de las historias de Instagram ----------
    Arriba (0-250 px) IG pone la barra de progreso, la foto y el nombre de la cuenta; abajo (los últimos 300 px) va "Enviar mensaje".
@@ -1301,8 +1293,6 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-s-posicion .g-spo-cab b { font-size: 54px; } .g-s-posicion .g-spo-cab span { font-size: 34px; }
 .g-s-posicion .g-spo-foto { top: 550px; height: 420px; }
 .g-s-posicion .g-spo-cred { top: 930px; }
-.g-s-posicion .g-sticker { width: 260px; height: 260px; }
-.g-s-posicion .g-sticker span { font-size: 30px; } .g-s-posicion .g-sticker b { font-size: 74px; } .g-s-posicion .g-sticker.plata b { font-size: 62px; }
 .g-s-posicion .g-spo-prueba { top: 995px; font-size: 96px; }
 .g-s-posicion .g-spo-nombre { top: 1110px; font-size: 64px; }
 .g-s-posicion .g-spo-cajas { top: 1215px; height: 300px; }
@@ -1341,3 +1331,9 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-stk-ctrl button { height: 34px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 8px; background: none; color: var(--texto); font: 500 13px var(--f-texto); cursor: pointer; }
 .g-stk-ctrl button.activo { border-color: var(--oro); color: var(--oro); }
 .g-stk-ctrl small { width: 100%; color: var(--texto-2); font-size: 12px; }
+
+/* v133: sticker de medalla (PNG en panel/stickers/) */
+.g-sticker { position: absolute; z-index: 7; translate: -50% -50%; rotate: -6deg; cursor: grab; touch-action: none; line-height: 0; filter: drop-shadow(6px 12px 14px rgba(0, 0, 0, .45)); }
+.g-sticker img { width: 100%; height: auto; display: block; pointer-events: none; user-select: none; }
+.g-stk-tam { display: flex; align-items: center; gap: 8px; width: 100%; font-size: 13px; }
+.g-stk-tam input { flex: 1; }
