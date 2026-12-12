@@ -328,7 +328,7 @@
   // sticker de medalla (botones del editor): imágenes en panel/stickers/<estilo>-<metal>.png
   // sticker de medalla: el panel lo ubica solo (arriba a la derecha de la foto, o arriba a la derecha de la página) en ajustar()
   const STK_ESTILOS = { sol: { nombre: "Sol", prop: 275 / 190, ancho: 1 }, banda: { nombre: "Banda", prop: 274 / 248, ancho: 1.3 } };
-  const estiloStk = (p) => (STK_ESTILOS[p.datos.stk_estilo] ? p.datos.stk_estilo : "sol");
+  const estiloStk = () => "sol"; // las de "banda" quedan guardadas en panel/stickers/ por si se vuelve a esa
   function ubicarSticker(pagina) {
     const stk = pagina.querySelector(".g-sticker"); if (!stk) return;
     const W = parseFloat(pagina.style.width), H = parseFloat(pagina.style.height), story = H > 1500;
@@ -572,7 +572,7 @@
       ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
         ${LOGO ? `<button class="g-sin-logo">Quitar logo</button>` : ""}<small>Queda guardado en este celu/compu.</small></div>` : ""}
       <div class="g-stk-ctrl"><span>Sticker de medalla</span>${Object.entries(STICKER).map(([k, t]) => `<button type="button" data-stk="${k}" class="${p.datos.sticker === k ? "activo" : ""}">${t}</button>`).join("")}
-        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button><span class="g-stk-est">Estilo ${Object.entries(STK_ESTILOS).map(([k, e]) => `<button type="button" data-stk-e="${k}" class="${estiloStk(p) === k ? "activo" : ""}">${e.nombre}</button>`).join("")}</span>` : ""}</div>
+        ${p.datos.sticker ? `<button type="button" data-stk="">Sacar</button>` : ""}</div>
       ${lista.map((c) => {
         const v = p.datos[c.k] ?? "";
         if (c.rango) return `<label>${esc(c.label)}<input type="range" data-k="${c.k}" min="${c.rango[0]}" max="${c.rango[1]}" step="${c.rango[2]}" value="${v || 100}"></label>`;
@@ -582,7 +582,6 @@
       <div class="g-pag-acc">${G.sel > 0 ? `<button class="g-izq">◀ Mover</button>` : ""}${G.sel < G.paginas.length - 1 ? `<button class="g-der">Mover ▶</button>` : ""}
         ${G.paginas.length > 1 ? `<button class="g-quitar">Quitar página</button>` : ""}</div>`;
     caja.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { p.datos[el.dataset.k] = el.value; vista(); guardar(); }));
-    caja.querySelectorAll("button[data-stk-e]").forEach((b) => (b.onclick = () => { p.datos.stk_estilo = b.dataset.stkE; guardar(); vista(); campos(); }));
     caja.querySelectorAll("button[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
     caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); }));
     const subirLogo = caja.querySelector("input[data-logo]");

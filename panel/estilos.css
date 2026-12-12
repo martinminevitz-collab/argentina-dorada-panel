@@ -1336,3 +1336,35 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-sticker { position: absolute; z-index: 7; translate: -50% -50%; rotate: -6deg; line-height: 0; width: 170px; filter: drop-shadow(6px 12px 14px rgba(0, 0, 0, .45)); }
 .g-sticker img { width: 100%; height: auto; display: block; pointer-events: none; user-select: none; }
 .g-stk-est { display: flex; align-items: center; gap: 8px; width: 100%; font-size: 13px; color: var(--texto-2); }
+
+/* v135: historias con foto vuelven a su proporción original (3:2 aprox.).
+   La foto arranca justo debajo de la zona que tapa IG; deporte/torneo y el logo van encima de la foto. */
+.g-s-texto img.g-ad-logo.g-s-head, .g-s-sets img.g-ad-logo.g-s-head, .g-s-partido img.g-ad-logo.g-s-head, .g-s-posicion img.g-ad-logo.g-s-head { top: 272px; left: auto; right: 56px; transform: none; width: 96px; height: 96px; z-index: 3; }
+/* con texto: foto 1080×720 */
+.g-s-texto .g-st-foto { top: 250px; height: 720px; }
+.g-s-texto .g-st-pill { top: 282px; z-index: 3; background: rgba(10, 22, 38, .75) !important; }
+.g-s-texto .g-st-cred { top: 930px; }
+.g-s-texto .g-st-caja { top: 915px; }
+.g-s-texto .g-st-abajo { top: 1050px; bottom: 300px; gap: 26px; }
+.g-s-texto .g-st-titulo { font-size: 170px; }
+.g-s-texto .g-st-texto p { font-size: 42px; }
+/* por sets: foto 1080×680 */
+.g-s-sets .g-ss-foto { top: 250px; height: 680px; }
+.g-s-sets .g-ss-cab { top: 282px; right: 180px; z-index: 3; }
+.g-s-sets .g-ss-cab .g-pill { background: rgba(10, 22, 38, .75); }
+.g-s-sets .g-ss-cred { top: 890px; }
+.g-s-sets .g-ss-abajo { top: 950px; bottom: 300px; }
+/* partido: foto 1000×640 */
+.g-s-partido .g-sm-foto { top: 250px; height: 640px; }
+.g-s-partido .g-sm-pill { top: 282px; z-index: 3; background: rgba(10, 22, 38, .75); }
+.g-s-partido .g-sm-cred { top: 850px; }
+.g-s-partido .g-sm-abajo { top: 905px; bottom: 300px; }
+/* posición y marca: foto 980×680, cabecera encima de la foto */
+.g-s-posicion .g-spo-foto { top: 250px; height: 680px; }
+.g-s-posicion .g-spo-cab { top: 270px; left: 70px; right: 170px; background: rgba(10, 22, 38, .82); z-index: 2; }
+.g-s-posicion .g-spo-cred { top: 890px; }
+.g-s-posicion .g-spo-prueba { top: 950px; font-size: 92px; }
+.g-s-posicion .g-spo-nombre { top: 1062px; font-size: 62px; }
+.g-s-posicion .g-spo-cajas { top: 1160px; height: 300px; }
+.g-s-posicion .g-spo-cajas.con-record { height: 250px; }
+.g-s-posicion .g-spo-record { top: 1440px; height: 90px; }
