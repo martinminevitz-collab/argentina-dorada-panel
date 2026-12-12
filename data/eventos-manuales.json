@@ -110,6 +110,18 @@
    "creado_en": "2026-11-19T22:21:40.393972+00:00"
   },
   {
+   "ref": "d2eb3bd9",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "FUTBOL",
+   "titulo": "Sorteo Mundial de Brasil 2027",
+   "fechas": "11/12",
+   "lugar": "Brasil",
+   "detalle": null,
+   "link": null,
+   "creado_en": "2026-11-19T22:22:57.765717+00:00"
+  },
+  {
    "ref": "a86ca35a",
    "seccion": "agenda",
    "estado": "agenda",
@@ -697,30 +709,6 @@
    "detalle": "Catalina Turienzo (@catalinaturienzo_) se consagró **CAMPEONA**  y Federico Aguilar (@paranakite) logró la medalla de **BRONCE**",
    "link": null,
    "creado_en": "2026-12-10T21:46:53.27194+00:00"
-  },
-  {
-   "ref": "28015525",
-   "seccion": "resultados",
-   "estado": "publicable",
-   "deporte": "Patinaje sobre hielo",
-   "titulo": "Tillinn Trophy y Golden Spin (ISU Challenger Series)",
-   "fechas": "3 al 10/12",
-   "lugar": "Estonia y Croacia",
-   "detalle": "Michelle Di Cicco @diciccomichelle compitió en ambos torneos lograron mejorar sus marcas de la temporada\n\n**Tallinn Trophy – Estonia**\n• Programa corto: 33.ª – 20,34 puntos (mejor marca de la temporada)\n• Programa libre: 33.ª – 41,51 puntos\n• Clasificación general: 33.ª – 61,85 puntos\n\n**Golden Spin of Zagreb – Croacia**\n• Programa corto: 29.ª – 16,39 puntos\n• Programa libre: 27.ª – 49,29 puntos (mejor marca de la temporada)\n• Clasificación general: 27.ª – 65,68 puntos (mejor marca de la temporada)\n\nEntre ambas competencias logró mejorar 7,78 puntos en el programa libre!\n\nSu proximo objetivo son los Juegos Mundiales Universitarios de Invierno en China en enero.",
-   "link": null,
-   "creado_en": "2026-12-11T23:46:33.07328+00:00"
-  },
-  {
-   "ref": "af687a53",
-   "seccion": "resultados",
-   "estado": "en_curso",
-   "deporte": "Jiu-jitsu",
-   "titulo": "Mundial",
-   "fechas": "10 al 12/12",
-   "lugar": "Las Vegas, Estados Unidos",
-   "detalle": "**Nicolas Wendler** logró la medalla de **BRONCE** en Master 1, Violeta, Super pesado. @nicolaswendler (Pidio que hagamos colaboracion)\n\n**Enrique March** logró la medalla de **BRONCE** en Master 1, Preta, Medio pesado. @quiquebjj\n\nCompiten varios más, pero no tenemos confirmados que argentinos pueden ser. Solo tenemos confirmados estos:\n- Bruno Antonietta (Black / Master 3 / Male / Middle (175.60lb))\n- Ezequiel Delgado (Black / Master 1 / Male / Medium Heavy (188.60lb))",
-   "link": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026",
-   "creado_en": "2026-12-12T00:10:34.885827+00:00"
   }
  ]
 }

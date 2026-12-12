@@ -1,7 +1,771 @@
 {
- "leido": "2026-12-11T11:07-03:00",
- "actualizado_doc": "11/12/2026 11:00",
+ "leido": "2026-12-11T23:07-03:00",
+ "actualizado_doc": "11/12/2026 22:58",
  "eventos": [
+  {
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027"
+      },
+      {
+       "t": " (FIS)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Descenso Femenino (martes 8/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132543",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132543"
+      },
+      {
+       "t": " (Resultados 1° descenso)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicole Begue fue 7° con 1:32.84 en el primer descenso (ganó A J Hurt, USA, con 1:30.27)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132542",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132542"
+      },
+      {
+       "t": " (Resultados 2° descenso)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicole Begue fue 10° con 1:33.19 en el segundo descenso (ganó A J Hurt, USA, con 1:30.37)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Descenso Masculino (miércoles 9/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132544",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132544"
+      },
+      {
+       "t": " (Resultados 1° descenso)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero fue 25° con 1:36.24 en el primer descenso"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132545",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132545"
+      },
+      {
+       "t": " (Resultados 2° descenso)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero fue 15° con 1:33.67 en el segundo descenso"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Super-G Femenino (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132547",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132547"
+      },
+      {
+       "t": " (Resultados 1° Super-G)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicole Begue fue 7° con 1:00.51 en el primer Super-G"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132546",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132546"
+      },
+      {
+       "t": " (Resultados 2° Super-G)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicole Begue no terminó el segundo Super-G"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Super-G Masculino (viernes 11/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132549",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132549"
+      },
+      {
+       "t": " (Resultados 1° Super-G)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero fue 34° con 55.65 en el primer Super-G"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132548",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132548"
+      },
+      {
+       "t": " (Resultados 2° Super-G)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero no terminó el segundo Super-G"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8d28cda9"
+   ],
+   "id": "b541ef70ea17",
+   "version": "b19cb69048",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-11"
+  },
+  {
+   "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
+   "deporte": "VELA",
+   "evento": "SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina arranca en 8vos en el Grupo D con Tailandia, Uruguay y Francia"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "8vos: del 2 al 6/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/11/30/ssl-gold-cup-2026-championship-1-16-finals-completed-in-rio",
+       "href": "https://www.sailweb.co.uk/2026/11/30/ssl-gold-cup-2026-championship-1-16-finals-completed-in-rio"
+      },
+      {
+       "t": " (Cuadro)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En 8vos entran Nueva Zelanda, Suiza, Polonia, Brasil, Canadá, Suecia, Argentina y Francia, más los 8 que pasaron los 16avos (Hungría, Ecuador, Portugal, Malasia, Tailandia, Lituania, Ucrania y Uruguay)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/12/04/keelboat-ssl-gold-cup-1-8-finals-back-on-schedule-in-the-rio-rain",
+       "href": "https://www.sailweb.co.uk/2026/12/04/keelboat-ssl-gold-cup-1-8-finals-back-on-schedule-in-the-rio-rain"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras las 2 primeras regatas de 8vos (jueves 3/12), Argentina fue 3° en las dos y suma 4 puntos; lidera Francia con 8 (ganó las dos)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultados actualizados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras 3 regatas de 8vos, Argentina va 2° del Grupo D con 8 puntos (Francia 9, Tailandia 6 y Uruguay 4)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sail-world.com/news/302060/SSL-Gold-Cup-1-8-Finals-Day-3",
+       "href": "https://www.sail-world.com/news/302060/SSL-Gold-Cup-1-8-Finals-Day-3"
+      },
+      {
+       "t": " (Resultados día 3)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina ganó la 3° regata. El sábado 5/12 era el \"Golden Day\" de los 8vos, con puntos dobles"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/12/06/ssl-gold-cup-1-8-finals-completed-seeded-teams-join-quarter-finals",
+       "href": "https://www.sailweb.co.uk/2026/12/06/ssl-gold-cup-1-8-finals-completed-seeded-teams-join-quarter-finals"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Por la lluvia se suspendió la 4° regata (Golden Race) del Grupo D y se definió con las 3 primeras: Argentina terminó 2° detrás de Francia y "
+      },
+      {
+       "t": "CLASIFICÓ A 4TOS DE FINAL",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "4tos del 7 al 10/12: Grupo A con Gran Bretaña, Dinamarca y Suiza",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultados 4tos)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sailweb.co.uk/2026/12/07/keelboat-ssl-gold-cup-quarter-finals-day-1-results/",
+       "href": "https://www.sailweb.co.uk/2026/12/07/keelboat-ssl-gold-cup-quarter-finals-day-1-results/"
+      },
+      {
+       "t": " (Día 1 de 4tos)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En la 1° regata de 4tos (lunes 7/12) Argentina fue 4° (ganó Gran Bretaña)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tras las 2 primeras regatas de 4tos, Argentina va 4° del Grupo A con 2 puntos (Gran Bretaña 7, Dinamarca 6 y Suiza 4). Los 4tos siguen hasta el jueves 10/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina ganó la 3° regata de 4tos y va 3° del Grupo A con 7 puntos, a 1 de Gran Bretaña (8) y a 2 de Dinamarca (9). Pasan a semis los 2 primeros"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://sslgoldcup.worldofsailors.com/results/",
+       "href": "https://sslgoldcup.worldofsailors.com/results/"
+      },
+      {
+       "t": " (Resultado final 4tos)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En la 4° regata (puntos dobles, viernes 11/12) fue 4° y terminó 4° del Grupo A con 9 puntos (Gran Bretaña 14, Suiza 11 y Dinamarca 11): quedó eliminada en 4tos de final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo (",
+       "b": true
+      },
+      {
+       "t": "https://www.instagram.com/sslteamargentina/",
+       "href": "https://www.instagram.com/sslteamargentina/"
+      },
+      {
+       "t": ")",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Lange (C) ("
+      },
+      {
+       "t": "https://www.instagram.com/santilange/",
+       "href": "https://www.instagram.com/santilange/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Guillermo Parada ("
+      },
+      {
+       "t": "https://www.instagram.com/guilleparadaok/",
+       "href": "https://www.instagram.com/guilleparadaok/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cole Parada ("
+      },
+      {
+       "t": "https://www.instagram.com/cole_parada/",
+       "href": "https://www.instagram.com/cole_parada/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mariano Caputo ("
+      },
+      {
+       "t": "https://www.instagram.com/mamucaputo/",
+       "href": "https://www.instagram.com/mamucaputo/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cecilia Carranza ("
+      },
+      {
+       "t": "https://www.instagram.com/cecicarranzasaroli/",
+       "href": "https://www.instagram.com/cecicarranzasaroli/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucía Falasca ("
+      },
+      {
+       "t": "https://www.instagram.com/lu.falasca/",
+       "href": "https://www.instagram.com/lu.falasca/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alejandro Colla ("
+      },
+      {
+       "t": "https://www.instagram.com/alejandro_colla/",
+       "href": "https://www.instagram.com/alejandro_colla/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Germán Panei ("
+      },
+      {
+       "t": "https://www.instagram.com/gpanei/",
+       "href": "https://www.instagram.com/gpanei/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pablo Despontin ("
+      },
+      {
+       "t": "https://www.instagram.com/pablodespontin/",
+       "href": "https://www.instagram.com/pablodespontin/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jordán Rivas ("
+      },
+      {
+       "t": "https://www.instagram.com/jordan.rivas1/",
+       "href": "https://www.instagram.com/jordan.rivas1/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gabriel Merino ("
+      },
+      {
+       "t": "https://www.instagram.com/gabrielpmarino/",
+       "href": "https://www.instagram.com/gabrielpmarino/"
+      },
+      {
+       "t": ")"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "f7d1b4d1"
+   ],
+   "id": "293979ee6706",
+   "version": "dad860af6f",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-11"
+  },
+  {
+   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
+   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
+   "evento": "ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Michelle Di Cicco @diciccomichelle compitió y mejoró sus marcas de la temporada"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "• Programa corto: 29.ª – 16,39 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "• Programa libre: 27.ª – 49,29 puntos (mejor marca de la temporada)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "• Clasificación general: 27.ª – 65,68 puntos (mejor marca de la temporada)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Entre el Tallinn Trophy y el Golden Spin logró mejorar 7,78 puntos en el programa libre!"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Su proximo objetivo son los Juegos Mundiales Universitarios de Invierno en China en enero."
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "28015525"
+   ],
+   "id": "0f81e02bc706",
+   "version": "14084471e3",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-11"
+  },
+  {
+   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
+   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
+   "evento": "ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Michelle Di Cicco @diciccomichelle compitió y mejoró sus marcas de la temporada"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "• Programa corto: 33.ª – 20,34 puntos (mejor marca de la temporada)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "• Programa libre: 33.ª – 41,51 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "• Clasificación general: 33.ª – 61,85 puntos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "28015525"
+   ],
+   "id": "8324cfaaf2da",
+   "version": "93898205c7",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-11"
+  },
   {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
    "deporte": "SALVAMENTO ACUÁTICO",
@@ -571,6 +1335,105 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://elmonterizo.com/dos-nadadores-de-madryn-volvieron-de-sudafrica-con-cinco-medallas-y-un-detalle-que-pocos-conocen",
+       "href": "https://elmonterizo.com/dos-nadadores-de-madryn-volvieron-de-sudafrica-con-cinco-medallas-y-un-detalle-que-pocos-conocen"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Máster - Club Orcas de Puerto Madryn",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Laura Verónica Horacio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en Oceanwoman Relay"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Laura Verónica Horacio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en Board Relay"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Laura Verónica Horacio logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en Surf Team Race"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Laura Verónica Horacio logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en Beach Relay 3x70m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Eduardo Adrián Escalante logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en 100m socorrista"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://www.liveheats.com/ils",
        "href": "https://www.liveheats.com/ils"
       },
@@ -585,440 +1448,7 @@
     "7c956fdf"
    ],
    "id": "7749c05218ce",
-   "version": "6e420ad719",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL (2 al 13 de diciembre)",
-   "deporte": "VELA",
-   "evento": "SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
-   "fechas": "2 al 13 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://sslgoldcup.worldofsailors.com/results/",
-       "href": "https://sslgoldcup.worldofsailors.com/results/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina arranca en 8vos en el Grupo D con Tailandia, Uruguay y Francia"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "8vos: del 2 al 6/12",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sailweb.co.uk/2026/11/30/ssl-gold-cup-2026-championship-1-16-finals-completed-in-rio",
-       "href": "https://www.sailweb.co.uk/2026/11/30/ssl-gold-cup-2026-championship-1-16-finals-completed-in-rio"
-      },
-      {
-       "t": " (Cuadro)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En 8vos entran Nueva Zelanda, Suiza, Polonia, Brasil, Canadá, Suecia, Argentina y Francia, más los 8 que pasaron los 16avos (Hungría, Ecuador, Portugal, Malasia, Tailandia, Lituania, Ucrania y Uruguay)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "4tos: del 7 al 10/12. Semis: 12/12. Petite Final y Gran Final: 13/12"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sailweb.co.uk/2026/12/04/keelboat-ssl-gold-cup-1-8-finals-back-on-schedule-in-the-rio-rain",
-       "href": "https://www.sailweb.co.uk/2026/12/04/keelboat-ssl-gold-cup-1-8-finals-back-on-schedule-in-the-rio-rain"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tras las 2 primeras regatas de 8vos (jueves 3/12), Argentina fue 3° en las dos y suma 4 puntos; lidera Francia con 8 (ganó las dos)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://sslgoldcup.worldofsailors.com/results/",
-       "href": "https://sslgoldcup.worldofsailors.com/results/"
-      },
-      {
-       "t": " (Resultados actualizados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tras 3 regatas de 8vos, Argentina va 2° del Grupo D con 8 puntos (Francia 9, Tailandia 6 y Uruguay 4)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sail-world.com/news/302060/SSL-Gold-Cup-1-8-Finals-Day-3",
-       "href": "https://www.sail-world.com/news/302060/SSL-Gold-Cup-1-8-Finals-Day-3"
-      },
-      {
-       "t": " (Resultados día 3)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina ganó la 3° regata. El sábado 5/12 era el \"Golden Day\" de los 8vos, con puntos dobles"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sailweb.co.uk/2026/12/06/ssl-gold-cup-1-8-finals-completed-seeded-teams-join-quarter-finals",
-       "href": "https://www.sailweb.co.uk/2026/12/06/ssl-gold-cup-1-8-finals-completed-seeded-teams-join-quarter-finals"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Por la lluvia se suspendió la 4° regata (Golden Race) del Grupo D y se definió con las 3 primeras: Argentina terminó 2° detrás de Francia y "
-      },
-      {
-       "t": "CLASIFICÓ A 4TOS DE FINAL",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "4tos del 7 al 10/12: Grupo A con Gran Bretaña, Dinamarca y Suiza",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://sslgoldcup.worldofsailors.com/results/",
-       "href": "https://sslgoldcup.worldofsailors.com/results/"
-      },
-      {
-       "t": " (Resultados 4tos)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sailweb.co.uk/2026/12/07/keelboat-ssl-gold-cup-quarter-finals-day-1-results/",
-       "href": "https://www.sailweb.co.uk/2026/12/07/keelboat-ssl-gold-cup-quarter-finals-day-1-results/"
-      },
-      {
-       "t": " (Día 1 de 4tos)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En la 1° regata de 4tos (lunes 7/12) Argentina fue 4° (ganó Gran Bretaña)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tras las 2 primeras regatas de 4tos, Argentina va 4° del Grupo A con 2 puntos (Gran Bretaña 7, Dinamarca 6 y Suiza 4). Los 4tos siguen hasta el jueves 10/12"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina ganó la 3° regata de 4tos y va 3° del Grupo A con 7 puntos, a 1 de Gran Bretaña (8) y a 2 de Dinamarca (9). Pasan a semis los 2 primeros. Falta la 4° regata"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://copadomundodavela.com/",
-       "href": "https://copadomundodavela.com/"
-      },
-      {
-       "t": " (Programa)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "La 4° regata (puntos dobles) se postergó por el clima: se corre el viernes 11/12 a las 16hs y define los 2 clasificados a semis",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: en vivo por streaming "
-      },
-      {
-       "t": "https://www.livesaildie.com/watch-live-ssl-gold-cup-rio-quarter-finals-day-4-decides-the-semis",
-       "href": "https://www.livesaildie.com/watch-live-ssl-gold-cup-rio-quarter-finals-day-4-decides-the-semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo (",
-       "b": true
-      },
-      {
-       "t": "https://www.instagram.com/sslteamargentina/",
-       "href": "https://www.instagram.com/sslteamargentina/"
-      },
-      {
-       "t": ")",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Lange (C) ("
-      },
-      {
-       "t": "https://www.instagram.com/santilange/",
-       "href": "https://www.instagram.com/santilange/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Guillermo Parada ("
-      },
-      {
-       "t": "https://www.instagram.com/guilleparadaok/",
-       "href": "https://www.instagram.com/guilleparadaok/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Cole Parada ("
-      },
-      {
-       "t": "https://www.instagram.com/cole_parada/",
-       "href": "https://www.instagram.com/cole_parada/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariano Caputo ("
-      },
-      {
-       "t": "https://www.instagram.com/mamucaputo/",
-       "href": "https://www.instagram.com/mamucaputo/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Cecilia Carranza ("
-      },
-      {
-       "t": "https://www.instagram.com/cecicarranzasaroli/",
-       "href": "https://www.instagram.com/cecicarranzasaroli/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Lucía Falasca ("
-      },
-      {
-       "t": "https://www.instagram.com/lu.falasca/",
-       "href": "https://www.instagram.com/lu.falasca/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Alejandro Colla ("
-      },
-      {
-       "t": "https://www.instagram.com/alejandro_colla/",
-       "href": "https://www.instagram.com/alejandro_colla/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Germán Panei ("
-      },
-      {
-       "t": "https://www.instagram.com/gpanei/",
-       "href": "https://www.instagram.com/gpanei/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Pablo Despontin ("
-      },
-      {
-       "t": "https://www.instagram.com/pablodespontin/",
-       "href": "https://www.instagram.com/pablodespontin/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jordán Rivas ("
-      },
-      {
-       "t": "https://www.instagram.com/jordan.rivas1/",
-       "href": "https://www.instagram.com/jordan.rivas1/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gabriel Merino ("
-      },
-      {
-       "t": "https://www.instagram.com/gabrielpmarino/",
-       "href": "https://www.instagram.com/gabrielpmarino/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "f7d1b4d1"
-   ],
-   "id": "293979ee6706",
-   "version": "dc56a58813",
+   "version": "8b6c7027da",
    "publicado_en_doc": false
   },
   {
@@ -1424,10 +1854,66 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://handballargentina.org/cah/2026/12/sur-centro-la-garra-supero-a-uruguay-y-saco-pasajes-para-el-mundial-2027/",
+       "href": "https://handballargentina.org/cah/2026/12/sur-centro-la-garra-supero-a-uruguay-y-saco-pasajes-para-el-mundial-2027/"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Con este triunfo "
+      },
+      {
+       "t": "CLASIFICÓ AL MUNDIAL DE HUNGRÍA 2027",
+       "b": true
+      },
+      {
+       "t": " (será su 14° Mundial, el 12° consecutivo). Goleadoras: Micaela Casasola (7), Mora Carballo (7, MVP) y Martina Romero (5)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Fecha 4 vs Guatemala el viernes 11/12 a las 17:50hs",
+       "t": "Fecha 4 vs Guatemala (viernes 11/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariouno.com.ar/ovacion/polideportivo/con-maca-sans-y-luciana-martinelli-la-garra-sigue-ganando-y-define-el-sur-centro-brasil-n1625098",
+       "href": "https://www.diariouno.com.ar/ovacion/polideportivo/con-maca-sans-y-luciana-martinelli-la-garra-sigue-ganando-y-define-el-sur-centro-brasil-n1625098"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 47-13 a Guatemala. Goleadora: Micaela Casasola (10)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final vs Brasil el sábado 12/12 a las 20hs",
        "b": true
       }
      ]
@@ -1561,196 +2047,7 @@
     "1cb79b88"
    ],
    "id": "80d2e8d9badb",
-   "version": "db747b5571",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS (7 al 11 de diciembre)",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
-   "fechas": "7 al 11 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63395&seasoncode=2027"
-      },
-      {
-       "t": " (FIS)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Tiziano Gravier, Nicole Begue y Nicolás Quintero en Descenso y Super-G"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Descenso Femenino (martes 8/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132543",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132543"
-      },
-      {
-       "t": " (Resultados 1° descenso)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicole Begue fue 7° con 1:32.84 en el primer descenso (ganó A J Hurt, USA, con 1:30.27)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132542",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132542"
-      },
-      {
-       "t": " (Resultados 2° descenso)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicole Begue fue 10° con 1:33.19 en el segundo descenso (ganó A J Hurt, USA, con 1:30.37)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Descenso Masculino (miércoles 9/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132544",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132544"
-      },
-      {
-       "t": " (Resultados 1° descenso)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero fue 25° con 1:36.24 en el primer descenso"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132545",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132545"
-      },
-      {
-       "t": " (Resultados 2° descenso)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero fue 15° con 1:33.67 en el segundo descenso"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Super-G Femenino (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132547",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132547"
-      },
-      {
-       "t": " (Resultados 1° Super-G)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicole Begue fue 7° con 1:00.51 en el primer Super-G"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Falta el resultado del segundo Super-G femenino"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 11/12: dos Super-G masculinos"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "8d28cda9"
-   ],
-   "id": "b541ef70ea17",
-   "version": "32db480997",
+   "version": "9973fa6c3a",
    "publicado_en_doc": false
   },
   {
@@ -2578,19 +2875,44 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "FÚTBOL - SORTEO DEL MUNDIAL FEMENINO BRASIL 2027 (11 de diciembre)",
-   "deporte": "FÚTBOL",
-   "evento": "SORTEO DEL MUNDIAL FEMENINO BRASIL 2027",
-   "fechas": "11 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR (11 al 13 de diciembre)",
+   "deporte": "ATLETISMO",
+   "evento": "CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
+   "fechas": "11 al 13 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Sorteo del Mundial de Brasil 2027"
+       "t": "https://atletismosudamericano.org/resultados/xxviii-south-american-u18-championships-2026/",
+       "href": "https://atletismosudamericano.org/resultados/xxviii-south-american-u18-championships-2026/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://cada-atletismo.org/blanco-y-echeverria-suman-medallas-en-campeonato-sudamericano-u18/",
+       "href": "https://cada-atletismo.org/blanco-y-echeverria-suman-medallas-en-campeonato-sudamericano-u18/"
+      },
+      {
+       "t": " (Día 1)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Día 1 (viernes 11/12)",
+       "b": true
       }
      ]
     },
@@ -2598,35 +2920,103 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Horario: 13:30hs"
+       "t": "Julieta Telias logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en 100m con 11.58. En la serie había marcado 11.57, nuevo récord argentino U18"
       }
      ]
-    }
-   ],
-   "refs_panel": [
-    "d2eb3bd9",
-    "3a1d4209"
-   ],
-   "id": "ad2d495bfcec",
-   "version": "28ab1800f7",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR (11 al 13 de diciembre)",
-   "deporte": "ATLETISMO",
-   "evento": "CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
-   "fechas": "11 al 13 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
+    },
     {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se disputará el 28° Sudamericano U18"
+       "t": "Olivia Conesa logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en 100m con 11.61"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucas Agustín Blanco logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en salto en largo con 7.22 m (mejor marca histórica de un argentino sub 16)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juana Echeverría logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en salto con garrocha con 3.30 m (igualó la marca de la ganadora)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juana Marino logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en lanzamiento de martillo con 59.19 m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Emanuel Quevin fue 5° en lanzamiento de martillo con 66.93 m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucas Aquino fue 6° en lanzamiento de martillo con 60.79 m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Irene Saray Pernía fue 5° en 1500m con 4:56.28"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "sub",
@@ -2828,6 +3218,18 @@
        "t": "Dilan Ariel Tevez - Lanzamiento de Jabalina"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: YouTube de CONSUDATLE, una transmisión por jornada desde las 10hs (señal en la portada) "
+      },
+      {
+       "t": "https://atletismosudamericano.org/",
+       "href": "https://atletismosudamericano.org/"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -2835,7 +3237,117 @@
     "61fb2f1c"
    ],
    "id": "97985d40049c",
-   "version": "9512dcf582",
+   "version": "acd748b195",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS (10 al 12 de diciembre)",
+   "deporte": "JIU-JITSU",
+   "evento": "MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
+   "fechas": "10 al 12 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026",
+       "href": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolas Wendler",
+       "b": true
+      },
+      {
+       "t": " logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en Master 1, Violeta, Super pesado. @nicolaswendler (Pidio que hagamos colaboracion)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Enrique March",
+       "b": true
+      },
+      {
+       "t": " logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en Master 1, Preta, Medio pesado. @quiquebjj"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten varios más, pero no tenemos confirmados que argentinos pueden ser. Solo tenemos confirmados estos:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Bruno Antonietta (Black / Master 3 / Male / Middle (175.60lb))"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Ezequiel Delgado (Black / Master 1 / Male / Medium Heavy (188.60lb)) @ezequiel.delgado.v8"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: FloGrappling "
+      },
+      {
+       "t": "https://www.flograppling.com/events/16145315-2026-world-ibjjf-jiu-jitsu-no-gi-championship/information",
+       "href": "https://www.flograppling.com/events/16145315-2026-world-ibjjf-jiu-jitsu-no-gi-championship/information"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "af687a53",
+    "a3d4ad43"
+   ],
+   "id": "c6e70dfca252",
+   "version": "4a4bab06ba",
    "publicado_en_doc": false
   },
   {
@@ -2866,13 +3378,34 @@
        "t": "Compite Jesús Salate. Le tocó en 1ra ronda vs Jermaine Wattimena (NED), que es el #20 del ranking"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/",
+       "href": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "1ra ronda vs Jermaine Wattimena (NED) el jueves 17/12 en la sesión de las 16hs",
+       "b": true
+      }
+     ]
     }
    ],
    "refs_panel": [
     "14db2e05"
    ],
    "id": "938486e59038",
-   "version": "ca8ce9d049",
+   "version": "ef47eef403",
    "publicado_en_doc": false
   },
   {

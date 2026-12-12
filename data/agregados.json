@@ -610,20 +610,20 @@
    "creado_en": "2026-12-08T16:02:25.633156+00:00"
   },
   {
+   "ref": "3a1d4209",
+   "evento_id": "ad2d495bfcec",
+   "evento_titulo": "FÚTBOL - SORTEO DEL MUNDIAL FEMENINO BRASIL 2027 (11 de diciembre)",
+   "tipo": "dato",
+   "texto": "13:30hs",
+   "creado_en": "2026-12-10T19:05:02.933279+00:00"
+  },
+  {
    "ref": "98e1ef63",
    "evento_id": "manual:45b4cda2",
    "evento_titulo": "Sky Grace Cup",
    "tipo": "dato",
    "texto": "El 8° puesto del equipo fue en 5 pelotas y despues fueron 7° en 3 aros y 2 mazas con 19.90 puntos",
    "creado_en": "2026-12-10T20:35:41.141821+00:00"
-  },
-  {
-   "ref": "a3d4ad43",
-   "evento_id": "manual:af687a53",
-   "evento_titulo": "Mundial",
-   "tipo": "dato",
-   "texto": "@ezequiel.delgado.v8",
-   "creado_en": "2026-12-12T00:10:52.64055+00:00"
   }
  ],
  "noticias": [

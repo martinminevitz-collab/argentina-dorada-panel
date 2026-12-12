@@ -43,13 +43,13 @@
   "segundos": 294
  },
  "doc": {
-  "cuando": "2026-12-11T22:07-03:00",
+  "cuando": "2026-12-11T23:07-03:00",
   "ok": true,
-  "eventos": 34,
-  "publicable": 0,
+  "eventos": 36,
+  "publicable": 4,
   "en_curso": 12,
   "mas_info": 0,
-  "agenda": 22,
-  "actualizado_doc": "11/12/2026 11:00"
+  "agenda": 20,
+  "actualizado_doc": "11/12/2026 22:58"
  }
 }
