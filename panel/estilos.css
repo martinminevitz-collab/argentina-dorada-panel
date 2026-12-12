@@ -1238,3 +1238,24 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
   .pestanas[data-abierto="web"] button[data-grupo="web"]:not([hidden]) { display: inline-flex; }
   .pestanas[data-abierto="redes"] .lateral__sub[data-grupo="redes"] { display: block; flex: 1 1 100%; margin: 6px 0 0; padding: 0 2px; }
 }
+
+/* v131: historia grupos con título y un solo grupo grande */
+.g-gr-titulo { font: 400 120px/.95 "Bebas Neue", sans-serif; color: var(--oro); text-align: center; text-transform: uppercase; margin-bottom: 40px; }
+.g-s-grupos .g-gr-zona { justify-content: safe center; bottom: 220px; }
+.g-s-grupos .g-gr-grilla.n1 { font-size: 66px; }
+.g-s-grupos .g-gr-grilla.n1 .g-gr-caja ul { grid-template-columns: 1fr; padding: 20px 40px 28px; gap: 14px; }
+.g-s-grupos .g-gr-grilla.n1 .g-gr-caja b { padding: 14px 40px; }
+/* v131: historia partido, todo más arriba para que IG no tape los goleadores */
+.g-sm-foto { height: 560px; }
+.g-sm-cred { top: 840px; }
+.g-sm-abajo { top: 910px; bottom: 230px; justify-content: space-evenly; }
+.g-sm-frase { font-size: 150px; }
+/* v131: medalla tipo sticker en historia posición */
+.g-sticker { position: absolute; right: 70px; top: 820px; z-index: 5; width: 300px; height: 300px; border-radius: 50%; display: grid; place-content: center; text-align: center; transform: rotate(-10deg);
+  border: 10px solid #fff; box-shadow: 0 14px 30px rgba(0, 0, 0, .45), inset 0 0 0 10px rgba(255, 255, 255, .25); color: #0A1626; }
+.g-sticker span { font: 700 34px/1 Montserrat, sans-serif; text-transform: uppercase; letter-spacing: 3px; }
+.g-sticker b { font: 400 92px/.95 "Bebas Neue", sans-serif; text-transform: uppercase; }
+.g-sticker.oro { background: radial-gradient(circle at 35% 30%, #F6DE96, #D4AE5C 55%, #A8801F); }
+.g-sticker.plata { background: radial-gradient(circle at 35% 30%, #F4F7FA, #C2CBD4 55%, #8A96A2); }
+.g-sticker.bronce { background: radial-gradient(circle at 35% 30%, #F0BE8E, #C9844A 55%, #8E5428); }
+.g-sticker b { font-size: 84px; } .g-sticker.plata b { font-size: 70px; }

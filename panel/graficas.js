@@ -72,7 +72,8 @@
     "s-posicion": { formato: "story", nombre: "Historia posición y marca", campos: ["deporte", "torneo", "instancia",
       { k: "prueba", label: "Prueba", ej: "Lanzamiento de jabalina" }, { k: "nombre", label: "Deportista", ej: "Nombre Apellido" },
       { k: "posicion", label: "Posición", ej: "3°" }, { k: "marca", label: "Marca", ej: "78,45 m" },
-      { k: "record", label: "Récord (opcional, si hizo uno)", ej: "Récord argentino" }, "credito"] },
+      { k: "record", label: "Récord (opcional, si hizo uno)", ej: "Récord argentino" },
+      { k: "medalla", label: "Medalla (sticker sobre la foto)", opciones: [["", "Sin medalla"], ["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] }, "credito"] },
     convocados: { formato: "feed", nombre: "Convocados", campos: ["deporte", "torneo",
       { k: "titulo", label: "Título", ej: "Convocadas" },
       { k: "lista", label: "Lista (una persona por línea: número de camiseta, nombre y, con \" - \", club o puesto. El número es opcional)", ej: "10 Nombre Apellido - Club", area: true, filas: 10 },
@@ -91,6 +92,7 @@
       { k: "lista", label: "Lista (una persona por línea: número, nombre y, con \" - \", club o puesto)", ej: "10 Nombre Apellido - Club", area: true, filas: 12 },
       { k: "dt", label: "Entrenador/a (opcional)", ej: "Fernando Ferrara" }, "credito"] },
     "s-grupos": { formato: "story", nombre: "Historia grupos", sinFoto: true, campos: ["deporte", "torneo", "instancia",
+      { k: "titulo", label: "Título (opcional, ej. cuando va un solo grupo)", ej: "El grupo de Argentina" },
       { k: "grupos", label: "Grupos (uno por línea: \"Grupo A: Argentina, Brasil, Chile\")", ej: "Grupo A: Argentina, Brasil, Chile, Perú", area: true, filas: 8 }] },
     lateral: { formato: "feed", nombre: "Placa foto al costado", campos: ["titulo", "texto", "tam", "credito",
       { k: "acento", label: "Color del número", opciones: [["celeste", "Celeste"], ["naranja", "Naranja"], ["dorado", "Dorado"]] }] },
@@ -264,9 +266,10 @@
     "s-partido": (p) => { const d = p.datos; return `${marcaAD("g-s-head")}${d.deporte ? `<span class="g-pill celeste g-centro g-sm-pill">${esc(d.deporte)}</span>` : ""}
       ${foto(p, "g-sm-foto")}${credito(d, "g-sm-cred")}<div class="g-sm-abajo" data-fit><div class="g-sm-caja"><b data-lineas="2">${esc(d.torneo)}</b><span>${esc(d.instancia)}</span></div>
       <div class="g-marcador"><div class="eq arg">ARG</div><div class="res">${esc(d.gl)}<i>-</i>${esc(d.gv)}</div><div class="eq riv">${esc(d.rival_pais)}</div></div>
-      <h1 class="g-sm-frase" data-fs data-ancho>${esc(d.frase)}</h1>${d.goleadores ? `<div class="g-sm-gol"><span class="g-pill celeste">Goleadores</span><p data-fs>${esc(d.goleadores)}</p></div>` : ""}</div>`; },
+      ${d.goleadores ? `<div class="g-sm-gol"><span class="g-pill celeste">Goleadores</span><p data-fs>${esc(d.goleadores)}</p></div>` : ""}<h1 class="g-sm-frase" data-fs data-ancho>${esc(d.frase)}</h1></div>`; },
     "s-posicion": (p) => { const d = p.datos; return `${marcaAD("g-s-head")}<div class="g-spo-cab">${d.deporte ? `<span class="g-pill celeste">${esc(d.deporte)}</span>` : ""}
       <div><b data-lineas="2">${esc(d.torneo)}</b><span>${esc(d.instancia)}</span></div></div>${foto(p, "g-spo-foto")}${credito(d, "g-spo-cred")}
+      ${STICKER[d.medalla] ? `<div class="g-sticker ${d.medalla}"><span>Medalla</span><b>${STICKER[d.medalla]}</b></div>` : ""}
       <h2 class="g-spo-prueba" data-ancho>${esc(d.prueba)}</h2><div class="g-spo-nombre">${esc(d.nombre)}</div>
       <div class="g-spo-cajas${d.record ? " con-record" : ""}"><div class="pos"><span>Posición</span><b>${esc(d.posicion)}</b></div><div class="mar"><span>Marca</span><b>${esc(d.marca)}</b></div></div>
       ${d.record ? `<div class="g-spo-record" data-ancho>${esc(d.record)}</div>` : ""}`; },
@@ -285,7 +288,7 @@
       const gs = lineas(d.grupos).map((l) => { const [n, r] = l.includes(":") ? [l.slice(0, l.indexOf(":")), l.slice(l.indexOf(":") + 1)] : ["", l]; return { n: n.trim(), eq: r.split(",").map((x) => x.trim()).filter(Boolean) }; });
       return `${marcaAD("g-s-head g-gr-head")}<div class="g-gr-cab">${d.deporte ? `<span class="g-pill celeste">${esc(d.deporte)}</span>` : ""}
         <div class="g-gr-torneo" data-lineas="2">${esc(d.torneo)}</div>${d.instancia ? `<div class="g-gr-inst">${esc(d.instancia)}</div>` : ""}</div>
-      <div class="g-gr-zona" data-fit><div class="g-gr-grilla n${Math.min(gs.length, 8)}" data-fs="texto">${gs.map((g) => `<div class="g-gr-caja ${g.eq.some(esArg) ? "arg" : ""}">
+      <div class="g-gr-zona" data-fit>${d.titulo ? `<h1 class="g-gr-titulo" data-ancho>${tit(d.titulo)}</h1>` : ""}<div class="g-gr-grilla n${Math.min(gs.length, 8)}" data-fs="texto">${gs.map((g) => `<div class="g-gr-caja ${g.eq.some(esArg) ? "arg" : ""}">
         <b>${esc(g.n || "Grupo")}</b><ul>${g.eq.map((x) => `<li class="${esArg(x) ? "arg" : ""}">${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div></div>`; },
     fixture: (p) => { const d = p.datos;
       const ps = lineas(d.partidos).map((l) => l.split("|").map((x) => x.trim()));
@@ -323,6 +326,7 @@
     .replace(logoAD(), logoAD().replace('class="g-logo-ad"', 'class="g-logo-ad g-sc1-ad"')).replace('class="g-c1-abajo"', 'class="g-c1-abajo g-sc1"');
   DIBUJO["s-convocados"] = (p) => DIBUJO.convocados(p).replace(logoAD(), marcaAD("g-s-head"));
   DIBUJO["s-grupos"] = DIBUJO.grupos;
+  const STICKER = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
   // placa con la foto vertical a la izquierda y el texto a la derecha
   DIBUJO.lateral = (p, i) => { const d = p.datos; return `<div class="g-placa g-lat">${foto(p, "g-lat-foto")}${credito(d, "g-lat-cred")}
       <div class="g-lat-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
