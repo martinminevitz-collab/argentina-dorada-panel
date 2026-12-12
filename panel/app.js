@@ -29,8 +29,35 @@ function guardarPublicados() {
   try { localStorage.setItem("ad-publicados", JSON.stringify(estado.publicados)); } catch {}
 }
 // publicado = lo marcó alguien, o está en gris en el Doc
-function estaPublicado(e) { return e.publicado_en_doc || e.id in estado.publicados; }
-function tieneNovedades(e) { return e.id in estado.publicados && estado.publicados[e.id].v !== e.version; }
+function estaPublicado(e) { return e.partes ? e.partes.every(estaPublicado) : e.publicado_en_doc || e.id in estado.publicados; }
+function tieneNovedades(e) { return e.partes ? e.partes.some(tieneNovedades) : e.id in estado.publicados && estado.publicados[e.id].v !== e.version; }
+
+// Un evento cargado a mano que junta 2 torneos (ej. una deportista en dos competencias, para un solo posteo):
+// el agente lo separa en un bloque por torneo con el mismo "Ref panel". El panel los vuelve a mostrar juntos.
+function unirPorRef(eventos) {
+  const grupos = new Map();
+  for (const e of eventos) {
+    const r = (e.refs_panel || [])[0];
+    const k = r && e.seccion !== "agenda" ? `${r}|${sinTildes(e.deporte || "")}` : null;
+    if (k && grupos.has(k)) grupos.get(k).push(e); else if (k) grupos.set(k, [e]);
+  }
+  const unidos = new Map();
+  for (const lista of grupos.values()) {
+    if (lista.length < 2) continue;
+    const ev = lista.map((e) => e.evento || e.titulo);
+    let pre = ev[0]; for (const x of ev) while (!x.startsWith(pre)) pre = pre.slice(0, -1);
+    pre = pre.includes(": ") ? pre.slice(0, pre.lastIndexOf(": ") + 2) : "";
+    const evento = pre + ev.map((x) => x.slice(pre.length)).join(" Y ");
+    const orden = ["en_curso", "falta_info", "publicable"];
+    const bloques = lista.flatMap((e, i) => [...(i ? [{ tipo: "espacio" }] : []), { tipo: "sub", partes: [{ t: (e.evento || e.titulo).slice(pre.length), b: true }] }, ...e.bloques]);
+    const u = { ...lista[0], evento, titulo: `${lista[0].deporte} - ${evento}`, bloques, partes: lista,
+      etiqueta: lista.map((e) => e.etiqueta).sort((a, b) => orden.indexOf(a) - orden.indexOf(b))[0],
+      refs_panel: [...new Set(lista.flatMap((e) => e.refs_panel || []))], fechas: lista.map((e) => e.fechas).filter(Boolean).join(" y ") || null,
+      publicado_en_doc: lista.every((e) => e.publicado_en_doc), ya_publicado: lista.every((e) => e.ya_publicado) };
+    unidos.set(lista[0], u); lista.slice(1).forEach((e) => unidos.set(e, null));
+  }
+  return eventos.map((e) => (unidos.has(e) ? unidos.get(e) : e)).filter(Boolean);
+}
 
 // ---------- carga ----------
 async function bajarJSON(ruta) {
@@ -91,7 +118,7 @@ async function cargar() {
     estado.multiAuto = (await bajarJSON("multideportivos-auto.json").catch(() => ({}))).pendientes || [];
     estado.medalleros = medalleros;
     estado.doc = doc; estado.corrida = corrida;
-    estado.docEventos = doc?.eventos || [];
+    estado.docEventos = unirPorRef(doc?.eventos || []);
     alertaDoc(doc, corrida);
     combinar();
     const listas = await Promise.all(indice.dias.slice(0, 7).map((d) => bajarJSON(d.archivo).catch(() => [])));
@@ -265,9 +292,9 @@ function combinar() {
   const listos = todos.filter((a) => esMarca(a, "PUBLICABLE")); // "Falta info" que ya completaron: pasa a Publicable
   const cambios = todos.filter((a) => esMarca(a, "ESTADO")); // "Estado ▾": Publicable / Falta info / En curso (el último manda)
   // lo que el agente ya sacó del Doc por publicado: queda 5 días para "Mostrar los que ya publiqué"
-  const enDoc = new Set(doc.map((e) => e.id));
+  const enDoc = new Set(doc.flatMap((e) => (e.partes || [e]).map((x) => x.id)));
   const archivados = (estado.archivo || []).filter((e) => !enDoc.has(e.id)).map((e) => ({ ...e, publicado_en_doc: true, archivado: true }));
-  const esDe = (a, e) => a.evento_id === e.id || sinTildes(a.evento_titulo) === sinTildes(e.titulo);
+  const esDe = (a, e) => (e.partes || [e]).some((x) => a.evento_id === x.id || sinTildes(a.evento_titulo) === sinTildes(x.titulo));
   estado.eventos = [...manuales, ...doc, ...archivados].filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
     const baja = bajas.find((a) => esDe(a, e));
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
@@ -894,7 +921,7 @@ function selectorEstado(e, t) {
     try {
       const vieja = e.cambioEstado || e.pasadoAPublicable;
       if (vieja && vieja.antes === nuevo && vieja.idBase) await Base.borrarDato(vieja.idBase); // volver a como estaba: se borra el cambio
-      else await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: `[ESTADO] ${nuevo} — ${TXT_ESTADO[nuevo]}` });
+      else for (const x of e.partes || [e]) await Base.agregarDato({ evento_id: x.id, evento_titulo: x.titulo, tipo: "correccion", texto: `[ESTADO] ${nuevo} — ${TXT_ESTADO[nuevo]}` });
       avisar(`Pasó a ${ETIQUETAS[nuevo]}`);
     } catch { sel.disabled = false; sel.value = e.etiqueta; avisar("No se pudo guardar. Probá de nuevo"); }
   };
@@ -941,7 +968,7 @@ function botonEliminar(e, t) {
     }
     if (b.dataset.ok !== "1") { b.dataset.ok = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.ok = ""; b.textContent = "Eliminar"; }, 4000); return; }
     b.disabled = true;
-    try { await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: "[ELIMINAR] Sacar este evento del Doc" }); avisar("Eliminado (se puede recuperar con \"Mostrar publicados y eliminados\")"); }
+    try { for (const x of e.partes || [e]) await Base.agregarDato({ evento_id: x.id, evento_titulo: x.titulo, tipo: "correccion", texto: "[ELIMINAR] Sacar este evento del Doc" }); avisar("Eliminado (se puede recuperar con \"Mostrar publicados y eliminados\")"); }
     catch (err) { b.disabled = false; avisar(/check constraint|violates|does not exist/.test(err.message || "") ? "Falta activar esto en la base (avisale a Martín)" : "No se pudo eliminar. Probá de nuevo"); }
   });
   b.className = "borrar";
@@ -1539,19 +1566,19 @@ function configurarPublicado(bPub, t, e) {
   bPub.textContent = pub ? "✓ Publicado" : "Publicado";
   if (marca?.por) bPub.title = `Lo marcó ${marca.por}`;
   bPub.classList.toggle("marcado", pub);
-  bPub.disabled = e.publicado_en_doc && !(e.id in estado.publicados);
+  bPub.disabled = e.publicado_en_doc && !(e.partes || [e]).some((x) => x.id in estado.publicados);
   if (bPub.disabled) bPub.title = e.archivado ? "Ya se publicó (el agente lo sacó del Doc)" : "Ya figura como publicado (en gris) en el Doc";
   bPub.onclick = async () => {
-    const desmarcar = e.id in estado.publicados && estado.publicados[e.id].v === e.version;
-    const antes = estado.publicados[e.id];
-    if (desmarcar) delete estado.publicados[e.id];
-    else estado.publicados[e.id] = { v: e.version, por: window.Base?.mail() };
+    const lista = e.partes || [e]; // evento unido: se marcan todos sus bloques del Doc
+    const desmarcar = lista.every((x) => x.id in estado.publicados && estado.publicados[x.id].v === x.version);
+    const antes = lista.map((x) => estado.publicados[x.id]);
+    for (const x of lista) { if (desmarcar) delete estado.publicados[x.id]; else estado.publicados[x.id] = { v: x.version, por: window.Base?.mail() }; }
     guardarPublicados(); dibujar();
     try {
-      if (window.Base?.activa()) await (desmarcar ? Base.desmarcar(e) : Base.marcar(e));
+      if (window.Base?.activa()) for (const x of lista) await (desmarcar ? Base.desmarcar(x) : Base.marcar(x));
       avisar(desmarcar ? "Desmarcado" : "Marcado como publicado");
     } catch (err) {
-      if (antes) estado.publicados[e.id] = antes; else delete estado.publicados[e.id];
+      lista.forEach((x, i) => { if (antes[i]) estado.publicados[x.id] = antes[i]; else delete estado.publicados[x.id]; });
       dibujar(); avisar("No se pudo guardar. Probá de nuevo");
     }
   };
