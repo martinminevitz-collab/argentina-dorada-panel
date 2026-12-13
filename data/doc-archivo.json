@@ -669,11 +669,11 @@
    "visto": "2026-12-09"
   },
   "26199b37b342": {
-   "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ (6 al 12 de diciembre) - CLASIFICATORIO A LIMA 2027",
+   "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
    "deporte": "PELOTA VASCA",
    "evento": "CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
-   "fechas": "6 al 12 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -797,14 +797,23 @@
        "t": "La representante argentina en Frontball femenino perdió en semis vs Paola Reyes (MEX) por 10-4 y 10-1"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Terminó el sábado 12/12. Faltan los resultados del resto de los argentinos"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "778b1f3f"
    ],
    "id": "26199b37b342",
-   "version": "2358904312",
+   "version": "5e033063a2",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-12",
    "visto": "2026-12-12"
   },
   "293979ee6706": {
@@ -2292,7 +2301,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leones vs Francia el sábado 12/12 a las 19hs",
+       "t": "Leones vs Francia (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/",
+       "href": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-1 a Francia con goles de Tomás Domene (2) e Ignacio Ibarra. Suman 8 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Gran Bretaña el domingo 13/12 a las 19hs",
        "b": true
       }
      ]
@@ -2349,7 +2387,7 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "fb83e7c34a",
+   "version": "9230e260dc",
    "publicado_en_doc": false,
    "visto": "2026-12-12"
   },
@@ -3497,11 +3535,11 @@
    "visto": "2026-12-07"
   },
   "80d2e8d9badb": {
-   "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL (7 al 12 de diciembre)",
+   "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
    "deporte": "HANDBALL",
    "evento": "SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
-   "fechas": "7 al 12 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -3684,60 +3722,35 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Final vs Brasil el sábado 12/12 a las 20hs",
+       "t": "vs Brasil (sábado 12/12)",
        "b": true
       }
      ]
     },
     {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Agenda",
+       "t": "https://handballargentina.org/cah/2026/12/sur-centro-adulto-femenino-mariana-brasil-2026/",
+       "href": "https://handballargentina.org/cah/2026/12/sur-centro-adulto-femenino-mariana-brasil-2026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 25-22 con Brasil en el partido decisivo y terminó 2°: "
+      },
+      {
+       "t": "SUBCAMPEONA",
        "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
+      },
       {
-       "t": "Lunes 7 - 17:50hs vs Nicaragua"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Martes 8 - 17:50hs vs Chile"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Miércoles 9 - 17:50hs vs Uruguay"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 11 - 17:50hs vs Guatemala"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sábado 12 - 19:50hs vs Brasil"
+       "t": " del Sur-Centro"
       }
      ]
     },
@@ -3800,26 +3813,15 @@
        "t": "Cuerpo técnico: Mariano Muñoz (entrenador), Martín Duhau (asistente), Fernando García (entrenador de arqueros), Carla Pérez (kinesióloga) y Omar Camel (preparador físico)"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: Fox Sports (todos los partidos de Argentina) y YouTube de HandballSCAmérica "
-      },
-      {
-       "t": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/",
-       "href": "https://handballargentina.org/cah/2026/12/la-garra-le-gano-a-nicaragua-en-el-arranque-del-sur-centro/"
-      }
-     ]
     }
    ],
    "refs_panel": [
     "1cb79b88"
    ],
    "id": "80d2e8d9badb",
-   "version": "9973fa6c3a",
+   "version": "b82c78bb5b",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-12",
    "visto": "2026-12-12"
   },
   "8324cfaaf2da": {
@@ -4681,6 +4683,107 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://cada-atletismo.org/medalla-y-record-nacional-para-la-posta-argentina-en-cuenca/",
+       "href": "https://cada-atletismo.org/medalla-y-record-nacional-para-la-posta-argentina-en-cuenca/"
+      },
+      {
+       "t": " (Día 2)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Día 2 (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julieta Telias, Olivia Conesa, Juana Echeverría y Paz Francucci lograron la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en la posta 4x100m con 45.78, nuevo récord argentino U18 (el anterior era del 2000)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ornella Agostina Pérez logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en lanzamiento de disco con 42.08 m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ian Marco Bianchi logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en decatlón con 6261 puntos (mejoró su marca de 6125)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Alex Joel Silva fue 6° en la final de 110m con vallas con 14.44 (en la serie había hecho 14.10)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faustina Aracy Domínguez fue 5° en la final de 100m con vallas con 14.58"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faustina Aracy Domínguez fue 8° en salto en largo con 5.07 m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juan Acosta Ferrera fue 8° en lanzamiento de disco con 50.45 m"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
@@ -5010,7 +5113,7 @@
     "61fb2f1c"
    ],
    "id": "97985d40049c",
-   "version": "acd748b195",
+   "version": "d51b2c3718",
    "publicado_en_doc": false,
    "visto": "2026-12-12"
   },
@@ -6634,11 +6737,11 @@
    "visto": "2026-12-09"
   },
   "c6e70dfca252": {
-   "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS (10 al 12 de diciembre)",
+   "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
    "deporte": "JIU-JITSU",
    "evento": "MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
-   "fechas": "10 al 12 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -6742,6 +6845,7 @@
    "id": "c6e70dfca252",
    "version": "4a4bab06ba",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-12",
    "visto": "2026-12-12"
   },
   "ccf51a09eabf": {
