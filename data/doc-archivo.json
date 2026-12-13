@@ -2368,7 +2368,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leonas vs China el sábado 12/12 a las 21:30hs",
+       "t": "Leonas vs China (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/",
+       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-0 a China con goles de María José Granatto, Sofía Cairó y Máxima Duportal. Con 9 puntos (3 de 3) siguen con puntaje ideal"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs Gran Bretaña el domingo 13/12 a las 21:30hs",
        "b": true
       }
      ]
@@ -2387,7 +2416,7 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "9230e260dc",
+   "version": "943d390a95",
    "publicado_en_doc": false,
    "visto": "2026-12-13"
   },
@@ -3059,6 +3088,75 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://www.lmneuquen.com/neuquen/de-las-aulas-del-cpem-92-un-mundial-sudafrica-la-neuquina-que-brillo-el-salvamento-deportivo-n1264032",
+       "href": "https://www.lmneuquen.com/neuquen/de-las-aulas-del-cpem-92-un-mundial-sudafrica-la-neuquina-que-brillo-el-salvamento-deportivo-n1264032"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Máster - Fernanda Boezio (Senillosa, Neuquén)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Boezio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la posta de 50m con obstáculos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Boezio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la posta 4x25m de arrastre de maniquí"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Boezio logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en una prueba por equipos de aguas abiertas (400m)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://www.liveheats.com/ils",
        "href": "https://www.liveheats.com/ils"
       },
@@ -3073,7 +3171,7 @@
     "7c956fdf"
    ],
    "id": "7749c05218ce",
-   "version": "8b6c7027da",
+   "version": "a6c073a910",
    "publicado_en_doc": false,
    "visto": "2026-12-13"
   },
@@ -5819,6 +5917,35 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Ronda de consolación vs Puerto Rico (viernes 11/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://eyboricua.com/puerto-rico-vence-argentina-tras-caer-turquia-mundial-baseball5/",
+       "href": "https://eyboricua.com/puerto-rico-vence-argentina-tras-caer-turquia-mundial-baseball5/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Puerto Rico (11-1 y 9-5)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -5849,7 +5976,7 @@
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "d10b843a6e",
+   "version": "a680d8cc60",
    "publicado_en_doc": false,
    "visto": "2026-12-13"
   },

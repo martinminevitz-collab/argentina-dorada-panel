@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-12T23:07-03:00",
- "actualizado_doc": "12/12/2026 23:00",
+ "leido": "2026-12-13T11:07-03:00",
+ "actualizado_doc": "13/12/2026 10:57",
  "eventos": [
   {
    "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
@@ -548,122 +548,6 @@
    "version": "4a4bab06ba",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12"
-  },
-  {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
-   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
-   "evento": "ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Michelle Di Cicco @diciccomichelle compitió y mejoró sus marcas de la temporada"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa corto: 29.ª – 16,39 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa libre: 27.ª – 49,29 puntos (mejor marca de la temporada)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Clasificación general: 27.ª – 65,68 puntos (mejor marca de la temporada)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Entre el Tallinn Trophy y el Golden Spin logró mejorar 7,78 puntos en el programa libre!"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Su proximo objetivo son los Juegos Mundiales Universitarios de Invierno en China en enero."
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "28015525"
-   ],
-   "id": "0f81e02bc706",
-   "version": "14084471e3",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-11"
-  },
-  {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
-   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
-   "evento": "ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Michelle Di Cicco @diciccomichelle compitió y mejoró sus marcas de la temporada"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa corto: 33.ª – 20,34 puntos (mejor marca de la temporada)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa libre: 33.ª – 41,51 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Clasificación general: 33.ª – 61,85 puntos"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "28015525"
-   ],
-   "id": "8324cfaaf2da",
-   "version": "93898205c7",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-11"
   },
   {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
@@ -1333,6 +1217,75 @@
      "tipo": "link",
      "partes": [
       {
+       "t": "https://www.lmneuquen.com/neuquen/de-las-aulas-del-cpem-92-un-mundial-sudafrica-la-neuquina-que-brillo-el-salvamento-deportivo-n1264032",
+       "href": "https://www.lmneuquen.com/neuquen/de-las-aulas-del-cpem-92-un-mundial-sudafrica-la-neuquina-que-brillo-el-salvamento-deportivo-n1264032"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Máster - Fernanda Boezio (Senillosa, Neuquén)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Boezio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la posta de 50m con obstáculos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Boezio logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en la posta 4x25m de arrastre de maniquí"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernanda Boezio logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en una prueba por equipos de aguas abiertas (400m)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
        "t": "https://www.liveheats.com/ils",
        "href": "https://www.liveheats.com/ils"
       },
@@ -1347,7 +1300,7 @@
     "7c956fdf"
    ],
    "id": "7749c05218ce",
-   "version": "8b6c7027da",
+   "version": "a6c073a910",
    "publicado_en_doc": false
   },
   {
@@ -1671,6 +1624,35 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Ronda de consolación vs Puerto Rico (viernes 11/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://eyboricua.com/puerto-rico-vence-argentina-tras-caer-turquia-mundial-baseball5/",
+       "href": "https://eyboricua.com/puerto-rico-vence-argentina-tras-caer-turquia-mundial-baseball5/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Puerto Rico (11-1 y 9-5)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -1701,7 +1683,7 @@
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "d10b843a6e",
+   "version": "a680d8cc60",
    "publicado_en_doc": false
   },
   {
@@ -2038,7 +2020,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leonas vs China el sábado 12/12 a las 21:30hs",
+       "t": "Leonas vs China (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/",
+       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-0 a China con goles de María José Granatto, Sofía Cairó y Máxima Duportal. Con 9 puntos (3 de 3) siguen con puntaje ideal"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs Gran Bretaña el domingo 13/12 a las 21:30hs",
        "b": true
       }
      ]
@@ -2057,7 +2068,7 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "9230e260dc",
+   "version": "943d390a95",
    "publicado_en_doc": false
   },
   {
