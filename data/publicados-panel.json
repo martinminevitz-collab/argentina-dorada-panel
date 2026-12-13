@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
+   "evento_id": "b541ef70ea17",
+   "marcado_en": "2026-12-13T00:50:30.074+00:00"
+  },
+  {
+   "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
+   "evento_id": "293979ee6706",
+   "marcado_en": "2026-12-13T00:40:42.681+00:00"
+  },
+  {
    "titulo": "Dos jugadoras de El Tala vuelven a ser convocadas a la Selección Argentina Sub 17",
    "evento_id": "n:50cab6864c94",
    "marcado_en": "2026-12-11T22:24:01.241+00:00"
