@@ -179,7 +179,7 @@
    "id": "066c3036061d",
    "version": "620ba9a960",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "0f81e02bc706": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
@@ -246,7 +246,7 @@
    "version": "14084471e3",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "13756cd98568": {
    "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
@@ -814,7 +814,7 @@
    "version": "5e033063a2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
@@ -1270,7 +1270,7 @@
    "id": "29f0b33f9c60",
    "version": "2c49086bd2",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "41737440771b": {
    "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
@@ -1374,7 +1374,7 @@
    "id": "41737440771b",
    "version": "eaca384c93",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "42f3e9688119": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
@@ -2389,115 +2389,7 @@
    "id": "61326fe2ad0f",
    "version": "9230e260dc",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
-  },
-  "6be24051b46d": {
-   "titulo": "BÁDMINTON - EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
-   "deporte": "BÁDMINTON",
-   "evento": "EL SALVADOR INTERNATIONAL EN SAN SALVADOR, EL SALVADOR",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 25 al 29/11 en el Complejo Deportivo El Polvorín"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/",
-       "href": "https://www.badmintonpanam.org/pan-am-talent-shines-in-san-salvador/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Oliva y Santiago Otero ganaron la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " tras vencer en la final a Javier Alas y Melvin Calzadilla (ESA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Iona Gualdi logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero e Iona Gualdi lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    }
-   ],
-   "id": "6be24051b46d",
-   "version": "4031d48576",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-03",
-   "visto": "2026-12-07"
+   "visto": "2026-12-13"
   },
   "7749c05218ce": {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
@@ -3183,356 +3075,7 @@
    "id": "7749c05218ce",
    "version": "8b6c7027da",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
-  },
-  "78b397fb3996": {
-   "titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "deporte": "PARA BÁDMINTON",
-   "evento": "VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 27/11 al 2/12"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/",
-       "href": "https://masternews.com.ar/noticias/la-ciudad/natalia-caro-se-consagro-triple-medallista-en-los-sudamericanos-de-parabadminton/"
-      },
-      {
-       "t": " (Resultados de Natalia Caro)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Jonatan Mattos ("
-      },
-      {
-       "t": "https://www.instagram.com/jonatanmattos9/",
-       "href": "https://www.instagram.com/jonatanmattos9/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "SH6",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jonatan Mattos ("
-      },
-      {
-       "t": "https://www.instagram.com/jonatanmattos9/",
-       "href": "https://www.instagram.com/jonatanmattos9/"
-      },
-      {
-       "t": ") se consagró "
-      },
-      {
-       "t": "CAMPEÓN",
-       "b": true
-      },
-      {
-       "t": " del singles y también del dobles con Martín Casini ("
-      },
-      {
-       "t": "https://www.instagram.com/martincasini20/",
-       "href": "https://www.instagram.com/martincasini20/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino WH1",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") avanzó a semis tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras caer en semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Ruth Vicente ("
-      },
-      {
-       "t": "https://www.instagram.com/ruthvicente.arg/",
-       "href": "https://www.instagram.com/ruthvicente.arg/"
-      },
-      {
-       "t": ") clasificaron a semis al derrotar a una dupla de Brasil por 21-19 y 21-12"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Ruth Vicente ("
-      },
-      {
-       "t": "https://www.instagram.com/ruthvicente.arg/",
-       "href": "https://www.instagram.com/ruthvicente.arg/"
-      },
-      {
-       "t": ") lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras caer en semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Sebastián Robledo ("
-      },
-      {
-       "t": "https://www.instagram.com/sebastianroble2/",
-       "href": "https://www.instagram.com/sebastianroble2/"
-      },
-      {
-       "t": ") pasaron a semis tras superar a Denis Lara (PER) y Ruth Vicente"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Natalia Caro ("
-      },
-      {
-       "t": "https://www.instagram.com/natycaro13/",
-       "href": "https://www.instagram.com/natycaro13/"
-      },
-      {
-       "t": ") y Sebastián Robledo ("
-      },
-      {
-       "t": "https://www.instagram.com/sebastianroble2/",
-       "href": "https://www.instagram.com/sebastianroble2/"
-      },
-      {
-       "t": ") lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " tras caer en semis"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://prensamercosur.org/2026/12/03/paraguay-aluno-da-escola-paralimpica-conquista-duas-medalhas-em-sul-americano-de-badminton-no-paraguai/",
-       "href": "https://prensamercosur.org/2026/12/03/paraguay-aluno-da-escola-paralimpica-conquista-duas-medalhas-em-sul-americano-de-badminton-no-paraguai/"
-      },
-      {
-       "t": " (Resultados SH6)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Más resultados",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Martín Casini ("
-      },
-      {
-       "t": "https://www.instagram.com/martincasini20/",
-       "href": "https://www.instagram.com/martincasini20/"
-      },
-      {
-       "t": ") logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en el dobles mixto SH6 junto a Andrea Montoya (PER), tras perder la final vs Gabriel Batista da Costa y Kauyne Luz (BRA) por 22-20 y 21-19"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Pablo Cinti logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en el dobles SL3-SU5 junto a André Luiz Vieira (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El dobles masculino SH6 de Jonatan Mattos y Martín Casini fue de exhibición (le ganaron a Gabriel Batista da Costa y Faltino Saraiva Damasceno por 2-1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jonatan Mattos y Micaela Delgado Rivero perdieron en el dobles mixto SH6 vs Batista da Costa y Kauyne Luz (BRA) por 21-15 y 21-15. Mauro Juárez perdió en singles SH6 vs Batista da Costa por 21-7 y 21-6"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "eb07ac63",
-    "08685880",
-    "20036d83",
-    "96bb3dba",
-    "834a2429",
-    "d13d8516"
-   ],
-   "id": "78b397fb3996",
-   "version": "b555b6f9a5",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-03",
-   "visto": "2026-12-07"
+   "visto": "2026-12-13"
   },
   "80d2e8d9badb": {
    "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
@@ -3822,7 +3365,7 @@
    "version": "b82c78bb5b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "8324cfaaf2da": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
@@ -3873,7 +3416,7 @@
    "version": "93898205c7",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "86a834f665cb": {
    "titulo": "FÚTBOL - AMISTOSO DE LA SELECCIÓN VS URUGUAY EN BARRACAS, ARGENTINA",
@@ -5115,7 +4658,7 @@
    "id": "97985d40049c",
    "version": "d51b2c3718",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "aede30d42142": {
    "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL (9 al 13 de diciembre)",
@@ -5212,7 +4755,7 @@
    "id": "aede30d42142",
    "version": "273a322e31",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "af6e0389ce6c": {
    "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
@@ -6308,7 +5851,7 @@
    "id": "b7eae01cc930",
    "version": "d10b843a6e",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "bf77771022ad": {
    "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
@@ -6846,7 +6389,7 @@
    "version": "4a4bab06ba",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "ccf51a09eabf": {
    "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
@@ -7061,7 +6604,7 @@
    "id": "ccf51a09eabf",
    "version": "9dc52b1c87",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
@@ -7690,148 +7233,6 @@
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-09"
   },
-  "ed73ab76c383": {
-   "titulo": "RAFTING - COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
-   "deporte": "RAFTING",
-   "evento": "COPA DEL MUNDO Y CAMPEONATO PANAMERICANO EN PIRACICABA, BRASIL",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se compitió del 27 al 29/11"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official",
-       "href": "https://unitedrafting-competition.onrender.com/results/1729b720-3ee5-4e46-b3f8-4900881b960c#official"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.neuquenalinstante.com.ar/noticias/2026/12/03/149672-medalla-de-bronce-para-equipo-neuquino-de-rafting-en-brasil",
-       "href": "https://www.neuquenalinstante.com.ar/noticias/2026/12/03/149672-medalla-de-bronce-para-equipo-neuquino-de-rafting-en-brasil"
-      },
-      {
-       "t": " (Resultados Patagonia Team)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Patagonia Team (Aluminé, Neuquén)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Matías Cordero, Denis Gelves, Mauro Solano y Sebastián Contreras lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en RX (Head to head), tras ganarle a Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fue 4° en Sprint. En Slalom tuvo una penalización que lo dejó afuera de la pelea por el podio"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Terminó 4° en la clasificación general y fue el 2° país, detrás de tres equipos de Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Próximo objetivo: Mundial de Rafting en Turquía, del 25 al 28 de agosto de 2027"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Panamericano - Senior Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ARG 2 fue 6° en Sprint con 38.270 y 6° en Slalom con 2:32.160. Terminó 7° en la clasificación general"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Copa del Mundo - Senior Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Del Plata Rafting fue 13° en Sprint con 38.520 y 14° en Slalom con 3:13.390"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "135cf3ac",
-    "3cd28f37",
-    "5f3ff825",
-    "6864b21b"
-   ],
-   "id": "ed73ab76c383",
-   "version": "6474a7e3d4",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-03",
-   "visto": "2026-12-07"
-  },
   "f6c6acb70e43": {
    "titulo": "NATACIÓN - MUNDIAL DE PILETA CORTA EN BEIJING, CHINA",
    "deporte": "NATACIÓN",
@@ -8428,7 +7829,7 @@
    "id": "fd2d0c4be2fa",
    "version": "2d623f9bc7",
    "publicado_en_doc": false,
-   "visto": "2026-12-12"
+   "visto": "2026-12-13"
   }
  }
 }
