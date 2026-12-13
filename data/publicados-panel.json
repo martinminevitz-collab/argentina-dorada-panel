@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
+   "evento_id": "8324cfaaf2da",
+   "marcado_en": "2026-12-13T01:21:49.66+00:00"
+  },
+  {
+   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
+   "evento_id": "0f81e02bc706",
+   "marcado_en": "2026-12-13T01:21:49.35+00:00"
+  },
+  {
    "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
    "evento_id": "b541ef70ea17",
    "marcado_en": "2026-12-13T00:50:30.074+00:00"
