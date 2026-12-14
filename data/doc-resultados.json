@@ -1,7 +1,286 @@
 {
- "leido": "2026-12-13T23:07-03:00",
- "actualizado_doc": "13/12/2026 23:15",
+ "leido": "2026-12-14T11:07-03:00",
+ "actualizado_doc": "14/12/2026 11:40",
  "eventos": [
+  {
+   "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
+   "deporte": "HOCKEY",
+   "evento": "FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.hockey.org.au/news/kookaburras-and-hockeyroos-discover-2026-27-fih-pro-league-venues-and-dates",
+       "href": "https://www.hockey.org.au/news/kookaburras-and-hockeyroos-discover-2026-27-fih-pro-league-venues-and-dates"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015",
+       "href": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015"
+      },
+      {
+       "t": " (Sede y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sede: Estadio Provincial Soledad García, en el Polo Deportivo Kempes de Córdoba. Entradas solo por Ticketek"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Francia (miércoles 9/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://canalshowsport.com.ar/los-leones-debutaron-en-cordoba-con-un-triunfo-ante-francia-por-la-pro-league/",
+       "href": "https://canalshowsport.com.ar/los-leones-debutaron-en-cordoba-con-un-triunfo-ante-francia-por-la-pro-league/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Empataron 0-0 con Francia y ganaron 2-1 en los shootouts (convirtieron Maico Casella y Nicolás Keenan), con el punto bonus"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs China (miércoles 9/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820",
+       "href": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 1-0 a China con gol de Valentina Raposo de córner corto en el 2° cuarto"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Gran Bretaña (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/",
+       "href": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-2 a Gran Bretaña con goles de Tomás Domene (de penal), Nicolás Della Torre y Bautista Capurro. Con 5 puntos quedaron 1° de la Pro League"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Francia (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/",
+       "href": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-1 a Francia con goles de Tomás Domene (2) e Ignacio Ibarra. Suman 8 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leones vs Gran Bretaña (domingo 13/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192",
+       "href": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Empataron 2-2 con Gran Bretaña (los 2 goles de Tomás Domene, uno de penal) y perdieron 5-4 en los shootouts"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs Gran Bretaña (jueves 10/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46",
+       "href": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 4-1 a Gran Bretaña con goles de Juana Castellaro, Chiara Ambrosini, Eugenia Trinchinetti y Emma Knobl. Con 6 puntos quedaron 1° de la Pro League"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs China (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/",
+       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 3-0 a China con goles de María José Granatto, Sofía Cairó y Máxima Duportal. Con 9 puntos (3 de 3) siguen con puntaje ideal"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Leonas vs Gran Bretaña (domingo 13/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-vencieron-a-gran-bretana-y-ganaron-los-cuatro-partidos-de-la-primera-ventana-de-la-pro-nid13122026/",
+       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-vencieron-a-gran-bretana-y-ganaron-los-cuatro-partidos-de-la-primera-ventana-de-la-pro-nid13122026/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganaron 1-0 a Gran Bretaña con gol de Zoe Díaz. Ganaron los 4 partidos de la ventana y suman 12 puntos. La próxima ventana es en febrero en Rosario vs India y Alemania"
+      }
+     ]
+    }
+   ],
+   "id": "ec25c9c75c41",
+   "version": "d31a425698",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-14"
+  },
   {
    "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
    "deporte": "ATLETISMO",
@@ -1509,23 +1788,805 @@
        "t": " (Nueva página de resultados para revisar todo y actualizar)"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "SELECCIÓN ARGENTINA JUVENIL FEMENINA"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@almaconchiglia"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@chiaritalbot"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sofía Vdovitchenko"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@delfi_suarez.a"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@sofi.gabetta_arg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@eluuescalantee"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "SELECCIÓN ARGENTINA JUVENIL MASCULINA"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@piero.mundial_sudafrica"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@_mate.barrera"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@juancabello_arg"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@tizi_ben_navarre"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@valentingaaarcia"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "@spezzinidamianagustin"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "¡RÉCORD ARGENTINO EN EL SERC:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Federico Raczkowski (@fede.racz), Ornella London (@ornellalondon), Ana Paula Alves (@anialvess) y Ayrton Polese Romero (@ayrtonpr) finalizaron 7º con el récord argentino con un puntaje de 320.10"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "¡RÉCORD ARGENTINO JUVENIL EN EL SERC:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mateo Barrera @_mate.barrera, Juan Cabello @juancabello_arg, Delfina Suarez @delfi_suarez.a y Sofia Vdovitchenko fueron 9º con un puntaje de 227.70 y récord argentino"
+      }
+     ]
+    }
+   ],
+   "id": "7749c05218ce",
+   "version": "5f5867b992",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13"
+  },
+  {
+   "titulo": "MÁSTERS - OUTDOOR",
+   "deporte": "MÁSTERS",
+   "evento": "OUTDOOR",
+   "fechas": null,
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "DORADAS (8):"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH SPRINT RELAY:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ALIBORTON/ CORONEL/BOIXADER"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH SPRINT:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "CORONEL CAMILA. A1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "LEÓN RUIZ SANTIAGO. A1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ALIBORTON MARIELA"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2 K:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ALIBORTON MARIELA"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH FLAGS:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ALIBORTON"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "OCEAN RELAY:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "HORACIO /NAVARRO /CORONEL 90-109"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOARD RELAY:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOIXADER/HERNANDEZ/HORACIO 90-109"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "PLATEADAS (10):"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH SPRINT 3X70:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BENEGAS/HORACIO/TEVEZ"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "LUCIANO/HENRRIQUEZ/NAVARRO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "OCEANMAN 35-39:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "MATÍAS TOMBAZZI"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2K ARENA:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "GIULIANA LUCIANO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH SPRINT:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "JUAN J. ORLANDO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "EMANUEL MENGO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "WOMEN SURF RACE:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOEZIO-HERNÁNDEZ-HORACIO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "NADAR SURF:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "DEMARCHI MIGUEL"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH FLAG:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "FRANCO VERGARA"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "CORONEL CAMILA"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BRONCE (10):"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH SPRINT 3X70:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "MAGUI BOIXADER"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2K ARENA:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH SPRINT RELAY:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "CARDONA/ MENGO/ LEÓN"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOAR RELAY:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ALIBORTON/ LUCIANO/ ROSAS"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "SURF RACE:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "CARDONA/ SANZ/ PERINI"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BEACH FLAG:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "MAURO ACCORONI"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "RESCUE BOAR:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "LEON RUIZ SANTIAGO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "GIULIANA LUCIANO CORONEL CAMILA A1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ZACAUTEGY/CARACOCHE C1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "SWIM RACE:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "GIULIANA LUCIANO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "MATÍAS TOMBAZZ"
+      }
+     ]
+    }
+   ],
+   "id": "727c69df3414",
+   "version": "3272398376",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "MÁSTERS - INDOOR",
+   "deporte": "MÁSTERS",
+   "evento": "INDOOR",
+   "fechas": null,
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "DORADAS:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "4X50 OBSTACULOS:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOEZIO/CORONEL/HENRRIQUEZ/LUCIANO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "4X25 ARRASTRE:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOEZIO/CORONEL/HENRRIQUEZ/LUCIANO"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "LANZAMIENTO DE SOGA:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ALIBORTON/ GOMEZ"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "PLATEADAS:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "LANZAMIENTO DE SOGA:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ORLANDO / DEMARCHI"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "4X50 OBSTACULOS:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "MENDEZ,/TOMBAZI/ ACORONI/ MENGO"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BRONCE:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "LANZAMIENTO DE SOGA:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "BOIXADER/BENEGAS"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "ACUÑA/DANEI"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "4X25 ARRASTRE DE MANIQUI:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "CARDONA/ACCORONI/TOMBAZZI/ MÉNDEZ"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "100MTS SOCORRISTA FEMENINO:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "-LUCIANO GIULIANA"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "-ALIBORTON MARIELA"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "8466d36a",
-    "7c956fdf"
+    "7c956fdf",
+    "5a0683db",
+    "11d49a4c"
    ],
-   "id": "7749c05218ce",
-   "version": "a6c073a910",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-13"
+   "id": "1865fcc6a61f",
+   "version": "ad7d690f1f",
+   "publicado_en_doc": false
   },
   {
    "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
    "deporte": "BASEBALL5",
    "evento": "COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1600,35 +2661,6 @@
      "partes": [
       {
        "t": "Perdió 2-1 con Kenia"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Francia (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/standings",
-       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/standings"
-      },
-      {
-       "t": " (Posiciones)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Falta el resultado vs Francia"
       }
      ]
     },
@@ -1723,7 +2755,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan el resultado vs Francia y el puesto final"
+       "t": "En el partido por el puesto 15/16 Argentina perdió vs Estados Unidos por 2-0 y finalizó en el puesto 16 en el debut mundialista de Argentina."
       }
      ]
     },
@@ -1755,10 +2787,12 @@
     }
    ],
    "refs_panel": [
-    "de6eeb9d"
+    "de6eeb9d",
+    "403efa67",
+    "5d163859"
    ],
    "id": "b7eae01cc930",
-   "version": "00b2d2aa09",
+   "version": "ea2e12024f",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13"
   },
@@ -1767,7 +2801,7 @@
    "deporte": "BEACH TENIS",
    "evento": "MUNDIAL EN BRASILIA, BRASIL",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1851,7 +2885,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos de final vs Italia (viernes 11/12)",
+       "t": "4tos de final y clasificación",
        "b": true
       }
      ]
@@ -1860,63 +2894,27 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta el resultado de los 4tos y el puesto final"
+       "t": "Derrota en 4tos por 2-0 vs Italia. Luego en los cruces del 5º al 8º perdieron 2-0 vs Venezuela y finalmente derrota 2-0 vs Portugal en el partido por el 7º/8º puesto."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina finalizó en el 8º puesto del Mundial"
       }
      ]
     }
    ],
    "refs_panel": [
     "bb0dbb6d",
-    "98ae66e0"
+    "98ae66e0",
+    "2ed61c38",
+    "71181da6"
    ],
    "id": "41737440771b",
-   "version": "d2f079b729",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-13"
-  },
-  {
-   "titulo": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
-   "deporte": "",
-   "evento": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://deportesalternativos.com/tona26",
-       "href": "https://deportesalternativos.com/tona26"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se hace en Colón (provincia de Buenos Aires), junto con el Simposio Internacional de Deportes Alternativos. Participan Argentina, España y Uruguay"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Terminó el domingo 13/12. Faltan los resultados de los argentinos"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "203e80b2"
-   ],
-   "id": "fd2d0c4be2fa",
-   "version": "5628e38a80",
+   "version": "22f97bd0ec",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13"
   },
@@ -1925,7 +2923,7 @@
    "deporte": "DODGEBALL",
    "evento": "CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1978,86 +2976,6 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se sortearon los grupos:"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "FOAM",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Argentina estará con Canadá, Colombia, España, India y Pakistán"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: con Estados Unidos, México, Austria, China Taipéi e Irlanda"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mixto: con Canadá, Austria, España, Singapur y Burkina Faso"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "CLOTH",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: con Francia, Suecia, Gales, Venezuela y Sudáfrica"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: con Italia, Estados Unidos, México, España y Sudáfrica"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mixto: con Estados Unidos, Canadá, Escocia y Alemania"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
      "tipo": "link",
      "partes": [
       {
@@ -2078,12 +2996,127 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Foam Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan los resultados de los equipos argentinos"
+       "t": "Argentina fue 2º en su grupo con récord de 4-1, en 8vos le ganó a Italia por 7-5 y perdió en 4tos vs Hong Kong por 14-3. Luego le ganó a Nueva Zelanda por 10-2 en el partido por el 7º puesto"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Foam Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina fue 4ª en su grupo con récord de 1-2-2. En 8vos perdió vs Singapúr por 7-5 y luego le ganó a Hong Kong por 6-5 en el partido por el 9º puesto"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Foam Mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina le ganó a Colombia por 6-4 en el partido por el puesto 13"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Cloth Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina fue 4º en su grupo con récord de 2-3 y después le ganó a Bélgica por 17-15 en el partido por el puesto 21º"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Cloth Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina fue 4º en su grupo con récord de 2-3, después perdieron en 8vos vs Austria por 32-0 y después le ganaron a Hungría por 14-12 en el partido por el puesto 13º"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Cloth Mixto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina fue 3º en su grupo con récord 1-1-2, después perdieron en 8vos vs Inglaterra por 28-6 y después le ganaron a Escocia por 17-15 en el partido por el puesto 15º"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "texto",
@@ -2101,10 +3134,12 @@
    "refs_panel": [
     "d7e8d0e5",
     "7d1b4711",
-    "c41fd507"
+    "c41fd507",
+    "4587247d",
+    "b49a8fd6"
    ],
    "id": "066c3036061d",
-   "version": "27ffa8042c",
+   "version": "0d1ea3518d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13"
   },
@@ -2528,19 +3563,264 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/",
+       "href": "https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Terminó el sábado 12/12. Faltan los resultados del resto de los argentinos"
+       "t": "Argentina clasificó a los Juegos Panamericanos de Lima 2027 en 10 categorias:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Frontenis Masculino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Frontenis Femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Frontball Masculino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Frontball Femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Paleta Goma 30 metros Masculino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Paleta Goma 30 metros Femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Paleta Frontón Masculino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Paleta Frontón Femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Goma Trinquete Masculino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "- Goma Trinquete Femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontenis Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En la final vs México"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontenis Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Terminaron en el 5º puesto al ganarle a Venezuela por 15-10 y 15-7"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Paleta Goma 30 metros Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En la final vs México"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Paleta Goma 30 metros Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " al ganarle a Chile por 15-13 y 15-11"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontball Masculino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " al ganarle a Brasil por 10-7, 1-10 y 5-4"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Frontball Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Finalizó 4º al perder por el bronce vs Uruguay por 2-10, 10-4 y 5-0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados de las finales de Frontenis Masculino y Paleta Goma 30 metros Masculino vs México, y de Paleta Frontón y Goma Trinquete"
       }
      ]
     }
    ],
    "refs_panel": [
-    "778b1f3f"
+    "778b1f3f",
+    "02f22b94",
+    "c554f765"
    ],
    "id": "26199b37b342",
-   "version": "5e033063a2",
+   "version": "0c57e2b95e",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12"
   },
@@ -2656,10 +3936,10 @@
    "terminado_desde": "2026-12-12"
   },
   {
-   "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN ARGENTINA (8 al 13 de diciembre)",
-   "deporte": "HOCKEY",
-   "evento": "FIH PRO LEAGUE 2026-27: VENTANA EN ARGENTINA",
-   "fechas": "8 al 13 de diciembre",
+   "titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY (6 al 15 de diciembre)",
+   "deporte": "BÁDMINTON",
+   "evento": "XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
+   "fechas": "6 al 15 de diciembre",
    "etiqueta": "en_curso",
    "seccion": "resultados",
    "ya_publicado": false,
@@ -2668,63 +3948,11 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.hockey.org.au/news/kookaburras-and-hockeyroos-discover-2026-27-fih-pro-league-venues-and-dates",
-       "href": "https://www.hockey.org.au/news/kookaburras-and-hockeyroos-discover-2026-27-fih-pro-league-venues-and-dates"
+       "t": "https://www.tournamentsoftware.com/sport/draws.aspx?id=4c2e9299-9d9b-487d-a864-6d5b15914456",
+       "href": "https://www.tournamentsoftware.com/sport/draws.aspx?id=4c2e9299-9d9b-487d-a864-6d5b15914456"
       },
       {
-       "t": " (Calendario)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Las Leonas juegan vs China y los Leones vs Gran Bretaña y Francia"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015",
-       "href": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015"
-      },
-      {
-       "t": " (Sede y horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sede: Estadio Provincial Soledad García, en el Polo Deportivo Kempes de Córdoba. Entradas solo por Ticketek"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Jueves 10/12: Leones vs Gran Bretaña a las 19hs y Leonas vs Gran Bretaña a las 21:30hs"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sábado 12/12: Leones vs Francia a las 19hs y Leonas vs China a las 21:30hs"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Domingo 13/12: Leones vs Gran Bretaña a las 19hs y Leonas vs Gran Bretaña a las 21:30hs"
+       "t": " (Resultados)"
       }
      ]
     },
@@ -2732,210 +3960,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leones vs Francia (miércoles 9/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://canalshowsport.com.ar/los-leones-debutaron-en-cordoba-con-un-triunfo-ante-francia-por-la-pro-league/",
-       "href": "https://canalshowsport.com.ar/los-leones-debutaron-en-cordoba-con-un-triunfo-ante-francia-por-la-pro-league/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Empataron 0-0 con Francia y ganaron 2-1 en los shootouts (convirtieron Maico Casella y Nicolás Keenan), con el punto bonus"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs China (miércoles 9/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820",
-       "href": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 1-0 a China con gol de Valentina Raposo de córner corto en el 2° cuarto"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Gran Bretaña (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/",
-       "href": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 3-2 a Gran Bretaña con goles de Tomás Domene (de penal), Nicolás Della Torre y Bautista Capurro. Con 5 puntos quedaron 1° de la Pro League"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Francia (sábado 12/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/",
-       "href": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 3-1 a Francia con goles de Tomás Domene (2) e Ignacio Ibarra. Suman 8 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Gran Bretaña (domingo 13/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192",
-       "href": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Empataron 2-2 con Gran Bretaña (los 2 goles de Tomás Domene, uno de penal) y perdieron 5-4 en los shootouts"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs Gran Bretaña (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46",
-       "href": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 4-1 a Gran Bretaña con goles de Juana Castellaro, Chiara Ambrosini, Eugenia Trinchinetti y Emma Knobl. Con 6 puntos quedaron 1° de la Pro League"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs China (sábado 12/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/",
-       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 3-0 a China con goles de María José Granatto, Sofía Cairó y Máxima Duportal. Con 9 puntos (3 de 3) siguen con puntaje ideal"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs Gran Bretaña el domingo 13/12 a las 21:30hs",
+       "t": "Singles Masculino Adulto",
        "b": true
       }
      ]
@@ -2944,17 +3969,185 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: ESPN 2 y Disney+ (partidos de las Leonas) "
-      },
+       "t": "Santiago Otero está en Semifinal vs Sousa (BRA) - Lunes 12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
       {
-       "t": "https://es-us.noticias.yahoo.com/deportes/partidos-leonas-cu%C3%A1ndo-juegan-pro-182052307.html",
-       "href": "https://es-us.noticias.yahoo.com/deportes/partidos-leonas-cu%C3%A1ndo-juegan-pro-182052307.html"
+       "t": "Nicolas Oliva perdió en 4tos vs De Melo (BRA) por 2-1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Motto perdió en 4tos vs Sousa (BRA) por 2-1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquin Scarfi perdió en 16vos vs Sousa (BRA) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Liotini perdió en 16vos vs Da Silva (BRA) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Soto perdió en 16vos vs Ortiz (PAR) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles Femenino Adulto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Milena Oliva perdió en 4tos vs Junco (PER) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ailen Oliva perdió en 8vos vs Carozzi (PER) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Iona Gualdi perdió en 8vos vs Da Cruz (BRA) por 2-1"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Masculino Adulto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Otero y Nicolas Oliva estarán en semis vs Durand/Subauste (PER) - Lunes 12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Joaquin Scarfi y Franco Motto perdieron en 4tos vs Silva/Fonseca (BRA) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Liotini y Agustin Street perdieron en 8vos vs Rotela/Acha (PAR) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Femenino Adulto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Iona Gualdi y Ailen Oliva perdieron en 4tos vs Junco/Miyahira (PER) por 2-0"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dobles Mixto Adulto",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Santiago Otero y Iona Gualdi estarán en semis vs De Souza/De Souza (BRA) - Lunes 12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolas Oliva y Ailen Oliva perdieron en 4tos vs Guevara/Miyahira (PER) por 2-1"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Motto y Milena Oliva perdieron en 8vos vs Durand/Munar (PER) por 2-0"
       }
      ]
     }
    ],
-   "id": "61326fe2ad0f",
-   "version": "7a1c5b8ee6",
+   "refs_panel": [
+    "e5e80ecd",
+    "715845d1"
+   ],
+   "id": "ac8a03f9999c",
+   "version": "b6ac2e36f3",
    "publicado_en_doc": false
   },
   {
@@ -4220,6 +5413,31 @@
    ],
    "id": "1aa5db5b91c3",
    "version": "8c64f6bb17",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "STAND UP PADDLE - MUNDIAL EN CALIFORNIA, ESTADOS UNIDOS (5 al 11 de abril de 2027)",
+   "deporte": "STAND UP PADDLE",
+   "evento": "MUNDIAL EN CALIFORNIA, ESTADOS UNIDOS",
+   "fechas": "5 al 11 de abril de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los top 3 de América por género en SUP Surfing y en SUP Racing clasificarán a los Juegos Panamericanos de Lima 2027"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "edb250cd"
+   ],
+   "id": "39138df1f99c",
+   "version": "fe14d9c229",
    "publicado_en_doc": false
   },
   {

@@ -2,6 +2,71 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Lola Montenegro viajó a Italia convocada por la CAP y el ENARD para representar a la Argentina",
+   "evento_id": "n:698df8340f76",
+   "marcado_en": "2026-12-14T13:27:33.385+00:00"
+  },
+  {
+   "titulo": "Recorrió toda la Argentina en aguas abiertas: así completó las 23 provincias el nadador récord de Cosquín",
+   "evento_id": "n:101ebb097ccc",
+   "marcado_en": "2026-12-14T13:26:11.116+00:00"
+  },
+  {
+   "titulo": "Los Gladiadores se preparan para el Mundial de handball 2027: los 23 convocados y el camino de Argentina",
+   "evento_id": "n:e21f5ab817f3",
+   "marcado_en": "2026-12-14T13:26:02.939+00:00"
+  },
+  {
+   "titulo": "Quién es la leyenda del boxeo femenino en Argentina que entrará al Salón de la Fama",
+   "evento_id": "n:b6e9c4cc8e8f",
+   "marcado_en": "2026-12-14T13:26:00.408+00:00"
+  },
+  {
+   "titulo": "Histórico reconocimiento para el boxeo argentino: Maravilla Martínez y Tuti Bopp fueron elegidos para integrar el Salón de la Fama",
+   "evento_id": "n:9b9a1ef91bd1",
+   "marcado_en": "2026-12-14T13:26:00.217+00:00"
+  },
+  {
+   "titulo": "Maravilla Martinez y Tuti Bopp ingresarán al Salón de la Fama del Boxeo: ella será la primera mujer argentina en conseguirlo.",
+   "evento_id": "n:23fa2c4e583c",
+   "marcado_en": "2026-12-14T13:26:00.02+00:00"
+  },
+  {
+   "titulo": "El boxeo argentino hace historia: Maravilla Martínez y Tuti Bopp fueron elegidos para entrar al Salón de la Fama",
+   "evento_id": "n:6c0917571a29",
+   "marcado_en": "2026-12-14T13:25:59.836+00:00"
+  },
+  {
+   "titulo": "Se retira Christian Ledesma: todos los títulos que consiguió en el automovilismo argentino",
+   "evento_id": "n:c8b8b7ae1d84",
+   "marcado_en": "2026-12-14T13:25:57.87+00:00"
+  },
+  {
+   "titulo": "Vicky Sauze anunció su retiro de Las Leonas: Me voy vacía y completa a la vez",
+   "evento_id": "n:03a0429149a0",
+   "marcado_en": "2026-12-14T13:25:52.388+00:00"
+  },
+  {
+   "titulo": "Vicky Sauze anunció su retiro de Las Leonas: la historia de una tucumana que llegó a la cima del mundo",
+   "evento_id": "n:8068ceae6c7a",
+   "marcado_en": "2026-12-14T13:25:52.162+00:00"
+  },
+  {
+   "titulo": "\"Infinito, inexplicable\": a pura emoción, la tucumana Vicky Sauze se retira de Las Leonas",
+   "evento_id": "n:6be9c96e187f",
+   "marcado_en": "2026-12-14T13:25:51.971+00:00"
+  },
+  {
+   "titulo": "Olivia Conesa logró la plata en Ecuador con un nuevo récord nacional en la posta argentina",
+   "evento_id": "n:dff39b2b6fd8",
+   "marcado_en": "2026-12-14T13:25:49.699+00:00"
+  },
+  {
+   "titulo": "Olivia Conesa se quedó con el oro de los 200 metros y estableció un nuevo récord argentino",
+   "evento_id": "n:b6ca1d2170e3",
+   "marcado_en": "2026-12-14T13:25:49.143+00:00"
+  },
+  {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
    "evento_id": "8324cfaaf2da",
    "marcado_en": "2026-12-13T01:21:49.66+00:00"

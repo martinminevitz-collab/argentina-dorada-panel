@@ -326,6 +326,18 @@
    "creado_en": "2026-11-23T15:51:30.297866+00:00"
   },
   {
+   "ref": "203e80b2",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "MULTIDEPORTIVO",
+   "titulo": "TONA 26",
+   "fechas": null,
+   "lugar": "Colon, Bs As",
+   "detalle": "¡FALTAN 2️⃣2️⃣ DÍAS PARA EL *TONA26*!\n\n‼️Los días *12 y 13 de diciembre, en *COLÓN* (Provincia de *BUENOS AIRES*), se desarrollará el *SIMPOSIO INTERNACIONAL* y los *TONA26* Torneos Nacionales de Deportes Alternativos 🇦🇷🇪🇸🇺🇾",
+   "link": "https://deportesalternativos.com/tona26",
+   "creado_en": "2026-11-23T15:53:40.209076+00:00"
+  },
+  {
    "ref": "e5b34f6a",
    "seccion": "resultados",
    "estado": "en_curso",
@@ -745,30 +757,6 @@
    "detalle": "Michelle Di Cicco @diciccomichelle compitió en ambos torneos lograron mejorar sus marcas de la temporada\n\n**Tallinn Trophy – Estonia**\n• Programa corto: 33.ª – 20,34 puntos (mejor marca de la temporada)\n• Programa libre: 33.ª – 41,51 puntos\n• Clasificación general: 33.ª – 61,85 puntos\n\n**Golden Spin of Zagreb – Croacia**\n• Programa corto: 29.ª – 16,39 puntos\n• Programa libre: 27.ª – 49,29 puntos (mejor marca de la temporada)\n• Clasificación general: 27.ª – 65,68 puntos (mejor marca de la temporada)\n\nEntre ambas competencias logró mejorar 7,78 puntos en el programa libre!\n\nSu proximo objetivo son los Juegos Mundiales Universitarios de Invierno en China en enero.",
    "link": null,
    "creado_en": "2026-12-11T23:46:33.07328+00:00"
-  },
-  {
-   "ref": "715845d1",
-   "seccion": "resultados",
-   "estado": "en_curso",
-   "deporte": "Bádminton",
-   "titulo": "XXI TORNEO SUDAMERICANO ADULTO & XXII TORNEO SUDAMERICANO JUVENIL",
-   "fechas": "06 al 15/12",
-   "lugar": "Asunción, Paraguay",
-   "detalle": "**Singles Masculino Adulto**\nSantiago Otero está en Semifinal vs Sousa (BRA) - Lunes 12\nNicolas Oliva perdió en 4tos vs De Melo (BRA) por 2-1\nFranco Motto perdió en 4tos vs Sousa (BRA) por 2-1\nJoaquin Scarfi perdió en 16vos vs Sousa (BRA) por 2-0\nSantiago Liotini perdió en 16vos vs Da Silva (BRA) por 2-0\nSantiago Soto perdió en 16vos vs Ortiz (PAR) por 2-0\n\n**Singles Femenino Adulto**\nMilena Oliva perdió en 4tos vs Junco (PER) por 2-0\nAilen Oliva perdió en 8vos vs Carozzi (PER) por 2-0\nIona Gualdi perdió en 8vos vs Da Cruz (BRA) por 2-1\n\n**Dobles Masculino Adulto**\nSantiago Otero y Nicolas Oliva estarán en semis vs Durand/Subauste (PER) - Lunes 12\nJoaquin Scarfi y Franco Motto perdieron en 4tos vs Silva/Fonseca (BRA) por 2-0\nSantiago Liotini y Agustin Street perdieron en 8vos vs Rotela/Acha (PAR) por 2-0\n\n**Dobles Femenino Adulto**\nIona Gualdi y Ailen Oliva perdieron en 4tos vs Junco/Miyahira (PER) por 2-0\n\n**Dobles Mixto Adulto**\nSantiago Otero y Iona Gualdi estarán en semis vs De Souza/De Souza (BRA) - Lunes 12\nNicolas Oliva y Ailen Oliva perdieron en 4tos vs Guevara/Miyahira (PER) por 2-1\nFranco Motto y Milena Oliva perdieron en 8vos vs Durand/Munar (PER) por 2-0",
-   "link": null,
-   "creado_en": "2026-12-14T01:13:56.63796+00:00"
-  },
-  {
-   "ref": "edb250cd",
-   "seccion": "agenda",
-   "estado": "agenda",
-   "deporte": "Sup paddleboarding",
-   "titulo": "Mundial",
-   "fechas": "05 al 11/04/2027",
-   "lugar": "California, Estados Unidos",
-   "detalle": "Los top 3 de América por genero en SUP Surfing y en SUP Racing clasificarán a los Juegos Panamericanos de Lima 2027",
-   "link": null,
-   "creado_en": "2026-12-14T01:33:38.091981+00:00"
   }
  ]
 }
