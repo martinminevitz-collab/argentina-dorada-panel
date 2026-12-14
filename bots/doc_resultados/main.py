@@ -279,8 +279,11 @@ def leer_doc(html):
         # tipo "DEPORTE - EVENTO EN CIUDAD, PAÍS (fechas)" después de un renglón vacío
         reales = [x for x in partes if x["t"].strip()]
         letras = re.sub(r"\([^)]*\)|[^A-Za-zÁÉÍÓÚÑáéíóúñ]", "", texto)
+        # además tiene que parecer un evento de verdad: con sede ("EN …") o fechas entre paréntesis.
+        # Así un subtítulo en mayúsculas dentro de un evento ("MÁSTERS - INDOOR") no se corta como evento nuevo (14/12)
         sin_formato = (len(texto) > 15 and " - " in texto[:45] and not texto.lower().startswith("http") and letras
-                       and sum(c.isupper() for c in letras) / len(letras) > 0.85 and ultimo_vacio)
+                       and sum(c.isupper() for c in letras) / len(letras) > 0.85 and ultimo_vacio
+                       and (re.search(r"\sEN\s", texto.split(" - ", 1)[1].upper()) or "(" in texto))
         ultimo_vacio = not texto
         if ((reales and reales[0].get("c") == "rojo" and reales[0].get("b")) or sin_formato) and texto.upper() != "AGENDA QUE VIENE" \
                 and not texto.lower().startswith("última actualización"):
