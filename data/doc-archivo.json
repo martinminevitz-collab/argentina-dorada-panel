@@ -188,7 +188,7 @@
    "version": "27ffa8042c",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "0f81e02bc706": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
@@ -256,53 +256,6 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
    "visto": "2026-12-13"
-  },
-  "13756cd98568": {
-   "titulo": "BMX STREET - RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
-   "deporte": "BMX STREET",
-   "evento": "RED BULL RODANDO EN PARQUE SARMIENTO, BUENOS AIRES",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5",
-       "href": "https://www.instagram.com/p/DgOIRlOlUHx/?img_index=5"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Primero hay una bicicleteada de 7,5km por la ciudad y después la competencia de 14 a 18hs en el parque. Dani Dhers y Gaby Chaves hacen exhibición"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se hizo el sábado 6/12. Faltan los resultados de los argentinos"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "07f7a78c"
-   ],
-   "id": "13756cd98568",
-   "version": "2705cf9527",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-08",
-   "visto": "2026-12-08"
   },
   "18966b3a208e": {
    "titulo": "ESGRIMA - GRAND PRIX DE SABLE EN ORLEANS, FRANCIA",
@@ -823,7 +776,7 @@
    "version": "5e033063a2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
@@ -1279,7 +1232,7 @@
    "id": "29f0b33f9c60",
    "version": "2c49086bd2",
    "publicado_en_doc": false,
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "41737440771b": {
    "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
@@ -1392,7 +1345,7 @@
    "version": "d2f079b729",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "42f3e9688119": {
    "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
@@ -1877,93 +1830,6 @@
    "terminado_desde": "2026-12-08",
    "visto": "2026-12-09"
   },
-  "552ebfde46a3": {
-   "titulo": "JUDO - GRAND SLAM DE TOKIO, JAPÓN",
-   "deporte": "JUDO",
-   "evento": "GRAND SLAM DE TOKIO, JAPÓN",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://ijf.org/events/gs_jpn2026",
-       "href": "https://ijf.org/events/gs_jpn2026"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Karim Adarvez en -73kg e Iván Ferreyra en -81kg"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo",
-       "href": "https://eju.net/news/10649/demetrashvili-goes-furthest-for-europe-on-day-one-in-tokyo"
-      },
-      {
-       "t": " (Día 1)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El sábado 5/12 no compitieron argentinos: -73kg y -81kg se disputan el domingo 6/12"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://ijf.org/judoka/51364",
-       "href": "https://ijf.org/judoka/51364"
-      },
-      {
-       "t": " (Karim Adarvez)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Karim Adarvez enfrentó a Illia Nazarenko (UKR) en -73kg (Creo)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan los resultados de Karim Adarvez e Iván Ferreyra del domingo 6/12 (en -73kg ganó Ryuga Tanaka (JPN) y en -81kg Yuhei Oino (JPN))"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "978192e2"
-   ],
-   "id": "552ebfde46a3",
-   "version": "5cb0583cc9",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
-  },
   "592163c371e5": {
    "titulo": "ATLETISMO - MARATÓN DE VALENCIA, ESPAÑA",
    "deporte": "ATLETISMO",
@@ -2018,142 +1884,6 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-07",
    "visto": "2026-12-09"
-  },
-  "5a857672acf5": {
-   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "COPA DEL MUNDO EN BEAVER CREEK, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027"
-      },
-      {
-       "t": " (FIS)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Nicolás Quintero en Slalom Gigante y Tiziano Gravier en Descenso, Super-G y Slalom Gigante"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/",
-       "href": "https://www.infobae.com/espana/agencias/2026/12/03/cancelado-el-descenso-masculino-de-beaver-creek/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El descenso del jueves 3/12 se canceló por las nevadas. Del viernes 4 al domingo 6/12 quedan otro descenso, un Super-G y un Slalom Gigante"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
-      },
-      {
-       "t": " (Resultados Super-G)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tiziano Gravier no figura en los resultados oficiales del descenso del viernes 4/12 ni del Super-G del sábado 5/12 (ganó Raphael Haaser, AUT)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Slalom Gigante (domingo 6/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.infobae.com/espana/agencias/2026/12/06/odermatt-gana-el-gigante-y-completa-un-fin-de-semana-de-ensueno-en-beaver-creek/",
-       "href": "https://www.infobae.com/espana/agencias/2026/12/06/odermatt-gana-el-gigante-y-completa-un-fin-de-semana-de-ensueno-en-beaver-creek/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero largó con el dorsal 62. Ganó Marco Odermatt (SUI), 2° Lucas Pinheiro Braathen (BRA) y 3° Loic Meillard (SUI)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131705",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131705"
-      },
-      {
-       "t": " (Resultados Slalom Gigante)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero hizo 1:19.15 en la primera bajada y no clasificó a la segunda (pasaron los 30 mejores)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Tiziano Gravier no figura en los resultados oficiales del Slalom Gigante"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "4329b034"
-   ],
-   "id": "5a857672acf5",
-   "version": "90c778ea5e",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-07",
-   "visto": "2026-12-08"
   },
   "61326fe2ad0f": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN ARGENTINA (8 al 13 de diciembre)",
@@ -2456,7 +2186,7 @@
    "id": "61326fe2ad0f",
    "version": "7a1c5b8ee6",
    "publicado_en_doc": false,
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "7749c05218ce": {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
@@ -3212,7 +2942,7 @@
    "version": "a6c073a910",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "80d2e8d9badb": {
    "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
@@ -3502,7 +3232,7 @@
    "version": "b82c78bb5b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "8324cfaaf2da": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
@@ -4987,7 +4717,7 @@
    "version": "39ae210c88",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "aede30d42142": {
    "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL",
@@ -5092,7 +4822,7 @@
    "version": "45c721442a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "af6e0389ce6c": {
    "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
@@ -6255,33 +5985,7 @@
    "version": "00b2d2aa09",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
-  },
-  "bf77771022ad": {
-   "titulo": "TENIS DE MESA - ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES (5 al 8 de diciembre)",
-   "deporte": "TENIS DE MESA",
-   "evento": "ABIERTO DE LA REPÚBLICA EN EL CENARD, BUENOS AIRES",
-   "fechas": "5 al 8 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "También hay competencia en el Romero Brest"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "8cebb25d"
-   ],
-   "id": "bf77771022ad",
-   "version": "8399e6a799",
-   "publicado_en_doc": false,
-   "visto": "2026-12-08"
+   "visto": "2026-12-14"
   },
   "c471c37fbe7a": {
    "titulo": "LUCHA - CAMPEONATO SUDAMERICANO EN MACAÉ, BRASIL",
@@ -6793,7 +6497,7 @@
    "version": "4a4bab06ba",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "ccf51a09eabf": {
    "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
@@ -7020,7 +6724,7 @@
    "id": "ccf51a09eabf",
    "version": "9b7c0bd4a9",
    "publicado_en_doc": false,
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   },
   "d7a34971c3d9": {
    "titulo": "SKATEBOARDING - STU PRO TOUR EN RÍO DE JANEIRO, BRASIL",
@@ -8254,7 +7958,7 @@
    "version": "5628e38a80",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-13"
+   "visto": "2026-12-14"
   }
  }
 }
