@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
+   "evento_id": "80d2e8d9badb",
+   "marcado_en": "2026-12-14T19:05:21.589+00:00"
+  },
+  {
    "titulo": "Lola Montenegro viajó a Italia convocada por la CAP y el ENARD para representar a la Argentina",
    "evento_id": "n:698df8340f76",
    "marcado_en": "2026-12-14T13:27:33.385+00:00"

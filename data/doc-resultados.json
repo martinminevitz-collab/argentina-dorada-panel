@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-14T11:07-03:00",
+ "leido": "2026-12-14T16:07-03:00",
  "actualizado_doc": "14/12/2026 11:40",
  "eventos": [
   {
@@ -1944,22 +1944,19 @@
        "t": "Mateo Barrera @_mate.barrera, Juan Cabello @juancabello_arg, Delfina Suarez @delfi_suarez.a y Sofia Vdovitchenko fueron 9º con un puntaje de 227.70 y récord argentino"
       }
      ]
-    }
-   ],
-   "id": "7749c05218ce",
-   "version": "5f5867b992",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-13"
-  },
-  {
-   "titulo": "MÁSTERS - OUTDOOR",
-   "deporte": "MÁSTERS",
-   "evento": "OUTDOOR",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "MÁSTERS - OUTDOOR",
+       "b": true
+      }
+     ]
+    },
     {
      "tipo": "texto",
      "partes": [
@@ -2381,21 +2378,19 @@
        "t": "MATÍAS TOMBAZZ"
       }
      ]
-    }
-   ],
-   "id": "727c69df3414",
-   "version": "3272398376",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "MÁSTERS - INDOOR",
-   "deporte": "MÁSTERS",
-   "evento": "INDOOR",
-   "fechas": null,
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "MÁSTERS - INDOOR",
+       "b": true
+      }
+     ]
+    },
     {
      "tipo": "texto",
      "partes": [
@@ -2577,9 +2572,10 @@
     "5a0683db",
     "11d49a4c"
    ],
-   "id": "1865fcc6a61f",
-   "version": "ad7d690f1f",
-   "publicado_en_doc": false
+   "id": "7749c05218ce",
+   "version": "f60881429e",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13"
   },
   {
    "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
