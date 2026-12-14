@@ -454,6 +454,36 @@
   PLANTILLAS["s-contador"] = { nombre: "Historia contador de marca", paginas: () => [pag("s-contador", { deporte: "Rugby 7s", nombre: "Nombre Apellido", que: "Récord argentino de tries en el Circuito Mundial", actual: "204", record: "230", unidad: "tries", poseedor: "Nombre Apellido", credito: "" })] };
   PLANTILLAS.contador = { nombre: "Contador de marca", paginas: () => [pag("contador", { deporte: "Rugby 7s", nombre: "Nombre Apellido", que: "Récord argentino de tries en el Circuito Mundial", actual: "204", record: "230", unidad: "tries", poseedor: "Nombre Apellido", credito: "" })] };
 
+  // ---------- Retiro de una deportista (página de carrusel + historia) ----------
+  // logros: una línea por logro; si dice oro/plata/bronce (o dorada/plateada) lleva el punto de ese color
+  // números: "valor · qué" por línea (máx. 3), ej. "312 · partidos"
+  TIPOS.retiro = { formato: "feed", nombre: "Retiro", campos: ["deporte",
+    { k: "alcance", label: "Encabezado", opciones: [["", "Se retira"], ["seleccion", "Se retira de la selección"]] },
+    { k: "nombre", label: "Nombre", ej: "Nombre Apellido" }, { k: "anios", label: "Años en la selección", ej: "2008 — 2026" },
+    { k: "numeros", label: "Números clave (valor · qué, uno por línea, máx. 3)", ej: "312 · partidos\n4 · Juegos Olímpicos", area: true },
+    { k: "logros", label: "Grandes logros con la selección (uno por línea)", ej: "Medalla de plata en Tokio 2020\nCampeona mundial 2010", area: true, filas: 5 },
+    { k: "frase", label: "Frase de despedida (opcional)", ej: "Gracias por tanto", area: true, filas: 2 }, "tam", "credito"] };
+  const metalDe = (l) => /\b(oro|dorad[ao]s?|campeona?s?)\b/i.test(l) ? "oro" : /\b(plata|platead[ao]s?|subcampeona?s?)\b/i.test(l) ? "plata" : /\bbronce\b/i.test(l) ? "bronce" : "";
+  DIBUJO.retiro = (p) => { const d = p.datos;
+    const nums = String(d.numeros || "").split("\n").map((l) => l.split(/\s*[·|\-–—:]\s+/)).filter((x) => x[0].trim()).slice(0, 3);
+    const logros = String(d.logros || "").split("\n").map((l) => l.replace(/^\s*[-•·]\s*/, "").trim()).filter(Boolean);
+    return `${foto(p, "g-rt-foto")}<div class="g-rt-degrade"></div>${logoAD()}
+      ${d.deporte ? `<span class="g-pill oro g-rt-dep">${esc(d.deporte)}</span>` : ""}
+      <div class="g-rt-cuerpo" data-fit>
+        <div class="g-rt-etq">${d.alcance === "seleccion" ? "Se retira de la selección" : "Se retira"}</div>
+        <h1 class="g-rt-nombre" data-fs="titulo" data-ancho>${esc(d.nombre)}</h1>
+        ${d.anios ? `<div class="g-rt-anios"><i></i>${esc(d.anios)}</div>` : ""}
+        ${nums.length ? `<div class="g-rt-nums n${nums.length}">${nums.map(([v, q]) => `<div><b>${esc(v)}</b><span>${esc(q || "")}</span></div>`).join("")}</div>` : ""}
+        ${logros.length ? `<ul class="g-rt-logros" data-fs="texto">${logros.map((l) => `<li class="${metalDe(l)}">${esc(l)}</li>`).join("")}</ul>` : ""}
+        ${d.frase ? `<blockquote class="g-rt-frase" data-fs="texto">${esc(d.frase)}</blockquote>` : ""}
+      </div>${credito(d, "g-rt-cred")}`; };
+  TIPOS["s-retiro"] = { ...TIPOS.retiro, formato: "story", nombre: "Historia retiro" };
+  DIBUJO["s-retiro"] = DIBUJO.retiro;
+  const EJ_RETIRO = { deporte: "Hockey", alcance: "", nombre: "Nombre Apellido", anios: "2008 — 2026", numeros: "312 · partidos\n4 · Juegos Olímpicos\n2 · Mundiales",
+    logros: "Medalla de plata en Tokio 2020\nCampeona del Mundo 2010\nOro en los Panamericanos Lima 2019\nBronce en Londres 2012", frase: "", credito: "" };
+  PLANTILLAS.retiro = { nombre: "Retiro", paginas: () => [pag("retiro", { ...EJ_RETIRO })] };
+  PLANTILLAS["s-retiro"] = { nombre: "Historia retiro", paginas: () => [pag("s-retiro", { ...EJ_RETIRO })] };
+
   // ---------- editor ----------
   let raiz = null;
   function dibujar(lista) {

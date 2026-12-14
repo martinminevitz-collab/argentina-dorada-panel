@@ -1368,3 +1368,33 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-s-posicion .g-spo-cajas { top: 1160px; height: 300px; }
 .g-s-posicion .g-spo-cajas.con-record { height: 250px; }
 .g-s-posicion .g-spo-record { top: 1440px; height: 90px; }
+
+/* v137: Retiro (feed 1080×1350 y historia 1080×1920 dentro de la zona segura de IG) */
+.g-rt-foto { left: 0; right: 0; top: 0; height: 760px; }
+.g-rt-degrade { position: absolute; left: 0; right: 0; top: 0; height: 780px; background: linear-gradient(to top, #0E1E33 0%, rgba(14, 30, 51, .65) 28%, rgba(14, 30, 51, 0) 58%); }
+.g-rt-dep { position: absolute; left: 60px; top: 60px; z-index: 2; }
+.g-rt-cuerpo { position: absolute; left: 60px; right: 60px; top: 560px; bottom: 100px; display: flex; flex-direction: column; justify-content: flex-end; gap: 22px; }
+.g-rt-etq { font: 400 46px/1 "Bebas Neue", sans-serif; letter-spacing: 5px; color: var(--celeste, #8EC3EE); text-transform: uppercase; }
+.g-rt-nombre { font: 400 150px/.9 "Bebas Neue", sans-serif; color: #fff; text-transform: uppercase; white-space: nowrap; margin: 0; }
+.g-rt-anios { display: flex; align-items: center; gap: 18px; font: 400 60px/1 "Bebas Neue", sans-serif; letter-spacing: 3px; color: var(--oro); }
+.g-rt-anios i { width: 70px; height: 4px; background: var(--oro); }
+.g-rt-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.g-rt-nums.n1 { grid-template-columns: 1fr; } .g-rt-nums.n2 { grid-template-columns: 1fr 1fr; }
+.g-rt-nums div { border: 2px solid rgba(212, 174, 92, .45); border-radius: 14px; padding: 14px 20px 16px; display: grid; gap: 4px; }
+.g-rt-nums b { font: 400 84px/.95 "Bebas Neue", sans-serif; color: #fff; }
+.g-rt-nums span { font-size: 26px; font-weight: 600; line-height: 1.2; color: #b9c6d6; }
+.g-rt-logros { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 12px; font-size: 34px; font-weight: 600; line-height: 1.25; color: #d5dde7; }
+.g-rt-logros li { position: relative; padding-left: 40px; }
+.g-rt-logros li::before { content: ""; position: absolute; left: 4px; top: .36em; width: 20px; height: 20px; border-radius: 50%; background: #2C4A6E; }
+.g-rt-logros li.oro::before { background: #D4AE5C; } .g-rt-logros li.plata::before { background: #C2CBD4; } .g-rt-logros li.bronce::before { background: #C9844A; }
+.g-rt-frase { margin: 6px 0 0; padding-left: 28px; border-left: 4px solid var(--oro); font-size: 36px; font-weight: 500; line-height: 1.3; color: #fff; }
+.g-rt-cred { left: 60px; bottom: 44px; font-size: 24px; color: rgba(255, 255, 255, .7); }
+/* historia: foto hasta 1000, todo lo que se lee entre 250 y 1620 */
+.g-s-retiro .g-rt-foto { height: 1040px; }
+.g-s-retiro .g-rt-degrade { height: 1060px; }
+.g-s-retiro .g-logo-ad { top: 262px; width: 110px; height: 110px; }
+.g-s-retiro .g-rt-dep { top: 290px; }
+.g-s-retiro .g-rt-cuerpo { top: 700px; bottom: 330px; gap: 26px; }
+.g-s-retiro .g-rt-nombre { font-size: 170px; }
+.g-s-retiro .g-rt-logros { font-size: 38px; }
+.g-s-retiro .g-rt-cred { bottom: 306px; top: auto; }
