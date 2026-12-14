@@ -2,6 +2,21 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL",
+   "evento_id": "aede30d42142",
+   "marcado_en": "2026-12-14T19:32:24.127+00:00"
+  },
+  {
+   "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
+   "evento_id": "41737440771b",
+   "marcado_en": "2026-12-14T19:25:43.577+00:00"
+  },
+  {
+   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
+   "evento_id": "97985d40049c",
+   "marcado_en": "2026-12-14T19:14:26.781+00:00"
+  },
+  {
    "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
    "evento_id": "80d2e8d9badb",
    "marcado_en": "2026-12-14T19:05:21.589+00:00"

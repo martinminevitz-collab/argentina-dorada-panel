@@ -648,6 +648,30 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-14T19:07:04.150768+00:00"
+  },
+  {
+   "ref": "b086d312",
+   "evento_id": "ac8a03f9999c",
+   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY (6 al 15 de diciembre)",
+   "tipo": "dato",
+   "texto": "Santiago Otero le ganó en la semifinal a Sousa (BRA) por 21-11, 15-21 y 22-20. Estará el martes en la final\nNicolas Oliva y Santiago Otero le ganaron en la semifinal a Durand/Subauste (PER) por 21-17 y 21-17. Estarán el martes en la final\nSantiago Otero y Iona Gualdi perdieron en la semifinal vs De Souza/De Souza (BRA) por 21-16 y 21-11 y lograron la medalla de **BRONCE**",
+   "creado_en": "2026-12-14T19:18:02.808407+00:00"
+  },
+  {
+   "ref": "66bb2285",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "El frontenis masculino perdió vs México en la final por 15-4 y 15-9 y lograron la medalla **PLATEADA**\nEn Paleta Goma 30 metros Masculino perdió vs México por 15-9 y 15-8 y lograron la medalla **PLATEADA**",
+   "creado_en": "2026-12-14T19:24:12.628545+00:00"
+  },
+  {
+   "ref": "d3679d43",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T19:24:17.716723+00:00"
   }
  ],
  "noticias": [
