@@ -196,7 +196,9 @@ const SINONIMO = { "flag football": "flag fútbol", "basquetbol": "básquet", "b
   "rugby 7's": "rugby 7s", "rugby7": "rugby 7s", "rugby 7 s": "rugby 7s", "seven de rugby": "rugby 7s",
   "natacion adaptada": "para natación", "esqui alpino": "esquí alpino", "esqui cross country": "esquí cross country", "softbol": "sóftbol",
   "flag futbol": "flag fútbol", "futbol de talla baja": "fútbol talla baja", "futbol talla baja": "fútbol talla baja", "ecuestre": "equitación", "para ecuestre": "para equitación",
-  "beach volley": "beach vóley", "voley de playa": "beach vóley", "basquet 3 x 3": "básquet 3x3" };
+  "beach volley": "beach vóley", "voley de playa": "beach vóley", "basquet 3 x 3": "básquet 3x3",
+  // repetidos en la web (13/12)
+  "pentatlon": "pentatlón moderno", "pentatlon moderno": "pentatlón moderno", "yachting": "vela", "hockey 5": "hockey 5s", "hockey5": "hockey 5s", "hockey 5's": "hockey 5s", "hockey5s": "hockey 5s" };
 function nombreDeporte(d) {
   let t = conTilde(String(d || "").trim().replace(/\s+/g, " ")).toLowerCase();
   t = SINONIMO[sinTildes(t)] || t;
