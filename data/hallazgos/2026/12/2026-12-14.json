@@ -1,5 +1,33 @@
 [
  {
+  "id": "3b74ebec011b",
+  "titulo": "Las Leonas vencieron a Gran Bretaña en Córdoba, cerraron invictas la Pro League y despidieron a dos referentes",
+  "resumen": "Las Leonas vencieron a Gran Bretaña en Córdoba, cerraron invictas la Pro League y despidieron a dos referentes Los Andes",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMndzdjloSTlHUkViU0xiMERJQm0zdmFCTExnYWNJaWphTm5JeGhnNmdKUEdEd09XdjFBYUJXejBWVVlud3h2eXdzcW5rUzRPUUMza2d4NkZBcHEtaHloR2dPVFVvMHVmWmtWbUF6Xzh1d240S1FWeDByOTNobHR5UHVCQy16LWpTVkxIbnF4bDhOeC1yQnpUSC14STlrVlFwcm94enF3Z1pCUTRjMm03c2wxSmN2Vm1EMXhfUHJrMUNtVk1qVWkxby1GVlV1WDhLX1FkZ3V5X2ZndFpEUFZ5el93?oc=5",
+  "fuente": "Los Andes",
+  "deporte": "Hockey",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T03:44+00:00",
+  "encontrado": "2026-12-14T02:43-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "45fd41542aa7",
+  "titulo": "Los Pumas por Europa: tries y actuaciones sobresalientes en el Viejo Continente",
+  "resumen": "Los Pumas por Europa: tries y actuaciones sobresalientes en el Viejo Continente Rugby Champagne",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFk5TURGS2tyaXJ6RzVyV1NoVGRqeEx1YUl2R0s1UTJIVjZvMHBaQVhZalFFMmZxUmFKZVRCYTJyZ1Z6THlYd3FLMk9oWE9uckZlTHZ4UE5EcmozdW1DYm81a3hFTGs3T2YwSkhXTlRmLVFOWEF2dnJKVTZSRVlkMU1nc0p2eWVWZF9McExHZ3NWb21ldGx1bGZEOExWNTNaQ05OMEEtLUZZQWlTdDBhc1VBMml3RDllTkMtdXExWV9SdXJkRThR?oc=5",
+  "fuente": "Rugby Champagne",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T03:30+00:00",
+  "encontrado": "2026-12-14T02:44-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "5db59f01bbd6",
   "titulo": "Triunfo argentino en la segunda jornada de básquetbol por la BCLA Americas, hoy juega Biguá",
   "resumen": "Triunfo argentino en la segunda jornada de básquetbol por la BCLA Americas, hoy juega Biguá Diario El Telégrafo",
@@ -10,6 +38,34 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-14T03:06+00:00",
   "encontrado": "2026-12-14T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "7e6b69be1ff2",
+  "titulo": "Granatto presente en otra gran campaña de Las Leonas",
+  "resumen": "Granatto presente en otra gran campaña de Las Leonas Diario Hoy En la noticia",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWdqNzlLUUhSMkYwTjJpeUZ3S3FjZFN4ZmhfVG1za1NJNTBpZGRuLV9vSmxpbjYyWVh6WVlRdGVGWmtHc2hPbmo1X0dQak5WWGhIbVlER2ZEelQtU29zZklPQXV5OUtiMlhYdTV3V2hHZERsdXpja3dYcFpPcXFnNDhmTG1XaHo4ZnFwV1g5R3NvOW44REx3b3dxZHXSAZwBQVVfeXFMTXVnajc5S1FIUjJGME4yaXlGd0txY2RTeGZoX1Rtc2tTSTUwaWRkbi1fb0psaW42MllYellZUXRlRlprR3NoT25qNV9HUGpOVlhoSG1ZREdmRHpULVNvc2ZJT0F1eTlLYjJYWHU1d1doR2REbHV6Y2t3WHBaT3FxZzQ4ZkxtV2h6OGZxcFdYOUdzbzluOERMd293cWR1?oc=5",
+  "fuente": "Diario Hoy En la noticia",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T03:00+00:00",
+  "encontrado": "2026-12-14T02:43-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "46dbb1d1570c",
+  "titulo": "Las Leonas vencieron a Gran Bretaña y ganaron los cuatro partidos de la primera ventana de la Pro League",
+  "resumen": "Las Leonas vencieron a Gran Bretaña y ganaron los cuatro partidos de la primera ventana de la Pro League La Nación",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkRFX1JjQnF3WUpWYUtXaGxxS1BzbmFUTjJ5ZjdlV0lQU2tKMHFzdnFZN3U4VnYzNTNTMXVPNHFwSVpWQnNBakZsb0xXR1d1RW01UnF2ak5GQXM5VkQyNGlvZmI4Zjg1MHh1al8tdVRmbFloNE5oMkI5OGhiaTdTVHJNd2JZckVPalpOdTFYZ0JMRVhKejFTSmpscU9hYXZlVmo3QUJzRHUtZURIMnNKWF9Xd1RoUGpJU2lzMHdDUVB2bkJoejNIYzE5X1BHR202bkc0SVJfOFI3QU1TNC14XzdUdUVKZElIWEE?oc=5",
+  "fuente": "La Nación",
+  "deporte": "Hockey",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T02:40+00:00",
+  "encontrado": "2026-12-14T02:43-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -122,6 +178,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-14T01:20+00:00",
   "encontrado": "2026-12-14T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "d94ab4052039",
+  "titulo": "Desde Argentina, no dan por descartada la negociación Racing – Junior por Duván Vergara",
+  "resumen": "Desde Argentina, no dan por descartada la negociación Racing – Junior por Duván Vergara Diario Deportes",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3VCVDFjeDJpd1JURm1FbFNVTHc3Y0daTWdJOHpQdFg4a3BHdG5yV3pydDBEUDNtMC1Kcl9LRGpoU0d0eVgwS2luT0EtM04yeHNjam5DUExkZGpFX0VIVDB6TFBZdXZ0cEtUUWotRGMtbFZfUjVmRUlsU0NVTjI2Z1U4R1VCenZvb0NwZFhNXzVEcXlwU1ZKdUZfUThnUE85WlAwbmxrLVFpVDJ1UmN5MVpsdFRKWjlsaVpTWFJOWXN6N3VqUGxqcHhJZWZWVzVwT0NhTA?oc=5",
+  "fuente": "Diario Deportes",
+  "deporte": "Beisbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T00:59+00:00",
+  "encontrado": "2026-12-14T02:42-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -350,6 +420,20 @@
   "noticia": false
  },
  {
+  "id": "5a0bf9477deb",
+  "titulo": "Todos los títulos de Agustín Canapino, el más campeón del automovilismo argentino",
+  "resumen": "Todos los títulos de Agustín Canapino, el más campeón del automovilismo argentino Carburando",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVzQwcWpPSFFtT2xRUlljQ1p0VDVMb00ydTRXRGxMLTJUSzNxYmFoZF9PdHRKazZ6Nkl0MVIzN0FSRWxrMlpxbWU5Z0wzQmdFRTJDLXVOOGRKWlBDYXhMMkdBdHJFSDlELWJpY0I2UHVEVG9jcWRlMFJyMjFFWUtxdjNRSkpuMUZTR3FBNFdoWGNOV0JaM2pyWklnNk1qQkVsTmQyUlFwUW4zRUctUU1QcEpnbTZWSGpFZUhidVNDUG9RS0ZsdnR5Ujg5a01xXy04QWVyakpad1FtV3BpOHA5TU4wY0RuUzgxbjlRWTBfRUNSTGVza0JGMjFBSzhBMDc1?oc=5",
+  "fuente": "Carburando",
+  "deporte": "Formula 1",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-13T19:14+00:00",
+  "encontrado": "2026-12-14T02:43-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "dbfe336a12aa",
   "titulo": "Con dos mendocinas, La Garra fue subcampeona en Brasil y jugará el Mundial",
   "resumen": "Con dos mendocinas, La Garra fue subcampeona en Brasil y jugará el Mundial Mendoza Post",
@@ -416,6 +500,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-13T15:10+00:00",
   "encontrado": "2026-12-14T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "e6069c06f985",
+  "titulo": "Dee Virgin vídeos, mejores jugadas - Chicago Bears",
+  "resumen": "Dee Virgin vídeos, mejores jugadas - Chicago Bears ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTI0cjVzSmJYQm81ZXRyRXV4ZUlCWnQ4TGVlZ1BZSy0zRTUtajJnRURGNEVQdExXVEJTTlIzTTZrV2gzRi1tbktKZVZaYWNXdUt5ZkFjM1BBTlV2Q1BpN3pxcHhyT0RjYlcybjdMaks0T3MwSjFSeHNPbzU0U3djcncyNnN1bk9xbmww?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-13T14:43+00:00",
+  "encontrado": "2026-12-14T02:43-03:00",
   "bot": "resultados",
   "noticia": false
  },
