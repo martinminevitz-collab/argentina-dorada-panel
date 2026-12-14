@@ -1,6 +1,6 @@
 {
   "_nota": "Pestaña 📈 Marcas cercanas. 'auto' lo escribe la tarea semanal (trig marcas cercanas): solo récords argentinos, sudamericanos o históricos de acumulados (tries, goles, partidos, medallas, títulos, presencias) con el deportista a 20% o menos del récord. 'a_mano' y 'quitados' los copia el bot de eventos a mano desde la base ([MARCA] / [QUITAR-MARCA]).",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-14",
   "auto": [
     {
       "id": "auto-moneta-tries-svns",
