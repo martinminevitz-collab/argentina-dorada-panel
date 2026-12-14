@@ -616,6 +616,54 @@
    "tipo": "dato",
    "texto": "El 8° puesto del equipo fue en 5 pelotas y despues fueron 7° en 3 aros y 2 mazas con 19.90 puntos",
    "creado_en": "2026-12-10T20:35:41.141821+00:00"
+  },
+  {
+   "ref": "e5e80ecd",
+   "evento_id": "manual:715845d1",
+   "evento_titulo": "XXI TORNEO SUDAMERICANO ADULTO & XXII TORNEO SUDAMERICANO JUVENIL",
+   "tipo": "dato",
+   "texto": "Resultados: https://www.tournamentsoftware.com/sport/draws.aspx?id=4c2e9299-9d9b-487d-a864-6d5b15914456 (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-14T01:14:24.329289+00:00"
+  },
+  {
+   "ref": "2ed61c38",
+   "evento_id": "41737440771b",
+   "evento_titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "Derrota en 4tos por 2-0 vs Italia. Luego en los cruces del 5º al 8º perdieron 2-0 vs Venezuela y finalmente derrota 2-0 vs Portugal en el partido por el 7º/8º puesto.\nArgentina finalizó en el 8º puesto del Mundial",
+   "creado_en": "2026-12-14T01:29:19.829975+00:00"
+  },
+  {
+   "ref": "71181da6",
+   "evento_id": "41737440771b",
+   "evento_titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T01:29:24.06138+00:00"
+  },
+  {
+   "ref": "403efa67",
+   "evento_id": "b7eae01cc930",
+   "evento_titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "En el partido por el puesto 15/16 Argentina perdió vs Estados Unidos por 2-0 y finalizó en el puesto 16 en el debut mundialista de Argentina.",
+   "creado_en": "2026-12-14T01:31:47.290331+00:00"
+  },
+  {
+   "ref": "5d163859",
+   "evento_id": "b7eae01cc930",
+   "evento_titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T01:31:51.237863+00:00"
+  },
+  {
+   "ref": "02f22b94",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "Resultados: https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/ (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-14T01:36:26.716109+00:00"
   }
  ],
  "noticias": [

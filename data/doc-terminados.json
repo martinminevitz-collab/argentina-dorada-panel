@@ -1,4 +1,8 @@
 {
+ "066c3036061d": {
+  "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
+  "desde": "2026-12-13"
+ },
  "088209cc961e": {
   "titulo": "TENIS DE MESA ADAPTADO - CAMPEONATO MUNDIAL EN PATTAYA, TAILANDIA",
   "desde": "2026-11-25"
@@ -119,6 +123,10 @@
   "titulo": "GIMNASIA RÍTMICA - SUDAMERICANO JUNIOR Y GRUPO DE EDADES EN MEDELLÍN, COLOMBIA",
   "desde": "2026-11-11"
  },
+ "41737440771b": {
+  "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
+  "desde": "2026-12-13"
+ },
  "42f3e9688119": {
   "titulo": "RUGBY 7 - HSBC SVNS 2026-27 EN CIUDAD DEL CABO, SUDÁFRICA",
   "desde": "2026-12-07"
@@ -186,6 +194,10 @@
  "73b580f88431": {
   "titulo": "PARKOUR - COPA DEL MUNDO EN CHINA",
   "desde": "2026-11-10"
+ },
+ "7749c05218ce": {
+  "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
+  "desde": "2026-12-13"
  },
  "78530b96ebb7": {
   "titulo": "BMX FREESTYLE - COPA DEL MUNDO EN SAKAI, JAPÓN",
@@ -255,6 +267,10 @@
   "titulo": "BOCCIA - WORLD CUP EN SAN PABLO, BRASIL",
   "desde": "2026-11-12"
  },
+ "97985d40049c": {
+  "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
+  "desde": "2026-12-13"
+ },
  "99fd3e13fa42": {
   "titulo": "PÁDEL - PANAMERICANO DE MENORES (FIP JUNIOR AMERICA PADEL CUP) EN CANCÚN, MÉXICO",
   "desde": "2026-11-18"
@@ -303,6 +319,10 @@
   "titulo": "JUEGOS OLÍMPICOS DE LA JUVENTUD DAKAR 2026, SENEGAL (31 de octubre al 13 de noviembre)",
   "desde": "2026-11-12"
  },
+ "aede30d42142": {
+  "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL",
+  "desde": "2026-12-13"
+ },
  "af6e0389ce6c": {
   "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
   "desde": "2026-12-07"
@@ -334,6 +354,10 @@
  "b7d50d18f33c": {
   "titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
   "desde": "2026-12-07"
+ },
+ "b7eae01cc930": {
+  "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
+  "desde": "2026-12-13"
  },
  "b8c1d6b05111": {
   "titulo": "BOCHAS - MUNDIAL DE PETANCA EN KHON KAEN, TAILANDIA",
@@ -446,6 +470,10 @@
  "f9141d114373": {
   "titulo": "UFC - FIGHT NIGHT EN DOHA, QATAR",
   "desde": "2026-11-21"
+ },
+ "fd2d0c4be2fa": {
+  "titulo": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
+  "desde": "2026-12-13"
  },
  "fd616fd33d8c": {
   "titulo": "JUDO - EUROPEAN OPEN DE ROMA, ITALIA",

@@ -2,11 +2,11 @@
  "_nota": "Resultados vistos en el Doc en los últimos 5 días (incluye los ya publicados que el agente sacó).",
  "eventos": {
   "066c3036061d": {
-   "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA (5 al 13 de diciembre)",
+   "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
    "deporte": "DODGEBALL",
    "evento": "CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
-   "fechas": "5 al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -162,6 +162,14 @@
      "tipo": "texto",
      "partes": [
       {
+       "t": "Faltan los resultados de los equipos argentinos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
        "t": "Transmisión: Dodgeball.LIVE "
       },
       {
@@ -177,8 +185,9 @@
     "c41fd507"
    ],
    "id": "066c3036061d",
-   "version": "620ba9a960",
+   "version": "27ffa8042c",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   },
   "0f81e02bc706": {
@@ -1273,11 +1282,11 @@
    "visto": "2026-12-13"
   },
   "41737440771b": {
-   "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
+   "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
    "deporte": "BEACH TENIS",
    "evento": "MUNDIAL EN BRASILIA, BRASIL",
-   "fechas": "8 al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1361,8 +1370,16 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "4tos de final vs Italia el viernes 11/12",
+       "t": "4tos de final vs Italia (viernes 11/12)",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resultado de los 4tos y el puesto final"
       }
      ]
     }
@@ -1372,8 +1389,9 @@
     "98ae66e0"
    ],
    "id": "41737440771b",
-   "version": "eaca384c93",
+   "version": "d2f079b729",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   },
   "42f3e9688119": {
@@ -2330,8 +2348,28 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Leones vs Gran Bretaña el domingo 13/12 a las 19hs",
+       "t": "Leones vs Gran Bretaña (domingo 13/12)",
        "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192",
+       "href": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Empataron 2-2 con Gran Bretaña (los 2 goles de Tomás Domene, uno de penal) y perdieron 5-4 en los shootouts"
       }
      ]
     },
@@ -2416,16 +2454,16 @@
     }
    ],
    "id": "61326fe2ad0f",
-   "version": "943d390a95",
+   "version": "7a1c5b8ee6",
    "publicado_en_doc": false,
    "visto": "2026-12-13"
   },
   "7749c05218ce": {
-   "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA (25 de noviembre al 13 de diciembre)",
+   "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
    "deporte": "SALVAMENTO ACUÁTICO",
    "evento": "CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
-   "fechas": "25 de noviembre al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -3173,6 +3211,7 @@
    "id": "7749c05218ce",
    "version": "a6c073a910",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   },
   "80d2e8d9badb": {
@@ -4291,11 +4330,11 @@
    "visto": "2026-12-11"
   },
   "97985d40049c": {
-   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR (11 al 13 de diciembre)",
+   "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
    "deporte": "ATLETISMO",
    "evento": "CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
-   "fechas": "11 al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4334,6 +4373,209 @@
        "t": " (Día 2)"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://atletismosudamericano.org/sudamericano-u18-cuenca-2026-tercera-jornada-colombia-seis-oros/",
+       "href": "https://atletismosudamericano.org/sudamericano-u18-cuenca-2026-tercera-jornada-colombia-seis-oros/"
+      },
+      {
+       "t": " (Día 3)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://cada-atletismo.org/nueva-generacion-argentina-brillo-en-cuenca-con-medallas-y-records/",
+       "href": "https://cada-atletismo.org/nueva-generacion-argentina-brillo-en-cuenca-con-medallas-y-records/"
+      },
+      {
+       "t": " (Resumen)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina terminó con 14 medallas: 4 "
+      },
+      {
+       "t": "DORADAS",
+       "b": true
+      },
+      {
+       "t": ", 6 "
+      },
+      {
+       "t": "PLATEADAS",
+       "b": true
+      },
+      {
+       "t": " y 4 de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Día 3 (domingo 13/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Olivia Conesa logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en 200m con 23.90. En la serie había marcado 23.78, nuevo récord argentino U18 y U20"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Felipe Martín Bond logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en 800m con 1:56.57"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ornella Agostina Pérez logró la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " en lanzamiento de bala con 17.60 m, nuevo récord sudamericano U18"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julieta Telias logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en 200m con 24.15"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Briza Morena Flores logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " en 800m con 2:18.95"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lola Martina Verdini logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " en salto en alto con 1.68 m (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucas Agustín Blanco fue 4° en salto triple con 14.61 m"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Malena Coronel Romano fue 4° en heptatlón"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bianca Araya Díaz fue 5° en heptatlón (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentino León Bonelli fue 5° en 800m con 1:58.50 (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Irene Saray Pernía fue 6° en 800m con 2:20.30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Dilan Ariel Tevez hizo 64.54 m en lanzamiento de jabalina"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "sub",
@@ -4467,10 +4709,10 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Lucas Agustín Blanco logró la medalla "
+       "t": "Lucas Agustín Blanco logró la medalla de "
       },
       {
-       "t": "PLATEADA",
+       "t": "BRONCE",
        "b": true
       },
       {
@@ -4735,18 +4977,6 @@
        "t": "Dilan Ariel Tevez - Lanzamiento de Jabalina"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: YouTube de CONSUDATLE, una transmisión por jornada desde las 10hs (señal en la portada) "
-      },
-      {
-       "t": "https://atletismosudamericano.org/",
-       "href": "https://atletismosudamericano.org/"
-      }
-     ]
     }
    ],
    "refs_panel": [
@@ -4754,16 +4984,17 @@
     "61fb2f1c"
    ],
    "id": "97985d40049c",
-   "version": "d51b2c3718",
+   "version": "39ae210c88",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   },
   "aede30d42142": {
-   "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL (9 al 13 de diciembre)",
+   "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL",
    "deporte": "BEACH VÓLEY",
    "evento": "BEACH ELITE EN ITAPEMA, BRASIL",
-   "fechas": "9 al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4821,38 +5052,46 @@
      ]
     },
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "Juan Bautista Amieva y Maciel Bueno pasaron la qualy y en el cuadro principal perdieron vs Andersson / Hölting Nilsson (SWE) por 2-0 (21-10 y 21-18)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "El viernes 11/12 los Capogrosso juegan vs Henning / Wust (GER) y Amieva / Bueno vs George / Pedro (BRA): si ganan, pasan al repechaje",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: Panam Sports Channel (del jueves 10 al domingo 13/12) "
+       "t": "https://www.volleyballworld.com/beachvolleyball/competitions/beach-elite/itapema-2026/schedule",
+       "href": "https://www.volleyballworld.com/beachvolleyball/competitions/beach-elite/itapema-2026/schedule"
       },
       {
-       "t": "https://www.panamsports.org/noticias-deportivas/beach-elite-arranca-en-brasil-las-americas-se-toman-el-protagonismo-en-itapema/",
-       "href": "https://www.panamsports.org/noticias-deportivas/beach-elite-arranca-en-brasil-las-americas-se-toman-el-protagonismo-en-itapema/"
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Capogrosso le ganaron 2-1 a Henning / Wüst (GER) y en el repechaje (ronda de 24) perdieron 2-0 vs Grimalt / Grimalt (CHI)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juan Bautista Amieva y Maciel Bueno pasaron la qualy (2-0 a Harrison / Caldwell (USA)) y en el Grupo H perdieron vs Andersson / Hölting Nilsson (SWE) por 2-0 (21-10 y 21-18)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Amieva y Bueno le ganaron 2-1 a George / Pedro (BRA) y en el repechaje (ronda de 24) perdieron 2-0 vs Mol / Berntsen (NOR)"
       }
      ]
     }
    ],
    "id": "aede30d42142",
-   "version": "273a322e31",
+   "version": "45c721442a",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   },
   "af6e0389ce6c": {
@@ -5776,11 +6015,11 @@
    "visto": "2026-12-09"
   },
   "b7eae01cc930": {
-   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
    "deporte": "BASEBALL5",
    "evento": "COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
-   "fechas": "8 al 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -5946,6 +6185,43 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Estados Unidos (domingo 13/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://wisevoter.com/world/us/2026/12/13/us-baseball5-team-beats-argentina-world-cup",
+       "href": "https://wisevoter.com/world/us/2026/12/13/us-baseball5-team-beats-argentina-world-cup"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Estados Unidos (11-0 y 7-4) en su último partido"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan el resultado vs Francia y el puesto final"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -5976,8 +6252,9 @@
     "de6eeb9d"
    ],
    "id": "b7eae01cc930",
-   "version": "a680d8cc60",
+   "version": "00b2d2aa09",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   },
   "bf77771022ad": {
@@ -6549,6 +6826,18 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.livesaildie.com/argentina-win-youth-worlds-team-racing-demo-in-vilamoura",
+       "href": "https://www.livesaildie.com/argentina-win-youth-worlds-team-racing-demo-in-vilamoura"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -6729,7 +7018,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "9dc52b1c87",
+   "version": "9b7c0bd4a9",
    "publicado_en_doc": false,
    "visto": "2026-12-13"
   },
@@ -7921,11 +8210,11 @@
    "visto": "2026-12-09"
   },
   "fd2d0c4be2fa": {
-   "titulo": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA (12 y 13 de diciembre)",
+   "titulo": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
    "deporte": "",
    "evento": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
-   "fechas": "12 y 13 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -7948,14 +8237,23 @@
        "t": "Se hace en Colón (provincia de Buenos Aires), junto con el Simposio Internacional de Deportes Alternativos. Participan Argentina, España y Uruguay"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Terminó el domingo 13/12. Faltan los resultados de los argentinos"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "203e80b2"
    ],
    "id": "fd2d0c4be2fa",
-   "version": "2d623f9bc7",
+   "version": "5628e38a80",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-13",
    "visto": "2026-12-13"
   }
  }
