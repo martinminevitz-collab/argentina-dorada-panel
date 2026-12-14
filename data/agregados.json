@@ -664,6 +664,30 @@
    "tipo": "dato",
    "texto": "Resultados: https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/ (cargar los resultados de los argentinos desde este link)",
    "creado_en": "2026-12-14T01:36:26.716109+00:00"
+  },
+  {
+   "ref": "c554f765",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "Argentina clasificó a los Juegos Panamericanos de Lima 2027 en 10 categorias:\n- Frontenis Masculino\n- Frontenis Femenino\n- Frontball Masculino\n- Frontball Femenino\n- Paleta Goma 30 metros Masculino\n- Paleta Goma 30 metros Femenino\n- Paleta Frontón Masculino\n- Paleta Frontón Femenino\n- Goma Trinquete Masculino\n- Goma Trinquete Femenino\n\n**Frontenis Masculino**\nEn la final vs México\n\n**Frontenis Femenino**\nTerminaron en el 5º puesto al ganarle a Venezuela por 15-10 y 15-7\n\n**Paleta Goma 30 metros Masculino**\nEn la final vs México\n\n**Paleta Goma 30 metros Femenino**\nLogró la medalla de **BRONCE** al ganarle a Chile por 15-13 y 15-11\n\n**Frontball Masculino**\nLogró la medalla de **BRONCE** al ganarle a Brasil por 10-7, 1-10 y 5-4\n\n**Frontball Femenino**\nFinalizó 4º al perder por el bronce vs Uruguay por 2-10, 10-4 y 5-0",
+   "creado_en": "2026-12-14T04:41:10.01859+00:00"
+  },
+  {
+   "ref": "4587247d",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
+   "tipo": "dato",
+   "texto": "**Foam Masculino**\nArgentina fue 2º en su grupo con récord de 4-1, en 8vos le ganó a Italia por 7-5 y perdió en 4tos vs Hong Kong por 14-3. Luego le ganó a Nueva Zelanda por 10-2 en el partido por el 7º puesto\n\n**Foam Femenino**\nArgentina fue 4ª en su grupo con récord de 1-2-2. En 8vos perdió vs Singapúr por 7-5 y luego le ganó a Hong Kong por 6-5 en el partido por el 9º puesto\n\n**Foam Mixto**\nArgentina le ganó a Colombia por 6-4 en el partido por el puesto 13\n\n**Cloth Masculino**\nArgentina fue 4º en su grupo con récord de 2-3 y después le ganó a Bélgica por 17-15 en el partido por el puesto 21º\n\n**Cloth Femenino**\nArgentina fue 4º en su grupo con récord de 2-3, después perdieron en 8vos vs Austria por 32-0 y después le ganaron a Hungría por 14-12 en el partido por el puesto 13º\n\n**Cloth Mixto**\nArgentina fue 3º en su grupo con récord 1-1-2, después perdieron en 8vos vs Inglaterra por 28-6 y después le ganaron a Escocia por 17-15 en el partido por el puesto 15º",
+   "creado_en": "2026-12-14T04:50:41.477149+00:00"
+  },
+  {
+   "ref": "b49a8fd6",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T04:50:45.348122+00:00"
   }
  ],
  "noticias": [
