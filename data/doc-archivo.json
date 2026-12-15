@@ -672,7 +672,7 @@
    "deporte": "PELOTA VASCA",
    "evento": "CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -919,7 +919,11 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "En la final vs México"
+       "t": "Perdió la final vs México por 15-4 y 15-9 y logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
       }
      ]
     },
@@ -959,7 +963,11 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "En la final vs México"
+       "t": "Perdió la final vs México por 15-9 y 15-8 y logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
       }
      ]
     },
@@ -1036,26 +1044,17 @@
        "t": "Finalizó 4º al perder por el bronce vs Uruguay por 2-10, 10-4 y 5-0"
       }
      ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan los resultados de las finales de Frontenis Masculino y Paleta Goma 30 metros Masculino vs México, y de Paleta Frontón y Goma Trinquete"
-      }
-     ]
     }
    ],
    "refs_panel": [
     "778b1f3f",
     "02f22b94",
-    "c554f765"
+    "c554f765",
+    "66bb2285",
+    "d3679d43"
    ],
    "id": "26199b37b342",
-   "version": "0c57e2b95e",
+   "version": "83c0242d73",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
    "visto": "2026-12-14"
@@ -1475,11 +1474,11 @@
    "visto": "2026-12-12"
   },
   "29f0b33f9c60": {
-   "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
    "deporte": "ESGRIMA",
    "evento": "CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
-   "fechas": "8 al 14 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1506,14 +1505,245 @@
        "t": " (Foto de podio de Argentina)"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "DORADAS",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Carlos Enrique Covani – Espada +30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentin Andres Alitisz – Espada +40"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Oscar Alberto Soiza – Espada +60"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Carlos Enrique Covani – Espada +50"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Guillermo Jose Orsi – Florete +60"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "PLATEADAS",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mara Cecilia Morfu – Florete +40"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Facundo Ramon Gonzalez – Sable +40"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Andres Eduardo Damico – Florete +30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Daniel Osvaldo Torrente – Espada +70"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Marcelo Mariano Magnasco – Espada +60"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentin Andres Alitisz – Espada +50"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Giuliana Battaggi – Espada U13"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martin Andres Poletto – Espada +30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Carlos Enrique Covani – Espada +40"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Mara Cecilia Morfu – Florete +30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Facundo Ramon Gonzalez – Sable +30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Andres Eduardo Damico – Sable +40"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francisco Lopez Bustos – Florete +40"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gustavo Nahuel Fernandez – Florete +30"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pedro Bernardo Sendón – Espada +70"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Marcelo Daniel Lopez Paz – Espada +60"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Daniel Osvaldo Torrente – Espada +60"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Oscar Alberto Soiza – Espada +50"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Marcelo Mariano Magnasco – Sable +60"
+      }
+     ]
     }
    ],
    "refs_panel": [
-    "02f6efb1"
+    "02f6efb1",
+    "5b1ae673",
+    "89de0285"
    ],
    "id": "29f0b33f9c60",
-   "version": "2c49086bd2",
+   "version": "95c7b1b55e",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-14",
    "visto": "2026-12-14"
   },
   "41737440771b": {
@@ -2485,7 +2715,7 @@
    "deporte": "SALVAMENTO ACUÁTICO",
    "evento": "CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -2917,22 +3147,6 @@
       },
       {
        "t": " en relevos de pileta (en total 2 bronces)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Desde el 1/12 se compite en la playa (King's Beach). Los juveniles debutan el 2/12"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Faltan los resultados de la Selección Open"
       }
      ]
     },
@@ -4006,10 +4220,11 @@
     "8466d36a",
     "7c956fdf",
     "5a0683db",
-    "11d49a4c"
+    "11d49a4c",
+    "8af90c2b"
    ],
    "id": "7749c05218ce",
-   "version": "f60881429e",
+   "version": "11042906a2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-14"
@@ -5823,7 +6038,16 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Santiago Otero está en Semifinal vs Sousa (BRA) - Lunes 12"
+       "t": "Santiago Otero le ganó en la semifinal a Sousa (BRA) por 21-11, 15-21 y 22-20"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final el martes 15",
+       "b": true
       }
      ]
     },
@@ -5919,7 +6143,16 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Santiago Otero y Nicolas Oliva estarán en semis vs Durand/Subauste (PER) - Lunes 12"
+       "t": "Santiago Otero y Nicolas Oliva le ganaron en la semifinal a Durand/Subauste (PER) por 21-17 y 21-17"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Final el martes 15",
+       "b": true
       }
      ]
     },
@@ -5975,7 +6208,11 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Santiago Otero y Iona Gualdi estarán en semis vs De Souza/De Souza (BRA) - Lunes 12"
+       "t": "Santiago Otero y Iona Gualdi perdieron en la semifinal vs De Souza/De Souza (BRA) por 21-16 y 21-11 y lograron la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
       }
      ]
     },
@@ -5994,14 +6231,74 @@
        "t": "Franco Motto y Milena Oliva perdieron en 8vos vs Durand/Munar (PER) por 2-0"
       }
      ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Por equipos",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " por equipos en U15"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " por equipos en Adultos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina fue 4° por equipos en U13"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina fue 4° por equipos en U19"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "e5e80ecd",
-    "715845d1"
+    "715845d1",
+    "b086d312",
+    "fe0290f1"
    ],
    "id": "ac8a03f9999c",
-   "version": "b6ac2e36f3",
+   "version": "d1c39c0e15",
    "publicado_en_doc": false,
    "visto": "2026-12-14"
   },
@@ -7651,7 +7948,7 @@
    "deporte": "JIU-JITSU",
    "evento": "MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -7736,6 +8033,36 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bruno Antonietta perdió en 2da ronda vs Ramon Fontes de Almeida Medeiros"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ezequiel Delgado perdió en 2da ronda vs Emanuel Villarreal"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Para el posteo: Si competiste en el Mundial y no pusimos tu resultado contactanos, no estaba la información de dónde nació cada competidor."
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -7750,10 +8077,13 @@
    ],
    "refs_panel": [
     "af687a53",
-    "a3d4ad43"
+    "a3d4ad43",
+    "3f58324b",
+    "2322088d",
+    "35da37ba"
    ],
    "id": "c6e70dfca252",
-   "version": "4a4bab06ba",
+   "version": "03c7c179c0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
    "visto": "2026-12-14"
