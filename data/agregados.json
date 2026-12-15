@@ -672,6 +672,30 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-14T19:24:17.716723+00:00"
+  },
+  {
+   "ref": "fe0290f1",
+   "evento_id": "ac8a03f9999c",
+   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY (6 al 15 de diciembre)",
+   "tipo": "dato",
+   "texto": "En las competencias por equipos:\n**BRONCE** en U15\n**BRONCE** en Adultos\n4º puesto en U13\n4º puesto en U19",
+   "creado_en": "2026-12-15T00:39:51.348934+00:00"
+  },
+  {
+   "ref": "5b1ae673",
+   "evento_id": "29f0b33f9c60",
+   "evento_titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "tipo": "dato",
+   "texto": "Solo las medallas:\n\n**DORADAS**\nCarlos Enrique Covani – Espada +30\nValentin Andres Alitisz – Espada +40\nOscar Alberto Soiza – Espada +60\nCarlos Enrique Covani - Espada +50\nGuillermo Jose Orsi – Florete +60\nCarlos Enrique Covani – Espada +50\n\n**PLATEADAS**\nMara Cecilia Morfu – Florete +40\nFacundo Ramon Gonzalez – Sable +40\nAndres Eduardo Damico – Florete +30\nDaniel Osvaldo Torrente – Espada +70\nMarcelo Mariano Magnasco - Espada +60\nValentin Andres Alitisz - Espada +50\n\n**BRONCE**\nGiuliana Battaggi – Espada U13\nMartin Andres Poletto – Espada +30\nCarlos Enrique Covani – Espada +40\nMara Cecilia Morfu – Florete +30\nFacundo Ramon Gonzalez – Sable +30\nAndres Eduardo Damico – Sable +40\nFrancisco Lopez Bustos – Florete +40\nGustavo Nahuel Fernandez – Florete +30\nPedro Bernardo Sendón – Espada +70\nMarcelo Daniel Lopez Paz - Espada +60\nDaniel Osvaldo Torrente - Espada +60\nOscar Alberto Soiza - Espada +50\nMarcelo Mariano Magnasco – Sable +60",
+   "creado_en": "2026-12-15T00:55:05.212599+00:00"
+  },
+  {
+   "ref": "89de0285",
+   "evento_id": "29f0b33f9c60",
+   "evento_titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-15T00:55:13.59691+00:00"
   }
  ],
  "noticias": [
