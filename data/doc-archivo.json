@@ -1542,6 +1542,289 @@
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-14"
   },
+  "43988702391a": {
+   "titulo": "FÚTBOL - COPA UC SUB 16 EN SANTIAGO, CHILE",
+   "deporte": "FÚTBOL",
+   "evento": "COPA UC SUB 16 EN SANTIAGO, CHILE",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.afa.com.ar/es/posts/la-seleccion-sub-16-define-el-titulo-de-la-copa-uc-frente-a-racing-club",
+       "href": "https://www.afa.com.ar/es/posts/la-seleccion-sub-16-define-el-titulo-de-la-copa-uc-frente-a-racing-club"
+      },
+      {
+       "t": " (Resultado de la final)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.afa.com.ar/es/posts/informacion-sobre-la-copa-uc-sub-16-que-argentina-disputa-en-chile",
+       "href": "https://www.afa.com.ar/es/posts/informacion-sobre-la-copa-uc-sub-16-que-argentina-disputa-en-chile"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La Selección Argentina Sub 16 fue "
+      },
+      {
+       "t": "SUBCAMPEONA",
+       "b": true
+      },
+      {
+       "t": " de la Copa UC tras perder la final por 4-2 vs Racing Club, con goles de Ramiro Walker y Santiago Medina"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Román González fue elegido el mejor jugador del torneo"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Fase de grupos",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "1-1 vs Spartak de Moscú (Román González)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2-0 vs Independiente del Valle"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "0-0 vs Perú"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Semifinal",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "2-0 vs Universidad Católica (Román González x2)"
+      }
+     ]
+    }
+   ],
+   "id": "43988702391a",
+   "version": "3eb644eef4",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-15",
+   "visto": "2026-12-15"
+  },
+  "57a618d7caca": {
+   "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA (15 al 20 de diciembre)",
+   "deporte": "ESPORTS",
+   "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
+   "fechas": "15 al 20 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://wec.iesf.org/",
+       "href": "https://wec.iesf.org/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://aadeporte.com.ar/2026/12/10/mundial-esports-2026-argentina-planteles-horarios/",
+       "href": "https://aadeporte.com.ar/2026/12/10/mundial-esports-2026-argentina-planteles-horarios/"
+      },
+      {
+       "t": " (Planteles y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina compite en 4 juegos. Los horarios son de Argentina y pueden cambiar"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Counter-Strike 2",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: BK1, Fakzwall, Nacho, Reversive y Righi"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martes 15: 9:30 vs Australia. Miércoles 16: 6:30 vs Sudáfrica y 8:00 vs Irán. Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dota 2",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: Shifu, Hermit, Gorca, Un Gato y Runaway"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 16: 3:00 vs Bielorrusia y 4:30 vs Sudáfrica. Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "eFootball",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Alderete (KingBemyia)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martes 15: 3:45 vs Baréin y 4:30 vs Yibuti. Miércoles 16: 5:15 vs Moldavia, 6:00 vs Malasia y 6:45 vs Bosnia y Herzegovina"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Mobile Legends: Bang Bang Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: HawksHawks, Pachu, Mizz, Myzhlet y Rizaa"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martes 15: 2:00 vs Egipto. En el grupo también están Indonesia y Turquía"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: canal \"IESF Official\" de YouTube"
+      }
+     ]
+    }
+   ],
+   "id": "57a618d7caca",
+   "version": "e626ce8b9d",
+   "publicado_en_doc": false,
+   "visto": "2026-12-15"
+  },
   "61326fe2ad0f": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN ARGENTINA (8 al 13 de diciembre)",
    "deporte": "HOCKEY",
@@ -5483,6 +5766,83 @@
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-15"
   },
+  "bab4fe06c52b": {
+   "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN DAVOS, SUIZA",
+   "deporte": "ESQUÍ CROSS COUNTRY",
+   "evento": "COPA DEL MUNDO EN DAVOS, SUIZA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52103",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52103"
+      },
+      {
+       "t": " (Resultados sprint)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52101",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52101"
+      },
+      {
+       "t": " (Resultados 5km)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sprint libre (sábado 12/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Dal Farra fue 82° en la clasificación con 2:38.89"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "5km libre con salida en masa (domingo 13/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Dal Farra fue 85° con 12:06.3"
+      }
+     ]
+    }
+   ],
+   "id": "bab4fe06c52b",
+   "version": "2a9f706397",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-15",
+   "visto": "2026-12-15"
+  },
   "c6e70dfca252": {
    "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
    "deporte": "JIU-JITSU",
@@ -5844,6 +6204,26 @@
        "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Las regatas van del lunes 14 al viernes 18"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: YouTube de World Sailing "
+      },
+      {
+       "t": "https://www.youtube.com/channel/UCihBCFVwHKZT_jHc3Y3j8YA",
+       "href": "https://www.youtube.com/channel/UCihBCFVwHKZT_jHc3Y3j8YA"
+      }
+     ]
     }
    ],
    "refs_panel": [
@@ -5851,7 +6231,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "9b7c0bd4a9",
+   "version": "3c038d26e1",
    "publicado_en_doc": false,
    "visto": "2026-12-15"
   },
