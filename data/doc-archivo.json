@@ -225,7 +225,7 @@
    "version": "0d1ea3518d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "0f81e02bc706": {
    "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
@@ -730,7 +730,7 @@
    "version": "83c0242d73",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "293979ee6706": {
    "titulo": "VELA - SSL GOLD CUP (COPA DEL MUNDO DE VELA) EN RÍO DE JANEIRO, BRASIL",
@@ -1417,7 +1417,7 @@
    "version": "95c7b1b55e",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-14",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "41737440771b": {
    "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
@@ -1659,7 +1659,7 @@
    "version": "3eb644eef4",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-15",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "57a618d7caca": {
    "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA (15 al 20 de diciembre)",
@@ -1875,7 +1875,7 @@
    "id": "57a618d7caca",
    "version": "d137828fce",
    "publicado_en_doc": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "61326fe2ad0f": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN ARGENTINA (8 al 13 de diciembre)",
@@ -3697,7 +3697,7 @@
    "version": "11042906a2",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "80d2e8d9badb": {
    "titulo": "HANDBALL - SUR-CENTRO FEMENINO EN MARIANA, BRASIL",
@@ -5074,7 +5074,7 @@
    "version": "d1c39c0e15",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-15",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "aede30d42142": {
    "titulo": "BEACH VÓLEY - BEACH ELITE EN ITAPEMA, BRASIL",
@@ -5180,192 +5180,6 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-14"
-  },
-  "af6e0389ce6c": {
-   "titulo": "RACQUETBALL - XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
-   "deporte": "RACQUETBALL",
-   "evento": "XXXVII CAMPEONATO MUNDIAL JUNIOR EN COCHABAMBA, BOLIVIA",
-   "fechas": null,
-   "etiqueta": "mas_info",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder",
-       "href": "https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Lautaro Cufré (Singles 16 and Under A, Singles 14 and Under Gold y Dobles Mixto 14 and Under con Rafaela Páez Bejarano) y Rafaela Páez Bejarano (Singles 14 and Under, Singles 12 and Under y el Dobles Mixto 14 and Under)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Lautaro Cufré",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Singles 16 and Under A: terminó 1-1 en la fase de grupos y quedó eliminado en 4tos vs Han-Yang Huang (TPE) por 11-3, 10-12, 8-11, 11-7 y 11-9"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Singles 14 and Under Gold: perdió en 2da ronda y después quedó eliminado en 4tos de la tabla azul (por posiciones) vs Emilio Haro (ECU) por 11-1, 11-9 y 11-4"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Rafaela Páez Bejarano",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Singles 14 and Under: perdió en 4tos vs Valentina Villarroel Garzón (BOL) por 11-6, 11-4 y 11-8"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Singles 12 and Under: perdió en 4tos vs Fernanda Vargas Vidal (BOL) por 11-8, 11-2 y 11-8"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto 14 and Under",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Lautaro Cufré y Rafaela Páez Bejarano terminaron 1-1 en la fase de grupos y perdieron en 4tos vs Vargas / Revollo (BOL) por 11-0, 11-7 y 11-6"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "ff30977a",
-    "3d034047",
-    "6ac28816",
-    "00895ac1",
-    "ca106c1a"
-   ],
-   "id": "af6e0389ce6c",
-   "version": "b019c7f16d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-07",
-   "visto": "2026-12-10"
-  },
-  "afff718287ee": {
-   "titulo": "GRAPPLING - ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
-   "deporte": "GRAPPLING",
-   "evento": "ALABAMA TWISTERS PGF QUALIFIER SEASON 10 EN ALABAMA, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DglaqYbncRv/",
-       "href": "https://www.instagram.com/p/DglaqYbncRv/"
-      },
-      {
-       "t": " (Fotos)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se hizo el sábado 5/12"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "170lb Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Wendler ("
-      },
-      {
-       "t": "https://www.instagram.com/nicolaswendler/",
-       "href": "https://www.instagram.com/nicolaswendler/"
-      },
-      {
-       "t": ") logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " después de ganarle a Collins (USA) en 4tos y caer en semis vs Reed Hall (USA). Además tuvo la finalización más rápida del torneo"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "88981410"
-   ],
-   "id": "afff718287ee",
-   "version": "43f09af99d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-08",
-   "visto": "2026-12-10"
   },
   "b541ef70ea17": {
    "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN COPPER MOUNTAIN, ESTADOS UNIDOS",
@@ -5817,7 +5631,7 @@
    "version": "ea2e12024f",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "bab4fe06c52b": {
    "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN DAVOS, SUIZA",
@@ -6039,7 +5853,7 @@
    "version": "03c7c179c0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "ccf51a09eabf": {
    "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
@@ -6370,7 +6184,7 @@
    "id": "ccf51a09eabf",
    "version": "e02d6dcb73",
    "publicado_en_doc": false,
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "ec25c9c75c41": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
@@ -6650,7 +6464,7 @@
    "version": "d31a425698",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-14",
-   "visto": "2026-12-15"
+   "visto": "2026-12-16"
   },
   "fd2d0c4be2fa": {
    "titulo": "TONA26 TORNEOS NACIONALES DE DEPORTES ALTERNATIVOS COLÓN 2026, ARGENTINA",
