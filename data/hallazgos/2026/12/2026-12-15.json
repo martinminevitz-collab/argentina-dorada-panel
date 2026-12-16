@@ -1,5 +1,33 @@
 [
  {
+  "id": "e9893a41840c",
+  "titulo": "Kudelka convocó a una conferencia en medio de los rumores sobre su salida de Newell's",
+  "resumen": "Kudelka convocó a una conferencia en medio de los rumores sobre su salida de Newell's Cadena 3 Argentina",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT3VSVnc1T0dYRXRVX2hZdDVoSXQ1UzZ5b0NpeGd2OUZ2OVFFZWJqWEdzeHdTYnZ3SGNlZFUteEVPX2pKa2E0QUo3WTZhZEEtaXRtcVJaWlJIWDVRX0R4S0FYVDJlODg3dFktOGZRUUdVVHJsXzNBcEVZMExGejRfWFBnX3NPOUVwTWp4MWs5OTYtTXZTd0F1c3VzNFU4Sy1iUXVXTmVfNTdVeEk1OURodkVmTnVRM1pLMzA0RkhMeEZDLWZua0Z6dFdwb2tnYTl2Wlpv?oc=5",
+  "fuente": "Cadena 3 Argentina",
+  "deporte": "Esgrima",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-15T23:18+00:00",
+  "encontrado": "2026-12-15T21:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "49f18a4a2a67",
+  "titulo": "La virgen de la tosquera quedó afuera de los Oscar, pero sigue en carrera un corto argentino",
+  "resumen": "La virgen de la tosquera quedó afuera de los Oscar, pero sigue en carrera un corto argentino El Ancasti",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYnlWY0EtNkdRR2thdFFMbnd3eTZJdFVxQmlJSnNtX1NRNmh1OU5TX1FldEJTRTdZUjFuQXMtbmp1VHVhZTB0UlJpZWxXejhsU1BtR1hJNG1kT3ZIeEtIX2NyVm5sWUJoLVc2cnNnM3FfV1VvSGlWaHlVNXpvQmVZaXJEUG0wNTQzaTJobDlqV0hyZTFlMldlOTcxTGNmU25MMlQ0S1QxMVdKNS1CMldTaFNZcjBfcEQ5RmNYYW5KNHhRWVU1bFZtLUVpVdIB0AFBVV95cUxPY3VMZDNGWEkxYU0tSGlpWjRZbzN5VFRxMmc5UXZpT0c2UWdBU1Awc29DMThGdUl6dVVGVTMtMEZ3ZTVkZEp5bG5FejFzTFpUM2FaODk4d2s2N283NkY5WlNVUTRNajBKeWdnWmtoOXZyZTFsZ3ZHYTU5RHNDckxfblVfUTU3bF9xek10WDFGUVZaMkdWd3hVT21sZFl4VmFkWXhGMk9BbkctMWZ5c0pYMHBaeklrT1F6dUJZa2NGcGQwY0JWYjVuaUJhR01hMjFl?oc=5",
+  "fuente": "El Ancasti",
+  "deporte": "Boxeo",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-15T22:51+00:00",
+  "encontrado": "2026-12-15T21:17-03:00",
+  "bot": "resultados",
+  "noticia": true
+ },
+ {
   "id": "3b27dd67ce17",
   "titulo": "Delfina Persoglia debutó en Las Leonas y cumplió su sueño de llegar a la selección argentina",
   "resumen": "Delfina Persoglia debutó en Las Leonas y cumplió su sueño de llegar a la selección argentina RTS Medios",
@@ -10,6 +38,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-15T22:50+00:00",
   "encontrado": "2026-12-15T20:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "f6b07f6df465",
+  "titulo": "Universitario anuncia la salida del argentino Héctor Fértoli",
+  "resumen": "Universitario anuncia la salida del argentino Héctor Fértoli Trome.com",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenU3ZHl5SFFVS0RnOWotalZQUXB3MFZRLVVYR2REYnlTMEtjdmJLYThJeXFNRXBoLXA0amlVdWV1NWstZDRFb0ZlRG5Uc2JPUE9SMlo2eXlhNEZhWkdlVlFLNjh2NWI4QnFFVU81LWF1RW1XLV9qN2FxaW9aVTUxS0tSUG5XSHpsVHRFLVJWN1ptdjlQS2lHRk1aM3BwOEVtVk9BSlZYSWYxdEhsVzBCeHdFNUZmM2FoUVR6NnNMSlJxOFp0QUJLUVkxWWlFT3BZTTJoUTZRU1ZtaWfSAe8BQVVfeXFMUDVlZm1Yc2lrcm40OENCN0MtSzZ5a21YMUh3MlJ2TWxSV1lGMVQ0SXRoMFRBd2dJNmtPVm9NaDYtSDB2VEJnUk1TYkhEbG5VUXBuVWZBbmpZNEFDTFJvZjNnSUZnVldCSnFuUE1uLWFBaUpwTDJhQjlIUzNSSzZlSTFzWWdlbkxWM1BqMVFncFNEQ1FoSEJ4VHBmU04wandaWnZSSVRwOHZ1ZWtaVzl4QVhSNTNEUTFvZFRnN0FkNzhobFlUNTBVMGpSMlpwcC1kVTBXSG9QM29yazludWhPTnI3blVGRG9vREN1ZzdpZnc?oc=5",
+  "fuente": "Trome.com",
+  "deporte": "MMA",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-15T22:24+00:00",
+  "encontrado": "2026-12-15T21:20-03:00",
   "bot": "resultados",
   "noticia": false
  },
