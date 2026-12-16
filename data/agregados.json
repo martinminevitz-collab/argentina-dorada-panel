@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "05f33191",
-   "evento_id": "31f587ef5664",
-   "evento_titulo": "GIMNASIA EN TRAMPOLÍN - MUNDIAL JUVENIL (WORLD AGE GROUP COMPETITIONS) EN NANJING, CHINA (12 al 15 de noviembre)",
-   "tipo": "dato",
-   "texto": "Resultados:\nTrampolín individual\nGimnasta Categoría Puesto Puntaje\nLucca Constantino De Pedro Casali Varones 13-14 54.º 81,66\nMacarena Cainzos Mujeres Junior 62.º 46,94\nMartina Quimey Arguiano Salinas Mujeres 17-21 65.º 62,30\nDoble mini-trampolín\nGimnasta Categoría Puesto Puntaje\nLucca Constantino De Pedro Casali Varones 13-14 24.º 42,60\nMilagros Albarracín Hammond Mujeres 11-12 20.º 39,80\nAmaia Sol Navarro Mujeres 13-14 37.º 35,00",
-   "creado_en": "2026-11-16T01:22:04.696732+00:00"
-  },
-  {
    "ref": "24d5aa22",
    "evento_id": "321e6c965b68",
    "evento_titulo": "BOCHAS - CAMPEONATO MUNDIAL EN RIJEKA, CROACIA (fechas a confirmar)",

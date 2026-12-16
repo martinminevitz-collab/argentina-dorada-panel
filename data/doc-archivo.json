@@ -1720,10 +1720,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300",
+       "href": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Martes 15: 9:30 vs Australia. Miércoles 16: 6:30 vs Sudáfrica y 8:00 vs Irán. Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
+       "t": "Le ganó 13-11 a Australia en el debut (martes 15/12), en el mapa Dust II"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 16: 6:30 vs Sudáfrica y 8:00 vs Irán. Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
       }
      ]
     },
@@ -1776,10 +1796,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700",
+       "href": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Martes 15: 3:45 vs Baréin y 4:30 vs Yibuti. Miércoles 16: 5:15 vs Moldavia, 6:00 vs Malasia y 6:45 vs Bosnia y Herzegovina"
+       "t": "Le ganó 2-0 a Baréin y empató 1-1 con Yibuti (martes 15/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Miércoles 16: 5:15 vs Moldavia, 6:00 vs Malasia y 6:45 vs Bosnia y Herzegovina"
       }
      ]
     },
@@ -1804,10 +1844,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600",
+       "href": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Martes 15: 2:00 vs Egipto. En el grupo también están Indonesia y Turquía"
+       "t": "Perdió 2-0 con Egipto en el debut (martes 15/12). También compiten Indonesia y Turquía"
       }
      ]
     },
@@ -1821,7 +1873,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "e626ce8b9d",
+   "version": "d137828fce",
    "publicado_en_doc": false,
    "visto": "2026-12-15"
   },
@@ -4726,11 +4778,11 @@
    "visto": "2026-12-14"
   },
   "ac8a03f9999c": {
-   "titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY (6 al 15 de diciembre)",
+   "titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
    "deporte": "BÁDMINTON",
    "evento": "XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
-   "fechas": "6 al 15 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -5021,6 +5073,7 @@
    "id": "ac8a03f9999c",
    "version": "d1c39c0e15",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-15",
    "visto": "2026-12-15"
   },
   "aede30d42142": {
@@ -6010,6 +6063,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.olimpiadatododia.com.br/vela/780483-mundial-juvenil-vela-2026-tabela-resultados/",
+       "href": "https://www.olimpiadatododia.com.br/vela/780483-mundial-juvenil-vela-2026-tabela-resultados/"
+      },
+      {
+       "t": " (Posiciones)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Las posiciones de cada clase son parciales, al martes 15/12"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
@@ -6066,6 +6139,14 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Va 31° de 47 en ILCA 6 femenino con 74 puntos, después de 4 regatas (30°, 24°, 20° y 44°)"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -6082,6 +6163,14 @@
      "partes": [
       {
        "t": "Clara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Van 6° en 29er femenino con 36 puntos, después de 6 regatas (8°, 17°, 9°, 7°, 7° y 5°)"
       }
      ]
     },
@@ -6106,6 +6195,14 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite con Delfina Cots. Van 11° de 23 en 420 femenino con 26 puntos, después de 4 regatas (15°, 3°, 16° y 8°)"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -6122,6 +6219,14 @@
      "partes": [
       {
        "t": "Valentina Maestri (@valenmaestri_)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Va 20° en iQFOiL femenino con 58 puntos, empatada con otras cinco. No terminó las dos primeras regatas"
       }
      ]
     },
@@ -6146,6 +6251,14 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Va 21° de 56 en ILCA 6 masculino con 52 puntos, después de 4 regatas (36°, 35°, 11° y 6°)"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -6162,6 +6275,14 @@
      "partes": [
       {
        "t": "Agustín Hoffmann Breustedt (@agus.hoffmann_)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Va 34° en iQFOiL masculino con 77 puntos"
       }
      ]
     },
@@ -6186,6 +6307,14 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Van 8° en 29er masculino/mixto con 36 puntos, después de 6 regatas (25°, 15°, 6°, 7°, 6° y 2°)"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
@@ -6202,6 +6331,14 @@
      "partes": [
       {
        "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Van 16° en 420 masculino/mixto con 35 puntos, después de 4 regatas (9°, 22°, 7° y 19°)"
       }
      ]
     },
@@ -6231,7 +6368,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "3c038d26e1",
+   "version": "e02d6dcb73",
    "publicado_en_doc": false,
    "visto": "2026-12-15"
   },
