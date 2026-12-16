@@ -1398,3 +1398,8 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-s-retiro .g-rt-nombre { font-size: 170px; }
 .g-s-retiro .g-rt-logros { font-size: 38px; }
 .g-s-retiro .g-rt-cred { bottom: 306px; top: auto; }
+
+/* v139: borrador recuperado en Web */
+.w-recuperado { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--oro); border-radius: 10px; font-size: 14px; }
+.w-recuperado button { height: 32px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 8px; background: none; color: var(--texto); font: 500 13px var(--f-texto); cursor: pointer; }
+.w-sin-guardar { border-color: var(--oro) !important; color: var(--oro) !important; }

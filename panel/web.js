@@ -35,7 +35,7 @@
       ["ad_resultado", "Resultado", "texto"], ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas", "atletas"], ["ad_nota", "Nota relacionada", "nota"]],
   };
 
-  const est = { seccion: "notas", estado: "draft", buscar: "", deporte: "", edicion: "", competencia: "", pagina: 1, total: 0, items: [], cat: null, deportes: null, ediciones: null };
+  const est = { seccion: (() => { try { return localStorage.getItem("ad-web-seccion") || "notas"; } catch { return "notas"; } })(), estado: "draft", buscar: "", deporte: "", edicion: "", competencia: "", pagina: 1, total: 0, items: [], cat: null, deportes: null, ediciones: null };
 
   function conexion() { try { return JSON.parse(localStorage.getItem(CLAVE)) || null; } catch { return null; } }
 
@@ -811,6 +811,11 @@
       cab.setAttribute("aria-expanded", String(abierta));
       det.hidden = !abierta;
     };
+    const bor = borradores()[claveBorr(it)];
+    if (bor) {
+      $(".chips", art).insertAdjacentHTML("afterbegin", `<span class="chip w-sin-guardar">Sin guardar</span>`);
+      if (!abrioBorrador && Date.now() - bor.ts < 12 * 3600e3) { abrioBorrador = true; setTimeout(() => { cab.click(); art.scrollIntoView({ block: "start" }); }, 50); }
+    }
     return art;
   }
 
@@ -1019,6 +1024,14 @@
     pintar();
   }
 
+  // ---- borradores: si el celu cierra el panel mientras buscás una foto, al volver se recupera lo escrito ----
+  const BORR = "ad-web-borradores";
+  const borradores = () => { try { return JSON.parse(localStorage.getItem(BORR) || "{}"); } catch { return {}; } };
+  const claveBorr = (it) => `${est.seccion}:${it.id || "nuevo"}`;
+  function guardarBorr(clave, datos) { const b = borradores(); if (datos) b[clave] = { ...datos, ts: Date.now() }; else delete b[clave];
+    for (const [k, v] of Object.entries(b)) if (Date.now() - v.ts > 3 * 86400e3) delete b[k]; // más de 3 días: se descarta
+    try { localStorage.setItem(BORR, JSON.stringify(b)); } catch {} }
+  let abrioBorrador = false;
   function formulario(it, s, campos, mini, art, lista) {
     const form = document.createElement("form");
     form.className = "crear w-editar";
@@ -1099,6 +1112,27 @@
       } catch (e) { msj.textContent = "No se pudo eliminar: " + e.message; botones(true); }
     });
 
+    const clave = claveBorr(it);
+    const tomar = () => { const c = {}; for (const el of form.querySelectorAll("input[name], textarea[name], select[name]")) {
+      if (el.type === "file" || el.type === "submit") continue; c[el.name] = el.type === "checkbox" ? el.checked : el.value; }
+      return { campos: c, cuerpo: extras.cuerpo?.valor?.() ?? null, titulo: c.titulo || it.title?.raw || "" }; };
+    let tBorr; const anotar = () => { clearTimeout(tBorr); tBorr = setTimeout(() => form.isConnected && guardarBorr(clave, tomar()), 600); };
+    form.addEventListener("input", anotar); form.addEventListener("change", anotar);
+    const alOcultar = () => { if (document.hidden && form.isConnected && form.dataset.tocado) guardarBorr(clave, tomar()); };
+    form.addEventListener("input", () => (form.dataset.tocado = "1"), { once: true });
+    document.addEventListener("visibilitychange", alOcultar);
+    const previo = borradores()[clave];
+    if (previo) {
+      for (const [n, v] of Object.entries(previo.campos || {})) { const el = form.elements[n]; if (!el || el instanceof RadioNodeList) continue;
+        if (el.type === "checkbox") el.checked = !!v; else el.value = v; }
+      const ed = form.querySelector(".w-editor"); if (ed && previo.cuerpo != null) ed.innerHTML = previo.cuerpo;
+      form.dataset.tocado = "1";
+      const hora = new Date(previo.ts).toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
+      const av = document.createElement("p"); av.className = "w-recuperado";
+      av.innerHTML = `Recuperé lo que estabas escribiendo (${hora}). Si subiste una foto, volvé a elegirla. <button type="button">Descartar</button>`;
+      av.querySelector("button").onclick = () => { guardarBorr(clave, null); form.replaceWith(formulario(it, s, campos, mini, art, lista)); };
+      form.prepend(av);
+    }
     form.onsubmit = async (ev) => {
       ev.preventDefault();
       const f = new FormData(form);
@@ -1157,6 +1191,7 @@
           aviso = "El crédito se guarda cuando la nota tenga foto.";
         }
         const nombre = datos.title?.raw || "Listo";
+        guardarBorr(claveBorr(it), null); delete form.dataset.tocado;
         if (accion === "publish" || accion === "draft") {
           art.replaceWith(Object.assign(document.createElement("p"), { className: "w-hecho", textContent: `«${nombre}» ${accion === "publish" ? "quedó publicado" : "volvió a borrador"}.` }));
         } else if (!it.id || cuerpo.featured_media) {
@@ -1185,7 +1220,7 @@
   }
 
   // Menú Web: elegir sección (lo usa el desplegable de pestañas).
-  function irA(seccion) { if (SECCIONES[seccion]) { est.seccion = seccion; est.pagina = 1; est.buscar = ""; est.deporte = ""; } }
+  function irA(seccion) { if (SECCIONES[seccion]) { est.seccion = seccion; try { localStorage.setItem("ad-web-seccion", seccion); } catch {} est.pagina = 1; est.buscar = ""; est.deporte = ""; } }
 
   // ---------- puente Doc → web (tanda 16) ----------
   // Una tarjeta de Redes (resultado publicable o evento de agenda) pasa a la web como BORRADOR de Resultado o Evento,

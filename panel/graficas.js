@@ -183,7 +183,24 @@
   let G = cargarBorrador() || nuevo("carrusel");
   function nuevo(id) { return { plantilla: id, paginas: PLANTILLAS[id].paginas(), sel: 0 }; }
   function cargarBorrador() { try { const g = JSON.parse(localStorage.getItem("ad-grafica") || "null"); return g && PLANTILLAS[g.plantilla] ? g : null; } catch { return null; } }
+  // las fotos no entran en localStorage: van a IndexedDB (lugar grande del navegador) para que no se pierdan si el celu cierra el panel
+  const idb = (modo, fn) => new Promise((ok, mal) => { const r = indexedDB.open("ad-panel", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("cosas"); r.onerror = () => mal(r.error);
+    r.onsuccess = () => { const t = r.result.transaction("cosas", modo), q = fn(t.objectStore("cosas")); t.oncomplete = () => ok(q?.result); t.onerror = () => mal(t.error); }; });
+  let firmaFotos = "";
+  function guardarFotos() {
+    const fotos = G.paginas.map((p) => (p.foto?.src?.startsWith("data:") ? p.foto.src : ""));
+    const firma = fotos.map((f) => f.length + f.slice(-24)).join("|"); if (firma === firmaFotos) return; firmaFotos = firma;
+    idb("readwrite", (st) => st.put(fotos, "grafica-fotos")).catch(() => {});
+  }
+  idb("readonly", (st) => st.get("grafica-fotos")).then((fotos) => {
+    if (!Array.isArray(fotos)) return; let cambio = false;
+    G.paginas.forEach((p, i) => { if (fotos[i] && !p.foto?.src) { p.foto = { ...(p.foto || {}), src: fotos[i] }; cambio = true; } });
+    firmaFotos = fotos.map((f) => f.length + f.slice(-24)).join("|");
+    if (cambio && document.querySelector(".g-vista")) armar();
+  }).catch(() => {});
   function guardar() {
+    guardarFotos();
     try { localStorage.setItem("ad-grafica", JSON.stringify({ ...G, paginas: G.paginas.map((p) => ({ ...p, foto: { ...p.foto, src: "", video: "" } })) })); } catch {}
   }
   // texto del posteo: el que vino del evento o el armado desde la gráfica (cuando se empieza de cero)
@@ -638,7 +655,7 @@
           .catch(() => alertar("No se pudo abrir ese video"));
         return;
       }
-      achicar(archivo).then((src) => { p.foto = { src, z: 1, x: 50, y: 50 }; vista(); campos(); armar(); });
+      achicar(archivo).then((src) => { p.foto = { src, z: 1, x: 50, y: 50 }; guardar(); vista(); campos(); armar(); });
     };
     const mover = (d) => { const [x] = G.paginas.splice(G.sel, 1); G.sel += d; G.paginas.splice(G.sel, 0, x); guardar(); armar(); };
     caja.querySelector(".g-izq")?.addEventListener("click", () => mover(-1));

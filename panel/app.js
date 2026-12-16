@@ -10,7 +10,8 @@ const ETIQUETAS = {
   publicable: "Publicable", en_curso: "En curso", mas_info: "Falta info", agenda: "Agenda",
 };
 const estado = {
-  tab: "resultados", eventos: [], noticias: [], doc: null, corrida: {},
+  tab: (() => { try { const u = JSON.parse(localStorage.getItem("ad-ultima-tab") || "null"); // volver a donde estabas (12 h)
+    return u && Date.now() - u.ts < 12 * 3600e3 && !String(u.tab).startsWith("m:") ? u.tab : "resultados"; } catch { return "resultados"; } })(), eventos: [], noticias: [], doc: null, corrida: {},
   filtroEstado: "", filtroTipo: "", abiertos: new Set(), publicados: leerPublicados(),
 };
 
@@ -764,6 +765,7 @@ function pestanasMulti() {
 }
 
 function dibujar() {
+  try { localStorage.setItem("ad-ultima-tab", JSON.stringify({ tab: estado.tab, ts: Date.now() })); } catch {}
   if (estado.fondo && (estado.tab === "web" || estado.tab === "graficas")) return; // no pisar lo que se está editando
   pestanasMulti();
   const esMulti = estado.tab.startsWith("m:");
