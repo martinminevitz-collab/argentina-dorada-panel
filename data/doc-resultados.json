@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-15T23:07-03:00",
- "actualizado_doc": "15/12/2026 23:00",
+ "leido": "2026-12-16T11:07-03:00",
+ "actualizado_doc": "16/12/2026 11:00",
  "eventos": [
   {
    "titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
@@ -1224,285 +1224,6 @@
    "version": "03c7c179c0",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-12"
-  },
-  {
-   "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
-   "deporte": "HOCKEY",
-   "evento": "FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.hockey.org.au/news/kookaburras-and-hockeyroos-discover-2026-27-fih-pro-league-venues-and-dates",
-       "href": "https://www.hockey.org.au/news/kookaburras-and-hockeyroos-discover-2026-27-fih-pro-league-venues-and-dates"
-      },
-      {
-       "t": " (Calendario)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015",
-       "href": "https://www.cadena3.com/noticia/deportes/salieron-a-la-venta-las-entradas-para-ver-a-las-leonas-y-los-leones-en-cordoba-como-conseguirlas_617015"
-      },
-      {
-       "t": " (Sede y horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sede: Estadio Provincial Soledad García, en el Polo Deportivo Kempes de Córdoba. Entradas solo por Ticketek"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Francia (miércoles 9/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://canalshowsport.com.ar/los-leones-debutaron-en-cordoba-con-un-triunfo-ante-francia-por-la-pro-league/",
-       "href": "https://canalshowsport.com.ar/los-leones-debutaron-en-cordoba-con-un-triunfo-ante-francia-por-la-pro-league/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Empataron 0-0 con Francia y ganaron 2-1 en los shootouts (convirtieron Maico Casella y Nicolás Keenan), con el punto bonus"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs China (miércoles 9/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820",
-       "href": "https://www.cadena3.com/noticia/deportes/las-leonas-iniciaron-con-victoria-ante-china-en-la-fih-pro-league-20262027_620820"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 1-0 a China con gol de Valentina Raposo de córner corto en el 2° cuarto"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Gran Bretaña (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/",
-       "href": "https://elargentinodiario.com.ar/deportes/10/12/2026/los-leones-le-ganaron-3-a-2-a-gran-bretana-y-son-punteros-en-la-pro-league/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 3-2 a Gran Bretaña con goles de Tomás Domene (de penal), Nicolás Della Torre y Bautista Capurro. Con 5 puntos quedaron 1° de la Pro League"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Francia (sábado 12/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/",
-       "href": "https://canalshowsport.com.ar/los-leones-vencieron-a-francia-y-siguen-invictos-en-cordoba/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 3-1 a Francia con goles de Tomás Domene (2) e Ignacio Ibarra. Suman 8 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leones vs Gran Bretaña (domingo 13/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192",
-       "href": "https://www.cba24n.com.ar/deportes/en-cordoba--los-leones-cayeron-en-los-penales-ante-gran-bretana_a6b1f3c9a3a88230664e51192"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Empataron 2-2 con Gran Bretaña (los 2 goles de Tomás Domene, uno de penal) y perdieron 5-4 en los shootouts"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs Gran Bretaña (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46",
-       "href": "https://noticiasargentinas.com/deportes/las-leonas-aplastaron-4-a-1-a-gran-bretana-y-son-lideres-de-la-league-pro-_a6b1b5794326e2e861e499c46"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 4-1 a Gran Bretaña con goles de Juana Castellaro, Chiara Ambrosini, Eugenia Trinchinetti y Emma Knobl. Con 6 puntos quedaron 1° de la Pro League"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs China (sábado 12/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/",
-       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-no-aflojan-golearon-a-china-lograron-su-tercera-victoria-seguida-y-tienen-puntaje-ideal-nid13122026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 3-0 a China con goles de María José Granatto, Sofía Cairó y Máxima Duportal. Con 9 puntos (3 de 3) siguen con puntaje ideal"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Leonas vs Gran Bretaña (domingo 13/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-vencieron-a-gran-bretana-y-ganaron-los-cuatro-partidos-de-la-primera-ventana-de-la-pro-nid13122026/",
-       "href": "https://www.lanacion.com.ar/deportes/hockey/las-leonas-vencieron-a-gran-bretana-y-ganaron-los-cuatro-partidos-de-la-primera-ventana-de-la-pro-nid13122026/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganaron 1-0 a Gran Bretaña con gol de Zoe Díaz. Ganaron los 4 partidos de la ventana y suman 12 puntos. La próxima ventana es en febrero en Rosario vs India y Alemania"
-      }
-     ]
-    }
-   ],
-   "id": "ec25c9c75c41",
-   "version": "d31a425698",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-14"
   },
   {
    "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
@@ -3871,10 +3592,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 16: 6:30 vs Sudáfrica y 8:00 vs Irán. Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
+       "t": "Le ganó 13-3 a Sudáfrica y perdió 13-6 con Irán (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
       }
      ]
     },
@@ -3899,10 +3640,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 16: 3:00 vs Bielorrusia y 4:30 vs Sudáfrica. Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
+       "t": "Perdió 1-0 con Bielorrusia y 1-0 con Sudáfrica (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
       }
      ]
     },
@@ -3947,10 +3708,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 16: 5:15 vs Moldavia, 6:00 vs Malasia y 6:45 vs Bosnia y Herzegovina"
+       "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
       }
      ]
     },
@@ -3995,6 +3768,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Turquía (miércoles 16/12)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -4004,7 +3797,92 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "d137828fce",
+   "version": "cd44b4bd61",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ (14 al 17 de diciembre)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "NOR-AM CUP EN SUN PEAKS, CANADÁ",
+   "fechas": "14 al 17 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Nicolás Quintero"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon gigante (lunes 14/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero hizo 51.20 en la 1ra manga y no terminó la 2da"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon gigante (martes 15/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero quedó 31° en la 1ra manga con 55.34 y no clasificó a la 2da"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Las carreras son el miércoles 16 (1ra manga a las 14:45hs) y el jueves 17"
+      }
+     ]
+    }
+   ],
+   "id": "c367d727fc5d",
+   "version": "9abf2f0731",
    "publicado_en_doc": false
   },
   {

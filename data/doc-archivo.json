@@ -1740,10 +1740,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 16: 6:30 vs Sudáfrica y 8:00 vs Irán. Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
+       "t": "Le ganó 13-3 a Sudáfrica y perdió 13-6 con Irán (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
       }
      ]
     },
@@ -1768,10 +1788,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 16: 3:00 vs Bielorrusia y 4:30 vs Sudáfrica. Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
+       "t": "Perdió 1-0 con Bielorrusia y 1-0 con Sudáfrica (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
       }
      ]
     },
@@ -1816,10 +1856,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Miércoles 16: 5:15 vs Moldavia, 6:00 vs Malasia y 6:45 vs Bosnia y Herzegovina"
+       "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
       }
      ]
     },
@@ -1864,6 +1916,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Turquía (miércoles 16/12)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -1873,7 +1945,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "d137828fce",
+   "version": "cd44b4bd61",
    "publicado_en_doc": false,
    "visto": "2026-12-16"
   },
@@ -5709,6 +5781,92 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-15",
    "visto": "2026-12-15"
+  },
+  "c367d727fc5d": {
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ (14 al 17 de diciembre)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "NOR-AM CUP EN SUN PEAKS, CANADÁ",
+   "fechas": "14 al 17 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Nicolás Quintero"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon gigante (lunes 14/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero hizo 51.20 en la 1ra manga y no terminó la 2da"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon gigante (martes 15/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero quedó 31° en la 1ra manga con 55.34 y no clasificó a la 2da"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Las carreras son el miércoles 16 (1ra manga a las 14:45hs) y el jueves 17"
+      }
+     ]
+    }
+   ],
+   "id": "c367d727fc5d",
+   "version": "9abf2f0731",
+   "publicado_en_doc": false,
+   "visto": "2026-12-16"
   },
   "c6e70dfca252": {
    "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
