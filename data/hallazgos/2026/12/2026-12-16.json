@@ -1,5 +1,61 @@
 [
  {
+  "id": "14d5bc701f7a",
+  "titulo": "“Myly” González se consagró subcampeona argentina de boxeo",
+  "resumen": "“Myly” González se consagró subcampeona argentina de boxeo Diario La Portada",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUdPTFFMMml3cS1NOHNfc09jLTJsUENKbXFHV2V5NGY4aG9qQ3NmOC1DclFoT01LaEZQQUZNWWxpdE5GalgtYlR0M1o5c2N0NldvaUFxN2hJNm80SU5LSzlQMnVnSEs1V3VDNGt6TnI3XzFfTk1aclgzYVZzNGx4eGk2WmtDcGhfdlJ5WVY4bkZEVDM2X09tVXlfVG1xM2RK?oc=5",
+  "fuente": "Diario La Portada",
+  "deporte": "Boxeo",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-16T12:12+00:00",
+  "encontrado": "2026-12-16T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "c44e265915a3",
+  "titulo": "La tremenda frase de un director en Alpine sobre Colapinto y la hinchada argentina",
+  "resumen": "La tremenda frase de un director en Alpine sobre Colapinto y la hinchada argentina Lmneuquen.com",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckF4SU5SS0RZdGFWSFFqenB6cm1iOVJGaUlRSFJTUkdiY3hzR2RwQ1F1Mm1WUDVEazNaSFNOWVk5M083b0lUd0l0bGxqbUdfSUNJQkdkSjhINEZnNmNBWFMwV3lON1lFSFI5OGpFLU5idF93U2dyOUVlbVNzX0V0SGVnelFmZHZwQlBRSF9EUkoyY216a25Nb1VaN2lsbWtmcTM3TTVxeC1OajN6elI5QmJtU2zSAboBQVVfeXFMUE1zT19uSlh6V1ZMcGR2WXVhYnNYX2lEMzBidWNvcGVFOEJPTFlBTDdSeldXZmJ0ckRObV9vMlFHT2g3U0xpVEU1MTljZy1EWFNKSU5zcXFpU0Z4VWRDejFIZ0pGWUdTR3BtSGg5cFBUamMzbjRNOVJjcUw5ZU9FN2ExUmFVV0tva2k2OEdfc3VlUjJHMUVXcnBsVmhtUm9zRklmTm9VZzBxbm9tM2ZXbzc3SnM3azBuMHl3?oc=5",
+  "fuente": "Lmneuquen.com",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-16T12:04+00:00",
+  "encontrado": "2026-12-16T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "3c3bb73e040a",
+  "titulo": "El Senado de la Nación reconoció a los medallistas argentinos de los Juegos Suramericanos",
+  "resumen": "El Senado de la Nación reconoció a los medallistas argentinos de los Juegos Suramericanos Infocielo",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGVvc0JrVXVxWExkVjFTZVBxa2NsM1NsZUJkem1NYmtqRGIxTGhyRUdxUkdFWWViUzV2eGRIM1k0VUZRc3N6cUluX0o1OUdtRTl0aDJlclJZbGlvV2FlOHlUMjllNEhnMklVeVpfN2N5bVhJdlhISkZicUYzajdCT25RVHRZejIyQkZOMEh2YzVTNWkyTHVHSXNkZkk4azdEOVp4Uk11eTRObUFDdDhPcGMza2RjblNPbzduY2xqSEJWdw?oc=5",
+  "fuente": "Infocielo",
+  "deporte": "Esgrima",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-16T12:01+00:00",
+  "encontrado": "2026-12-16T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "494f8aed5c64",
+  "titulo": "Argentina: Posadas cerró la temporada de Karate Do con torneo y homenaje a pioneros",
+  "resumen": "Argentina: Posadas cerró la temporada de Karate Do con torneo y homenaje a pioneros Prensa Mercosur",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWtXY1JVS2c2bDBLZVdUT0cybWcwM1lna2JjZmhlMVhWbWE3UE13dWo5LUstTXB6bllfajFybzl0Y2V4M0lmT1YzQUc5aVBHQnJIaU51Y0p4dU9ERXNQWlViak1ueXVMSzFRSmJCSUFvT2RLdXlvQm9idG1JdlhKcWtEcUJlcGJHVHR0MGttUTdabzFDMzRreWZteXJRQ2xxTnBRZTNTcGw1Y0FjQzcwX3RZRmNUeGZxaURDOXdn?oc=5",
+  "fuente": "Prensa Mercosur",
+  "deporte": "Karate",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-16T11:59+00:00",
+  "encontrado": "2026-12-16T09:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "162601018e72",
   "titulo": "Reducción. Buscan eliminar varias disciplinas de los JJ.OO.: una le dio siete medallas a Argentina",
   "resumen": "Reducción. Buscan eliminar varias disciplinas de los JJ.OO.: una le dio siete medallas a Argentina La Voz del Interior",
@@ -308,6 +364,20 @@
   "noticia": false
  },
  {
+  "id": "38f25e38375f",
+  "titulo": "El COI alarmó a Las Leonas y Los Leones: ¿el hockey sobre césped se va de los Juegos Olímpicos?",
+  "resumen": "El COI alarmó a Las Leonas y Los Leones: ¿el hockey sobre césped se va de los Juegos Olímpicos? Olé",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHYzYU0tWEVBYlM5NWg1WDhOdkRrb2FOLW5vOTNYVEtKNXJoZlpBa3FLM3dtcDNYa21hWFhnREwzM3pzMTFQemRJWjF6djlJWG92ZHJYYklpNzJPbFJPUVNNZ3hDUlhweWI0WlA0eHhJQndFWDJkX2xQYk1Bcnp4ZTFKNjNGNzUzTlZKVndYYWRsTXZjU19yTTNBTUtjblhRYXNNTENHYjFrWGxx0gGyAUFVX3lxTE1zQm1Gb0JYUThTRzVVSEJtTUlMWjU4NXhWQmZiREZ3TllqWTRodWVYRHlPaEhaREhKZzVjRTkyNzF2V1Z2QWNFbFV3dXdCS0FkaGRfc05EbFFERXY2b0lvbng5MU05RmFjU09mekFwTW9nZ3QxbGstNVhEV1luZFpmZ1Z0TUUzRDZhOE5ndU5zazRiNzRaRXV3V0YyZnNVWGFSdklEOENSSlpyLVc5YlNhNGc?oc=5",
+  "fuente": "Olé",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-15T19:23+00:00",
+  "encontrado": "2026-12-16T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "5022fe9d8c2b",
   "titulo": "¿El futsal llega a los Juegos Olímpicos? La ilusión de Argentina para sumar medallas en 2032",
   "resumen": "¿El futsal llega a los Juegos Olímpicos? La ilusión de Argentina para sumar medallas en 2032 C5N",
@@ -360,6 +430,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-15T15:48+00:00",
   "encontrado": "2026-12-16T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "120e6cc52ae7",
+  "titulo": "De Argentina a Canadá y luego a la LFA: La historia de Lautaro Frecha",
+  "resumen": "De Argentina a Canadá y luego a la LFA: La historia de Lautaro Frecha TUDN",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2xvVjBaQ0UyT1NObVl1NkVyeVRXcVI2YnFPc3FONldVc0UwTTR2dEZKSmhqaEtsZmVQRXF0bGw1a2pKLU5UZVhBeFhoZ3prNmFiS2hxYUJZNTNES0xNZzJqVUhaZzZlWEJWQjI3RlBsTTI2c21BdGdHOVdmd2ZqQ2VxSDhSMG1acWlWak5NZUpOalNJN29ZQ0Ywd1dJdzZTX0ItenBSZ1UyTEV0UkMtZWhkUDg?oc=5",
+  "fuente": "TUDN",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-15T14:44+00:00",
+  "encontrado": "2026-12-16T09:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -588,6 +672,20 @@
   "noticia": false
  },
  {
+  "id": "a34d6685d380",
+  "titulo": "Murió Vicente \"Vitico\" Bereciartúa, bajista de los Riff y último rocker argentino",
+  "resumen": "Murió Vicente \"Vitico\" Bereciartúa, bajista de los Riff y último rocker argentino LATIDO BEAT",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUtVX3d5bGNkbXlQRFhWRzdOVy0yMFdndU5TcGNWNVVSMWNTekhKektNWTI5QkxrNndUV0xubDlGaUFRT1lRSHFGdjdDUjZrMDlHOWpoX2FNc2x6ZDJ6bWV6aVFsWG5VWU9rNWxIZk82U2RiS1IzTlMxeGo3dlZPcWpSbDYweTEyb1NLYTZOMURFZ3EzdmRyQUZCMUZZSkpEVHBGanVzSkZNLXh1dlZOMXRZUmw?oc=5",
+  "fuente": "LATIDO BEAT",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T17:19+00:00",
+  "encontrado": "2026-12-16T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "7c95ab47f838",
   "titulo": "Así quedó la tabla de posiciones de la Pro League 2026-2027, con las Leonas y tras la primera ventana de partidos",
   "resumen": "Así quedó la tabla de posiciones de la Pro League 2026-2027, con las Leonas y tras la primera ventana de partidos La Nación",
@@ -612,6 +710,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-14T15:11+00:00",
   "encontrado": "2026-12-16T08:48-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "554829133bbe",
+  "titulo": "Tarde de argentinos en el fútbol europeo: la agenda deportiva de este lunes",
+  "resumen": "Tarde de argentinos en el fútbol europeo: la agenda deportiva de este lunes Rosario Nuestro",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFkydkVwWEVrVGZBNnV0MS1KZFBUUnVLcUpFd0dwNkRSb002dnJ2ejM3dnk3aHVpbXRMOTFqLXpGc2JjSERCazM5c1VKT0hRN1MydXVQbkctQmhQYWxHQUY4TTl4Y3dla2I1dl93QmZGTG5rZkV4Z3BrMDBxTVM5RWVENHZVM0tCQnFXWnZ6R0V2SjNvSUR5Ujh6aU83TE5rQ0NVa3cyWUU?oc=5",
+  "fuente": "Rosario Nuestro",
+  "deporte": "Hockey",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-14T13:49+00:00",
+  "encontrado": "2026-12-16T09:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
