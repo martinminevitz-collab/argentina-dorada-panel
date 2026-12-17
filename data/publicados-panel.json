@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
+   "evento_id": "b7eae01cc930",
+   "marcado_en": "2026-12-17T02:31:12.928+00:00"
+  },
+  {
    "titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
    "evento_id": "ac8a03f9999c",
    "marcado_en": "2026-12-17T02:17:48.5+00:00"
@@ -770,16 +775,6 @@
    "titulo": "Panamericano",
    "evento_id": "manual:769d78ac",
    "marcado_en": "2026-12-02T03:32:25.399+00:00"
-  },
-  {
-   "titulo": "FÚTBOL TALLA BAJA - MUNDIAL EN MARRUECOS",
-   "evento_id": "52871f18efdc",
-   "marcado_en": "2026-12-02T02:41:17.947+00:00"
-  },
-  {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - COPA DE MÉXICO Y OPEN DE MÉXICO EN MÉXICO",
-   "evento_id": "4fbf664ae03e",
-   "marcado_en": "2026-12-02T02:41:10.88+00:00"
   }
  ]
 }

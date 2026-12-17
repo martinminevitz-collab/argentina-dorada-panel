@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-16T23:07-03:00",
+ "leido": "2026-12-17T00:07-03:00",
  "actualizado_doc": "16/12/2026 22:56",
  "eventos": [
   {
@@ -1090,7 +1090,8 @@
    "id": "26199b37b342",
    "version": "83c0242d73",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-12"
+   "terminado_desde": "2026-12-12",
+   "vencido": true
   },
   {
    "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
@@ -1234,7 +1235,8 @@
    "id": "c6e70dfca252",
    "version": "03c7c179c0",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-12"
+   "terminado_desde": "2026-12-12",
+   "vencido": true
   },
   {
    "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
