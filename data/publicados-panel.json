@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
+   "evento_id": "066c3036061d",
+   "marcado_en": "2026-12-17T12:27:57.695+00:00"
+  },
+  {
    "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
    "evento_id": "b7eae01cc930",
    "marcado_en": "2026-12-17T02:31:12.928+00:00"
