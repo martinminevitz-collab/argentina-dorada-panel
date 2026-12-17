@@ -1231,7 +1231,7 @@
       pags = [pag(plantilla, { ...vacio, deporte: o.deporte, torneo: o.evento, ...extra })];
       if (plantilla === "sede" || plantilla === "s-sede") pags[0].datos.credito = "";
     } else {
-      pags = [pag("portada", { ...base, titulo: o.titulo || tituloAuto(lineas, lineasMed, o.deporte) }), ...lasPlacas];
+      pags = [pag("portada", { ...base, titulo: o.titulo || tituloAuto(lineas, lineasMed, o.deporte, o.evento || o.titulo || "") }), ...lasPlacas];
     }
     if (pags.length === 1 && TIPOS[pags[0].tipo].formato === "feed" && ["carrusel", "medalla", "lateral"].includes(plantilla)) pags.push(pag("placa", { titulo: "Título", texto: "", credito: "", acento }));
     return { plantilla, sel: 0, paginas: pags, origen: o };
@@ -1244,7 +1244,7 @@
     let h = 0; for (const ch of semilla) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     return opciones[h % opciones.length];
   }
-  function tituloAuto(lineas, meds, deporte = "") {
+  function tituloAuto(lineas, meds, deporte = "", evento = "") {
     const dep = deporte ? deporte.charAt(0).toUpperCase() + deporte.slice(1).toLowerCase() : "";
     const nom = (meds[0]?.nom || "").replace(/\s*\(.*?\)/g, "").trim();
     const todo = lineas.join(" ");
@@ -1274,9 +1274,25 @@
       bronce: ["¡Medalla de BRONCE!", "¡BRONCE para Argentina!", "¡Al podio con el BRONCE!", "¡Argentina al podio!", "¡Podio celeste y blanco!"],
     }[meds[0].clave], todo);
     if (lineas.some((l) => /campeon(es|as)\b/i.test(l))) return elegir(["¡Campeones!", "¡Dueños del título!", "¡Son campeones!"], todo);
-    if (lineas.some((l) => /campe[oó]na\b/i.test(l))) return elegir(["¡Campeona!", "¡Se quedó con el título!", "¡Es campeona!"], todo);
-    if (lineas.some((l) => /campe[oó]n\b/i.test(l))) return elegir(["¡Campeón!", "¡Se quedó con el título!", "¡Es campeón!"], todo);
-    if (lineas.some((l) => /clasific/i.test(l))) return elegir(["¡Clasificados!", "¡Pasaje asegurado!", "¡Adentro!"], todo);
+    // títulos: solo si el campeón es el argentino (no "Cuba, el bicampeón defensor", ni líneas de derrotas)
+    const suyo = lineas.filter((l) => !/^\s*(perdi[oó]|cay[oó]|qued[oó] (afuera|eliminad))/i.test(l) && !/\b(bi|tri|tetra)campe|campe[oó]n(a|es)? (defensor|vigente|reinante)|(el|la|los|las|al|del|ante|vs\.?|con) (actual(es)? )?campe/i.test(l));
+    const gano = (re) => suyo.some((l) => re.test(l) && /(se consagr|fue|fueron|sali[oó]|salieron|es |son |qued[oó]|gritó|CAMPE)/.test(l));
+    if (gano(/campe[oó]n(es|as)\b/i)) return elegir(["¡Campeones!", "¡Dueños del título!", "¡Son campeones!"], todo);
+    if (gano(/campe[oó]na\b/i)) return elegir(["¡Campeona!", "¡Se quedó con el título!", "¡Es campeona!"], todo);
+    if (gano(/campe[oó]n\b/i)) return elegir(["¡Campeón!", "¡Se quedó con el título!", "¡Es campeón!"], todo);
+    if (lineas.some((l) => /clasific[oó]|clasificaron|clasificad[oa]s? (a|al|para)/i.test(l) && !/no clasific/i.test(l))) return elegir(["¡Clasificados!", "¡Pasaje asegurado!", "¡Adentro!"], todo);
+    // mejor puesto argentino: "fue 4°", "terminó 7ª", "finalizó en el puesto 16", "quinto puesto"
+    const ORD = { primer: 1, segund: 2, tercer: 3, cuart: 4, quint: 5, sext: 6, septim: 7, "séptim": 7, octav: 8, noven: 9, "décim": 10, decim: 10 };
+    const puestos = lineas.flatMap((l) => [...l.matchAll(/(?:fue|fueron|termin[oó]|terminaron|finaliz[oó]|finalizaron|qued[oó]|quedaron|ubic[oó]|lleg[oó])\s+(?:en\s+)?(?:el\s+)?(?:puesto\s+)?(\d{1,3})\s*(?:°|º|ª|\b)|puesto\s+(\d{1,3})\b|\b(primer|segund|tercer|cuart|quint|sext|s[eé]ptim|octav|noven|d[eé]cim)[oa]s?\s+(?:puesto|lugar)/gi)]
+      .map((m) => +(m[1] || m[2]) || ORD[(m[3] || "").toLowerCase()] || 0)).filter((n) => n > 0);
+    const mejor = puestos.length ? Math.min(...puestos) : 0;
+    const mundo = /mundial|copa del mundo|world/i.test(evento + " " + todo) ? " del mundo" : "";
+    if (mejor && mejor <= 5) return elegir([`¡Top ${mejor <= 3 ? 3 : 5}${mundo}!`, `Entre los ${mejor <= 3 ? 3 : 5} mejores${mundo}`, `¡${mejor}° puesto para Argentina!`, `Argentina, ${mejor}°${mundo}`], todo);
+    if (mejor && mejor <= 10) return elegir([`¡Top 10${mundo}!`, `Entre los 10 mejores${mundo}`, `Argentina, ${mejor}°${mundo}`], todo);
+    if (lineas.some((l) => /r[eé]cord/i.test(l))) return elegir(["¡Récord argentino!", "¡Nueva marca argentina!", "Récords con sello argentino"], todo);
+    if (lineas.some((l) => /primera (vez|participaci[oó]n)|debut (mundialista|hist[oó]rico|ol[ií]mpico|panamericano)|por primera vez/i.test(l)))
+      return mundo ? elegir(["¡Debut mundialista!", "Primera vez en un Mundial", "Debut histórico para Argentina", "Argentina ya es mundialista"], todo)
+        : elegir(["Debut histórico para Argentina", "Primera vez para Argentina", "¡Un estreno argentino!"], todo);
     return elegir(["Así le fue a Argentina", "Lo que dejó Argentina", "El paso argentino", "Así les fue a los argentinos",
       "Los resultados argentinos", "Cómo terminaron los argentinos", ...(dep ? [`${dep}: así les fue a los argentinos`] : [])], todo);
   }

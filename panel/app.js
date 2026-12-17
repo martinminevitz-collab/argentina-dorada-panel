@@ -1182,9 +1182,25 @@ function limiteIG(txt) {
 // Evento PUBLICABLE (terminado): fuera las líneas de "previa" que dejó el Doc mientras se jugaba ("Compiten…", "X e Y arrancan en semis",
 // "juega mañana") y los subtítulos que quedan vacíos. Así el copy y la gráfica muestran solo los resultados.
 const RE_PREVIA = /^(compiten?|participan?|debutan?|arrancan?|juegan?|jugar[aá]n?|competir[aá]n?|estar[aá]n?|se presentan?|van? a |correr[aá]n?|disputar[aá]n?|pr[oó]xim[oa]s? (partido|ronda|serie|fecha)|se juegan?)\b|\barrancan? (en|desde) (la |las |los )?(semis|semifinal|cuartos|octavos|final|repechaje|ronda)/i;
+// "Final vs Brasil el jueves 12/11 a las 15hs" (próximo partido en negrita): también es previa
+const RE_PROXIMO = /^(la\s+)?(final|semis?|semifinal|4tos|cuartos|8vos|octavos|repechaje|bronce|3er puesto|tercer puesto)\s+(vs\.?|ante|contra)\s.*\b(el|hoy|mañana|a las|\d{1,2}[:.]\d{2}|\d{1,2}\s*hs)\b/i;
+// evento terminado: lo que el Doc escribió en presente o futuro pasa a pasado
+// ("ganó en semis y jugará la final" + el dato de la final → queda solo "ganó en semis"; "es la primera vez que compite" → "fue la primera participación")
+const A_PASADO = [
+  [/\s*[,;]?\s*(y\s+|donde\s+|en (la|el) que\s+)?(ahora\s+)?(jugar[aá]n?|disputar[aá]n?|enfrentar[aá]n?|buscar[aá]n?|definir[aá]n?|ir[aá]n?\s+por|va(n)?\s+a\s+(jugar|disputar|ir\s+por|buscar|enfrentar)|se\s+medir[aá]n?)(?=\s|$|[.,;])[^.]*/gi, ""],
+  [/\b([Ee])s la primera vez que/g, (m, e) => (e === "E" ? "F" : "f") + "ue la primera vez que"],
+  [/\bla primera vez que (compiten?|participan?|juegan?|est[aá]n?)\s+(en\s+(el|la|los|las)\s+\S+\s+)?/g, "la primera participación de "],
+  [/\b([Ee])s la (\S+) edici[oó]n/g, (m, e, n) => (e === "E" ? "F" : "f") + `ue la ${n} edición`],
+  [/\b([Ee])st[aá]n? en el (grupo|zona)/gi, (m, e, g) => (e === "E" ? "I" : "i") + `ntegró el ${g}`],
+  [/\b([Cc])ompite(n)? en\b/g, (m, c, n) => (c === "C" ? "C" : "c") + `ompitió${n ? "eron" : ""} en`.replace("ióeron", "ieron")],
+];
+function aPasado(t) { for (const [re, a] of A_PASADO) t = t.replace(re, a); return t.replace(/\s+([.,;])/g, "$1").replace(/[,;]\s*$/, ""); }
 function sinPrevias(e) {
   if (e.etiqueta !== "publicable" && e.estado !== "publicable") return e.bloques || [];
-  const bl = (e.bloques || []).filter((b) => !(b.tipo === "texto" && !b.agregado && RE_PREVIA.test((b.partes || []).map((p) => p.t).join("").trim())));
+  const texto = (b) => (b.partes || []).map((p) => p.t).join("").trim();
+  const bl = (e.bloques || []).filter((b) => !(b.tipo === "texto" && !b.agregado && (RE_PREVIA.test(texto(b)) || RE_PROXIMO.test(texto(b)))))
+    .map((b) => b.tipo !== "texto" ? b : { ...b, partes: (b.partes || []).map((p) => p.href ? p : { ...p, t: aPasado(p.t) }).filter((p) => p.href || p.t.trim()) })
+    .filter((b) => b.tipo !== "texto" || texto(b));
   return bl.filter((b, i) => { // subtítulo sin texto debajo (hasta el próximo subtítulo) → afuera
     if (b.tipo !== "sub") return true;
     for (let j = i + 1; j < bl.length && bl[j].tipo !== "sub"; j++) if (bl[j].tipo === "texto") return true;
