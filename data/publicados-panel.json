@@ -2,6 +2,26 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Juan Cruz Mallía volvió a los entrenamientos en Toulouse después de su lesión con Los Pumas",
+   "evento_id": "n:88894c3cc8c5",
+   "marcado_en": "2026-12-17T18:48:22.406+00:00"
+  },
+  {
+   "titulo": "Juan Cruz Mallía volvió a los entrenamientos tras la lesión que sufrió con Los Pumas",
+   "evento_id": "n:38537c58f666",
+   "marcado_en": "2026-12-17T18:48:22.194+00:00"
+  },
+  {
+   "titulo": "Un argentino se consagró campeón del mundo y rompió el récord mundial de peso muerto en Moscú",
+   "evento_id": "n:995e93ea90a6",
+   "marcado_en": "2026-12-17T18:48:07.106+00:00"
+  },
+  {
+   "titulo": "Un atleta argentino hizo historia en Rusia con un récord mundial de peso muerto",
+   "evento_id": "n:797fe3969095",
+   "marcado_en": "2026-12-17T18:48:06.787+00:00"
+  },
+  {
    "titulo": "La tucumana Victoria Sauze anunció su retiro de Las Leonas después de 10 años",
    "evento_id": "n:38489d1b3b81",
    "marcado_en": "2026-12-17T17:59:45.201+00:00"
