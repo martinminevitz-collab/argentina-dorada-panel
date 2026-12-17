@@ -1,1683 +1,7 @@
 {
- "leido": "2026-12-17T00:07-03:00",
- "actualizado_doc": "16/12/2026 22:56",
+ "leido": "2026-12-17T11:07-03:00",
+ "actualizado_doc": "17/12/2026 10:55",
  "eventos": [
-  {
-   "titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
-   "deporte": "BÁDMINTON",
-   "evento": "XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.tournamentsoftware.com/sport/draws.aspx?id=4c2e9299-9d9b-487d-a864-6d5b15914456",
-       "href": "https://www.tournamentsoftware.com/sport/draws.aspx?id=4c2e9299-9d9b-487d-a864-6d5b15914456"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Masculino Adulto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero le ganó en la semifinal a Sousa (BRA) por 21-11, 15-21 y 22-20"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en el singles"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolas Oliva perdió en 4tos vs De Melo (BRA) por 2-1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Motto perdió en 4tos vs Sousa (BRA) por 2-1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Joaquin Scarfi perdió en 16vos vs Sousa (BRA) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Liotini perdió en 16vos vs Da Silva (BRA) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Soto perdió en 16vos vs Ortiz (PAR) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Femenino Adulto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Milena Oliva perdió en 4tos vs Junco (PER) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ailen Oliva perdió en 8vos vs Carozzi (PER) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Iona Gualdi perdió en 8vos vs Da Cruz (BRA) por 2-1"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Masculino Adulto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero y Nicolas Oliva le ganaron en la semifinal a Durand/Subauste (PER) por 21-17 y 21-17"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero y Nicolas Oliva ganaron la final y se consagraron "
-      },
-      {
-       "t": "CAMPEONES",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Joaquin Scarfi y Franco Motto perdieron en 4tos vs Silva/Fonseca (BRA) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Liotini y Agustin Street perdieron en 8vos vs Rotela/Acha (PAR) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Femenino Adulto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Iona Gualdi y Ailen Oliva perdieron en 4tos vs Junco/Miyahira (PER) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dobles Mixto Adulto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Otero y Iona Gualdi perdieron en la semifinal vs De Souza/De Souza (BRA) por 21-16 y 21-11 y lograron la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolas Oliva y Ailen Oliva perdieron en 4tos vs Guevara/Miyahira (PER) por 2-1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Motto y Milena Oliva perdieron en 8vos vs Durand/Munar (PER) por 2-0"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Por equipos",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " por equipos en U15"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " por equipos en Adultos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 4° por equipos en U13"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 4° por equipos en U19"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "e5e80ecd",
-    "715845d1",
-    "b086d312",
-    "fe0290f1",
-    "572ff0b3",
-    "4c4dd224"
-   ],
-   "id": "ac8a03f9999c",
-   "version": "713fa672e8",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-15"
-  },
-  {
-   "titulo": "FÚTBOL - COPA UC SUB 16 EN SANTIAGO, CHILE",
-   "deporte": "FÚTBOL",
-   "evento": "COPA UC SUB 16 EN SANTIAGO, CHILE",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.afa.com.ar/es/posts/la-seleccion-sub-16-define-el-titulo-de-la-copa-uc-frente-a-racing-club",
-       "href": "https://www.afa.com.ar/es/posts/la-seleccion-sub-16-define-el-titulo-de-la-copa-uc-frente-a-racing-club"
-      },
-      {
-       "t": " (Resultado de la final)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.afa.com.ar/es/posts/informacion-sobre-la-copa-uc-sub-16-que-argentina-disputa-en-chile",
-       "href": "https://www.afa.com.ar/es/posts/informacion-sobre-la-copa-uc-sub-16-que-argentina-disputa-en-chile"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La Selección Argentina Sub 16 fue "
-      },
-      {
-       "t": "SUBCAMPEONA",
-       "b": true
-      },
-      {
-       "t": " de la Copa UC tras perder la final por 4-2 vs Racing Club, con goles de Ramiro Walker y Santiago Medina"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Román González fue elegido el mejor jugador del torneo"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Fase de grupos",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "1-1 vs Spartak de Moscú (Román González)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "2-0 vs Independiente del Valle"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "0-0 vs Perú"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Semifinal",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "2-0 vs Universidad Católica (Román González x2)"
-      }
-     ]
-    }
-   ],
-   "id": "43988702391a",
-   "version": "3eb644eef4",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-15"
-  },
-  {
-   "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
-   "deporte": "ESGRIMA",
-   "evento": "CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F",
-       "href": "https://www.fencingtimelive.com/tournaments/eventSchedule/56183100641042C2ABCFF47B4647236F"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DgtH0jQJaax/",
-       "href": "https://www.instagram.com/p/DgtH0jQJaax/"
-      },
-      {
-       "t": " (Foto de podio de Argentina)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "DORADAS",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Carlos Enrique Covani – Espada +30"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentin Andres Alitisz – Espada +40"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Oscar Alberto Soiza – Espada +60"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Carlos Enrique Covani – Espada +50"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Guillermo Jose Orsi – Florete +60"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "PLATEADAS",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mara Cecilia Morfu – Florete +40"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Facundo Ramon Gonzalez – Sable +40"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Andres Eduardo Damico – Florete +30"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Daniel Osvaldo Torrente – Espada +70"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Marcelo Mariano Magnasco – Espada +60"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Valentin Andres Alitisz – Espada +50"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Giuliana Battaggi – Espada U13"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Martin Andres Poletto – Espada +30"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Carlos Enrique Covani – Espada +40"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mara Cecilia Morfu – Florete +30"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Facundo Ramon Gonzalez – Sable +30"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Andres Eduardo Damico – Sable +40"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Francisco Lopez Bustos – Florete +40"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gustavo Nahuel Fernandez – Florete +30"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Pedro Bernardo Sendón – Espada +70"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Marcelo Daniel Lopez Paz – Espada +60"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Daniel Osvaldo Torrente – Espada +60"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Oscar Alberto Soiza – Espada +50"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Marcelo Mariano Magnasco – Sable +60"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "02f6efb1",
-    "5b1ae673",
-    "89de0285"
-   ],
-   "id": "29f0b33f9c60",
-   "version": "95c7b1b55e",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-14"
-  },
-  {
-   "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
-   "deporte": "PELOTA VASCA",
-   "evento": "CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/DfAo1VtJP17/",
-       "href": "https://www.instagram.com/p/DfAo1VtJP17/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Modalidades: Frontball, Paleta Frontón, Paleta Goma Trinquete, Paleta Goma 30 Metros y Frontenis"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Frontenis",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Helena Pedretti, Melina Spahn y Mora Grafh"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Emiliano García, Patricio Peloni y Lorenzo Cardozo"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Goma Individual",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Sabrina Andrade y Lucía Lumini"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Nicolás Berruezo y Federico Fernández"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Frontball",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Micaela Cortez y Milagros Corrales"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Adrián Astorga e Ignacio Mernes"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.chihuahuaenred.com/archivos/147189",
-       "href": "https://www.chihuahuaenred.com/archivos/147189"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La representante argentina en Frontball femenino perdió en semis vs Paola Reyes (MEX) por 10-4 y 10-1"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/",
-       "href": "https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina clasificó a los Juegos Panamericanos de Lima 2027 en 10 categorias:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Frontenis Masculino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Frontenis Femenino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Frontball Masculino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Frontball Femenino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Paleta Goma 30 metros Masculino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Paleta Goma 30 metros Femenino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Paleta Frontón Masculino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Paleta Frontón Femenino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Goma Trinquete Masculino"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Goma Trinquete Femenino"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Frontenis Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió la final vs México por 15-4 y 15-9 y logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Frontenis Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Terminaron en el 5º puesto al ganarle a Venezuela por 15-10 y 15-7"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Paleta Goma 30 metros Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió la final vs México por 15-9 y 15-8 y logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Paleta Goma 30 metros Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " al ganarle a Chile por 15-13 y 15-11"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Frontball Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " al ganarle a Brasil por 10-7, 1-10 y 5-4"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Frontball Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Finalizó 4º al perder por el bronce vs Uruguay por 2-10, 10-4 y 5-0"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "778b1f3f",
-    "02f22b94",
-    "c554f765",
-    "66bb2285",
-    "d3679d43"
-   ],
-   "id": "26199b37b342",
-   "version": "83c0242d73",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-12",
-   "vencido": true
-  },
-  {
-   "titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
-   "deporte": "JIU-JITSU",
-   "evento": "MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026",
-       "href": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolas Wendler",
-       "b": true
-      },
-      {
-       "t": " logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en Master 1, Violeta, Super pesado. @nicolaswendler (Pidio que hagamos colaboracion)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Enrique March",
-       "b": true
-      },
-      {
-       "t": " logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en Master 1, Preta, Medio pesado. @quiquebjj"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten varios más, pero no tenemos confirmados que argentinos pueden ser. Solo tenemos confirmados estos:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Bruno Antonietta (Black / Master 3 / Male / Middle (175.60lb))"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "- Ezequiel Delgado (Black / Master 1 / Male / Medium Heavy (188.60lb)) @ezequiel.delgado.v8"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Bruno Antonietta perdió en 2da ronda vs Ramon Fontes de Almeida Medeiros"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ezequiel Delgado perdió en 2da ronda vs Emanuel Villarreal"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Para el posteo: Si competiste en el Mundial y no pusimos tu resultado contactanos, no estaba la información de dónde nació cada competidor."
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: FloGrappling "
-      },
-      {
-       "t": "https://www.flograppling.com/events/16145315-2026-world-ibjjf-jiu-jitsu-no-gi-championship/information",
-       "href": "https://www.flograppling.com/events/16145315-2026-world-ibjjf-jiu-jitsu-no-gi-championship/information"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "af687a53",
-    "a3d4ad43",
-    "3f58324b",
-    "2322088d",
-    "35da37ba"
-   ],
-   "id": "c6e70dfca252",
-   "version": "03c7c179c0",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-12",
-   "vencido": true
-  },
-  {
-   "titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
-   "deporte": "BASEBALL5",
-   "evento": "COPA DEL MUNDO EN SAN JUAN, PUERTO RICO",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
-       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es la tercera edición y la primera vez que compite Argentina. Está en el Grupo B con Francia, Kenia y Tailandia"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: Valentina Garay, Tiago Arguinchona, Delfina Antoniassi, Franco Salinas, Andrea Remedi, Luca Braccini, Danielis Rodríguez y Luca Annovazzi"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Tailandia (miércoles 9/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Tailandia en su debut"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Kenia (jueves 10/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home",
-       "href": "https://www.wbsc.org/en/events/2026-III-baseball5-world-cup/home"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-1 con Kenia"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "8vos de final vs Cuba (viernes 11/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.escambray.cu/2026/cuba-avanza-sin-fisuras-a-cuartos-de-final-del-mundial-de-beisbol5/",
-       "href": "https://www.escambray.cu/2026/cuba-avanza-sin-fisuras-a-cuartos-de-final-del-mundial-de-beisbol5/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Cuba (15-0 y 16-6), el bicampeón defensor, y pasa a la ronda de clasificación"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Ronda de consolación vs Puerto Rico (viernes 11/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://eyboricua.com/puerto-rico-vence-argentina-tras-caer-turquia-mundial-baseball5/",
-       "href": "https://eyboricua.com/puerto-rico-vence-argentina-tras-caer-turquia-mundial-baseball5/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Puerto Rico (11-1 y 9-5)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "vs Estados Unidos (domingo 13/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://wisevoter.com/world/us/2026/12/13/us-baseball5-team-beats-argentina-world-cup",
-       "href": "https://wisevoter.com/world/us/2026/12/13/us-baseball5-team-beats-argentina-world-cup"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Estados Unidos (11-0 y 7-4) en su último partido"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En el partido por el puesto 15/16 Argentina perdió vs Estados Unidos por 2-0 y finalizó en el puesto 16 en el debut mundialista de Argentina."
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: YouTube de la WBSC. vs Tailandia "
-      },
-      {
-       "t": "https://www.youtube.com/watch?v=rDBeR0NCYr8",
-       "href": "https://www.youtube.com/watch?v=rDBeR0NCYr8"
-      },
-      {
-       "t": " / vs Kenia "
-      },
-      {
-       "t": "https://www.youtube.com/watch?v=_LY0AWSPVPk",
-       "href": "https://www.youtube.com/watch?v=_LY0AWSPVPk"
-      },
-      {
-       "t": " / vs Francia "
-      },
-      {
-       "t": "https://www.youtube.com/watch?v=DymCsqLGtH8",
-       "href": "https://www.youtube.com/watch?v=DymCsqLGtH8"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "de6eeb9d",
-    "403efa67",
-    "5d163859"
-   ],
-   "id": "b7eae01cc930",
-   "version": "ea2e12024f",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-13"
-  },
-  {
-   "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
-   "deporte": "DODGEBALL",
-   "evento": "CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://dodgeballhub.com/",
-       "href": "https://dodgeballhub.com/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.dodgeballhub.com/events/world-dodgeball-championship-bangkok-2026-dec-7th-to-12th-2026/about?scheduleView=grid&zoomLevel=4.5",
-       "href": "https://www.dodgeballhub.com/events/world-dodgeball-championship-bangkok-2026-dec-7th-to-12th-2026/about?scheduleView=grid&zoomLevel=4.5"
-      },
-      {
-       "t": " (Fuente)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/dodgeball.ar/p/DgQTcYYpQOt/?img_index=1",
-       "href": "https://www.instagram.com/dodgeball.ar/p/DgQTcYYpQOt/?img_index=1"
-      },
-      {
-       "t": " (Convocados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5",
-       "href": "https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://infociudad.com.ar/deporte/una-gilense-en-el-mundial-de-dodgeball-julieta-farola-representa-a-la-argentina-en-tailandia/",
-       "href": "https://infociudad.com.ar/deporte/una-gilense-en-el-mundial-de-dodgeball-julieta-farola-representa-a-la-argentina-en-tailandia/"
-      },
-      {
-       "t": " (Nota)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina tiene equipos en las 6 categorías. Julieta Farola (San Andrés de Giles) es capitana de uno de los equipos"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Foam Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 2º en su grupo con récord de 4-1, en 8vos le ganó a Italia por 7-5 y perdió en 4tos vs Hong Kong por 14-3. Luego le ganó a Nueva Zelanda por 10-2 en el partido por el 7º puesto"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Foam Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 4ª en su grupo con récord de 1-2-2. En 8vos perdió vs Singapúr por 7-5 y luego le ganó a Hong Kong por 6-5 en el partido por el 9º puesto"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Foam Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina le ganó a Colombia por 6-4 en el partido por el puesto 13"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Cloth Masculino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 4º en su grupo con récord de 2-3 y después le ganó a Bélgica por 17-15 en el partido por el puesto 21º"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Cloth Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 4º en su grupo con récord de 2-3, después perdieron en 8vos vs Austria por 32-0 y después le ganaron a Hungría por 14-12 en el partido por el puesto 13º"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Cloth Mixto",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina fue 3º en su grupo con récord 1-1-2, después perdieron en 8vos vs Inglaterra por 28-6 y después le ganaron a Escocia por 17-15 en el partido por el puesto 15º"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: Dodgeball.LIVE "
-      },
-      {
-       "t": "https://dodgeball.live",
-       "href": "https://dodgeball.live"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "d7e8d0e5",
-    "7d1b4711",
-    "c41fd507",
-    "4587247d",
-    "b49a8fd6"
-   ],
-   "id": "066c3036061d",
-   "version": "0d1ea3518d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-13"
-  },
   {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
    "deporte": "SALVAMENTO ACUÁTICO",
@@ -2570,6 +894,67 @@
      "tipo": "sub",
      "partes": [
       {
+       "t": "Lanzamiento de soga Open Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://zonales.com/monte-chingolo-mundial-guardavidas-lanus-gano-7-medallas-sudafrica/",
+       "href": "https://zonales.com/monte-chingolo-mundial-guardavidas-lanus-gano-7-medallas-sudafrica/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Camila Coronel y Ana Paula Alves fueron 8° en la final A, después de clasificar con 14.43. Es la primera vez que la Selección Argentina llega a una final A en esta prueba"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Camila Coronel volvió del Mundial con 7 medallas: 5 "
+      },
+      {
+       "t": "DORADAS",
+       "b": true
+      },
+      {
+       "t": ", 1 "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " y 1 de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
        "t": "MÁSTERS - OUTDOOR",
        "b": true
       }
@@ -3192,7 +1577,7 @@
     "8af90c2b"
    ],
    "id": "7749c05218ce",
-   "version": "11042906a2",
+   "version": "30ae53a626",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13"
   },
@@ -3221,11 +1606,11 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://deportv.gob.ar/polideportivo/agostina-hein-arraso-gano-pruebas-quebro-record-20-anos-nid:19831",
-       "href": "https://deportv.gob.ar/polideportivo/agostina-hein-arraso-gano-pruebas-quebro-record-20-anos-nid:19831"
+       "t": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion",
+       "href": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion"
       },
       {
-       "t": " (Resultados del miércoles 16)"
+       "t": " (Récords del miércoles 16)"
       }
      ]
     },
@@ -3241,7 +1626,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "100m Libre Femenino (miércoles 16/12)",
+       "t": "Récords del miércoles 16/12",
        "b": true
       }
      ]
@@ -3250,14 +1635,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Agostina Hein ganó la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " con 55.36, nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
+       "t": "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
       }
      ]
     },
@@ -3265,121 +1643,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Paloma Delich logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 57.18"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Emilia Bisio logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 57.87"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "200m Combinado Femenino (miércoles 16/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agostina Hein ganó la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " con 2:10.62, nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Laila Chain logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 2:15.54"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Magdalena Portela logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 2:19.87"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Con sus dos tiempos, Hein hizo la marca A para el Mundial de Budapest 2027 y la clasificatoria para los Juegos Panamericanos de Lima 2027"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "100m Pecho Femenino (miércoles 16/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Macarena Ceballos ganó la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " con 1:08.18"
+       "t": "Agostina Hein (200m combinado) 2:10.62: nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca, de mayo de 2026)"
       }
      ]
     },
@@ -3429,7 +1693,7 @@
     }
    ],
    "id": "422b2b4a623a",
-   "version": "78ff4e58d6",
+   "version": "f7f1f95914",
    "publicado_en_doc": false
   },
   {
@@ -3469,7 +1733,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Las posiciones de cada clase son parciales, al martes 15/12"
+       "t": "Las posiciones de cada clase son parciales, al jueves 17/12 a las 10:54hs"
       }
      ]
     },
@@ -3533,7 +1797,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 31° de 47 en ILCA 6 femenino con 74 puntos, después de 4 regatas (30°, 24°, 20° y 44°)"
+       "t": "Va 26° de 47 en ILCA 6 femenino con 106 puntos, después de 6 regatas (30°, 24°, 20°, 44°, 7° y 25°)"
       }
      ]
     },
@@ -3561,7 +1825,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Van 6° en 29er femenino con 36 puntos, después de 6 regatas (8°, 17°, 9°, 7°, 7° y 5°)"
+       "t": "Van 9° de 26 en 29er femenino con 72 puntos, después de 9 regatas (8°, 17°, 9°, 7°, 7°, 5°, 21°, 12° y 7°)"
       }
      ]
     },
@@ -3589,7 +1853,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Compite con Delfina Cots. Van 11° de 23 en 420 femenino con 26 puntos, después de 4 regatas (15°, 3°, 16° y 8°)"
+       "t": "Compite con Delfina Cots. Van 15° de 23 en 420 femenino con 59 puntos, después de 6 regatas (15°, 3°, 16°, 8°, sin puntuar en la 5ta y 17°)"
       }
      ]
     },
@@ -3617,7 +1881,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 20° en iQFOiL femenino con 58 puntos, empatada con otras cinco. No terminó las dos primeras regatas"
+       "t": "Va 25° en iQFOiL femenino con 174 puntos, después de 7 regatas. No terminó las tres primeras y no largó las cuatro siguientes"
       }
      ]
     },
@@ -3645,7 +1909,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 21° de 56 en ILCA 6 masculino con 52 puntos, después de 4 regatas (36°, 35°, 11° y 6°)"
+       "t": "Va 17° de 56 en ILCA 6 masculino con 84 puntos, después de 6 regatas (36°, 35°, 11°, 6°, 5° y 27°)"
       }
      ]
     },
@@ -3673,7 +1937,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 34° en iQFOiL masculino con 77 puntos"
+       "t": "Va 23° en iQFOiL masculino con 122 puntos, después de 8 regatas (27°, 25°, no terminó la 3ra, 25°, 33°, 21°, 13° y 11°)"
       }
      ]
     },
@@ -3701,7 +1965,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Van 8° en 29er masculino/mixto con 36 puntos, después de 6 regatas (25°, 15°, 6°, 7°, 6° y 2°)"
+       "t": "Van 9° de 30 en 29er masculino/mixto con 67 puntos, después de 9 regatas (25°, 15°, 6°, 7°, 6°, 2°, 1°, 12° y 18°). Ganaron la 7ma regata"
       }
      ]
     },
@@ -3729,7 +1993,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Van 16° en 420 masculino/mixto con 35 puntos, después de 4 regatas (9°, 22°, 7° y 19°)"
+       "t": "Van 11° de 30 en 420 masculino/mixto con 46 puntos, después de 6 regatas (9°, 22°, 7°, 19°, 4° y 7°)"
       }
      ]
     },
@@ -3759,7 +2023,174 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "e02d6dcb73",
+   "version": "9340caf428",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA (17 al 19 de diciembre)",
+   "deporte": "PÁDEL",
+   "evento": "FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
+   "fechas": "17 al 19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se juega en el Premium APA Center. La final es vs Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina",
+       "href": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina"
+      },
+      {
+       "t": " (Convocados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Facundo López, Ramiro Valenzuela y Teo Gamondi"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Daiara Valenzuela, María Belén Mosca e Irene Jiménez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino Sub 18: Santino Contreras, Agustín Silva y Jeremías Pucheta"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino Sub 18: Victoria Vilchez, Fiorella Propato y Antonella D'Angelo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La entrada es libre y gratuita"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: canal de YouTube de Pádel América "
+      },
+      {
+       "t": "https://www.youtube.com/@padel.america",
+       "href": "https://www.youtube.com/@padel.america"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8c4e975b"
+   ],
+   "id": "187ed38eae67",
+   "version": "79666aa13f",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA (11 de diciembre de 2026 al 3 de enero de 2027)",
+   "deporte": "DARDOS",
+   "evento": "MUNDIAL EN LONDRES, INGLATERRA",
+   "fechas": "11 de diciembre de 2026 al 3 de enero de 2027",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://darts-championship.com/",
+       "href": "https://darts-championship.com/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Jesús Salate. Le tocó en 1ra ronda vs Jermaine Wattimena (NED), que es el #20 del ranking"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/",
+       "href": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "1ra ronda vs Jermaine Wattimena (NED) el jueves 17/12 en la sesión de las 16hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es el 2° partido de la sesión, estimado para las 17:15hs"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: PDC TV "
+      },
+      {
+       "t": "https://dardos.com/mundial-dardos/",
+       "href": "https://dardos.com/mundial-dardos/"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "14db2e05"
+   ],
+   "id": "938486e59038",
+   "version": "a0384e1f9f",
    "publicado_en_doc": false
   },
   {
@@ -3861,10 +2292,31 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd",
+       "href": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
+       "t": "Perdió con Rumania (jueves 17/12). Lleva 2 triunfos y 2 derrotas en el Grupo B"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Último partido del grupo vs Mongolia el viernes 18/12 a la 1:30hs",
+       "b": true
       }
      ]
     },
@@ -3909,10 +2361,31 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.esportagenda.com/es/dota-2/results",
+       "href": "https://www.esportagenda.com/es/dota-2/results"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
+       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12). Pasan a 4tos los cuatro primeros del Grupo B"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Último partido del grupo vs Irán el viernes 18/12 a la 1:30hs",
+       "b": true
       }
      ]
     },
@@ -3973,6 +2446,33 @@
      "partes": [
       {
        "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.bernama.com/en/sports/news.php?id=2648914",
+       "href": "https://www.bernama.com/en/sports/news.php?id=2648914"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ganó el Grupo F con 25 puntos y "
+      },
+      {
+       "t": "CLASIFICÓ A LOS PLAYOFFS",
+       "b": true
+      },
+      {
+       "t": ", que empiezan el jueves 17/12"
       }
      ]
     },
@@ -4046,7 +2546,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "cd44b4bd61",
+   "version": "f85caa10af",
    "publicado_en_doc": false
   },
   {
@@ -4161,161 +2661,6 @@
    ],
    "id": "c367d727fc5d",
    "version": "0ee318c67c",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA (11 de diciembre de 2026 al 3 de enero de 2027)",
-   "deporte": "DARDOS",
-   "evento": "MUNDIAL EN LONDRES, INGLATERRA",
-   "fechas": "11 de diciembre de 2026 al 3 de enero de 2027",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://darts-championship.com/",
-       "href": "https://darts-championship.com/"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Jesús Salate. Le tocó en 1ra ronda vs Jermaine Wattimena (NED), que es el #20 del ranking"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/",
-       "href": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/"
-      },
-      {
-       "t": " (Calendario)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "1ra ronda vs Jermaine Wattimena (NED) el jueves 17/12 en la sesión de las 16hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el 2° partido de la sesión, estimado para las 17:15hs"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: PDC TV "
-      },
-      {
-       "t": "https://dardos.com/mundial-dardos/",
-       "href": "https://dardos.com/mundial-dardos/"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "14db2e05"
-   ],
-   "id": "938486e59038",
-   "version": "a0384e1f9f",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA (17 al 19 de diciembre)",
-   "deporte": "PÁDEL",
-   "evento": "FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
-   "fechas": "17 al 19 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se juega en el Premium APA Center. La final es vs Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina",
-       "href": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina"
-      },
-      {
-       "t": " (Convocados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Facundo López, Ramiro Valenzuela y Teo Gamondi"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Daiara Valenzuela, María Belén Mosca e Irene Jiménez"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino Sub 18: Santino Contreras, Agustín Silva y Jeremías Pucheta"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino Sub 18: Victoria Vilchez, Fiorella Propato y Antonella D'Angelo"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La entrada es libre y gratuita"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "8c4e975b"
-   ],
-   "id": "187ed38eae67",
-   "version": "798d7b83d3",
    "publicado_en_doc": false
   },
   {

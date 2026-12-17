@@ -294,6 +294,96 @@
    "terminado_desde": "2026-12-11",
    "visto": "2026-12-13"
   },
+  "187ed38eae67": {
+   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA (17 al 19 de diciembre)",
+   "deporte": "PÁDEL",
+   "evento": "FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
+   "fechas": "17 al 19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se juega en el Premium APA Center. La final es vs Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina",
+       "href": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina"
+      },
+      {
+       "t": " (Convocados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino: Facundo López, Ramiro Valenzuela y Teo Gamondi"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino: Daiara Valenzuela, María Belén Mosca e Irene Jiménez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Masculino Sub 18: Santino Contreras, Agustín Silva y Jeremías Pucheta"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Femenino Sub 18: Victoria Vilchez, Fiorella Propato y Antonella D'Angelo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La entrada es libre y gratuita"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: canal de YouTube de Pádel América "
+      },
+      {
+       "t": "https://www.youtube.com/@padel.america",
+       "href": "https://www.youtube.com/@padel.america"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "8c4e975b"
+   ],
+   "id": "187ed38eae67",
+   "version": "79666aa13f",
+   "publicado_en_doc": false,
+   "visto": "2026-12-17"
+  },
   "26199b37b342": {
    "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
    "deporte": "PELOTA VASCA",
@@ -1521,11 +1611,11 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://deportv.gob.ar/polideportivo/agostina-hein-arraso-gano-pruebas-quebro-record-20-anos-nid:19831",
-       "href": "https://deportv.gob.ar/polideportivo/agostina-hein-arraso-gano-pruebas-quebro-record-20-anos-nid:19831"
+       "t": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion",
+       "href": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion"
       },
       {
-       "t": " (Resultados del miércoles 16)"
+       "t": " (Récords del miércoles 16)"
       }
      ]
     },
@@ -1541,7 +1631,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "100m Libre Femenino (miércoles 16/12)",
+       "t": "Récords del miércoles 16/12",
        "b": true
       }
      ]
@@ -1550,14 +1640,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Agostina Hein ganó la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " con 55.36, nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
+       "t": "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
       }
      ]
     },
@@ -1565,121 +1648,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Paloma Delich logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 57.18"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Emilia Bisio logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 57.87"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "200m Combinado Femenino (miércoles 16/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agostina Hein ganó la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " con 2:10.62, nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Laila Chain logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " con 2:15.54"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Magdalena Portela logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con 2:19.87"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Con sus dos tiempos, Hein hizo la marca A para el Mundial de Budapest 2027 y la clasificatoria para los Juegos Panamericanos de Lima 2027"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "100m Pecho Femenino (miércoles 16/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Macarena Ceballos ganó la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " con 1:08.18"
+       "t": "Agostina Hein (200m combinado) 2:10.62: nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca, de mayo de 2026)"
       }
      ]
     },
@@ -1729,7 +1698,7 @@
     }
    ],
    "id": "422b2b4a623a",
-   "version": "78ff4e58d6",
+   "version": "f7f1f95914",
    "publicado_en_doc": false,
    "visto": "2026-12-17"
   },
@@ -1951,10 +1920,31 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd",
+       "href": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 17: 4:30 vs Rumania. Viernes 18: 1:30 vs Mongolia"
+       "t": "Perdió con Rumania (jueves 17/12). Lleva 2 triunfos y 2 derrotas en el Grupo B"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Último partido del grupo vs Mongolia el viernes 18/12 a la 1:30hs",
+       "b": true
       }
      ]
     },
@@ -1999,10 +1989,31 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.esportagenda.com/es/dota-2/results",
+       "href": "https://www.esportagenda.com/es/dota-2/results"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 17: 3:00 vs Nueva Zelanda y 4:30 vs Grecia. Viernes 18: 1:30 vs Irán"
+       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12). Pasan a 4tos los cuatro primeros del Grupo B"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Último partido del grupo vs Irán el viernes 18/12 a la 1:30hs",
+       "b": true
       }
      ]
     },
@@ -2063,6 +2074,33 @@
      "partes": [
       {
        "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.bernama.com/en/sports/news.php?id=2648914",
+       "href": "https://www.bernama.com/en/sports/news.php?id=2648914"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ganó el Grupo F con 25 puntos y "
+      },
+      {
+       "t": "CLASIFICÓ A LOS PLAYOFFS",
+       "b": true
+      },
+      {
+       "t": ", que empiezan el jueves 17/12"
       }
      ]
     },
@@ -2136,7 +2174,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "cd44b4bd61",
+   "version": "f85caa10af",
    "publicado_en_doc": false,
    "visto": "2026-12-17"
   },
@@ -3335,6 +3373,67 @@
      "tipo": "sub",
      "partes": [
       {
+       "t": "Lanzamiento de soga Open Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://zonales.com/monte-chingolo-mundial-guardavidas-lanus-gano-7-medallas-sudafrica/",
+       "href": "https://zonales.com/monte-chingolo-mundial-guardavidas-lanus-gano-7-medallas-sudafrica/"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Camila Coronel y Ana Paula Alves fueron 8° en la final A, después de clasificar con 14.43. Es la primera vez que la Selección Argentina llega a una final A en esta prueba"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Camila Coronel volvió del Mundial con 7 medallas: 5 "
+      },
+      {
+       "t": "DORADAS",
+       "b": true
+      },
+      {
+       "t": ", 1 "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " y 1 de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
        "t": "MÁSTERS - OUTDOOR",
        "b": true
       }
@@ -3957,7 +4056,7 @@
     "8af90c2b"
    ],
    "id": "7749c05218ce",
-   "version": "11042906a2",
+   "version": "30ae53a626",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-17"
@@ -4302,6 +4401,85 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-11",
    "visto": "2026-12-13"
+  },
+  "938486e59038": {
+   "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA (11 de diciembre de 2026 al 3 de enero de 2027)",
+   "deporte": "DARDOS",
+   "evento": "MUNDIAL EN LONDRES, INGLATERRA",
+   "fechas": "11 de diciembre de 2026 al 3 de enero de 2027",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://darts-championship.com/",
+       "href": "https://darts-championship.com/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Jesús Salate. Le tocó en 1ra ronda vs Jermaine Wattimena (NED), que es el #20 del ranking"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/",
+       "href": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "1ra ronda vs Jermaine Wattimena (NED) el jueves 17/12 en la sesión de las 16hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es el 2° partido de la sesión, estimado para las 17:15hs"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: PDC TV "
+      },
+      {
+       "t": "https://dardos.com/mundial-dardos/",
+       "href": "https://dardos.com/mundial-dardos/"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "14db2e05"
+   ],
+   "id": "938486e59038",
+   "version": "a0384e1f9f",
+   "publicado_en_doc": false,
+   "visto": "2026-12-17"
   },
   "97985d40049c": {
    "titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR",
@@ -6204,7 +6382,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Las posiciones de cada clase son parciales, al martes 15/12"
+       "t": "Las posiciones de cada clase son parciales, al jueves 17/12 a las 10:54hs"
       }
      ]
     },
@@ -6268,7 +6446,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 31° de 47 en ILCA 6 femenino con 74 puntos, después de 4 regatas (30°, 24°, 20° y 44°)"
+       "t": "Va 26° de 47 en ILCA 6 femenino con 106 puntos, después de 6 regatas (30°, 24°, 20°, 44°, 7° y 25°)"
       }
      ]
     },
@@ -6296,7 +6474,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Van 6° en 29er femenino con 36 puntos, después de 6 regatas (8°, 17°, 9°, 7°, 7° y 5°)"
+       "t": "Van 9° de 26 en 29er femenino con 72 puntos, después de 9 regatas (8°, 17°, 9°, 7°, 7°, 5°, 21°, 12° y 7°)"
       }
      ]
     },
@@ -6324,7 +6502,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Compite con Delfina Cots. Van 11° de 23 en 420 femenino con 26 puntos, después de 4 regatas (15°, 3°, 16° y 8°)"
+       "t": "Compite con Delfina Cots. Van 15° de 23 en 420 femenino con 59 puntos, después de 6 regatas (15°, 3°, 16°, 8°, sin puntuar en la 5ta y 17°)"
       }
      ]
     },
@@ -6352,7 +6530,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 20° en iQFOiL femenino con 58 puntos, empatada con otras cinco. No terminó las dos primeras regatas"
+       "t": "Va 25° en iQFOiL femenino con 174 puntos, después de 7 regatas. No terminó las tres primeras y no largó las cuatro siguientes"
       }
      ]
     },
@@ -6380,7 +6558,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 21° de 56 en ILCA 6 masculino con 52 puntos, después de 4 regatas (36°, 35°, 11° y 6°)"
+       "t": "Va 17° de 56 en ILCA 6 masculino con 84 puntos, después de 6 regatas (36°, 35°, 11°, 6°, 5° y 27°)"
       }
      ]
     },
@@ -6408,7 +6586,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 34° en iQFOiL masculino con 77 puntos"
+       "t": "Va 23° en iQFOiL masculino con 122 puntos, después de 8 regatas (27°, 25°, no terminó la 3ra, 25°, 33°, 21°, 13° y 11°)"
       }
      ]
     },
@@ -6436,7 +6614,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Van 8° en 29er masculino/mixto con 36 puntos, después de 6 regatas (25°, 15°, 6°, 7°, 6° y 2°)"
+       "t": "Van 9° de 30 en 29er masculino/mixto con 67 puntos, después de 9 regatas (25°, 15°, 6°, 7°, 6°, 2°, 1°, 12° y 18°). Ganaron la 7ma regata"
       }
      ]
     },
@@ -6464,7 +6642,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Van 16° en 420 masculino/mixto con 35 puntos, después de 4 regatas (9°, 22°, 7° y 19°)"
+       "t": "Van 11° de 30 en 420 masculino/mixto con 46 puntos, después de 6 regatas (9°, 22°, 7°, 19°, 4° y 7°)"
       }
      ]
     },
@@ -6494,7 +6672,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "e02d6dcb73",
+   "version": "9340caf428",
    "publicado_en_doc": false,
    "visto": "2026-12-17"
   },

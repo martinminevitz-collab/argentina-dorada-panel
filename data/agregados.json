@@ -66,6 +66,14 @@
    "creado_en": "2026-11-25T00:05:06.120034+00:00"
   },
   {
+   "ref": "7d1b4711",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA (5 al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "Se sortearon los grupos:\n**FOAM**\nMasculino: Argentina estará con Canada, Colombia, España, India y Pakistan\nFemenino: Con Estados Unidos, Mexico, Austria, China Taipei e Irlanda\nMixto: Con Canada, Austria, España, Singapur y Burkina Faso\n\n**CLOTH**\nMasculino: Con Francia, Suecia, Gales, Venezuela y Sudafrica\nFemenino: Con Italia, Estados Unidos, Mexico, España y Sudafrica\nMixto: Con Estados Unidos, Canada, Escocia y Alemania\n\nhttps://www.instagram.com/dodgeball.ar/p/DgQTcYYpQOt/?img_index=1 (En este link estan los convocados) (Fuente: https://www.dodgeballhub.com/events/world-dodgeball-championship-bangkok-2026-dec-7th-to-12th-2026/about?scheduleView=grid&zoomLevel=4.5)",
+   "creado_en": "2026-11-27T20:05:26.990977+00:00"
+  },
+  {
    "ref": "61fb2f1c",
    "evento_id": "97985d40049c",
    "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR (11 al 13 de diciembre)",
@@ -200,6 +208,14 @@
    "tipo": "dato",
    "texto": "Ese link es de resultados.\nCompiten: \n- Lautaro Cufre en Junior Mixed Doubles: 14 and Under con Rafaela Paez Bejarano, Boy's Singles: 16 and Under A, Boy's Singles: 14 and Under Gold\n- Rafaela Paez Bejarano en Girl's Singles: 14 and Under, Girl's Singles: 12 and Under, Junior Mixed Doubles: 14 and Under con Lautaro Cufre (Fuente: https://www.r2sports.com/website/division-list.asp?TID=51283&sortBy=defaultOrder)",
    "creado_en": "2026-12-03T20:16:57.835075+00:00"
+  },
+  {
+   "ref": "778b1f3f",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ (6 al 12 de diciembre) - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "Compiten:\n**FRONTENIS**\nFemenino:\nHelena Pedretti, Melina Spahn y Mora Grafh\nMasculino:\nEmiliano García, Patricio Peloni y Lorenzo Cardozo\n\n**GOMA INDIVIDUAL**\nFemenino:\nSabrina Andrade y Lucía Lumini\nMasculino:\nNicolás Berruezo y Federico Fernández\n\n**FRONTBALL**\nFemenino:\nMicaela Cortez y Milagros Corrales\nMasculino:\nAdrián Astorga e Ignacio Mernes",
+   "creado_en": "2026-12-03T20:24:18.576278+00:00"
   },
   {
    "ref": "4cc0d8f3",
@@ -570,6 +586,14 @@
    "creado_en": "2026-12-07T18:08:53.985566+00:00"
   },
   {
+   "ref": "c41fd507",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA (5 al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "Resultados: https://www.dodgeballhub.com/events/worlds-2026/standings?scheduleView=grid&zoomLevel=4.5 (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-07T18:17:37.940504+00:00"
+  },
+  {
    "ref": "039c8291",
    "evento_id": "b7d50d18f33c",
    "evento_titulo": "SURF - SURF FEST PRO LEAGUE BY SOFIA MILANOVICH (3RA FECHA) EN SEÑORITAS, PERU",
@@ -602,6 +626,22 @@
    "creado_en": "2026-12-11T02:01:09.713912+00:00"
   },
   {
+   "ref": "a3d4ad43",
+   "evento_id": "manual:af687a53",
+   "evento_titulo": "Mundial",
+   "tipo": "dato",
+   "texto": "@ezequiel.delgado.v8",
+   "creado_en": "2026-12-12T00:10:52.64055+00:00"
+  },
+  {
+   "ref": "e5e80ecd",
+   "evento_id": "manual:715845d1",
+   "evento_titulo": "XXI TORNEO SUDAMERICANO ADULTO & XXII TORNEO SUDAMERICANO JUVENIL",
+   "tipo": "dato",
+   "texto": "Resultados: https://www.tournamentsoftware.com/sport/draws.aspx?id=4c2e9299-9d9b-487d-a864-6d5b15914456 (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-14T01:14:24.329289+00:00"
+  },
+  {
    "ref": "2ed61c38",
    "evento_id": "41737440771b",
    "evento_titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL (8 al 13 de diciembre)",
@@ -616,6 +656,142 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-14T01:29:24.06138+00:00"
+  },
+  {
+   "ref": "403efa67",
+   "evento_id": "b7eae01cc930",
+   "evento_titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "tipo": "dato",
+   "texto": "En el partido por el puesto 15/16 Argentina perdió vs Estados Unidos por 2-0 y finalizó en el puesto 16 en el debut mundialista de Argentina.",
+   "creado_en": "2026-12-14T01:31:47.290331+00:00"
+  },
+  {
+   "ref": "5d163859",
+   "evento_id": "b7eae01cc930",
+   "evento_titulo": "BASEBALL5 - COPA DEL MUNDO EN SAN JUAN, PUERTO RICO (8 al 13 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T01:31:51.237863+00:00"
+  },
+  {
+   "ref": "02f22b94",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "Resultados: https://lima-2026-resultados-cppv.brinycornbread64.chatgpt.site/ (cargar los resultados de los argentinos desde este link)",
+   "creado_en": "2026-12-14T01:36:26.716109+00:00"
+  },
+  {
+   "ref": "c554f765",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "Argentina clasificó a los Juegos Panamericanos de Lima 2027 en 10 categorias:\n- Frontenis Masculino\n- Frontenis Femenino\n- Frontball Masculino\n- Frontball Femenino\n- Paleta Goma 30 metros Masculino\n- Paleta Goma 30 metros Femenino\n- Paleta Frontón Masculino\n- Paleta Frontón Femenino\n- Goma Trinquete Masculino\n- Goma Trinquete Femenino\n\n**Frontenis Masculino**\nEn la final vs México\n\n**Frontenis Femenino**\nTerminaron en el 5º puesto al ganarle a Venezuela por 15-10 y 15-7\n\n**Paleta Goma 30 metros Masculino**\nEn la final vs México\n\n**Paleta Goma 30 metros Femenino**\nLogró la medalla de **BRONCE** al ganarle a Chile por 15-13 y 15-11\n\n**Frontball Masculino**\nLogró la medalla de **BRONCE** al ganarle a Brasil por 10-7, 1-10 y 5-4\n\n**Frontball Femenino**\nFinalizó 4º al perder por el bronce vs Uruguay por 2-10, 10-4 y 5-0",
+   "creado_en": "2026-12-14T04:41:10.01859+00:00"
+  },
+  {
+   "ref": "4587247d",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
+   "tipo": "dato",
+   "texto": "**Foam Masculino**\nArgentina fue 2º en su grupo con récord de 4-1, en 8vos le ganó a Italia por 7-5 y perdió en 4tos vs Hong Kong por 14-3. Luego le ganó a Nueva Zelanda por 10-2 en el partido por el 7º puesto\n\n**Foam Femenino**\nArgentina fue 4ª en su grupo con récord de 1-2-2. En 8vos perdió vs Singapúr por 7-5 y luego le ganó a Hong Kong por 6-5 en el partido por el 9º puesto\n\n**Foam Mixto**\nArgentina le ganó a Colombia por 6-4 en el partido por el puesto 13\n\n**Cloth Masculino**\nArgentina fue 4º en su grupo con récord de 2-3 y después le ganó a Bélgica por 17-15 en el partido por el puesto 21º\n\n**Cloth Femenino**\nArgentina fue 4º en su grupo con récord de 2-3, después perdieron en 8vos vs Austria por 32-0 y después le ganaron a Hungría por 14-12 en el partido por el puesto 13º\n\n**Cloth Mixto**\nArgentina fue 3º en su grupo con récord 1-1-2, después perdieron en 8vos vs Inglaterra por 28-6 y después le ganaron a Escocia por 17-15 en el partido por el puesto 15º",
+   "creado_en": "2026-12-14T04:50:41.477149+00:00"
+  },
+  {
+   "ref": "b49a8fd6",
+   "evento_id": "066c3036061d",
+   "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T04:50:45.348122+00:00"
+  },
+  {
+   "ref": "3f58324b",
+   "evento_id": "c6e70dfca252",
+   "evento_titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
+   "tipo": "dato",
+   "texto": "Antonietta perdió en 2da ronda vs Ramon Fontes de Almeida Medeiros\nDelgado perdió en 2da ronda vs Emanuel Villarreal",
+   "creado_en": "2026-12-14T13:09:13.609215+00:00"
+  },
+  {
+   "ref": "2322088d",
+   "evento_id": "c6e70dfca252",
+   "evento_titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
+   "tipo": "dato",
+   "texto": "Agregar en el copy del posteo: \"Si competiste en el Mundial y no pusimos tu resultado contactanos, no estaba la información de donde nació cada competidor\".",
+   "creado_en": "2026-12-14T13:09:51.974435+00:00"
+  },
+  {
+   "ref": "35da37ba",
+   "evento_id": "c6e70dfca252",
+   "evento_titulo": "JIU-JITSU - MUNDIAL NO-GI IBJJF EN LAS VEGAS, ESTADOS UNIDOS",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T13:09:54.180583+00:00"
+  },
+  {
+   "ref": "b086d312",
+   "evento_id": "ac8a03f9999c",
+   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY (6 al 15 de diciembre)",
+   "tipo": "dato",
+   "texto": "Santiago Otero le ganó en la semifinal a Sousa (BRA) por 21-11, 15-21 y 22-20. Estará el martes en la final\nNicolas Oliva y Santiago Otero le ganaron en la semifinal a Durand/Subauste (PER) por 21-17 y 21-17. Estarán el martes en la final\nSantiago Otero y Iona Gualdi perdieron en la semifinal vs De Souza/De Souza (BRA) por 21-16 y 21-11 y lograron la medalla de **BRONCE**",
+   "creado_en": "2026-12-14T19:18:02.808407+00:00"
+  },
+  {
+   "ref": "66bb2285",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "dato",
+   "texto": "El frontenis masculino perdió vs México en la final por 15-4 y 15-9 y lograron la medalla **PLATEADA**\nEn Paleta Goma 30 metros Masculino perdió vs México por 15-9 y 15-8 y lograron la medalla **PLATEADA**",
+   "creado_en": "2026-12-14T19:24:12.628545+00:00"
+  },
+  {
+   "ref": "d3679d43",
+   "evento_id": "26199b37b342",
+   "evento_titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-14T19:24:17.716723+00:00"
+  },
+  {
+   "ref": "fe0290f1",
+   "evento_id": "ac8a03f9999c",
+   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY (6 al 15 de diciembre)",
+   "tipo": "dato",
+   "texto": "En las competencias por equipos:\n**BRONCE** en U15\n**BRONCE** en Adultos\n4º puesto en U13\n4º puesto en U19",
+   "creado_en": "2026-12-15T00:39:51.348934+00:00"
+  },
+  {
+   "ref": "5b1ae673",
+   "evento_id": "29f0b33f9c60",
+   "evento_titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "tipo": "dato",
+   "texto": "Solo las medallas:\n\n**DORADAS**\nCarlos Enrique Covani – Espada +30\nValentin Andres Alitisz – Espada +40\nOscar Alberto Soiza – Espada +60\nCarlos Enrique Covani - Espada +50\nGuillermo Jose Orsi – Florete +60\nCarlos Enrique Covani – Espada +50\n\n**PLATEADAS**\nMara Cecilia Morfu – Florete +40\nFacundo Ramon Gonzalez – Sable +40\nAndres Eduardo Damico – Florete +30\nDaniel Osvaldo Torrente – Espada +70\nMarcelo Mariano Magnasco - Espada +60\nValentin Andres Alitisz - Espada +50\n\n**BRONCE**\nGiuliana Battaggi – Espada U13\nMartin Andres Poletto – Espada +30\nCarlos Enrique Covani – Espada +40\nMara Cecilia Morfu – Florete +30\nFacundo Ramon Gonzalez – Sable +30\nAndres Eduardo Damico – Sable +40\nFrancisco Lopez Bustos – Florete +40\nGustavo Nahuel Fernandez – Florete +30\nPedro Bernardo Sendón – Espada +70\nMarcelo Daniel Lopez Paz - Espada +60\nDaniel Osvaldo Torrente - Espada +60\nOscar Alberto Soiza - Espada +50\nMarcelo Mariano Magnasco – Sable +60",
+   "creado_en": "2026-12-15T00:55:05.212599+00:00"
+  },
+  {
+   "ref": "89de0285",
+   "evento_id": "29f0b33f9c60",
+   "evento_titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY (8 al 14 de diciembre)",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-15T00:55:13.59691+00:00"
+  },
+  {
+   "ref": "572ff0b3",
+   "evento_id": "ac8a03f9999c",
+   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
+   "tipo": "dato",
+   "texto": "Santiago Otero logró la medalla **PLATEADA** en el singles\nSantiago Otero y Nicolas Oliva ganaron la final y se consagraron **CAMPEONES**",
+   "creado_en": "2026-12-16T16:54:04.334992+00:00"
+  },
+  {
+   "ref": "4c4dd224",
+   "evento_id": "ac8a03f9999c",
+   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-16T16:54:08.335972+00:00"
   }
  ],
  "noticias": [
