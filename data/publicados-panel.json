@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
+   "evento_id": "7749c05218ce",
+   "marcado_en": "2026-12-17T15:19:33.715+00:00"
+  },
+  {
    "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
    "evento_id": "066c3036061d",
    "marcado_en": "2026-12-17T12:27:57.695+00:00"
