@@ -2,6 +2,46 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "La tucumana Victoria Sauze anunció su retiro de Las Leonas después de 10 años",
+   "evento_id": "n:38489d1b3b81",
+   "marcado_en": "2026-12-17T17:59:45.201+00:00"
+  },
+  {
+   "titulo": "Lázaro Escalante fue convocado al Campus de la preselección Argentina Junior",
+   "evento_id": "n:12392ff43fbe",
+   "marcado_en": "2026-12-17T17:59:40.216+00:00"
+  },
+  {
+   "titulo": "Lázaro Escalante fue convocado a un campus de la preselección argentina",
+   "evento_id": "n:d5a26b98f8c3",
+   "marcado_en": "2026-12-17T17:59:39.956+00:00"
+  },
+  {
+   "titulo": "Tiziano Hermosilla fue premiado como el Deportista del Año de Gualeguaychú",
+   "evento_id": "n:c8faa344d51b",
+   "marcado_en": "2026-12-17T17:59:35.353+00:00"
+  },
+  {
+   "titulo": "La virgen de la tosquera quedó afuera de los Oscar, pero sigue en carrera un corto argentino",
+   "evento_id": "n:49f18a4a2a67",
+   "marcado_en": "2026-12-17T17:59:20.598+00:00"
+  },
+  {
+   "titulo": "Oscar: el corto “Para los contrincantes” del argentino Federico Luis quedó entre los 15 preseleccionados",
+   "evento_id": "n:ad6b0dfc34e0",
+   "marcado_en": "2026-12-17T17:59:20.364+00:00"
+  },
+  {
+   "titulo": "Un corto dirigido por un argentino está entre los preseleccionados para los Premios Oscar",
+   "evento_id": "n:bf658c8cd071",
+   "marcado_en": "2026-12-17T17:59:19.81+00:00"
+  },
+  {
+   "titulo": "El cortometraje del argentino Federico Luis quedó preseleccionado para los Premios Oscar",
+   "evento_id": "n:54a5b7effbe0",
+   "marcado_en": "2026-12-17T17:59:19.178+00:00"
+  },
+  {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
    "evento_id": "7749c05218ce",
    "marcado_en": "2026-12-17T15:19:33.715+00:00"
@@ -655,116 +695,6 @@
    "titulo": "GIMNASIA ARTÍSTICA - SUDAMERICANO INFANTO JUVENIL EN SANTA CRUZ DE LA SIERRA, BOLIVIA",
    "evento_id": "0acb5e93acfa",
    "marcado_en": "2026-12-03T19:00:55.218+00:00"
-  },
-  {
-   "titulo": "Tres jóvenes santiagueños convocados a la Selección Argentina M16",
-   "evento_id": "n:11b03fc23fcc",
-   "marcado_en": "2026-12-02T17:50:35.912+00:00"
-  },
-  {
-   "titulo": "La reconstrucción tuvo premio: Argentina está en el Mundial",
-   "evento_id": "n:8b73bf014878",
-   "marcado_en": "2026-12-02T17:50:23.864+00:00"
-  },
-  {
-   "titulo": "Agostina Hein quedó cuarta en el Mundial de pileta corta y batió otro récord sudamericano",
-   "evento_id": "n:1dff03512906",
-   "marcado_en": "2026-12-02T17:50:14.43+00:00"
-  },
-  {
-   "titulo": "💫🏆 ¡Otro récord más!\n\n🫂🔜 Agostina A",
-   "evento_id": "n:e90a97ba4de6",
-   "marcado_en": "2026-12-02T17:50:14.111+00:00"
-  },
-  {
-   "titulo": "Cuatro atletas entrerrianos aspiran a la máxima distinción del deporte argentino",
-   "evento_id": "n:4e07034f5508",
-   "marcado_en": "2026-12-02T17:50:12.587+00:00"
-  },
-  {
-   "titulo": "Agostina Hein: el nuevo récord que estableció la nadadora argentina y sus logros hasta ahora",
-   "evento_id": "n:46be0998631d",
-   "marcado_en": "2026-12-02T17:49:59.59+00:00"
-  },
-  {
-   "titulo": "Mundial de pileta corta: Cuarto puesto para Hein y récord juvenil para Dieleke",
-   "evento_id": "n:2ec0d4501626",
-   "marcado_en": "2026-12-02T17:49:57.065+00:00"
-  },
-  {
-   "titulo": "🌊🚨 ¡Alerta de récord! (Otra vez)\n\n🏆💫",
-   "evento_id": "n:042172cb469e",
-   "marcado_en": "2026-12-02T17:49:53.125+00:00"
-  },
-  {
-   "titulo": "🏆🌟 ¡El récord de Ceci!\n\n🇦🇷🫡 Cecil",
-   "evento_id": "n:4484408d568a",
-   "marcado_en": "2026-12-02T17:49:52.039+00:00"
-  },
-  {
-   "titulo": "AGOSTINA HEIN VA POR TODO EN EL MUNDIAL DE NATACIÓN La argentina de 18 años se metió en la final de los 400 metros libre en Beijing con récord sudamericano incluido",
-   "evento_id": "n:7106df5dd8d3",
-   "marcado_en": "2026-12-02T17:49:51.041+00:00"
-  },
-  {
-   "titulo": "Dos jugadores de la Comarca fueron convocados a la Selección Argentina y van por el Mundial de Beach Handball",
-   "evento_id": "n:651fec95549c",
-   "marcado_en": "2026-12-02T17:49:47.918+00:00"
-  },
-  {
-   "titulo": "Franco Colapinto en Abu Dhabi: cómo le fue al argentino en el circuito de Yas Marina",
-   "evento_id": "n:34777a52ef74",
-   "marcado_en": "2026-12-02T17:49:42.822+00:00"
-  },
-  {
-   "titulo": "Demian Goñi fue convocado a la Selección Argentina para jugar el Sur-Centro de beach handball en Perú",
-   "evento_id": "n:9788958e7545",
-   "marcado_en": "2026-12-02T17:49:39.614+00:00"
-  },
-  {
-   "titulo": "Los Pumas subieron en el ranking mundial tras vencer a Escocia: en qué puesto terminaron",
-   "evento_id": "n:85d217810cec",
-   "marcado_en": "2026-12-02T17:49:37.154+00:00"
-  },
-  {
-   "titulo": "Los Pumas subieron un lugar en el ranking mundial, Francia quedó primero y Sudáfrica quinto.",
-   "evento_id": "n:69be2dd2c86f",
-   "marcado_en": "2026-12-02T17:49:36.849+00:00"
-  },
-  {
-   "titulo": "Los Pumas subieron en el ranking mundial tras vencer a Escocia: Argentina terminó séptima y Francia desplazó a Sudáfrica",
-   "evento_id": "n:bc253f487214",
-   "marcado_en": "2026-12-02T17:49:36.478+00:00"
-  },
-  {
-   "titulo": "Derrota de La Garra y distinción para Shula Gavilán",
-   "evento_id": "n:bd136823e3e1",
-   "marcado_en": "2026-12-02T17:49:34.74+00:00"
-  },
-  {
-   "titulo": "Román Talavera logró un nuevo récord y se consagró campeón argentino de levantamiento olímpico",
-   "evento_id": "n:64dbf88bc1ab",
-   "marcado_en": "2026-12-02T17:49:32.385+00:00"
-  },
-  {
-   "titulo": "Manuel Neuer, el arquero que amargó a Argentina en el Mundial 2014, anunció su retiro",
-   "evento_id": "n:5b80dc217062",
-   "marcado_en": "2026-12-02T17:49:08.937+00:00"
-  },
-  {
-   "titulo": "Rescatan a escalador francés en Cerro Torre tras fractura y esguince",
-   "evento_id": "n:65baf8f9d56b",
-   "marcado_en": "2026-12-02T17:48:54.863+00:00"
-  },
-  {
-   "titulo": "Gendarmería rescató a un escalador francés lesionado en el cerro Torre",
-   "evento_id": "n:242f6e1b8b27",
-   "marcado_en": "2026-12-02T17:48:54.483+00:00"
-  },
-  {
-   "titulo": "MANU X GINÓBILI - ESTRENO DE LA DOCUSERIE EN DISNEY+",
-   "evento_id": "3e8f2296794a",
-   "marcado_en": "2026-12-02T17:07:58.774+00:00"
   }
  ]
 }
