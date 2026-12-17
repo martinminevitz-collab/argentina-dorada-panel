@@ -86,6 +86,14 @@
       { k: "titulo", label: "Título", ej: "Agenda del día" }, { k: "fecha", label: "Día", ej: "Sábado 15/11" }, "torneo",
       { k: "items", label: "Agenda (uno por línea: hora | deporte | quién y qué)", ej: "10:00 | Natación | Agostina Hein - 400 m libre (final)", area: true, filas: 10 },
       { k: "nota", label: "Nota (opcional)", ej: "Horarios de Argentina" }] },
+    records: { formato: "feed", nombre: "Récords", sinFoto: true, campos: ["deporte", "torneo",
+      { k: "titulo", label: "Título", ej: "Récords argentinos" },
+      { k: "items", label: "Récords (uno por línea: nombre | prueba | marca | récord)", ej: "Agostina Hein | 100 m libre | 55.36 | Récord argentino absoluto", area: true, filas: 10 },
+      { k: "nota", label: "Nota (opcional)", ej: "Campeonato Argentino Open · Buenos Aires" }] },
+    "s-records": { formato: "story", nombre: "Historia récords", sinFoto: true, campos: ["deporte", "torneo",
+      { k: "titulo", label: "Título", ej: "Récords argentinos" },
+      { k: "items", label: "Récords (uno por línea: nombre | prueba | marca | récord)", ej: "Agostina Hein | 100 m libre | 55.36 | Récord argentino absoluto", area: true, filas: 10 },
+      { k: "nota", label: "Nota (opcional)", ej: "Campeonato Argentino Open · Buenos Aires" }] },
     "s-convocados": { formato: "story", nombre: "Historia convocados", campos: ["deporte", "torneo",
       { k: "titulo", label: "Título", ej: "Convocadas" },
       { k: "lista", label: "Lista (una persona por línea: número, nombre y, con \" - \", club o puesto)", ej: "10 Nombre Apellido - Club", area: true, filas: 12 },
@@ -167,6 +175,8 @@
     agenda: { nombre: "Agenda del día", paginas: () => [
       pag("agenda", { titulo: "Agenda del día", fecha: "Sábado 15/11", torneo: "Dakar 2026",
         items: "08:30 | Natación | Agostina Hein - 400 m libre (series)\n10:00 | Judo | Nombre Apellido - -57 kg\n13:00 | Hockey 5 | Las Leoncitas vs India\n17:30 | Atletismo | Nombre Apellido - salto en largo (final)", nota: "Horarios de Argentina" })] },
+    records: { nombre: "Récords", paginas: () => [pag("records", { deporte: "Natación", torneo: "Campeonato Argentino Open", titulo: "Récords argentinos", items: "Agostina Hein | 100 m libre | 55.36 | Récord argentino absoluto y junior\nAgostina Hein | 200 m combinado | 2:10.62 | Récord sudamericano y argentino", nota: "" })] },
+    "s-records": { nombre: "Historia récords", paginas: () => [pag("s-records", { deporte: "Natación", torneo: "Campeonato Argentino Open", titulo: "Récords argentinos", items: "Agostina Hein | 100 m libre | 55.36 | Récord argentino absoluto y junior\nAgostina Hein | 200 m combinado | 2:10.62 | Récord sudamericano y argentino", nota: "" })] },
     clasificado: { nombre: "Clasificado LA 2028", paginas: () => [
       pag("clasificado", { deporte: "Remo", titulo: "¡Clasificado a Los Ángeles 2028!", nombre: "Nombre Apellido", detalle: "Ganó el oro en el Preolímpico de Río", plaza: "12", credito: "COA" })] },
     "s-clasificado": { nombre: "Historia clasificado LA 2028", paginas: () => [
@@ -319,6 +329,12 @@
       <div class="g-ag-zona" data-fit><div class="g-ag-lista" data-fs="texto">${its.map(([ho, dep, det]) => `<div class="g-ag-fila"><div class="ho">${esc(ho || "")}</div>
         <div class="tx"><b>${esc(det === undefined ? "" : dep || "")}</b><span>${esc(det === undefined ? dep || "" : det)}</span></div></div>`).join("")}</div>
         ${d.nota ? `<p class="g-fx-nota" data-fs="texto">${esc(d.nota)}</p>` : ""}</div>`; },
+    records: (p) => { const d = p.datos;
+      const rs = lineas(d.items).map((l) => l.split("|").map((x) => x.trim()));
+      return `${marcaAD("g-s-head")}<div class="g-ag-cab">${d.deporte ? `<span class="g-pill celeste">${esc(d.deporte)}</span>` : ""}${d.torneo ? `<div class="g-ag-torneo" data-lineas="2">${esc(d.torneo)}</div>` : ""}</div>
+      <div class="g-ag-zona" data-fit><h1 class="g-rc-titulo">${tit(d.titulo || "Récords")}</h1><div class="g-ag-lista" data-fs="texto">${rs.map(([nom, pru, mar, rec]) => `<div class="g-ag-fila g-rc-fila"><div class="ho">${esc(mar || "")}</div>
+        <div class="tx"><span>${esc(nom || "")}</span><b>${esc([pru, rec].filter(Boolean).join(" · "))}</b></div></div>`).join("")}</div>
+        ${d.nota ? `<p class="g-fx-nota" data-fs="texto">${esc(d.nota)}</p>` : ""}</div>`; },
     clasificados: (p) => { const d = p.datos; const cl = lineas(d.lista).map((l) => l.split("|").map((x) => x.trim()));
       const total = String(d.total || "").trim() || String(cl.length);
       return `${foto(p, "g-full")}<div class="g-cl-velo"></div>${logoEvento()}${logoAD()}
@@ -341,6 +357,7 @@
     .replace(logoAD(), logoAD().replace('class="g-logo-ad"', 'class="g-logo-ad g-sc1-ad"')).replace('class="g-c1-abajo"', 'class="g-c1-abajo g-sc1"');
   DIBUJO["s-convocados"] = (p) => DIBUJO.convocados(p).replace(logoAD(), marcaAD("g-s-head"));
   DIBUJO["s-grupos"] = DIBUJO.grupos;
+  DIBUJO["s-records"] = DIBUJO.records;
   const STICKER = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
   // sticker de medalla (botones del editor): imágenes en panel/stickers/<estilo>-<metal>.png
   // sticker de medalla: el panel lo ubica solo (arriba a la derecha de la foto, o arriba a la derecha de la página) en ajustar()
@@ -1198,13 +1215,17 @@
         // "nuevo récord argentino/sudamericano/mundial…" en el resultado → se completa solo (se puede editar o borrar)
         record: ((lineas.join(" ").match(/r[eé]cord(?:s)?\s+(argentino|nacional|sudamericano|panamericano|americano|continental|mundial|ol[ií]mpico|paral[ií]mpico|del campeonato|de los juegos|personal|juvenil|junior)(?:\s+(?:y|e)\s+(sudamericano|panamericano|americano|continental|mundial))?/i) || []).slice(1).filter(Boolean)
           .reduce((t, x, i) => (i ? `${t} y ${x.toLowerCase()}` : `Récord ${x.toLowerCase()}`), "")) })];
-    } else if (["convocados", "grupos", "s-convocados", "s-grupos", "fixture", "agenda", "clasificados", "clasificado", "s-clasificado", "sede", "s-sede"].includes(plantilla)) {
+    } else if (["convocados", "grupos", "s-convocados", "s-grupos", "fixture", "agenda", "clasificados", "clasificado", "s-clasificado", "sede", "s-sede", "records", "s-records"].includes(plantilla)) {
       const ej = PLANTILLAS[plantilla].paginas()[0];
       const vacio = Object.fromEntries(Object.keys(ej.datos).map((k) => [k, ""]));
       const conv = { titulo: "Convocados", lista: lineas.filter((l) => l.length < 60).join("\n") };
+      // récords del Doc: "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior…)"
+      const rec = { titulo: "Récords argentinos", items: lineas.filter((l) => /r[eé]cord/i.test(l)).map((l) => {
+        const m = l.replace(/\s*\((?:el )?anterior[^)]*\)/i, "").match(/^(.+?)\s*\(([^)]+)\)\s*([\d:.,]+\s*(?:m|kg|pts|puntos)?)\s*[:\-–]\s*(?:nuevo\s+)?(.+)$/i);
+        return m ? [m[1], m[2], m[3], m[4].charAt(0).toUpperCase() + m[4].slice(1)].map((x) => x.trim()).join(" | ") : l; }).join("\n") };
       const sedeX = { etiqueta: "¡Es oficial!", evento: o.evento, ciudad: "", fechas: "" };
       const extra = { convocados: conv, "s-convocados": conv, grupos: { grupos: "" }, "s-grupos": { grupos: "" }, fixture: { partidos: "" }, sede: sedeX, "s-sede": sedeX,
-        agenda: { titulo: "Agenda del día", items: "" }, clasificados: { titulo: "Clasificados a Los Ángeles 2028", lista: "" },
+        agenda: { titulo: "Agenda del día", items: "" }, records: rec, "s-records": rec, clasificados: { titulo: "Clasificados a Los Ángeles 2028", lista: "" },
         clasificado: { titulo: "¡Clasificó a Los Ángeles 2028!", detalle: lineas[0] || "" },
         "s-clasificado": { titulo: "¡Clasificó a Los Ángeles 2028!", detalle: lineas[0] || "" } }[plantilla];
       pags = [pag(plantilla, { ...vacio, deporte: o.deporte, torneo: o.evento, ...extra })];

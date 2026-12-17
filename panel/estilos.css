@@ -582,7 +582,7 @@ div.g-logo-evento { width: 200px; height: 110px; border: 2px dashed #4a6a8e; dis
 .g-ag-fila .ho { background: var(--oro); color: var(--navy); border-radius: 12px; display: grid; place-items: center; font: 400 1.3em "Bebas Neue", sans-serif; }
 .g-ag-fila .tx { display: grid; min-width: 0; } .g-ag-fila b { font: 400 .95em "Bebas Neue", sans-serif; color: var(--cel); letter-spacing: 1px; text-transform: uppercase; }
 .g-ag-fila span { font-weight: 600; line-height: 1.2; }
-.g-grupos, .g-fixture, .g-agenda { background: radial-gradient(120% 70% at 50% 0%, #17304f 0%, var(--navy) 60%); }
+.g-grupos, .g-fixture, .g-agenda, .g-records, .g-s-records { background: radial-gradient(120% 70% at 50% 0%, #17304f 0%, var(--navy) 60%); }
 
 /* ---------- agregar dato a un evento ---------- */
 .agregar-dato { margin-top: 10px; display: grid; gap: 6px; }
@@ -1403,3 +1403,13 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .w-recuperado { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--oro); border-radius: 10px; font-size: 14px; }
 .w-recuperado button { height: 32px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 8px; background: none; color: var(--texto); font: 500 13px var(--f-texto); cursor: pointer; }
 .w-sin-guardar { border-color: var(--oro) !important; color: var(--oro) !important; }
+
+/* v140: Récords (feed y historia) */
+.g-rc-fila { grid-template-columns: 270px 1fr; }
+.g-rc-fila .ho { font-size: 1.25em; padding: 10px 8px; }
+.g-rc-fila span { font-size: 1.05em; }
+.g-rc-fila b { font-size: .8em; }
+.g-rc-titulo { font: 400 120px/.95 "Bebas Neue", sans-serif; color: var(--oro); text-align: center; text-transform: uppercase; margin: 0 0 20px; }
+.g-records img.g-ad-logo.g-s-head { top: 36px; width: 110px; height: 110px; }
+.g-records .g-ag-cab { top: 170px; } .g-records .g-ag-zona { top: 420px; bottom: 60px; }
+.g-s-records .g-ag-cab { top: 390px; } .g-s-records .g-ag-zona { top: 650px; bottom: 300px; } .g-s-records .g-rc-titulo { font-size: 110px; }
