@@ -2,6 +2,21 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
+   "evento_id": "26199b37b342",
+   "marcado_en": "2026-12-17T02:04:31.425+00:00"
+  },
+  {
+   "titulo": "FÚTBOL - COPA UC SUB 16 EN SANTIAGO, CHILE",
+   "evento_id": "43988702391a",
+   "marcado_en": "2026-12-17T01:39:06.66+00:00"
+  },
+  {
+   "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
+   "evento_id": "29f0b33f9c60",
+   "marcado_en": "2026-12-17T01:16:21.077+00:00"
+  },
+  {
    "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN DAVOS, SUIZA",
    "evento_id": "bab4fe06c52b",
    "marcado_en": "2026-12-15T18:31:16.654+00:00"

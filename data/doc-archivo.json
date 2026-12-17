@@ -1542,6 +1542,243 @@
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-14"
   },
+  "422b2b4a623a": {
+   "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA (16 al 19 de diciembre)",
+   "deporte": "NATACIÓN",
+   "evento": "CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
+   "fechas": "16 al 19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html",
+       "href": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html"
+      },
+      {
+       "t": " (Cronograma)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportv.gob.ar/polideportivo/agostina-hein-arraso-gano-pruebas-quebro-record-20-anos-nid:19831",
+       "href": "https://deportv.gob.ar/polideportivo/agostina-hein-arraso-gano-pruebas-quebro-record-20-anos-nid:19831"
+      },
+      {
+       "t": " (Resultados del miércoles 16)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se nada en el Parque Olímpico de Villa Lugano. Las series son a las 9:30hs y las finales a las 17:30hs"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "100m Libre Femenino (miércoles 16/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein ganó la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " con 55.36, nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Paloma Delich logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " con 57.18"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Emilia Bisio logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con 57.87"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "200m Combinado Femenino (miércoles 16/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein ganó la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " con 2:10.62, nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Laila Chain logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
+       "b": true
+      },
+      {
+       "t": " con 2:15.54"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Magdalena Portela logró la medalla de "
+      },
+      {
+       "t": "BRONCE",
+       "b": true
+      },
+      {
+       "t": " con 2:19.87"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Con sus dos tiempos, Hein hizo la marca A para el Mundial de Budapest 2027 y la clasificatoria para los Juegos Panamericanos de Lima 2027"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "100m Pecho Femenino (miércoles 16/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Macarena Ceballos ganó la medalla "
+      },
+      {
+       "t": "DORADA",
+       "b": true
+      },
+      {
+       "t": " con 1:08.18"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Próximas pruebas",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jueves 17: Agostina Hein nada 400m combinado y 200m libre, Cecilia Dieleke 100m espalda y Macarena Ceballos 200m pecho"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 18: 1500m libre, 100m mariposa, 200m espalda, 50m pecho y posta 4x100m libre"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 19: 200m mariposa, 50m libre, 400m libre y posta 4x100m combinada mixta"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: canal de YouTube de FENABA"
+      }
+     ]
+    }
+   ],
+   "id": "422b2b4a623a",
+   "version": "78ff4e58d6",
+   "publicado_en_doc": false,
+   "visto": "2026-12-16"
+  },
   "43988702391a": {
    "titulo": "FÚTBOL - COPA UC SUB 16 EN SANTIAGO, CHILE",
    "deporte": "FÚTBOL",
@@ -4854,7 +5091,7 @@
    "deporte": "BÁDMINTON",
    "evento": "XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -4888,11 +5125,17 @@
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "Final el martes 15",
+       "t": "Santiago Otero logró la medalla "
+      },
+      {
+       "t": "PLATEADA",
        "b": true
+      },
+      {
+       "t": " en el singles"
       }
      ]
     },
@@ -4993,10 +5236,13 @@
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "Final el martes 15",
+       "t": "Santiago Otero y Nicolas Oliva ganaron la final y se consagraron "
+      },
+      {
+       "t": "CAMPEONES",
        "b": true
       }
      ]
@@ -5140,10 +5386,12 @@
     "e5e80ecd",
     "715845d1",
     "b086d312",
-    "fe0290f1"
+    "fe0290f1",
+    "572ff0b3",
+    "4c4dd224"
    ],
    "id": "ac8a03f9999c",
-   "version": "d1c39c0e15",
+   "version": "713fa672e8",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-15",
    "visto": "2026-12-16"
@@ -5849,7 +6097,36 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Eslalon",
+       "t": "Eslalon (miércoles 16/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero fue 34° con 1:51.08 (56.85 en la 1ra manga y 54.23 en la 2da)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon (jueves 17/12)",
        "b": true
       }
      ]
@@ -5858,13 +6135,13 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Las carreras son el miércoles 16 (1ra manga a las 14:45hs) y el jueves 17"
+       "t": "Es la última carrera de la etapa"
       }
      ]
     }
    ],
    "id": "c367d727fc5d",
-   "version": "9abf2f0731",
+   "version": "0ee318c67c",
    "publicado_en_doc": false,
    "visto": "2026-12-16"
   },

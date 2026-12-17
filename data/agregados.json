@@ -616,22 +616,6 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-14T01:29:24.06138+00:00"
-  },
-  {
-   "ref": "572ff0b3",
-   "evento_id": "ac8a03f9999c",
-   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
-   "tipo": "dato",
-   "texto": "Santiago Otero logró la medalla **PLATEADA** en el singles\nSantiago Otero y Nicolas Oliva ganaron la final y se consagraron **CAMPEONES**",
-   "creado_en": "2026-12-16T16:54:04.334992+00:00"
-  },
-  {
-   "ref": "4c4dd224",
-   "evento_id": "ac8a03f9999c",
-   "evento_titulo": "BÁDMINTON - XXI TORNEO SUDAMERICANO ADULTO Y XXII TORNEO SUDAMERICANO JUVENIL EN ASUNCIÓN, PARAGUAY",
-   "tipo": "correccion",
-   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
-   "creado_en": "2026-12-16T16:54:08.335972+00:00"
   }
  ],
  "noticias": [
