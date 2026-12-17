@@ -1,5 +1,33 @@
 [
  {
+  "id": "00008a861f4b",
+  "titulo": "Agostina Hein bate dos récords en el primer día del Campeonato Argentino",
+  "resumen": "Agostina Hein bate dos récords en el primer día del Campeonato Argentino SwimSwam",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlJ1QTZoX2ZjY3MxWUZ4SF81Z2NRLVhpTWphNldEMEdGMm5FQmdYcEpLTHJCb0VGOG5IQmlQVmNkX3pUVXM2VWExenNjNVRpS3lXdjJzM0YtUDdKYzI0RndiMGtOOXAzcXpzVWt1ekxmaGZhNjRFS291cENjQlZTRTNGaHltdlRTdEp5NUdtVXVLLTZIQ1BocXpn?oc=5",
+  "fuente": "SwimSwam",
+  "deporte": "Aguas abiertas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T01:18+00:00",
+  "encontrado": "2026-12-16T22:48-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "57a70c5b88cc",
+  "titulo": "Atlético Argentino y FADEP volverán a definir al campeón de la Liga Mendocina",
+  "resumen": "Atlético Argentino y FADEP volverán a definir al campeón de la Liga Mendocina Diario Mendoza",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUJPSU5nRzdhb3N4Zmd3c2VUc1liMDc5eXpIZGxvYm5qTjJFTVpSdk5mdHJIRDVKU2V0cEduc214ZEdqRDNZZjZWZHJYMHR3QS1LTjV0bVNDM1hBOXZza245LWJYZFB1Z1dtS0EzZkE5ZkhWZTJaTFBpVTVCNWpYNktPZ1dTSVd2MmtyTkRSbFk3LXpRSXpmZWRBYmxKV3gyU2Z3ZlJXVmVHLUZEVTFhQWJoZy3SAboBQVVfeXFMTWl4d3hEYXdkMWF1VzFxY0pVRlNtT1hVVXNHTXVWeVJZS0tNUXVMRFZMUWJ0R0dnczRKbzk5bjUtczk1MFNLcUpUSnFRTnl3c3E5RjZ4dWtMSXN4M1hId1lRcVQ0S2toWnZrSndPcUhaaHNsdS1MbkdrRDV5cWtpbWFHeklvbmxMdlhZM3E0V0dYa0dURTlsNFIza1owMW51TEVGek1GMVJfWGx6VHE2R09kcjRURjBXQXZn?oc=5",
+  "fuente": "Diario Mendoza",
+  "deporte": "Esgrima",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T00:48+00:00",
+  "encontrado": "2026-12-16T22:48-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "f436fa473580",
   "titulo": "Tito Di Sabatto avanzó al cuadro principal del Campeonato Argentino de Aficionados: “Están los mejores del país y estamos mezclados ahí”",
   "resumen": "Tito Di Sabatto avanzó al cuadro principal del Campeonato Argentino de Aficionados: “Están los mejores del país y estamos mezclados ahí” El Día de Gualeguaychú",
