@@ -1,5 +1,33 @@
 [
  {
+  "id": "f103179128e4",
+  "titulo": "Lucas Borges, ex jugador de los Pumas, fue elegido presidente de la URBA",
+  "resumen": "Lucas Borges, ex jugador de los Pumas, fue elegido presidente de la URBA La Nación",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZzNqZ1lobWxZM2Y5c3paYU9HWFdLNXpod2d2ZFVxa3FxNlZJSXhNTnp5a09xbENrYXNVWXpwTFNtVmJVaG5tODNoaUZKLXJUSkYwdF9Hc2ZiMEY4eFJxZXh0YnNMQXllazE4QncyM01pd2ZHRUROcVFoYmhINDJmbTI1UlFobUtyUmMwX2d2cnlMT1hQOHBiOEhadlMzZ0p3Z1U1WUstQ3Y0TjJiU0lJejBIOVI0N2UwQ21YQ0c4bHNWLXRu?oc=5",
+  "fuente": "La Nación",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T04:20+00:00",
+  "encontrado": "2026-12-18T02:34-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "9e1e88d5d545",
+  "titulo": "L. Argentina: Parque se vuelve con un triunfo de Posadas",
+  "resumen": "L. Argentina: Parque se vuelve con un triunfo de Posadas www.todobasquet.com.ar",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXNqNUJNbngxQ2xTY1RNTkNESTJONkc1c2pxd19la1ZTYmRnclpBWF9wMmdhUzczQUJ5Z1VuZkE1cXota3ppYjdwLS1pUmpCemVEQVAtSmZkSGFMMlluSGdYWTYzOVMwS2FyYkVJa0RzVW0yU0NoNHFKSFdJRXJIcW9Tam93MzR6Y1VmemMyblpsLXdOcV9jNmhnRFVsWXRmM1Nia1J6dkRIaXc?oc=5",
+  "fuente": "www.todobasquet.com.ar",
+  "deporte": "Bochas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T03:28+00:00",
+  "encontrado": "2026-12-18T02:31-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "32aea809af93",
   "titulo": "Los Pumas 7s jugarán el Súper Seven de Mar del Plata en el mes de Enero",
   "resumen": "Los Pumas 7s jugarán el Súper Seven de Mar del Plata en el mes de Enero Rugby Champagne",
@@ -10,6 +38,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-18T03:18+00:00",
   "encontrado": "2026-12-18T00:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "4ee9c0f5aa80",
+  "titulo": "Parlamento de Argentina aprueba la ley de Presupuesto 2027",
+  "resumen": "Parlamento de Argentina aprueba la ley de Presupuesto 2027 De Último Minuto",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0E4LWJUbHoyT2VfUE5MYjJHRmFlSGxrUng3d0VaT3ZmbElfQzg1QzZIVkZ1UkVjUkVyZ1hvNnNnd1hFNFcyZ1prSlJPZXltRTBJRTZxdktJZ3Z0RzhyNVlMa041M0NBVGVsaXZSdktib29Ec0dwcWZ4NlJ1N0RfZjd0cw?oc=5",
+  "fuente": "De Último Minuto",
+  "deporte": "Atletismo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T03:04+00:00",
+  "encontrado": "2026-12-18T02:31-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -166,6 +208,20 @@
   "encontrado": "2026-12-18T00:17-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "b145494954ea",
+  "titulo": "Criar a un hijo en la Argentina del presidente Milei ya cuesta hasta 765 mil pesos mensuales",
+  "resumen": "Criar a un hijo en la Argentina del presidente Milei ya cuesta hasta 765 mil pesos mensuales Agencia NOVA",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNTGFic0hZbV9ONTh6T2k2NnVSMjNfa1JaNm85cHpOWUxpWFpET3FfSW5YRVA1ZVFUa3EtVzZqSm1qWjk5d0RaQndYWm1lekNqMWlDWmt1M1BaZ19nLUU1eFhNbkdndk9RTzBwSjJZZWlaX0pCY0VKekxRLXNZUQ?oc=5",
+  "fuente": "Agencia NOVA",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T23:59+00:00",
+  "encontrado": "2026-12-18T02:32-03:00",
+  "bot": "resultados",
+  "noticia": false
  },
  {
   "id": "7df7174b1f93",
@@ -350,6 +406,34 @@
   "noticia": false
  },
  {
+  "id": "4875d47cceed",
+  "titulo": "Patinando en la cuna del surf de Argentina",
+  "resumen": "Patinando en la cuna del surf de Argentina Red Bull",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmRZdnYybUJ6R0Mwa1pPdFQwQXJZTERJaFNRT0otSm1xaXotMFYyWlpDOGh6QjZhMG13VFVtQi1vNFQ1MXNuQ01CRHkwNm5CYVlMSlYyZDB3WUhHTEtyblV2ZFVIWElONFhrN3gzVHZ1Sk9JUFdFMEhvdzFQTjhQaGF5QTQ3QQ?oc=5",
+  "fuente": "Red Bull",
+  "deporte": "Skate",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T15:24+00:00",
+  "encontrado": "2026-12-18T02:33-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "fd60f8c0724b",
+  "titulo": "Brasil: crece el uso de Pix entre los argentinos y los dólares ganan terreno para pagar durante las vacaciones",
+  "resumen": "Brasil: crece el uso de Pix entre los argentinos y los dólares ganan terreno para pagar durante las vacaciones Agencia NOVA",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQajd1aTRuM3FBM1RYVjdaYWlyT05ld3VyWFdCalVncWdDdUNzZ0tMcEg2dDBHU3ZnTzNWbVJ0cmZxbmQ1WUF6WkVjdzRwYnBjRVdlT1dyMDkyT195cHRwZTd3SGtkSmUzc21HNURadVVMMzFpRVlNYUhIM3g0aS0waw?oc=5",
+  "fuente": "Agencia NOVA",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T15:16+00:00",
+  "encontrado": "2026-12-18T02:32-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "cc2c32b557c9",
   "titulo": "Las Leonas cordobesas brillaron en los Premios Cóndor: quiénes fueron todos los ganadores",
   "resumen": "Las Leonas cordobesas brillaron en los Premios Cóndor: quiénes fueron todos los ganadores Cba24n",
@@ -362,5 +446,19 @@
   "encontrado": "2026-12-18T00:18-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "9e86053ba5fd",
+  "titulo": "Jesús Salate, el único argentino en el Mundial de Dardos 2026, explica cómo se sostiene y se lanza",
+  "resumen": "Jesús Salate, el único argentino en el Mundial de Dardos 2026, explica cómo se sostiene y se lanza Clarin.com",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmQtSmhZMUlLQzlYcXFmbnJjNHdxV3doTHNIazJ6X0wxNnQ3SEdQYWp0ZnVzOFN2ZUVELTBsTVFWUUdYUlpRcDZLemNaNXBiZE1lNGhsWUJSR0NKcTRYS1d2bG1fZ1B2Q0x3ZVRfckszR2FiUTRlMm9weTRVZk1iVTFTWGlpTjVBbkVpS3VtLV9FTFVVMG9ZZTVMOVZHODJURDdGSlF2SENrR0NPN01zVmFacVBHZkpPRGMw?oc=5",
+  "fuente": "Clarin.com",
+  "deporte": "Dardos",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T04:21+00:00",
+  "encontrado": "2026-12-18T02:32-03:00",
+  "bot": "resultados",
+  "noticia": false
  }
 ]
