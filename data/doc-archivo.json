@@ -384,6 +384,60 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://xn--sealcalafate-bhb.com/contenido/26249/argentina-2-1-brasil-fiorella-propato-disputo-el-primer-punto-de-la-america-pade",
+       "href": "https://xn--sealcalafate-bhb.com/contenido/26249/argentina-2-1-brasil-fiorella-propato-disputo-el-primer-punto-de-la-america-pade"
+      },
+      {
+       "t": " (Resultados del jueves)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Jueves 17/12: Argentina 2 - Brasil 1",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sub 18 femenino: Fiorella Propato y Jazmín Dos Santos perdieron 7-6 (7-4) y 6-3 con Martina Hossen y Julia Giusti Gomes (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sub 18 masculino: Agustín Silva y Santino Contreras le ganaron 6-2 y 6-3 a Lucas Bareño Nieto y Nathan De Barros Duval (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Absoluta femenina: Daiara Valenzuela e Irene Jiménez le ganaron 6-4 y 6-1 a Lima y Barros (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Viernes 18 desde las 17hs: Absoluta mixta, Sub 18 femenino y Absoluta masculina",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -400,7 +454,7 @@
     "8c4e975b"
    ],
    "id": "187ed38eae67",
-   "version": "78dde6873f",
+   "version": "65673921f3",
    "publicado_en_doc": false,
    "visto": "2026-12-18"
   },
@@ -1069,6 +1123,44 @@
    "terminado_desde": "2026-12-14",
    "visto": "2026-12-17"
   },
+  "2cc6948af7c6": {
+   "titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA (18 al 20 de diciembre)",
+   "deporte": "KAYAK POLO",
+   "evento": "CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
+   "fechas": "18 al 20 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/Dg8iayPxtbt/",
+       "href": "https://www.instagram.com/p/Dg8iayPxtbt/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se juega en el CeNADE de Ezeiza. El 18 es la concentración de las selecciones y el 19 y 20 son las competencias. Al mismo tiempo se juega la Copa Binacional vs Brasil"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "f33a1c19"
+   ],
+   "id": "2cc6948af7c6",
+   "version": "e2ceed1c6f",
+   "publicado_en_doc": false,
+   "visto": "2026-12-18"
+  },
   "41737440771b": {
    "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
    "deporte": "BEACH TENIS",
@@ -1427,12 +1519,98 @@
    "terminado_desde": "2026-12-15",
    "visto": "2026-12-17"
   },
+  "49a715b10ded": {
+   "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS (18 al 20 de diciembre)",
+   "deporte": "BREAKING",
+   "evento": "WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
+   "fechas": "18 al 20 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://wfads.org/breaking/",
+       "href": "https://wfads.org/breaking/"
+      },
+      {
+       "t": " (Info del evento)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hace en el Dubai World Trade Centre"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Bianca Chimento ("
+      },
+      {
+       "t": "https://www.instagram.com/_violettaqueen/",
+       "href": "https://www.instagram.com/_violettaqueen/"
+      },
+      {
+       "t": ") y Supa Dee ("
+      },
+      {
+       "t": "https://www.instagram.com/supadeeism/",
+       "href": "https://www.instagram.com/supadeeism/"
+      },
+      {
+       "t": "), clasificados en el Dubai Open Breaking: Clasificatorio Argentina"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sábado 19 de diciembre: B-Boys y B-Girls adultos (mayores de 16), la categoría de los dos argentinos",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Viernes 18: categorías de 10 a 15 años. Domingo 20: crews 5x5"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: web de la WFADS "
+      },
+      {
+       "t": "https://wfads.org/breaking/live/",
+       "href": "https://wfads.org/breaking/live/"
+      }
+     ]
+    }
+   ],
+   "id": "49a715b10ded",
+   "version": "d793bcd9c9",
+   "publicado_en_doc": false,
+   "visto": "2026-12-18"
+  },
   "57a618d7caca": {
-   "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA (15 al 20 de diciembre)",
+   "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
    "deporte": "ESPORTS",
    "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
-   "fechas": "15 al 20 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1452,11 +1630,11 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://aadeporte.com.ar/2026/12/10/mundial-esports-2026-argentina-planteles-horarios/",
-       "href": "https://aadeporte.com.ar/2026/12/10/mundial-esports-2026-argentina-planteles-horarios/"
+       "t": "https://iesf.gg/public/event/284/sub/285?tab=stages&status=brackets",
+       "href": "https://iesf.gg/public/event/284/sub/285?tab=stages&status=brackets"
       },
       {
-       "t": " (Planteles y horarios)"
+       "t": " (Resultados)"
       }
      ]
     },
@@ -1464,7 +1642,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Argentina compite en 4 juegos. Los horarios son de Argentina y pueden cambiar"
+       "t": "Argentina compitió en 4 juegos"
       }
      ]
     },
@@ -1541,16 +1719,23 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Perdió con Rumania (jueves 17/12). Lleva 2 triunfos y 2 derrotas en el Grupo B"
+       "t": "Perdió con Rumania (jueves 17/12)"
       }
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "Último partido del grupo vs Mongolia el viernes 18/12 a la 1:30hs",
-       "b": true
+       "t": "Le ganó a Mongolia en el último partido del grupo (viernes 18/12) y terminó 4° del Grupo B con 3 triunfos y 2 derrotas (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En 4tos perdió 2-0 con Kazajistán (viernes 18/12)"
       }
      ]
     },
@@ -1610,16 +1795,15 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12). Pasan a 4tos los cuatro primeros del Grupo B"
+       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12)"
       }
      ]
     },
     {
-     "tipo": "sub",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "Último partido del grupo vs Irán el viernes 18/12 a la 1:30hs",
-       "b": true
+       "t": "Clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12). Falta confirmar el resultado vs Irán en el cierre del grupo"
       }
      ]
     },
@@ -1751,7 +1935,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Perdió 2-0 con Egipto en el debut (martes 15/12). También compiten Indonesia y Turquía"
+       "t": "Perdió 2-0 con Egipto en el debut (martes 15/12)"
       }
      ]
     },
@@ -1774,19 +1958,12 @@
        "t": "Perdió 2-0 con Turquía (miércoles 16/12) y terminó 4ª"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: canal \"IESF Official\" de YouTube"
-      }
-     ]
     }
    ],
    "id": "57a618d7caca",
-   "version": "3f644dc0cc",
+   "version": "01f3826276",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-18",
    "visto": "2026-12-18"
   },
   "61326fe2ad0f": {
@@ -5918,7 +6095,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 17° de 56 en ILCA 6 masculino con 84 puntos, después de 6 regatas (36°, 35°, 11°, 6°, 5° y 27°)"
+       "t": "Va 17° de 56 en ILCA 6 masculino con 140 puntos netos, después de 9 regatas (36° descartada, 35°, 11°, 6°, 5°, 27°, 24°, 14° y 18°), al viernes 18/12 a las 10:51hs"
       }
      ]
     },
@@ -6052,7 +6229,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "0f347afcf7",
+   "version": "34b5f55464",
    "publicado_en_doc": false,
    "visto": "2026-12-18"
   },

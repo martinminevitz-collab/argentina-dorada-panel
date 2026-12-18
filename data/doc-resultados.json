@@ -1,7 +1,367 @@
 {
- "leido": "2026-12-17T23:07-03:00",
- "actualizado_doc": "17/12/2026 22:55",
+ "leido": "2026-12-18T11:07-03:00",
+ "actualizado_doc": "18/12/2026 11:20",
  "eventos": [
+  {
+   "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
+   "deporte": "ESPORTS",
+   "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://wec.iesf.org/",
+       "href": "https://wec.iesf.org/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://iesf.gg/public/event/284/sub/285?tab=stages&status=brackets",
+       "href": "https://iesf.gg/public/event/284/sub/285?tab=stages&status=brackets"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina compitió en 4 juegos"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Counter-Strike 2",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: BK1, Fakzwall, Nacho, Reversive y Righi"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300",
+       "href": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 13-11 a Australia en el debut (martes 15/12), en el mapa Dust II"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 13-3 a Sudáfrica y perdió 13-6 con Irán (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd",
+       "href": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió con Rumania (jueves 17/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó a Mongolia en el último partido del grupo (viernes 18/12) y terminó 4° del Grupo B con 3 triunfos y 2 derrotas (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "En 4tos perdió 2-0 con Kazajistán (viernes 18/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dota 2",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: Shifu, Hermit, Gorca, Un Gato y Runaway"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 1-0 con Bielorrusia y 1-0 con Sudáfrica (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.esportagenda.com/es/dota-2/results",
+       "href": "https://www.esportagenda.com/es/dota-2/results"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12). Falta confirmar el resultado vs Irán en el cierre del grupo"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "eFootball",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Benjamín Alderete (KingBemyia)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700",
+       "href": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó 2-0 a Baréin y empató 1-1 con Yibuti (martes 15/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.bernama.com/en/sports/news.php?id=2648914",
+       "href": "https://www.bernama.com/en/sports/news.php?id=2648914"
+      },
+      {
+       "t": " (Clasificación)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://culturageek.com.ar/argentina-iesf-wec-2026/",
+       "href": "https://culturageek.com.ar/argentina-iesf-wec-2026/"
+      },
+      {
+       "t": " (Playoffs)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ganó el Grupo F con 25 puntos, en 16avos le ganó 2-0 a Libia y en 8vos perdió 2-1 con Irak (jueves 17/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Mobile Legends: Bang Bang Femenino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equipo: HawksHawks, Pachu, Mizz, Myzhlet y Rizaa"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600",
+       "href": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Egipto en el debut (martes 15/12)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
+       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Perdió 2-0 con Turquía (miércoles 16/12) y terminó 4ª"
+      }
+     ]
+    }
+   ],
+   "id": "57a618d7caca",
+   "version": "01f3826276",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-18"
+  },
   {
    "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA",
    "deporte": "DARDOS",
@@ -49,133 +409,6 @@
    ],
    "id": "938486e59038",
    "version": "9fe752b687",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-17"
-  },
-  {
-   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "NOR-AM CUP EN SUN PEAKS, CANADÁ",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compitió Nicolás Quintero"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon gigante (lunes 14/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero hizo 51.20 en la 1ra manga y no terminó la 2da"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon gigante (martes 15/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero quedó 31° en la 1ra manga con 55.34 y no clasificó a la 2da"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon (miércoles 16/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero fue 34° con 1:51.08 (56.85 en la 1ra manga y 54.23 en la 2da)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon (jueves 17/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132029",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132029"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero fue 31° de 47 con 1:51.38 (55.28 en la 1ra manga y 56.10 en la 2da)"
-      }
-     ]
-    }
-   ],
-   "id": "c367d727fc5d",
-   "version": "f7a51e2a8f",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-17"
   },
@@ -507,7 +740,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Va 17° de 56 en ILCA 6 masculino con 84 puntos, después de 6 regatas (36°, 35°, 11°, 6°, 5° y 27°)"
+       "t": "Va 17° de 56 en ILCA 6 masculino con 140 puntos netos, después de 9 regatas (36° descartada, 35°, 11°, 6°, 5°, 27°, 24°, 14° y 18°), al viernes 18/12 a las 10:51hs"
       }
      ]
     },
@@ -641,7 +874,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "0f347afcf7",
+   "version": "34b5f55464",
    "publicado_en_doc": false
   },
   {
@@ -734,6 +967,60 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://xn--sealcalafate-bhb.com/contenido/26249/argentina-2-1-brasil-fiorella-propato-disputo-el-primer-punto-de-la-america-pade",
+       "href": "https://xn--sealcalafate-bhb.com/contenido/26249/argentina-2-1-brasil-fiorella-propato-disputo-el-primer-punto-de-la-america-pade"
+      },
+      {
+       "t": " (Resultados del jueves)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Jueves 17/12: Argentina 2 - Brasil 1",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sub 18 femenino: Fiorella Propato y Jazmín Dos Santos perdieron 7-6 (7-4) y 6-3 con Martina Hossen y Julia Giusti Gomes (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sub 18 masculino: Agustín Silva y Santino Contreras le ganaron 6-2 y 6-3 a Lucas Bareño Nieto y Nathan De Barros Duval (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Absoluta femenina: Daiara Valenzuela e Irene Jiménez le ganaron 6-4 y 6-1 a Lima y Barros (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Viernes 18 desde las 17hs: Absoluta mixta, Sub 18 femenino y Absoluta masculina",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -750,368 +1037,7 @@
     "8c4e975b"
    ],
    "id": "187ed38eae67",
-   "version": "78dde6873f",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA (15 al 20 de diciembre)",
-   "deporte": "ESPORTS",
-   "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
-   "fechas": "15 al 20 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://wec.iesf.org/",
-       "href": "https://wec.iesf.org/"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://aadeporte.com.ar/2026/12/10/mundial-esports-2026-argentina-planteles-horarios/",
-       "href": "https://aadeporte.com.ar/2026/12/10/mundial-esports-2026-argentina-planteles-horarios/"
-      },
-      {
-       "t": " (Planteles y horarios)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina compite en 4 juegos. Los horarios son de Argentina y pueden cambiar"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Counter-Strike 2",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: BK1, Fakzwall, Nacho, Reversive y Righi"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300",
-       "href": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 13-11 a Australia en el debut (martes 15/12), en el mapa Dust II"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 13-3 a Sudáfrica y perdió 13-6 con Irán (miércoles 16/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd",
-       "href": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió con Rumania (jueves 17/12). Lleva 2 triunfos y 2 derrotas en el Grupo B"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Último partido del grupo vs Mongolia el viernes 18/12 a la 1:30hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dota 2",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: Shifu, Hermit, Gorca, Un Gato y Runaway"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 1-0 con Bielorrusia y 1-0 con Sudáfrica (miércoles 16/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.esportagenda.com/es/dota-2/results",
-       "href": "https://www.esportagenda.com/es/dota-2/results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12). Pasan a 4tos los cuatro primeros del Grupo B"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Último partido del grupo vs Irán el viernes 18/12 a la 1:30hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "eFootball",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Alderete (KingBemyia)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700",
-       "href": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 2-0 a Baréin y empató 1-1 con Yibuti (martes 15/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.bernama.com/en/sports/news.php?id=2648914",
-       "href": "https://www.bernama.com/en/sports/news.php?id=2648914"
-      },
-      {
-       "t": " (Clasificación)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://culturageek.com.ar/argentina-iesf-wec-2026/",
-       "href": "https://culturageek.com.ar/argentina-iesf-wec-2026/"
-      },
-      {
-       "t": " (Playoffs)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ganó el Grupo F con 25 puntos, en 16avos le ganó 2-0 a Libia y en 8vos perdió 2-1 con Irak (jueves 17/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Mobile Legends: Bang Bang Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: HawksHawks, Pachu, Mizz, Myzhlet y Rizaa"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600",
-       "href": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Egipto en el debut (martes 15/12). También compiten Indonesia y Turquía"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Turquía (miércoles 16/12) y terminó 4ª"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: canal \"IESF Official\" de YouTube"
-      }
-     ]
-    }
-   ],
-   "id": "57a618d7caca",
-   "version": "3f644dc0cc",
+   "version": "65673921f3",
    "publicado_en_doc": false
   },
   {
@@ -1119,8 +1045,8 @@
    "deporte": "BREAKING",
    "evento": "WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "fechas": "18 al 20 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -1204,8 +1130,8 @@
    "deporte": "KAYAK POLO",
    "evento": "CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
    "fechas": "18 al 20 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
