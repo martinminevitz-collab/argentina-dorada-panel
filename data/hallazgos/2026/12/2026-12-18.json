@@ -1,5 +1,47 @@
 [
  {
+  "id": "2a9cac1119ec",
+  "titulo": "El domingo, triatlón en Argentino - La Opinión",
+  "resumen": "El domingo, triatlón en Argentino La Opinión – de Trenque Lauquen",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VX292N3ZIaURseFZENnNlRXE4NlA3TEl6bGxSSGZEQkQ1SnN3YmtZQ1RGcWZmZDlDUnFfTUlZX19pWnlKR3lWZmpNd2pCcUVQY1dIcmh2bENZeURZcUFSZEQ1R1lBSGk2Smc?oc=5",
+  "fuente": "La Opinión – de Trenque Lauquen",
+  "deporte": "Triatlon",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T19:14+00:00",
+  "encontrado": "2026-12-18T16:51-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a9cfb449a31a",
+  "titulo": "Colapinto vuelve a la Argentina y será uno de los invitados a la despedida de Carlos Tevez en La Bombonera",
+  "resumen": "Colapinto vuelve a la Argentina y será uno de los invitados a la despedida de Carlos Tevez en La Bombonera Grande Prêmio",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEpFOEdoY0VraUZvUXBlUzFMRm1SS3plbEpTVF9ZUmtTS2JjWnVVekRQVEFqSHpBUldhRTIxRmlFS0V2WEhONUo5XzVueDlxYi1iMndmTlhBczVseXpEWU50QTlBV181Ynd2RzR4UEhkNWtVOWlyQWJFeHdYTm1yWkctTWVzLUdObldUQjAwSjBDT2pRRlpQLTFCSXhsQQ?oc=5",
+  "fuente": "Grande Prêmio",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T19:00+00:00",
+  "encontrado": "2026-12-18T16:49-03:00",
+  "bot": "resultados",
+  "noticia": true
+ },
+ {
+  "id": "879acf84e864",
+  "titulo": "A cuatro años de Qatar, reviví el penal de Montiel con el relato del Bocha Houriet",
+  "resumen": "A cuatro años de Qatar, reviví el penal de Montiel con el relato del Bocha Houriet Cadena 3 Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbU5fZXBHY1FrdHBEc1ktTEhlVEZPekMySl9TWENGbEd6Z3lXODB0ekVPcjVUWlJvMUJ0WGg3b2ltVFRsWDJ1VTdsX1dkY1F5b1Rhcm1BNkJOSHZCdnhWOEtoV01aQkJvelBKSWxzY3JSUy1SSldzVkJSdlNQMndha1h3WGkyOGNCTV9iaHVLdG14WURSNlZxZVN2S0hycnQtSFNlQjI4NnZZUXdwWGcwVHhXcURhVmNmY0U1VlZwY3M2Z05fVlJTWNIBzgFBVV95cUxOU29xQW5DMy1yWWV3Z1k4MU82TUpnSmNFNEtjNU9tamcxd2tZYXRnWExlMUEyVmkteXotdjNaenNEY0JUNGYyU1B4eUhjbmRPd0xjVU9Oc0YwSVF6TnhBWkdqMkpmSlBsVmN6NjdVS0diRzFNWFJzbllyS2pNUEJvZG5waFMzLW9iWFBMT2RGSktGSjV4YllxSWJXckVVdEdRd3JsQ1pGcGs0aUYyaFNxS0VxNTNCOGxLdFRSVkxhR3JMMFJFS3I0N0t5clh2UQ?oc=5",
+  "fuente": "Cadena 3 Argentina",
+  "deporte": "Bochas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T18:19+00:00",
+  "encontrado": "2026-12-18T16:48-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "a3fd6716f671",
   "titulo": "Helena Arbeleche subcampeona argentina en 200 metros pecho con récord personal - La Opinión",
   "resumen": "Helena Arbeleche subcampeona argentina en 200 metros pecho con récord personal La Opinión | Pergamino",
@@ -12,6 +54,20 @@
   "encontrado": "2026-12-18T15:19-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "19d180f4a655",
+  "titulo": "Las risas no faltaron: Franco Colapinto, recién llegado a la Argentina, estuvo en la avant premiere de Bela, el Boss, el documental sobre Fernando Belasteguín, seis veces campeón del mundo con la Sele",
+  "resumen": "Las risas no faltaron: Franco Colapinto, recién llegado a la Argentina, estuvo en la avant premiere de Bela, el Boss, el documental sobre Fernando Belasteguín, seis veces campeón del mundo con la Sele Resumido.info",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0FDY0dfV3hLTXhWcVZvOEVrQW1KaXlBVkxpWFJZMG9YeHNxeDlhVzU1QUVlSUwzd0FlbHh1MVNhNU5oX0NjQ1VoS3Zfb0R5ZTROaWFvclJkNG4xOE1GUFFKelJURDBoRElXa1Q5OEo1RkRNTlpBQnQ3dFhoZzFkczhkYTFJNmRBUmkyX0dYeDZlMmFxSkdFQQ?oc=5",
+  "fuente": "Resumido.info",
+  "deporte": "Formula 1",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T17:57+00:00",
+  "encontrado": "2026-12-18T16:49-03:00",
+  "bot": "resultados",
+  "noticia": false
  },
  {
   "id": "677b805996b7",
@@ -80,6 +136,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-18T17:10+00:00",
   "encontrado": "2026-12-18T15:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a8c033b11003",
+  "titulo": "rescate acuatico - Temas",
+  "resumen": "rescate acuatico - Temas Cadena 3 Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16cVFkSzh1OC1XZ1E5ZHBHWW1jRGZKLXRPRjJXZmdqaGt0eHVlYWJudVlmdkFVSkNqOHZtUXkteFItdlMtQmtiY3dUZ2poMWJJVlY4ME5RVGpPYWI4di1iMg?oc=5",
+  "fuente": "Cadena 3 Argentina",
+  "deporte": "Salvamento acuatico",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T16:57+00:00",
+  "encontrado": "2026-12-18T16:51-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -1158,6 +1228,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-17T04:21+00:00",
   "encontrado": "2026-12-18T02:32-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "46bd491f67f6",
+  "titulo": "El Comité Paralímpico Argentino reconoció la trayectoria y excelencia deportiva de Benjamin Haffner",
+  "resumen": "El Comité Paralímpico Argentino reconoció la trayectoria y excelencia deportiva de Benjamin Haffner Suárez al Día",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRHo1RVhIXy0ybVRZYm5oMmJFSFA1NlpFaEI0eXdmeVdHTk9HU1NwWHJyaEZ2aUcyRFFoSUl5RWlBbC1DcnowU3dtaFpsU0ktRElSbVd0R1NtbHhxZkNuR0JfZzIwS2xRR3N2ZDY2QmNTQ3lSUjdnSnZDNXhpbzFmaHRiVklwN3RKSXJ2V1B6RDZUQ0EwU2lFek5hNkZtWWlYdHJ1dU5VQkxrZEl4am1uOVM0aklpOHhubGROZTc0OTVoanhfTWFSUjVLcjZZZmRKZDFhclVYRVhPTi1qbjctak94UdIB5wFBVV95cUxNaUQ4SldnSDNsYmxBT3VuR3JGY2lnQ3hrM3dGVzhoVHBlZ1BXa1hwNHVQM1YxckF2RUV5YU9nV3ZpSzU4RktCVWZTY1R2d1RRZ1RhZFp5bndNZW5ibkp5UDNjYUpkeFU1cHEzV3RGY3c0cm5Sb3RoLU1zWlFlbkZYZXhSZnZETnNQLVlSMG1GZWF2NENvejFSanM2X0V6UGUyREotMWRvbDdic2VmbkF6V3N1anVHZXRpVUZoSTZhOW5aYlBpemVCOFdkRjRHa0poa3ltT1FQUjJvQ0FiNUluSVJ5RW1hb3c?oc=5",
+  "fuente": "Suárez al Día",
+  "deporte": "Adaptados",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T03:00+00:00",
+  "encontrado": "2026-12-18T16:48-03:00",
   "bot": "resultados",
   "noticia": false
  },
