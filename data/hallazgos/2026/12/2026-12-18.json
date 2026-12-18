@@ -1,5 +1,19 @@
 [
  {
+  "id": "9a20f07f6530",
+  "titulo": "Bádminton: Histórica actuación del equipo argentino en el Sudamericano",
+  "resumen": "Bádminton: Histórica actuación del equipo argentino en el Sudamericano Argentina.gob.ar",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanJaeFdfYnpGRFN0c2tjdDZ2b2F3X2RabVpUUkZCb2Y4NGs1dnlQaWIzWlUtaElBYjZDRlBXS0h1VnRsRmxTcVcyWTdMTTZSWTdsSFctVFRlcU01SU9VdE8wQTdpc2pEem1NeVFOSUFnUllib19yb0tlNGxYX19KVHRqLW5rUmptZHRRMzUzRkpXSnNzcC1Cb1lKQUxrSnhIcWtsRUV6M2xFOGs?oc=5",
+  "fuente": "Argentina.gob.ar",
+  "deporte": "Badminton",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T12:43+00:00",
+  "encontrado": "2026-12-18T09:55-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "243bb64ff73b",
   "titulo": "Vacaciones. Colapinto está en Argentina: el regalo que recibió y la foto que compartió con un cordobés",
   "resumen": "Vacaciones. Colapinto está en Argentina: el regalo que recibió y la foto que compartió con un cordobés La Voz del Interior",
@@ -402,6 +416,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-17T23:01+00:00",
   "encontrado": "2026-12-18T09:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "50ed6f9bdf3d",
+  "titulo": "Nélida Peñaflor fue elegida la mejor atleta de ruta de Argentina 2026",
+  "resumen": "Nélida Peñaflor fue elegida la mejor atleta de ruta de Argentina 2026 SgoSports",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTdCQnlBbXRmcVpZX2tjMFNveFltZ2pDMmViczlnOENxdFBYaUI1ekpfblRabFdFNlJ0VVdYWXZBLXZ3WGxkX3lXZnBSVkUtYmZKWDg4YlB6ampNZzIxUUJuT0ZZenBNNS1iRDdRLW1oT1V6UjZDaXFabjBlWGZfVnNETUFTMjZuUk5Mc2dLRDRQSDRMYXlYcnFkSlFQUFJmMzY5czZTYXAyZw?oc=5",
+  "fuente": "SgoSports",
+  "deporte": "Atletismo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T22:58+00:00",
+  "encontrado": "2026-12-18T09:55-03:00",
   "bot": "resultados",
   "noticia": false
  },
