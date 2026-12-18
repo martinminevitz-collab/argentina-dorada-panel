@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-17T11:07-03:00",
- "actualizado_doc": "17/12/2026 10:55",
+ "leido": "2026-12-17T23:07-03:00",
+ "actualizado_doc": "17/12/2026 22:55",
  "eventos": [
   {
-   "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
-   "deporte": "SALVAMENTO ACUÁTICO",
-   "evento": "CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
+   "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA",
+   "deporte": "DARDOS",
+   "evento": "MUNDIAL EN LONDRES, INGLATERRA",
    "fechas": null,
    "etiqueta": "publicable",
    "seccion": "resultados",
@@ -15,8 +15,8 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://lifesaving2026.com",
-       "href": "https://lifesaving2026.com"
+       "t": "https://darts-championship.com/",
+       "href": "https://darts-championship.com/"
       },
       {
        "t": " (Web oficial)"
@@ -27,430 +27,8 @@
      "tipo": "link",
      "partes": [
       {
-       "t": "https://www.instagram.com/seleccionargentinaopen/",
-       "href": "https://www.instagram.com/seleccionargentinaopen/"
-      },
-      {
-       "t": " (Selección, con las pruebas de cada uno)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Arrancó el 25/11 con la categoría Open. Argentina compite con 12 deportistas:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ariana Ressler ("
-      },
-      {
-       "t": "https://www.instagram.com/caneressler/",
-       "href": "https://www.instagram.com/caneressler/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ayrton Polese Romero ("
-      },
-      {
-       "t": "https://www.instagram.com/ayrtonpr/",
-       "href": "https://www.instagram.com/ayrtonpr/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Thomas Marpez ("
-      },
-      {
-       "t": "https://www.instagram.com/thomasmarpez/",
-       "href": "https://www.instagram.com/thomasmarpez/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Camila Dip ("
-      },
-      {
-       "t": "https://www.instagram.com/camudip/",
-       "href": "https://www.instagram.com/camudip/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Camila Coronel ("
-      },
-      {
-       "t": "https://www.instagram.com/caamcoronel/",
-       "href": "https://www.instagram.com/caamcoronel/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ornella London ("
-      },
-      {
-       "t": "https://www.instagram.com/ornellalondon/",
-       "href": "https://www.instagram.com/ornellalondon/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Eduardo Martinez ("
-      },
-      {
-       "t": "https://www.instagram.com/eduu_martinezz/",
-       "href": "https://www.instagram.com/eduu_martinezz/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago Leon Ruiz ("
-      },
-      {
-       "t": "https://www.instagram.com/santileonruiz/",
-       "href": "https://www.instagram.com/santileonruiz/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ana Paula Alves ("
-      },
-      {
-       "t": "https://www.instagram.com/anialvess/",
-       "href": "https://www.instagram.com/anialvess/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Albarado ("
-      },
-      {
-       "t": "https://www.instagram.com/franco.albarado/",
-       "href": "https://www.instagram.com/franco.albarado/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Candela Barua ("
-      },
-      {
-       "t": "https://www.instagram.com/candebarua_/",
-       "href": "https://www.instagram.com/candebarua_/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Federico Raczkowski ("
-      },
-      {
-       "t": "https://www.instagram.com/fede.racz/",
-       "href": "https://www.instagram.com/fede.racz/"
-      },
-      {
-       "t": ")"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.rionegro.com.ar/sociedad/el-unico-deporte-que-salva-vidas-dos-generaciones-de-las-grutas-van-al-mundial-en-sudafrica/",
-       "href": "https://www.rionegro.com.ar/sociedad/el-unico-deporte-que-salva-vidas-dos-generaciones-de-las-grutas-van-al-mundial-en-sudafrica/"
-      },
-      {
-       "t": " (Juveniles y Máster)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Los juveniles compiten del 2 al 6/12: Juan Cabello Doñate, Valentín García, Sofía Gabetta, Sofía Vdovitchenko y Piero Bustos (suplentes: Mía Coronado, Sabina Bustos y Luis Alejandro Rivas). También hay Selección Máster"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://informativohoy.com.ar/integrantes-de-la-escuela-municipal-de-salvamento-de-sao-se-subieron-al-podio-en-el-mundial/",
-       "href": "https://informativohoy.com.ar/integrantes-de-la-escuela-municipal-de-salvamento-de-sao-se-subieron-al-podio-en-el-mundial/"
-      },
-      {
-       "t": " (Resultados pileta)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Pileta (domingo 29/11)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en lanzamiento de soga (con Alfonsina Gómez)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en 100m socorrista (100m lifesaver)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Guillermo Pérez logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " con su equipo en la posta 4x50m con obstáculos. Además fue 7° en lanzamiento de soga, 14° en 100m con obstáculos y 8° en 100m socorrista"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mauro Scalesa fue 4° en lanzamiento de soga y 5° con su equipo en la posta 4x50m con obstáculos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Carlos Bustos debutó en un Mundial en 100m socorrista"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Son integrantes de la Escuela Municipal de Salvamento de San Antonio Oeste y compitieron en la categoría Máster"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.demedios.com.ar/la-escuela-municipal-de-san-antonio-y-las-grutas-se-destaco-en-el-mundial-de-salvamento/",
-       "href": "https://www.demedios.com.ar/la-escuela-municipal-de-san-antonio-y-las-grutas-se-destaco-en-el-mundial-de-salvamento/"
-      },
-      {
-       "t": " (Más resultados Máster y juveniles)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en Beach Sprint individual"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en Beach Flags"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en 2 km individual"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en la posta de sprint 3x70m"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mariela Aliborton logró la medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en el Board Relay. En total se consagró 5 veces "
-      },
-      {
-       "t": "CAMPEONA DEL MUNDO",
-       "b": true
-      },
-      {
-       "t": " Máster"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Guillermo Pérez logró otra medalla de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      },
-      {
-       "t": " en relevos de pileta (en total 2 bronces)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.noticiasnet.com.ar/noticias/2026/12/03/237962-santiago-leon-ruiz-se-consagro-campeon-del-mundo-master-en-sudafrica",
-       "href": "https://www.noticiasnet.com.ar/noticias/2026/12/03/237962-santiago-leon-ruiz-se-consagro-campeon-del-mundo-master-en-sudafrica"
+       "t": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace",
+       "href": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace"
       },
       {
        "t": " (Resultado)"
@@ -458,1128 +36,148 @@
      ]
     },
     {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Playa - Máster",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Santiago León Ruiz ("
-      },
-      {
-       "t": "https://www.instagram.com/santileonruiz/",
-       "href": "https://www.instagram.com/santileonruiz/"
-      },
-      {
-       "t": ") ganó el Beach Sprint en la categoría Máster 30-35 y se consagró "
-      },
-      {
-       "t": "CAMPEÓN DEL MUNDO",
-       "b": true
-      },
-      {
-       "t": " con la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nolan Seal fue 4° en el Beach Sprint Máster 30-35"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.noticiasnet.com.ar/noticias/2026/12/04/238163-es-de-viedma-y-se-metio-en-el-top-10-en-el-mundial-de-salvamento-deportivo",
-       "href": "https://www.noticiasnet.com.ar/noticias/2026/12/04/238163-es-de-viedma-y-se-metio-en-el-top-10-en-el-mundial-de-salvamento-deportivo"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Juveniles",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El equipo juvenil (con Juan Cabello) fue 9° en el SERC (Simulated Emergency Response Competition) con 227.70 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Piero Bustos batió el récord argentino en 100m socorrista"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El relevo combinado con Sofía Vdovitchenko y Sofía Gabetta logró un nuevo récord argentino"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://elmonterizo.com/dos-nadadores-de-madryn-volvieron-de-sudafrica-con-cinco-medallas-y-un-detalle-que-pocos-conocen",
-       "href": "https://elmonterizo.com/dos-nadadores-de-madryn-volvieron-de-sudafrica-con-cinco-medallas-y-un-detalle-que-pocos-conocen"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Máster - Club Orcas de Puerto Madryn",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Laura Verónica Horacio logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en Oceanwoman Relay"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Laura Verónica Horacio logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en Board Relay"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Laura Verónica Horacio logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en Surf Team Race"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Laura Verónica Horacio logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en Beach Relay 3x70m"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Eduardo Adrián Escalante logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en 100m socorrista"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.lmneuquen.com/neuquen/de-las-aulas-del-cpem-92-un-mundial-sudafrica-la-neuquina-que-brillo-el-salvamento-deportivo-n1264032",
-       "href": "https://www.lmneuquen.com/neuquen/de-las-aulas-del-cpem-92-un-mundial-sudafrica-la-neuquina-que-brillo-el-salvamento-deportivo-n1264032"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Máster - Fernanda Boezio (Senillosa, Neuquén)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fernanda Boezio logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en la posta de 50m con obstáculos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fernanda Boezio logró la medalla "
-      },
-      {
-       "t": "DORADA",
-       "b": true
-      },
-      {
-       "t": " en la posta 4x25m de arrastre de maniquí"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Fernanda Boezio logró la medalla "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " en una prueba por equipos de aguas abiertas (400m)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.liveheats.com/ils",
-       "href": "https://www.liveheats.com/ils"
-      },
-      {
-       "t": " (Nueva página de resultados para revisar todo y actualizar)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "SELECCIÓN ARGENTINA JUVENIL FEMENINA"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@almaconchiglia"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@chiaritalbot"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sofía Vdovitchenko"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@delfi_suarez.a"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@sofi.gabetta_arg"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@eluuescalantee"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "SELECCIÓN ARGENTINA JUVENIL MASCULINA"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@piero.mundial_sudafrica"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@_mate.barrera"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@juancabello_arg"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@tizi_ben_navarre"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@valentingaaarcia"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "@spezzinidamianagustin"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "¡RÉCORD ARGENTINO EN EL SERC:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Federico Raczkowski (@fede.racz), Ornella London (@ornellalondon), Ana Paula Alves (@anialvess) y Ayrton Polese Romero (@ayrtonpr) finalizaron 7º con el récord argentino con un puntaje de 320.10"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "¡RÉCORD ARGENTINO JUVENIL EN EL SERC:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Mateo Barrera @_mate.barrera, Juan Cabello @juancabello_arg, Delfina Suarez @delfi_suarez.a y Sofia Vdovitchenko fueron 9º con un puntaje de 227.70 y récord argentino"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Lanzamiento de soga Open Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://zonales.com/monte-chingolo-mundial-guardavidas-lanus-gano-7-medallas-sudafrica/",
-       "href": "https://zonales.com/monte-chingolo-mundial-guardavidas-lanus-gano-7-medallas-sudafrica/"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Camila Coronel y Ana Paula Alves fueron 8° en la final A, después de clasificar con 14.43. Es la primera vez que la Selección Argentina llega a una final A en esta prueba"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Camila Coronel volvió del Mundial con 7 medallas: 5 "
-      },
-      {
-       "t": "DORADAS",
-       "b": true
-      },
-      {
-       "t": ", 1 "
-      },
-      {
-       "t": "PLATEADA",
-       "b": true
-      },
-      {
-       "t": " y 1 de "
-      },
-      {
-       "t": "BRONCE",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "MÁSTERS - OUTDOOR",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "DORADAS (8):"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH SPRINT RELAY:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ALIBORTON/ CORONEL/BOIXADER"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH SPRINT:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "CORONEL CAMILA. A1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "LEÓN RUIZ SANTIAGO. A1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ALIBORTON MARIELA"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "2 K:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ALIBORTON MARIELA"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH FLAGS:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ALIBORTON"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "OCEAN RELAY:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "HORACIO /NAVARRO /CORONEL 90-109"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOARD RELAY:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOIXADER/HERNANDEZ/HORACIO 90-109"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "PLATEADAS (10):"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH SPRINT 3X70:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BENEGAS/HORACIO/TEVEZ"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "LUCIANO/HENRRIQUEZ/NAVARRO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "OCEANMAN 35-39:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "MATÍAS TOMBAZZI"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "2K ARENA:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "GIULIANA LUCIANO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH SPRINT:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "JUAN J. ORLANDO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "EMANUEL MENGO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "WOMEN SURF RACE:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOEZIO-HERNÁNDEZ-HORACIO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "NADAR SURF:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "DEMARCHI MIGUEL"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH FLAG:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "FRANCO VERGARA"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "CORONEL CAMILA"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BRONCE (10):"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH SPRINT 3X70:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "MAGUI BOIXADER"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "2K ARENA:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH SPRINT RELAY:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "CARDONA/ MENGO/ LEÓN"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOAR RELAY:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ALIBORTON/ LUCIANO/ ROSAS"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "SURF RACE:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "CARDONA/ SANZ/ PERINI"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BEACH FLAG:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "MAURO ACCORONI"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "RESCUE BOAR:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "LEON RUIZ SANTIAGO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "GIULIANA LUCIANO CORONEL CAMILA A1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ZACAUTEGY/CARACOCHE C1"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "SWIM RACE:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "GIULIANA LUCIANO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "MATÍAS TOMBAZZ"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "MÁSTERS - INDOOR",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "DORADAS:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "4X50 OBSTACULOS:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOEZIO/CORONEL/HENRRIQUEZ/LUCIANO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "4X25 ARRASTRE:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOEZIO/CORONEL/HENRRIQUEZ/LUCIANO"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "LANZAMIENTO DE SOGA:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ALIBORTON/ GOMEZ"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "PLATEADAS:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "LANZAMIENTO DE SOGA:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ORLANDO / DEMARCHI"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "4X50 OBSTACULOS:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "MENDEZ,/TOMBAZI/ ACORONI/ MENGO"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BRONCE:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "LANZAMIENTO DE SOGA:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "BOIXADER/BENEGAS"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "ACUÑA/DANEI"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "4X25 ARRASTRE DE MANIQUI:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "CARDONA/ACCORONI/TOMBAZZI/ MÉNDEZ"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "100MTS SOCORRISTA FEMENINO:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "-LUCIANO GIULIANA"
-      }
-     ]
-    },
-    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "-ALIBORTON MARIELA"
+       "t": "Jesús Salate perdió 3-0 en la 1ra ronda con Jermaine Wattimena (NED), #20 del ranking (sets: 2-3, 0-3 y 1-3)"
       }
      ]
     }
    ],
    "refs_panel": [
-    "8466d36a",
-    "7c956fdf",
-    "5a0683db",
-    "11d49a4c",
-    "8af90c2b"
+    "14db2e05"
    ],
-   "id": "7749c05218ce",
-   "version": "30ae53a626",
+   "id": "938486e59038",
+   "version": "9fe752b687",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-13"
+   "terminado_desde": "2026-12-17"
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "NOR-AM CUP EN SUN PEAKS, CANADÁ",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compitió Nicolás Quintero"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon gigante (lunes 14/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero hizo 51.20 en la 1ra manga y no terminó la 2da"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon gigante (martes 15/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero quedó 31° en la 1ra manga con 55.34 y no clasificó a la 2da"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon (miércoles 16/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero fue 34° con 1:51.08 (56.85 en la 1ra manga y 54.23 en la 2da)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Eslalon (jueves 17/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132029",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132029"
+      },
+      {
+       "t": " (Resultado)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Quintero fue 31° de 47 con 1:51.38 (55.28 en la 1ra manga y 56.10 en la 2da)"
+      }
+     ]
+    }
+   ],
+   "id": "c367d727fc5d",
+   "version": "f7a51e2a8f",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-17"
   },
   {
    "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA (16 al 19 de diciembre)",
@@ -2006,6 +604,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.olimpiadatododia.com.br/vela/781890-erik-scheidt-vitoria-regata-mundial-juvenil-vilamoura",
+       "href": "https://www.olimpiadatododia.com.br/vela/781890-erik-scheidt-vitoria-regata-mundial-juvenil-vilamoura"
+      },
+      {
+       "t": " (Jueves 17)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El jueves 17 el viento limitó las regatas: en varias clases se corrió solo una o ninguna"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -2023,7 +641,7 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "9340caf428",
+   "version": "0f347afcf7",
    "publicado_en_doc": false
   },
   {
@@ -2096,6 +714,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://unoarrecifes.com/con-belen-mosca-argentina-y-brasil-juegan-la-final-de-la-copa-america-de-padel/",
+       "href": "https://unoarrecifes.com/con-belen-mosca-argentina-y-brasil-juegan-la-final-de-la-copa-america-de-padel/"
+      },
+      {
+       "t": " (Cronograma)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se juega desde las 17hs. Jueves 17: Sub 18 femenino, Sub 18 masculino y Absoluta femenino (con Daiara Valenzuela e Irene Jiménez). Viernes 18: Absoluta mixta, Sub 18 femenino y Absoluta masculina. Sábado 19: Sub 18 masculino, Absoluta femenino y Absoluta masculina"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -2112,85 +750,7 @@
     "8c4e975b"
    ],
    "id": "187ed38eae67",
-   "version": "79666aa13f",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA (11 de diciembre de 2026 al 3 de enero de 2027)",
-   "deporte": "DARDOS",
-   "evento": "MUNDIAL EN LONDRES, INGLATERRA",
-   "fechas": "11 de diciembre de 2026 al 3 de enero de 2027",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://darts-championship.com/",
-       "href": "https://darts-championship.com/"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Jesús Salate. Le tocó en 1ra ronda vs Jermaine Wattimena (NED), que es el #20 del ranking"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/",
-       "href": "https://dardos.com/mundial-dardos-2026-27-calendario-primera-ronda/"
-      },
-      {
-       "t": " (Calendario)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "1ra ronda vs Jermaine Wattimena (NED) el jueves 17/12 en la sesión de las 16hs",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es el 2° partido de la sesión, estimado para las 17:15hs"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: PDC TV "
-      },
-      {
-       "t": "https://dardos.com/mundial-dardos/",
-       "href": "https://dardos.com/mundial-dardos/"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "14db2e05"
-   ],
-   "id": "938486e59038",
-   "version": "a0384e1f9f",
+   "version": "78dde6873f",
    "publicado_en_doc": false
   },
   {
@@ -2462,17 +1022,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://culturageek.com.ar/argentina-iesf-wec-2026/",
+       "href": "https://culturageek.com.ar/argentina-iesf-wec-2026/"
+      },
+      {
+       "t": " (Playoffs)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Ganó el Grupo F con 25 puntos y "
-      },
-      {
-       "t": "CLASIFICÓ A LOS PLAYOFFS",
-       "b": true
-      },
-      {
-       "t": ", que empiezan el jueves 17/12"
+       "t": "Ganó el Grupo F con 25 puntos, en 16avos le ganó 2-0 a Libia y en 8vos perdió 2-1 con Irak (jueves 17/12)"
       }
      ]
     },
@@ -2532,7 +1097,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Perdió 2-0 con Turquía (miércoles 16/12)"
+       "t": "Perdió 2-0 con Turquía (miércoles 16/12) y terminó 4ª"
       }
      ]
     },
@@ -2546,121 +1111,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "f85caa10af",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ (14 al 17 de diciembre)",
-   "deporte": "ESQUÍ ALPINO",
-   "evento": "NOR-AM CUP EN SUN PEAKS, CANADÁ",
-   "fechas": "14 al 17 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=63231&seasoncode=2027"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Nicolás Quintero"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon gigante (lunes 14/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero hizo 51.20 en la 1ra manga y no terminó la 2da"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon gigante (martes 15/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero quedó 31° en la 1ra manga con 55.34 y no clasificó a la 2da"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon (miércoles 16/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=132027&seasoncode=2027"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Nicolás Quintero fue 34° con 1:51.08 (56.85 en la 1ra manga y 54.23 en la 2da)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Eslalon (jueves 17/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Es la última carrera de la etapa"
-      }
-     ]
-    }
-   ],
-   "id": "c367d727fc5d",
-   "version": "0ee318c67c",
+   "version": "3f644dc0cc",
    "publicado_en_doc": false
   },
   {

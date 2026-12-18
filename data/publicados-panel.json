@@ -2,6 +2,21 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "El deporte cordobés vivió la entrega de los Premios Cóndor: Julieta Jankunas y Victoria Miranda, oro",
+   "evento_id": "n:f29d79468d5d",
+   "marcado_en": "2026-12-18T01:39:23.511+00:00"
+  },
+  {
+   "titulo": "Uno por uno, todos los ganadores de los Premios Cóndor a lo mejor del deporte cordobés",
+   "evento_id": "n:3201fd5ef162",
+   "marcado_en": "2026-12-18T01:39:23.307+00:00"
+  },
+  {
+   "titulo": "Jazmín Dos Santos, otra vez convocada a la Selección Argentina",
+   "evento_id": "n:0eba242b4e79",
+   "marcado_en": "2026-12-18T01:39:08.478+00:00"
+  },
+  {
    "titulo": "Juan Cruz Mallía volvió a los entrenamientos en Toulouse después de su lesión con Los Pumas",
    "evento_id": "n:88894c3cc8c5",
    "marcado_en": "2026-12-17T18:48:22.406+00:00"
