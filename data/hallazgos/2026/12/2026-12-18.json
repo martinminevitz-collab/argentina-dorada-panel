@@ -266,6 +266,20 @@
   "noticia": false
  },
  {
+  "id": "68ade30c9b57",
+  "titulo": "Teófilo Gutiérrez y el inicio de su historia en Argentina",
+  "resumen": "Teófilo Gutiérrez y el inicio de su historia en Argentina Zona Cero",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkV2SXdld28xZ3JXREh4QVRPYUpQMWFjenp2eXI3V3hOUVNGZ1gtWlZEb3pUYmtpWG1UY3Z4a2FXTU9nOWRkdk1lRm9sclJ1WTF6VFlUT0ljdkVDc0UtdlhPWUxraTNxVy1naVpFbkhJdlJwa3ZxeEswdmRmZDNBa2l6Y3lTSnhyVVU5Smx6MzhEakk?oc=5",
+  "fuente": "Zona Cero",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T22:03+00:00",
+  "encontrado": "2026-12-18T03:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "36376a803a0c",
   "titulo": "Agostina Hein ganó otras dos medallas en el Argentina Open de natación",
   "resumen": "Agostina Hein ganó otras dos medallas en el Argentina Open de natación DeporTV",
@@ -430,6 +444,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-17T15:16+00:00",
   "encontrado": "2026-12-18T02:32-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "b34b869ef716",
+  "titulo": "Ironman Argentina: disciplinas, distancias y cómo prepararse",
+  "resumen": "Ironman Argentina: disciplinas, distancias y cómo prepararse Diario Democracia",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa29wTTBNWXphTFFfZDQxNHZBMGRQc2VfbGpDbGVXM2E4bWFUaU9Zcm1yVVJubmZtWUpGeWJnQnJtRVBySlJhU3owa1JjTzNKcmtoV0hXX0VBQ1R1NTFhc0ctSmotSV9tczQ5SVNURGNfUVpnRExjTzBEX184aXM5M2FBak56UGtpRWZnb1Q0ZmZUUmY4eDRNdU9weXJqblZPNGFzdVlFTUs?oc=5",
+  "fuente": "Diario Democracia",
+  "deporte": "Aguas abiertas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-17T13:07+00:00",
+  "encontrado": "2026-12-18T03:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
