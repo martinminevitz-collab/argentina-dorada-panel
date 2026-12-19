@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "3156086f",
-   "evento_id": "manual:3e10a17f",
-   "evento_titulo": "Amistoso vs Uruguay",
-   "tipo": "correccion",
-   "texto": "El partido es 20:15hs",
-   "creado_en": "2026-11-19T22:21:54.416692+00:00"
-  },
-  {
    "ref": "bd1103ad",
    "evento_id": "manual:50809f8d",
    "evento_titulo": "Campeonato FIS",
@@ -827,14 +819,6 @@
   }
  ],
  "noticias": [
-  {
-   "id": "4f56a086-6993-459c-b279-f1105880458f",
-   "evento_id": "noticia:mwo4d2pe",
-   "evento_titulo": "Premios CADA a los mejores atletas del año",
-   "tipo": "dato",
-   "texto": "[NOTICIA] {\"deporte\":\"ATLETISMO\",\"titulo\":\"Premios CADA a los mejores atletas del año\",\"link\":\"https://cada-atletismo.com/segunda-edicion-de-los-premios-a-los-mejores-atletas-del-ano/\",\"resumen\":\"En ese link están las ternas y se puede votar online.\"}",
-   "creado_en": "2026-11-19T22:26:02.187313+00:00"
-  },
   {
    "id": "00a55e6c-750e-4108-b482-ad2e498b05b4",
    "evento_id": "noticia:mwtfsh8r",
