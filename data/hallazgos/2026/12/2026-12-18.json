@@ -1,5 +1,19 @@
 [
  {
+  "id": "0288746300a4",
+  "titulo": "El Torneo Nacional Junior consagró a sus ganadores en Los Acantilados - Asociación Argentina de Golf",
+  "resumen": "El Torneo Nacional Junior consagró a sus ganadores en Los Acantilados Asociación Argentina de Golf - AAG",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQTFidkVpWWwtQlZZcHZhU1c4eVdEQWdZM0pRRG5RTXdENDVhdTZ2aVpsMnhodHVmUHdBZ2pYRVhDWXhUTnV6X2ZOM0czTHJES3hVd2ZmRGk1N1J2cDFTa1NOSllpUURuV0pFQkJIb1JZZTZ4SFVyUWtKTnBmYzM5Z2duckEwdmJDZlVHQWVtY2xGTlpHSGJRNg?oc=5",
+  "fuente": "Asociación Argentina de Golf - AAG",
+  "deporte": "Golf",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T00:23+00:00",
+  "encontrado": "2026-12-18T21:38-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "2a8542420a7e",
   "titulo": "El sentido homenaje al boxeador argentino \"Locomotora\" Castro",
   "resumen": "El sentido homenaje al boxeador argentino \"Locomotora\" Castro Infobae",
@@ -10,6 +24,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-18T23:34+00:00",
   "encontrado": "2026-12-18T21:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "e414d6eb9784",
+  "titulo": "Avanza el juicio por el encubrimiento de los ‘vuelos de la muerte’ en la última dictadura de Argentina",
+  "resumen": "Avanza el juicio por el encubrimiento de los ‘vuelos de la muerte’ en la última dictadura de Argentina De Último Minuto",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zUi0wc3lsaksyel9nNWlnMWtHNU9BNnpEZXpVNFBqeGFRdUVwTXo0OXhaTXV1dG9jcHlzSFowQVNqU3NyZ0lnTE5OWE54Z1llb1pzdGVTajlDdEtZSmpOLWdjNTNfWEl6N3RjUA?oc=5",
+  "fuente": "De Último Minuto",
+  "deporte": "Atletismo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T23:31+00:00",
+  "encontrado": "2026-12-18T21:37-03:00",
   "bot": "resultados",
   "noticia": false
  },
