@@ -1567,12 +1567,118 @@
    "publicado_en_doc": false,
    "visto": "2026-12-19"
   },
+  "52d33f882efe": {
+   "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS (19 de diciembre)",
+   "deporte": "EQUITACIÓN",
+   "evento": "CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
+   "fechas": "19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fei.org/events/2026_CH-M_0004/Butheeb#events",
+       "href": "https://www.fei.org/events/2026_CH-M_0004/Butheeb#events"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corre hoy sábado 19/12: 160 km en el desierto. Representación argentina con siete integrantes:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Beatriz Muriel (caballo: Ras Platón)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Carolina Muriel (Box Ascot)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Martina Spelanzon (Ghepard)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Josefina Rolt (HCE Magsodia)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gonzalo Heredia (AG Lubumba)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Florencia Serra (HT Zaria)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Josefina Ballester (Box Presumida)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: FEI.TV "
+      },
+      {
+       "t": "https://www.clipmyhorse.tv/en_EU/events/20363/fei-endurance-world-championshiptm-2026",
+       "href": "https://www.clipmyhorse.tv/en_EU/events/20363/fei-endurance-world-championshiptm-2026"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "577a6f84"
+   ],
+   "id": "52d33f882efe",
+   "version": "cf3fdd2780",
+   "publicado_en_doc": false,
+   "visto": "2026-12-19"
+  },
   "57a618d7caca": {
    "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
    "deporte": "ESPORTS",
    "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1774,10 +1880,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.strafe.com/match/iran-vs-argentina-group-b-iesf-world-championship-2026-878d64/",
+       "href": "https://www.strafe.com/match/iran-vs-argentina-group-b-iesf-world-championship-2026-878d64/"
+      },
+      {
+       "t": " (Resultado vs Irán)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12). Falta confirmar el resultado vs Irán en el cierre del grupo"
+       "t": "Perdió 1-0 con Irán en el cierre del grupo, clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12)"
       }
      ]
     },
@@ -1935,7 +2053,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "65f918e32a",
+   "version": "c772650bfb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
    "visto": "2026-12-19"

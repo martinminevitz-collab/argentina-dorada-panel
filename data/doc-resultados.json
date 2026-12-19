@@ -1,13 +1,13 @@
 {
- "leido": "2026-12-18T23:07-03:00",
- "actualizado_doc": "18/12/2026 23:05",
+ "leido": "2026-12-19T11:07-03:00",
+ "actualizado_doc": "19/12/2026 10:55",
  "eventos": [
   {
    "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
    "deporte": "ESPORTS",
    "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -209,10 +209,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.strafe.com/match/iran-vs-argentina-group-b-iesf-world-championship-2026-878d64/",
+       "href": "https://www.strafe.com/match/iran-vs-argentina-group-b-iesf-world-championship-2026-878d64/"
+      },
+      {
+       "t": " (Resultado vs Irán)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12). Falta confirmar el resultado vs Irán en el cierre del grupo"
+       "t": "Perdió 1-0 con Irán en el cierre del grupo, clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12)"
       }
      ]
     },
@@ -370,108 +382,9 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "65f918e32a",
+   "version": "c772650bfb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18"
-  },
-  {
-   "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA (16 al 19 de diciembre)",
-   "deporte": "NATACIÓN",
-   "evento": "CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
-   "fechas": "16 al 19 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html",
-       "href": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html"
-      },
-      {
-       "t": " (Cronograma)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion",
-       "href": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion"
-      },
-      {
-       "t": " (Récords del miércoles 16)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se nada en el Parque Olímpico de Villa Lugano. Las series son a las 9:30hs y las finales a las 17:30hs"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Récords del miércoles 16/12",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Agostina Hein (200m combinado) 2:10.62: nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca, de mayo de 2026)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Próximas pruebas",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sábado 19: 200m mariposa, 50m libre, 400m libre y posta 4x100m combinada mixta"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: canal de YouTube de FENABA"
-      }
-     ]
-    }
-   ],
-   "id": "422b2b4a623a",
-   "version": "63bd14491e",
-   "publicado_en_doc": false
   },
   {
    "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
@@ -817,6 +730,105 @@
    "terminado_desde": "2026-12-18"
   },
   {
+   "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA (16 al 19 de diciembre)",
+   "deporte": "NATACIÓN",
+   "evento": "CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
+   "fechas": "16 al 19 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html",
+       "href": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html"
+      },
+      {
+       "t": " (Cronograma)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion",
+       "href": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion"
+      },
+      {
+       "t": " (Récords del miércoles 16)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se nada en el Parque Olímpico de Villa Lugano. Las series son a las 9:30hs y las finales a las 17:30hs"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Récords del miércoles 16/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Agostina Hein (200m combinado) 2:10.62: nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca, de mayo de 2026)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Próximas pruebas",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sábado 19: 200m mariposa, 50m libre, 400m libre y posta 4x100m combinada mixta"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: canal de YouTube de FENABA"
+      }
+     ]
+    }
+   ],
+   "id": "422b2b4a623a",
+   "version": "63bd14491e",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA (17 al 19 de diciembre)",
    "deporte": "PÁDEL",
    "evento": "FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
@@ -1151,8 +1163,8 @@
    "deporte": "EQUITACIÓN",
    "evento": "CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
    "fechas": "19 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
@@ -1171,7 +1183,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Representación argentina con siete integrantes:"
+       "t": "Se corre hoy sábado 19/12: 160 km en el desierto. Representación argentina con siete integrantes:"
       }
      ]
     },
@@ -1248,7 +1260,7 @@
     "577a6f84"
    ],
    "id": "52d33f882efe",
-   "version": "6b3c38debc",
+   "version": "cf3fdd2780",
    "publicado_en_doc": false
   },
   {
