@@ -1,5 +1,47 @@
 [
  {
+  "id": "e3c3cac4caad",
+  "titulo": "¿Mataron a Maradona? La justicia argentina dicta sentencia contra seis acusados",
+  "resumen": "¿Mataron a Maradona? La justicia argentina dicta sentencia contra seis acusados www.metrolibre.com",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNGM5VlZ2WEdGQ2ZsRnJIZkkwMlFkbjBJeC1Nc2x6WG9kcWViVjNYU2JaWThsRF9zSzJwZjI2NEZReUxwZUczWFdsSmQwZXFmalk5Z19ham9vaXhiTDFGNGdlXzlrZDRzZ0huWm1GOUFOejdMcGdPSjRqZi1YUjhYbUNqSnZjbGwzaDBoc1UzSnoxSno2aklXeG91NGRrY3VaTU93QS1aSldlUlJaUnZfX1Zwdk45dEgyLXM2aVlZTnpydw?oc=5",
+  "fuente": "www.metrolibre.com",
+  "deporte": "Esgrima",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T11:47+00:00",
+  "encontrado": "2026-12-19T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "dae1df5b7c96",
+  "titulo": "Ramón Vallejos, mucho más que el pentacampeón del Torneo Argentino No Videntes",
+  "resumen": "Ramón Vallejos, mucho más que el pentacampeón del Torneo Argentino No Videntes Uno Entre Rios",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMTAyX2JLcTBUUkRCTnVBT0NOMUpMSno0MHM0Rm1Rb0VhdkpVV25YLWo4VV84bUlqUFMwQW5MZkJJXzNnNW8xc2x1VFppTVB5WDdlbzNDMjJJQk9tejBNNWE3X3U3X3phOHNSeHV0cEVsNVhsSmVydUdNanBkRm1TLUlGbjF3bllxTFlfb2J4aERQR1JEWXZMdXkxQlRKTWw5VV9jYWN5a21yM3dJSTFKMEVacDZHNkwwMWpkeF9rUjZxU2xTQ19HVzF4NW_SAdIBQVVfeXFMUG54T211MVB1Z0lkSzlQYU5KYjRKUDJlUUJEd0x3Y0toeGpjVVhDZUc2bGVpYVlabEtOc25WMDFjYUF0Y1lXc0RBYkRvd3dTSExVM01TZXp4YnhHaGhuMkhfNkpMajhYWEZaQ2VNeUgybkFrQThpc3c2NkQ1WUVZSEViMEFacGUzVndXMDdwOFhVcFhaTF9kSlU3OFplUHFwaDNkTEhnOWZCaVRtcEJlRFBvdGJBa2pob05sVkhvRnliTFB6UVJJVXp4N0I2aDJIUUtR?oc=5",
+  "fuente": "Uno Entre Rios",
+  "deporte": "Bochas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T11:03+00:00",
+  "encontrado": "2026-12-19T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "19766754fbae",
+  "titulo": "VIDEO | Emiliano Vecchio vivió tenso momento tras su pelea de boxeo en Argentina: \"17 kilos de más y no...\"",
+  "resumen": "VIDEO | Emiliano Vecchio vivió tenso momento tras su pelea de boxeo en Argentina: \"17 kilos de más y no...\" En Cancha",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFN0T3AwNVo3OWR1RUdPWTVienM1WTcycXNaZnNUZF9QM0NMSjVZQXRQcnY0V1JwajVVSEZmc1ZZSExTdk1GYUlhV1Rqck1hT19aT0h1ZVl6bkVuQ3ctdWh6QlRUMExRVXl3WmJjYkZvVUQxUElnRnlRanQ0S0k5Z29jRV9hTjZqMGg5bzNOQUEya3hrcnp6QnpjMUtra2lkcGlRWURweUltdGtwMkpjX2dtei03QQ?oc=5",
+  "fuente": "En Cancha",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T10:39+00:00",
+  "encontrado": "2026-12-19T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "843445bb0315",
   "titulo": "Las rivales de Gimnasia en la Federación del Voleibol Argentino (FeVA)",
   "resumen": "Las rivales de Gimnasia en la Federación del Voleibol Argentino (FeVA) Nuevo Diario de Salta",
@@ -168,6 +210,20 @@
   "noticia": false
  },
  {
+  "id": "63f5f2d7b6d6",
+  "titulo": "Rosario recibe la Cena Anual del Comité Olímpico Argentino",
+  "resumen": "Rosario recibe la Cena Anual del Comité Olímpico Argentino RTS Medios",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMHNfUHFSdXZJQWlELVJtdzlTU253dWV3TDRTNFluZ3pncjd1eXBCdGtxLVROUTYyTWZXNzhzbTRDRzVKTXVHb05GSV9PODhFR3dmVGdJUmdOT2lBYXR0NTRDOGNNM3NJY3R3YXNMcFNwRkVxSDNmcFNUVkh3b1J3MVJnektoQkNzX2R0Vw?oc=5",
+  "fuente": "RTS Medios",
+  "deporte": "Atletismo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T23:39+00:00",
+  "encontrado": "2026-12-19T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "1e06bc68782b",
   "titulo": "La natación cordobesa brilla en el Campeonato Argentino Open: oros, podios y dos récords de Agostina Hein",
   "resumen": "La natación cordobesa brilla en el Campeonato Argentino Open: oros, podios y dos récords de Agostina Hein La Voz del Interior",
@@ -234,6 +290,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-18T20:20+00:00",
   "encontrado": "2026-12-19T00:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "124f450d327d",
+  "titulo": "\"Les hice una selección\": \"Agus\" Albertario, estrella del hockey y campeona con \"Las Leonas\", modeló varios \"outfits\" de su \"onda\" para lucir en la Navidad y en Año Nuevo.",
+  "resumen": "\"Les hice una selección\": \"Agus\" Albertario, estrella del hockey y campeona con \"Las Leonas\", modeló varios \"outfits\" de su \"onda\" para lucir en la Navidad y en Año Nuevo. El Canciller",
+  "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQZ1BReldUUHVyS2JOSXlZd05qb1lfS3FSdE94S1Y3dUZKU1NQRU5HWWs1ajlkYnItSTF2TjVXQk4zc1gxWXNLcGc3d3U5RndzWWZiTlRRMUF6TnRfVGJxeHRkZzlYT2Flckp0TUt0cFhucW5wTmVyN0NNbTFkN0pmb0hwSi1GWkx2SUVvWXB5UEtpWVJ1c1BoY1ZBZzdzOEM5N2ZEc2E5YmZZX0xFWUpoT0ZNOWMzdnVVQkZVYnZiTmxlQWVtanRWRW1VRFUxazBkUFVERDRwbUdjemhlUnR6TWpHMWNaNzFJNXNfLXdVaEdNOGt6QkY3REJZN1p4c1U3VmxlbEJyQUVrLUI2VjhZNlNrQS14RnJzaURzTjB0ZTVpVUZsc2JlYmp6RjFpYTFBS25fZ0lsWUt3MGNTWDZIekhuUTZBXzBwa19PSw?oc=5",
+  "fuente": "El Canciller",
+  "deporte": "Hockey",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T20:13+00:00",
+  "encontrado": "2026-12-19T09:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
