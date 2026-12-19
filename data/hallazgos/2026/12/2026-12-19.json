@@ -1,5 +1,47 @@
 [
  {
+  "id": "81b9e3c6a1ce",
+  "titulo": "DESTACADA ACTUACIÓN DE BENICIO SUÑER BRITOS EN EL TORNEO NACIONAL JUNIOR DE MAR DEL PLATA ORGANIZADO POR LA ASOCIACIÓN ARGENTINA DE GOLF",
+  "resumen": "DESTACADA ACTUACIÓN DE BENICIO SUÑER BRITOS EN EL TORNEO NACIONAL JUNIOR DE MAR DEL PLATA ORGANIZADO POR LA ASOCIACIÓN ARGENTINA DE GOLF DataTrenque",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd19lVXU2THhxeWo4ZHp3bTBFQlE2d2pScEdMOHJROV9OV2hrNkZYVlZfd1o2UGRhNkJTOXFnUGR2UUJ5ZXJuMEpGZllFN1ZTR0EzRFB2NUswM3l5R0NVWkwwci1GbW1QcGd5ckNZbWVUd2dxdXI1aTZPdV9ibGdqZDh0UVM3RTNHTWR2RFZQSnJrU0IyRVNEQU9TMldsQ2RSNEdLTlJJQXlkT0hDc09sUzFsTEh3TmItOVh6V2s2Tjd4RE55QzZqcWhYZjJkOWs1dWNKV3pLQWZZNDl0S25ZYlZRQU10aWtkOWxOeldxQzNuN1diR3JF?oc=5",
+  "fuente": "DataTrenque",
+  "deporte": "Golf",
+  "tipo": "resultado",
+  "en_buenos_aires": true,
+  "publicado": "2026-12-19T16:24+00:00",
+  "encontrado": "2026-12-19T14:11-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ff6f880d26e2",
+  "titulo": "Latinoamérica cierra 2026 con bajo crecimiento, Argentina en recesión y Chile en contracción económica",
+  "resumen": "Latinoamérica cierra 2026 con bajo crecimiento, Argentina en recesión y Chile en contracción económica EL UNIVERSAL",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmJJUXpRYXZhdzhwMFJhOC1fUjQwT2JJcWpEVjVyVEZYMUVWbWJZUFlodHQ1dXpxS09rQ3BqTFBEZFA5Z1RJLTdMa2JkQXZ1eG85VXBCclFpTDN4TVFLVldnX2I4X1VGa0RSUmhJOEZNblBQeFVzUjU5ZVBKS1g2QUM0LS1MN1BybDIzcE9EVVdvTTVvTFg2dE50d3FXSUNfd1dHLTBNZ25vdUllNDlMOFlOZE9mcDZzYUpPMk9EeVA4aEg5SDZ6X0d1ako3cnBD?oc=5",
+  "fuente": "EL UNIVERSAL",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T16:22+00:00",
+  "encontrado": "2026-12-19T14:11-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "52ff26b040c7",
+  "titulo": "Un ex Colo Colo gana pelea de boxeo en Argentina y todo acaba en escándalo: “Con 17 kilos más, pedazo de...”",
+  "resumen": "Un ex Colo Colo gana pelea de boxeo en Argentina y todo acaba en escándalo: “Con 17 kilos más, pedazo de...” ADN Radio",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjZTTVhCakZtS1JXbGI4bEZHQnQweUpuaWNEMU5sbkk1RG1QVmI5TzExVlFqN19kVHp0QWNwUkV1VUJ6cjdqSFdST09tWGV4czNlMUFJX3ZmWWEzR0hOUXdSckpvY09IS0dfV2xvcElVbkhtTU9fa0pFRW9yd2RIQjZMcEVmOExHa2pnZ1lPUWVRaWlCRW5TSzhDVTJneTAybHdUVlQ2RkNhWEthaGxBTjV3T0NjODVseVloQURUUk1JSktNNnFsNVlrQ0JTTkhLbDJZ0gHnAUFVX3lxTE9wNV80S3FJUHlpMjl6VzFOQ1F5ekw4Tmg3T0tfVEJiOEhsMGRsTnBKOXFPdzdTRnc0aTZXcnRYUUFVbDl4NnpfOFcyNXQyWXBEeUdjTHNaT2k1VGd3WHF2TE9wVkxHQ2dFck0zUDhPR05TUDJYVWM1SjFpa2dlYUhNM2NqV0pEbWY5TU1JOTkzeHdPSkYzWnJPWWRfV1RIZGlWT1pwa2k2Tm9zS0t2Sk83SUhIOTNzR09uMUJHRXJFZDdub1RIMjhQMlM1V01iR2V5RXd2bnNJUjB6QTJ2RVNucW5fQ3BXNA?oc=5",
+  "fuente": "ADN Radio",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T15:18+00:00",
+  "encontrado": "2026-12-19T14:10-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "0e1dfaf80664",
   "titulo": "Diego Maradona: la justicia argentina decidirá si hubo homicidio por negligencia médica",
   "resumen": "Diego Maradona: la justicia argentina decidirá si hubo homicidio por negligencia médica Sports Illustrated",
@@ -28,6 +70,20 @@
   "noticia": true
  },
  {
+  "id": "cb96db44dc7e",
+  "titulo": "RESULTADOS PARCIALES: LXXXII CAMPEONATO NACIONAL 2026",
+  "resumen": "RESULTADOS PARCIALES: LXXXII CAMPEONATO NACIONAL 2026 – CLUB HÍPICO ARGENTINO 5 min atrás",
+  "link": "https://fedecuarg.com.ar/resultados-parciales-lxxxii-campeonato-nacional-2026-club-hipico-argentino/",
+  "fuente": "fedecuarg.com.ar",
+  "deporte": "Equitacion",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": null,
+  "encontrado": "2026-12-19T14:16-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "d9fbbc11732f",
   "titulo": "Constanza y Consuelo Martínez, nuevamente convocadas a la Selección Argentina de Kayak Polo",
   "resumen": "Constanza y Consuelo Martínez, nuevamente convocadas a la Selección Argentina de Kayak Polo Verte",
@@ -54,6 +110,20 @@
   "encontrado": "2026-12-19T12:17-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "35421947ae30",
+  "titulo": "\"Todos tenemos la misma ambición\": Julián Montoya, el balance del 2026 de Los Pumas y el sueño mundialista para Australia 2027",
+  "resumen": "\"Todos tenemos la misma ambición\": Julián Montoya, el balance del 2026 de Los Pumas y el sueño mundialista para Australia 2027 ESPN Deportes",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTEhWVmJaYjZ2U2x2ZXpudlptVEZka0plLXRqMHhIT2dIc2RTOEptbzhnelY5d04tdUhuT2FPdWVMOTNTaGVvYWdJRExlTU9Od0hSa3cxaTdHY1VablJfY0ZNZjc3T1JOTTZXenJ1NEVoUThldWJONlZmalpTS3RuOTRLTjlON0oxcVBHSS1tbFpSOXYtb0QzT3I5dkJoQ2hHRkRrMGljcnFYam1Lb0tOSGlyRUhaYXlEVG9WZGxHd01KUENaU2xaTGgydVJqWnc2SExUN19hQjVFbVF1NnhLS1hBNzNFT0xnRE1KR2hPZ1RjWU5rSHRXVlRxaXdSOTN6VW9hWHNUT3FJYjNCaHNoUjRDZjF1RzA2TTBkSg?oc=5",
+  "fuente": "ESPN Deportes",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T12:56+00:00",
+  "encontrado": "2026-12-19T14:13-03:00",
+  "bot": "resultados",
+  "noticia": false
  },
  {
   "id": "6920d247f726",
