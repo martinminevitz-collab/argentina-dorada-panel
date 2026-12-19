@@ -429,10 +429,55 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://unoarrecifes.com/con-una-descollante-belen-mosca-argentina-iguala-la-final-con-brasil/",
+       "href": "https://unoarrecifes.com/con-una-descollante-belen-mosca-argentina-iguala-la-final-con-brasil/"
+      },
+      {
+       "t": " (Resultados del viernes)"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Viernes 18 desde las 17hs: Absoluta mixta, Sub 18 femenino y Absoluta masculina",
+       "t": "Viernes 18/12: la serie quedó 3-3",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Absoluta mixta: Belén Mosca y Facundo López le ganaron 6-4 y 6-3 a Lucas Campagnolo y Cristina Cirne Lima (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sub 18 femenino: ganó Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Absoluta masculina: ganó Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Se define el sábado 19 desde las 17hs: Sub 18 masculino, Absoluta femenina y Absoluta masculina",
        "b": true
       }
      ]
@@ -454,7 +499,7 @@
     "8c4e975b"
    ],
    "id": "187ed38eae67",
-   "version": "65673921f3",
+   "version": "5b291bbdc2",
    "publicado_en_doc": false,
    "visto": "2026-12-18"
   },
@@ -1366,22 +1411,6 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Jueves 17: Agostina Hein nada 400m combinado y 200m libre, Cecilia Dieleke 100m espalda y Macarena Ceballos 200m pecho"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 18: 1500m libre, 100m mariposa, 200m espalda, 50m pecho y posta 4x100m libre"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
        "t": "Sábado 19: 200m mariposa, 50m libre, 400m libre y posta 4x100m combinada mixta"
       }
      ]
@@ -1396,7 +1425,7 @@
     }
    ],
    "id": "422b2b4a623a",
-   "version": "f7f1f95914",
+   "version": "63bd14491e",
    "publicado_en_doc": false,
    "visto": "2026-12-18"
   },
@@ -1724,10 +1753,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://esports.ru/counter-strike-2/tournaments/iesf-world-championship-2026/",
+       "href": "https://esports.ru/counter-strike-2/tournaments/iesf-world-championship-2026/"
+      },
+      {
+       "t": " (Posiciones)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Le ganó a Mongolia en el último partido del grupo (viernes 18/12) y terminó 4° del Grupo B con 3 triunfos y 2 derrotas (Creo)"
+       "t": "Le ganó a Mongolia en el último partido del grupo (viernes 18/12) y terminó 4° del Grupo B con 3 triunfos y 2 derrotas"
       }
      ]
     },
@@ -1961,7 +2002,7 @@
     }
    ],
    "id": "57a618d7caca",
-   "version": "01f3826276",
+   "version": "65f918e32a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
    "visto": "2026-12-18"
@@ -5883,11 +5924,11 @@
    "visto": "2026-12-16"
   },
   "ccf51a09eabf": {
-   "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
+   "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
    "deporte": "VELA",
    "evento": "MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
-   "fechas": "11 al 19 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -5916,10 +5957,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://2026.worldsailingywc.org/results/",
+       "href": "https://2026.worldsailingywc.org/results/"
+      },
+      {
+       "t": " (Resultados oficiales)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Las posiciones de cada clase son parciales, al jueves 17/12 a las 10:54hs"
+       "t": "Las regatas terminaron el viernes 18/12. Faltan las posiciones finales: las de abajo son las últimas confirmadas (parciales, al jueves 17/12 a las 10:54hs)"
       }
      ]
     },
@@ -6184,14 +6237,6 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Las regatas van del lunes 14 al viernes 18"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
@@ -6210,18 +6255,6 @@
        "t": "El jueves 17 el viento limitó las regatas: en varias clases se corrió solo una o ninguna"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: YouTube de World Sailing "
-      },
-      {
-       "t": "https://www.youtube.com/channel/UCihBCFVwHKZT_jHc3Y3j8YA",
-       "href": "https://www.youtube.com/channel/UCihBCFVwHKZT_jHc3Y3j8YA"
-      }
-     ]
     }
    ],
    "refs_panel": [
@@ -6229,8 +6262,9 @@
     "f91830c6"
    ],
    "id": "ccf51a09eabf",
-   "version": "34b5f55464",
+   "version": "ac695f4985",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-18",
    "visto": "2026-12-18"
   },
   "ec25c9c75c41": {
