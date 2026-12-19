@@ -1,5 +1,19 @@
 [
  {
+  "id": "843445bb0315",
+  "titulo": "Las rivales de Gimnasia en la Federación del Voleibol Argentino (FeVA)",
+  "resumen": "Las rivales de Gimnasia en la Federación del Voleibol Argentino (FeVA) Nuevo Diario de Salta",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYk1YdllKTXF1ODNwZDVCT1V2NExsZlcxZW5YbzdudnJMWnIwUnl2TmNPWV90eEZMZTZnR2NxaXJTZGJiVjVlNFdfT3VMTlRkYU5PMkJLNXl6bW03RzNnTV9ucXF2RlRTejM4WEc5cFhfbHFyYXFEbURQRDM0SS1nV24ySnpBR0gtREs3VWVQYjRmMU56M1FibmV2NkE5TE5CSUk5LXBR?oc=5",
+  "fuente": "Nuevo Diario de Salta",
+  "deporte": "Jiu-jitsu",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T06:17+00:00",
+  "encontrado": "2026-12-19T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "66da3db27aa5",
   "titulo": "Premios Losauro: lo más destacado del año en el boxeo argentino",
   "resumen": "Premios Losauro: lo más destacado del año en el boxeo argentino La Nación",
@@ -126,6 +140,20 @@
   "noticia": false
  },
  {
+  "id": "9df18e962de1",
+  "titulo": "¡El Campeonato Argentino 2026 ya tiene a sus finalistas! - Asociación Argentina de Golf",
+  "resumen": "¡El Campeonato Argentino 2026 ya tiene a sus finalistas! Asociación Argentina de Golf - AAG",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81YzFxMVkwbWJlVkE2ZEQ0MWlndXVZQlU2Y0dNbWZsTDR0VkJpU2RCMkZ3RFZlbTR6aXhPckM0dl8ydzcyVHFETW5mYWRWRnpGd3VjX1JmQWxJUUFWTW5VYmJLYnMyUmF3dlBHVDA4bVl2b1ctMml2d1ZINWR1dw?oc=5",
+  "fuente": "Asociación Argentina de Golf - AAG",
+  "deporte": "Golf",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T00:23+00:00",
+  "encontrado": "2026-12-19T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "23f2334df2ab",
   "titulo": "Argentina y Brasil llegan igualados a la gran definición de la American Padel Cup",
   "resumen": "Argentina y Brasil llegan igualados a la gran definición de la American Padel Cup Ahora Calafate",
@@ -224,6 +252,20 @@
   "noticia": false
  },
  {
+  "id": "1b504b45424b",
+  "titulo": "El mejor pádel de Argentina llega a Comodoro: Se juega la Final del Master de la AJPP",
+  "resumen": "El mejor pádel de Argentina llega a Comodoro: Se juega la Final del Master de la AJPP El Comodorense",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWDRXdkhFUjVtZW1XdVhYOFRQMTctUHZyak5ySGFDcTR5VDJOand1UlBlcnR6UE5sR0k3WHhMMzJBQmFHamJSeWJtSkkwendNWFhuTThIbWVLcU5wTUVmdHloWUhQQldiaXlXYWIxMTl1emFlZmdFV1praDlZRWdMYkhDNjFVUGZ3YlNiREM3X1BTNmxqN1k1YlNrV1phTU9zRnMtX05Fbkplc2x2M1kzOHcwVjJoQQ?oc=5",
+  "fuente": "El Comodorense",
+  "deporte": "Padel",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T19:28+00:00",
+  "encontrado": "2026-12-19T03:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "3acb78f87c7b",
   "titulo": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
   "resumen": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones Infobae",
@@ -276,6 +318,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-18T17:14+00:00",
   "encontrado": "2026-12-19T00:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a3a9d49c3c90",
+  "titulo": "Argentina dio otro paso en su candidatura para organizar el Mundial de Rugby 2035",
+  "resumen": "Argentina dio otro paso en su candidatura para organizar el Mundial de Rugby 2035 123news",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTA5Z3Z2T2FLejZtNjllOWdDdnpaQkM2T1lfN3hRbHdLMEpUYVg1dnJjckJvRTBOSFNxbzlWNHYwQU9zcjlpLUpVa08tbmhFSHF6MzNvdU5EUHhDN1NDbTQtLW1WcjA0ZmtaR2hGY0tOa3FFTzk3UzAtbEQteUVfeE5ZN2VPU3Y5UnZyTFh0dnNzTnRhaXJRREhnM3N0RzhaREZyY185ZVY5QzB60gGmAUFVX3lxTE94a0I2NGh4eTM2TWdFVDJIa0RCakhPS3h2S1VBeDRPMWhyUFllZ2tVd1VuTTR5OEVrcDBPTUVaVVQ5a3hIT3BiNWxQQ2xGLUV3eFlPU2xxZFZiR1JkZUd5X28zU3JEYzg1aDhDdUZRS19icnZmOFJKZlh1N1NtaWZ2QUQ5RGd2M2c3UnFlb0lSZWJ4T3loRzY5cEN3eWNibnJvVXl2a3c?oc=5",
+  "fuente": "123news",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T16:40+00:00",
+  "encontrado": "2026-12-19T03:20-03:00",
   "bot": "resultados",
   "noticia": false
  },
