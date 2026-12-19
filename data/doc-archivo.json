@@ -227,73 +227,6 @@
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-17"
   },
-  "0f81e02bc706": {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
-   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
-   "evento": "ISU CHALLENGER SERIES: GOLDEN SPIN EN ZAGREB, CROACIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Michelle Di Cicco @diciccomichelle compitió y mejoró sus marcas de la temporada"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa corto: 29.ª – 16,39 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa libre: 27.ª – 49,29 puntos (mejor marca de la temporada)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Clasificación general: 27.ª – 65,68 puntos (mejor marca de la temporada)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Entre el Tallinn Trophy y el Golden Spin logró mejorar 7,78 puntos en el programa libre!"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Su proximo objetivo son los Juegos Mundiales Universitarios de Invierno en China en enero."
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "28015525"
-   ],
-   "id": "0f81e02bc706",
-   "version": "14084471e3",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-11",
-   "visto": "2026-12-13"
-  },
   "187ed38eae67": {
    "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA (17 al 19 de diciembre)",
    "deporte": "PÁDEL",
@@ -501,7 +434,7 @@
    "id": "187ed38eae67",
    "version": "5b291bbdc2",
    "publicado_en_doc": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-19"
   },
   "26199b37b342": {
    "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
@@ -1204,7 +1137,7 @@
    "id": "2cc6948af7c6",
    "version": "e2ceed1c6f",
    "publicado_en_doc": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-19"
   },
   "41737440771b": {
    "titulo": "BEACH TENIS - MUNDIAL EN BRASILIA, BRASIL",
@@ -1427,7 +1360,7 @@
    "id": "422b2b4a623a",
    "version": "63bd14491e",
    "publicado_en_doc": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-19"
   },
   "43988702391a": {
    "titulo": "FÚTBOL - COPA UC SUB 16 EN SANTIAGO, CHILE",
@@ -1632,7 +1565,7 @@
    "id": "49a715b10ded",
    "version": "d793bcd9c9",
    "publicado_en_doc": false,
-   "visto": "2026-12-18"
+   "visto": "2026-12-19"
   },
   "57a618d7caca": {
    "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
@@ -2005,7 +1938,7 @@
    "version": "65f918e32a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
-   "visto": "2026-12-18"
+   "visto": "2026-12-19"
   },
   "61326fe2ad0f": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN ARGENTINA (8 al 13 de diciembre)",
@@ -4180,57 +4113,6 @@
    "terminado_desde": "2026-12-12",
    "visto": "2026-12-14"
   },
-  "8324cfaaf2da": {
-   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
-   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
-   "evento": "ISU CHALLENGER SERIES: TALLINN TROPHY EN TALLINN, ESTONIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Michelle Di Cicco @diciccomichelle compitió y mejoró sus marcas de la temporada"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa corto: 33.ª – 20,34 puntos (mejor marca de la temporada)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Programa libre: 33.ª – 41,51 puntos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "• Clasificación general: 33.ª – 61,85 puntos"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "28015525"
-   ],
-   "id": "8324cfaaf2da",
-   "version": "93898205c7",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-11",
-   "visto": "2026-12-13"
-  },
   "938486e59038": {
    "titulo": "DARDOS - MUNDIAL EN LONDRES, INGLATERRA",
    "deporte": "DARDOS",
@@ -6265,7 +6147,7 @@
    "version": "ac695f4985",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
-   "visto": "2026-12-18"
+   "visto": "2026-12-19"
   },
   "ec25c9c75c41": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
