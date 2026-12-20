@@ -228,11 +228,11 @@
    "visto": "2026-12-17"
   },
   "187ed38eae67": {
-   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA (17 al 19 de diciembre)",
+   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
    "deporte": "PÁDEL",
    "evento": "FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
-   "fechas": "17 al 19 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -240,7 +240,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se juega en el Premium APA Center. La final es vs Brasil"
+       "t": "Se jugó en el Premium APA Center de Tortuguitas vs Brasil"
       }
      ]
     },
@@ -289,22 +289,14 @@
      ]
     },
     {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "La entrada es libre y gratuita"
-      }
-     ]
-    },
-    {
      "tipo": "link",
      "partes": [
       {
-       "t": "https://unoarrecifes.com/con-belen-mosca-argentina-y-brasil-juegan-la-final-de-la-copa-america-de-padel/",
-       "href": "https://unoarrecifes.com/con-belen-mosca-argentina-y-brasil-juegan-la-final-de-la-copa-america-de-padel/"
+       "t": "https://ahoracalafate.com.ar/contenido/68602/argentina-le-gano-a-brasil-y-se-consagro-bicampeon-de-la-american-padel-cup",
+       "href": "https://ahoracalafate.com.ar/contenido/68602/argentina-le-gano-a-brasil-y-se-consagro-bicampeon-de-la-american-padel-cup"
       },
       {
-       "t": " (Cronograma)"
+       "t": " (Resultado final)"
       }
      ]
     },
@@ -312,9 +304,16 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se juega desde las 17hs. Jueves 17: Sub 18 femenino, Sub 18 masculino y Absoluta femenino (con Daiara Valenzuela e Irene Jiménez). Viernes 18: Absoluta mixta, Sub 18 femenino y Absoluta masculina. Sábado 19: Sub 18 masculino, Absoluta femenino y Absoluta masculina"
+       "t": "Argentina le ganó la serie 5-3 a Brasil y se consagró "
+      },
+      {
+       "t": "BICAMPEONA DE LA AMERICA PADEL CUP",
+       "b": true
       }
      ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "link",
@@ -362,6 +361,9 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "link",
      "partes": [
       {
@@ -394,7 +396,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Sub 18 femenino: ganó Brasil"
+       "t": "Sub 18 femenino: Fiorella Propato y Antonella D'Angelo perdieron con Brasil"
       }
      ]
     },
@@ -407,10 +409,13 @@
      ]
     },
     {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Se define el sábado 19 desde las 17hs: Sub 18 masculino, Absoluta femenina y Absoluta masculina",
+       "t": "Sábado 19/12: Argentina ganó los dos puntos que definieron la serie",
        "b": true
       }
      ]
@@ -419,11 +424,27 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: canal de YouTube de Pádel América "
+       "t": "Sub 18 masculino: Agustín Silva y Santino Contreras le ganaron 6-4 y 7-6 a Nathan De Barros Duval y Lucas Bareño Nieto (BRA)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Absoluta femenina: Daiara Valenzuela y Belén Mosca le ganaron 6-0 y 6-2 a la pareja brasileña y sellaron el título"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://unoarrecifes.com/padel-belen-mosca-bicampeona-de-america-con-argentina/",
+       "href": "https://unoarrecifes.com/padel-belen-mosca-bicampeona-de-america-con-argentina/"
       },
       {
-       "t": "https://www.youtube.com/@padel.america",
-       "href": "https://www.youtube.com/@padel.america"
+       "t": " (Belén Mosca)"
       }
      ]
     }
@@ -432,8 +453,9 @@
     "8c4e975b"
    ],
    "id": "187ed38eae67",
-   "version": "5b291bbdc2",
+   "version": "136de8ca03",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-19",
    "visto": "2026-12-19"
   },
   "26199b37b342": {
@@ -1263,26 +1285,14 @@
    "visto": "2026-12-14"
   },
   "422b2b4a623a": {
-   "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA (16 al 19 de diciembre)",
+   "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
    "deporte": "NATACIÓN",
    "evento": "CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
-   "fechas": "16 al 19 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html",
-       "href": "https://www.santafeactual.com/2026/12/agostina-hein-encabeza-el-argentino.html"
-      },
-      {
-       "t": " (Cronograma)"
-      }
-     ]
-    },
     {
      "tipo": "link",
      "partes": [
@@ -1296,10 +1306,34 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lcr.com.ar/noticias/2026/12/17/62146-natacion-federico-bottos-quebro-dos-veces-el-record-nacional-de-cadetes-en-el-argentino-open",
+       "href": "https://www.lcr.com.ar/noticias/2026/12/17/62146-natacion-federico-bottos-quebro-dos-veces-el-record-nacional-de-cadetes-en-el-argentino-open"
+      },
+      {
+       "t": " (Récords de Federico Bottos)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://lacapitalmdp.com/un-titulo-y-un-record-mas-para-matias-chaillou",
+       "href": "https://lacapitalmdp.com/un-titulo-y-un-record-mas-para-matias-chaillou"
+      },
+      {
+       "t": " (Récords de Matías Chaillou)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se nada en el Parque Olímpico de Villa Lugano. Las series son a las 9:30hs y las finales a las 17:30hs"
+       "t": "Se nadó del 16 al 19 de diciembre en el Parque Olímpico de Villa Lugano. Faltan las marcas de los récords de Matías Chaillou del miércoles y del jueves, y confirmar si hubo otros récords el viernes y el sábado"
       }
      ]
     },
@@ -1329,13 +1363,29 @@
      ]
     },
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Federico Bottos (200m combinado) 2:06.11: nuevo récord argentino de cadetes (en las series ya lo había bajado con 2:09.27) (Creo que fue el miércoles)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Chaillou (100m libre): nuevo récord argentino juvenil y junior"
+      }
+     ]
+    },
+    {
      "tipo": "espacio"
     },
     {
      "tipo": "sub",
      "partes": [
       {
-       "t": "Próximas pruebas",
+       "t": "Récords del jueves 17/12",
        "b": true
       }
      ]
@@ -1344,7 +1394,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Sábado 19: 200m mariposa, 50m libre, 400m libre y posta 4x100m combinada mixta"
+       "t": "Matías Chaillou (200m libre): nuevo récord argentino juvenil"
       }
      ]
     },
@@ -1352,14 +1402,35 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: canal de YouTube de FENABA"
+       "t": "Federico Bottos (200m libre) 1:54.41: nuevo récord argentino de cadetes (Creo que fue el jueves)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Récords del sábado 19/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Chaillou (50m libre) 22.58: nuevo récord argentino juvenil (el anterior era 22.72, de Matías Santiso, desde 2022)"
       }
      ]
     }
    ],
    "id": "422b2b4a623a",
-   "version": "63bd14491e",
+   "version": "6f782b21b5",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-19",
    "visto": "2026-12-19"
   },
   "43988702391a": {
@@ -1568,11 +1639,11 @@
    "visto": "2026-12-19"
   },
   "52d33f882efe": {
-   "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS (19 de diciembre)",
+   "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
    "deporte": "EQUITACIÓN",
    "evento": "CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
-   "fechas": "19 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "mas_info",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1592,7 +1663,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se corre hoy sábado 19/12: 160 km en el desierto. Representación argentina con siete integrantes:"
+       "t": "Se corrió el sábado 19/12: 160 km en el desierto. Argentina compitió con siete integrantes:"
       }
      ]
     },
@@ -1656,11 +1727,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: FEI.TV "
-      },
-      {
-       "t": "https://www.clipmyhorse.tv/en_EU/events/20363/fei-endurance-world-championshiptm-2026",
-       "href": "https://www.clipmyhorse.tv/en_EU/events/20363/fei-endurance-world-championshiptm-2026"
+       "t": "Faltan las posiciones de los argentinos y del equipo: todavía no están publicadas"
       }
      ]
     }
@@ -1669,8 +1736,9 @@
     "577a6f84"
    ],
    "id": "52d33f882efe",
-   "version": "cf3fdd2780",
+   "version": "1a7511c0a3",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-19",
    "visto": "2026-12-19"
   },
   "57a618d7caca": {
@@ -5928,7 +5996,7 @@
    "deporte": "VELA",
    "evento": "MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -5965,14 +6033,6 @@
       },
       {
        "t": " (Resultados oficiales)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Las regatas terminaron el viernes 18/12. Faltan las posiciones finales: las de abajo son las últimas confirmadas (parciales, al jueves 17/12 a las 10:54hs)"
       }
      ]
     },
@@ -6028,15 +6088,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Julieta Benedetto (@julietaabenedetto)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Va 26° de 47 en ILCA 6 femenino con 106 puntos, después de 6 regatas (30°, 24°, 20°, 44°, 7° y 25°)"
+       "t": "Julieta Benedetto (@julietaabenedetto) terminó 27ª con 177 puntos"
       }
      ]
     },
@@ -6056,15 +6108,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Clara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Van 9° de 26 en 29er femenino con 72 puntos, después de 9 regatas (8°, 17°, 9°, 7°, 7°, 5°, 21°, 12° y 7°)"
+       "t": "Clara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio) terminaron 10ª con 116 puntos"
       }
      ]
     },
@@ -6084,15 +6128,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Juliana Magnani (@magnaniii_)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite con Delfina Cots. Van 15° de 23 en 420 femenino con 59 puntos, después de 6 regatas (15°, 3°, 16°, 8°, sin puntuar en la 5ta y 17°)"
+       "t": "Juliana Magnani (@magnaniii_) y Delfina Cots terminaron 13ª con 82 puntos"
       }
      ]
     },
@@ -6112,15 +6148,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Valentina Maestri (@valenmaestri_)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Va 25° en iQFOiL femenino con 174 puntos, después de 7 regatas. No terminó las tres primeras y no largó las cuatro siguientes"
+       "t": "Valentina Maestri (@valenmaestri_) terminó 29ª con 248 puntos"
       }
      ]
     },
@@ -6140,15 +6168,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Lucas Vogt (@lucasvogtt_)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Va 17° de 56 en ILCA 6 masculino con 140 puntos netos, después de 9 regatas (36° descartada, 35°, 11°, 6°, 5°, 27°, 24°, 14° y 18°), al viernes 18/12 a las 10:51hs"
+       "t": "Lucas Vogt (@lucasvogtt_) terminó 17° con 140 puntos"
       }
      ]
     },
@@ -6168,15 +6188,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Agustín Hoffmann Breustedt (@agus.hoffmann_)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Va 23° en iQFOiL masculino con 122 puntos, después de 8 regatas (27°, 25°, no terminó la 3ra, 25°, 33°, 21°, 13° y 11°)"
+       "t": "Agustín Hoffmann Breustedt (@agus.hoffmann_) terminó 24° con 228 puntos (Creo)"
       }
      ]
     },
@@ -6196,15 +6208,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Félix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Van 9° de 30 en 29er masculino/mixto con 67 puntos, después de 9 regatas (25°, 15°, 6°, 7°, 6°, 2°, 1°, 12° y 18°). Ganaron la 7ma regata"
+       "t": "Félix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_) terminaron 7° con 100 puntos. Ganaron la 7ma regata"
       }
      ]
     },
@@ -6224,45 +6228,19 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Van 11° de 30 en 420 masculino/mixto con 46 puntos, después de 6 regatas (9°, 22°, 7°, 19°, 4° y 7°)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.olimpiadatododia.com.br/vela/781890-erik-scheidt-vitoria-regata-mundial-juvenil-vilamoura",
-       "href": "https://www.olimpiadatododia.com.br/vela/781890-erik-scheidt-vitoria-regata-mundial-juvenil-vilamoura"
-      },
-      {
-       "t": " (Jueves 17)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "El jueves 17 el viento limitó las regatas: en varias clases se corrió solo una o ninguna"
+       "t": "Joaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson) terminaron 10° con 77 puntos"
       }
      ]
     }
    ],
    "refs_panel": [
     "2cc454bf",
-    "f91830c6"
+    "f91830c6",
+    "dabd3d71",
+    "be914a05"
    ],
    "id": "ccf51a09eabf",
-   "version": "ac695f4985",
+   "version": "181a09d891",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
    "visto": "2026-12-19"
