@@ -84,6 +84,20 @@
   "noticia": false
  },
  {
+  "id": "8f99a188f365",
+  "titulo": "Murió Luis Landriscina, gran narrador y referente del humor argentino",
+  "resumen": "Murió Luis Landriscina, gran narrador y referente del humor argentino www.actualidadparana.com.ar",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5USWpSVFd1Z09IWmQ3MmF6Zy1rWF9DQ2FVR2RlbnFwdlJZekNuc0lPSV9xa0tCcFRpb1VjdVMzSE16dlZFdjJERE5ON3BnZFRwM0RkWWxMY1NydnM?oc=5",
+  "fuente": "www.actualidadparana.com.ar",
+  "deporte": "Surf",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-20T00:38+00:00",
+  "encontrado": "2026-12-20T03:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "33f604e5fe02",
   "titulo": "RESULTADOS: SÁBADO 19 – LXXXII CAMPEONATOS FINALES Y NACIONAL 2026 – CLUB HÍPICO ARGENTINO",
   "resumen": "RESULTADOS: SÁBADO 19 – LXXXII CAMPEONATOS FINALES Y NACIONAL 2026 – CLUB HÍPICO ARGENTINO – 2026 3 horas atrás",
@@ -164,6 +178,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-19T14:30+00:00",
   "encontrado": "2026-12-20T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "0fb9245eebe4",
+  "titulo": "El boxeo amateur fue protagonista de una gran velada en el Polideportivo Norte",
+  "resumen": "El boxeo amateur fue protagonista de una gran velada en el Polideportivo Norte Diario El Argentino de Gualeguaychú",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGg2N2pJWUhoSWFUekluekJjYXc3bnhBLWVGSU41d1JZNEY5YjNsUHJhM0FVSlVsLUpIR19RUjdyd3ExTEg3YmRwSXBWM2UyRktoSUdqcjVtZ1ZmaFRTWEZ3LTNXcjduRGhvSWc3Y2dNOHl2T2VVYnlpMW1YV3g0VFEyQWVReW1MRjlSd2xLdV9RazRUb01zWmZhLTNPWEltTjBON19GeGhtQXpqa2VhYThVZUJKbkVI?oc=5",
+  "fuente": "Diario El Argentino de Gualeguaychú",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T14:15+00:00",
+  "encontrado": "2026-12-20T03:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
