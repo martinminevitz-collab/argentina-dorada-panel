@@ -784,6 +784,22 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-16T16:54:08.335972+00:00"
+  },
+  {
+   "ref": "442dd5e6",
+   "evento_id": "422b2b4a623a",
+   "evento_titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
+   "tipo": "dato",
+   "texto": "Federico Bottos hizo récord nacional cadete en los 50m libre",
+   "creado_en": "2026-12-20T19:03:54.801202+00:00"
+  },
+  {
+   "ref": "3448a17c",
+   "evento_id": "422b2b4a623a",
+   "evento_titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
+   "tipo": "dato",
+   "texto": "Thiago Pizzini Paz ganó los 400m libre del Campeonato Argentino Open con una marca de 3:52.93, la cual también es récord nacional juvenil.",
+   "creado_en": "2026-12-20T19:04:20.113175+00:00"
   }
  ],
  "noticias": [
