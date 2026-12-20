@@ -605,13 +605,14 @@
   }
 
   // ---------- perfil nuevo → medallas con su nombre (en cualquier orden) para vincular de un toque ----------
-  async function sugerirMedallas(atl, lista, avisar = false) {
+  async function sugerirMedallas(atl, lista, avisar = false, donde = null) {
     const nom = (atl.meta?.ad_nombre || "").trim(), ap = (atl.meta?.ad_apellido || "").trim();
     const palabras = sinT(nom && ap ? `${nom} ${ap}` : atl.title?.raw || "").split(" ").filter((w) => w.length > 1);
     if (palabras.length < 2) return;
-    const caja = document.createElement("div"); caja.className = "w-herramienta";
+    const caja = document.createElement("div"); caja.className = "w-herramienta w-med-caja";
     caja.innerHTML = `<p class="vacio">Buscando medallas de ${esc(atl.title?.raw || "")}…</p>`;
-    lista.prepend(caja);
+    if (donde) donde.after(caja); else lista.prepend(caja); // desde el perfil: la caja aparece ahí mismo, debajo de los botones
+    caja.scrollIntoView?.({ behavior: "smooth", block: "nearest" });
     try {
       const todas = [];
       for (let pag = 1; ; pag++) {
@@ -1178,7 +1179,7 @@
 
     const msj = $(".w-msj", form);
     const bMed = $(".w-buscar-med", form);
-    if (bMed) bMed.onclick = () => { sugerirMedallas(it, lista, true); lista.scrollIntoView?.({ behavior: "smooth", block: "start" }); };
+    if (bMed) bMed.onclick = () => { $(".w-med-caja", form)?.remove(); sugerirMedallas(it, lista, true, pie); };
     const botones = (on) => form.querySelectorAll("button").forEach((b) => (b.disabled = !on));
 
     $(".w-eliminar", form)?.addEventListener("click", async () => {
