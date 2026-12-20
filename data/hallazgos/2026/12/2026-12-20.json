@@ -14,6 +14,20 @@
   "noticia": false
  },
  {
+  "id": "4665ddbcded6",
+  "titulo": "Argentina le ganó a Brasil y se consagró BICAMPEÓN de la American Padel Cup",
+  "resumen": "Argentina le ganó a Brasil y se consagró BICAMPEÓN de la American Padel Cup Ahora Calafate",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTVEOGhXWlRwRk5tTWViWkVoUlF6UmM5TVpRS3FQcE5qeWFuT0lrMjZFQjFPbHdncklEREc4TWRGUkktTmZJMW1QZFhGNE1BbDdsWk1fQUtCWjYzSFdMcGRlY1dTWTRGTWxyZXNUOVVUZ1d0VFFKVmYxalcxblRLck1DYWRnenlyS1hPYTAwVG5MVVRyaHBJYTF0bjNfbVlQOW5UX2R4bnFBSGdxN21YT3lGY0lkN2JDSlpOX9IBtAFBVV95cUxQRS1CakJuVEdNclVNSGJJVHRSTGJOdG1jZWIxaURzOUJ1TFRfbElSaU1yYXFsVF84SDBXV2U5eTdDUHhSRl9TazlkS1JjSzdFMWhyUmF1SW0tOUNtLUUzMVdQempqbGMtWjJpN1RuUWpqeElkXzVMb1NySVBlbGt4SzdOYkp0TkVFamFQbGo4Vk1RY0pPU0l2U1M5LUszMy10MVJKbXNtZUxha3huSDV4U0c1em4?oc=5",
+  "fuente": "Ahora Calafate",
+  "deporte": "Padel",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-20T01:40+00:00",
+  "encontrado": "2026-12-20T02:14-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "d42059252193",
   "titulo": "Josefina Acuña campeona nacional y Anabel Navarro bronce en el Argentino de Boxeo",
   "resumen": "Josefina Acuña campeona nacional y Anabel Navarro bronce en el Argentino de Boxeo Radio LV11",
@@ -154,6 +168,20 @@
   "noticia": false
  },
  {
+  "id": "9b06c82e9e7e",
+  "titulo": "Las Leonas de Termas cerraron el año con dos títulos y un subcampeonato",
+  "resumen": "Las Leonas de Termas cerraron el año con dos títulos y un subcampeonato Nuevo Diario Web",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdEIwWXFydW9wVVNkdFUybUxyTzYycTdnMldQMU1Ebk9WUDNWRGpIR25IV1h6M2NjWFM0QXA3WTFHcjFlY1RITHZ1eG5CdXVHaVNPNlk0bDYzVTNPX1REOXFWWWt6dXZLTTMtRGlYVS1hVk5TR1EzYXZQT3ZsV1Rac1Rnc213R3VGV1hTZ3ZWbExuRXN6OGtTN05KTzZCSzEyZFZZZFpFcm1RaDI0OEdsTHFyR1g?oc=5",
+  "fuente": "Nuevo Diario Web",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-19T13:02+00:00",
+  "encontrado": "2026-12-20T02:13-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "3bb4adcf4092",
   "titulo": "La Gala del Deporte Olímpico Argentino celebró los logros del 2026 y puso la mira en el 2027",
   "resumen": "La Gala del Deporte Olímpico Argentino celebró los logros del 2026 y puso la mira en el 2027 DeporTV",
@@ -164,6 +192,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-19T11:51+00:00",
   "encontrado": "2026-12-20T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "a9cbc0f9bec1",
+  "titulo": "Los Pumas 7’s vuelven a Mar del Plata para defender el título",
+  "resumen": "Los Pumas 7’s vuelven a Mar del Plata para defender el título Diario la Ventana",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHlLTG44QW1Ib2IxZDFVaFllZlFpcEUzUzQ4Tkpqb1J6WDdndm12MTN5eVZCVUZuNVFmRnN1Rjg2NXVDZi1RZDZwVWM3WDJ0b1F6Mnc2MXNWZmVlUVktWUxoT0dROFNoWTFLdlctRkxnc2h1ZTRlSUY0bFZNUnQxVE9Ia3lEQkhTdnFYcXpGMWZZbkpSQVQ4?oc=5",
+  "fuente": "Diario la Ventana",
+  "deporte": "Rugby y Rugby 7s",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-18T16:52+00:00",
+  "encontrado": "2026-12-20T02:14-03:00",
   "bot": "resultados",
   "noticia": false
  },
