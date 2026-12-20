@@ -26,7 +26,7 @@
     notas: NOTA, entrevistas: NOTA, investigaciones: NOTA,
     atletas: [["foto", "Foto (arrastrala para acomodarla en el perfil)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_foto_zoom", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
       ["ad_especialidad", "Especialidad / disciplina", "texto"], ["ad_nacimiento", "Fecha de nacimiento", "fecha"], ["ad_ciudad", "Ciudad", "texto"],
-      ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_otras_medallas", "Otras medallas y títulos (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
+      ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_destacados", "Datos destacados (uno por renglón; si arranca con un número, la web lo muestra grande. Ej.: 5 Juegos Olímpicos / 39 medallas en Sudamericanos de natación (récord) / Abanderada en Tokio 2020)", "area"], ["ad_otras_medallas", "Otras medallas y títulos (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
       ["ad_equipo", "Nombre del equipo (si es de equipo)", "texto"], ["ad_atleta", "Atletas", "atletas"], ["ad_deportistas_txt", "Deportistas (texto original)", "area"]],
     agenda: [["titulo", "Evento", "titulo"], ["ad_inicio", "Empieza", "fecha"], ["ad_fin", "Termina", "fecha"], ["ad_lugar", "Lugar", "texto"],
@@ -1145,7 +1145,7 @@
       if (tipo === "credito") control = Object.assign(document.createElement("input"), { name: "credito", value: credito });
       else if (tipo === "titulo") control = Object.assign(document.createElement("input"), { name: "titulo", value: it.title?.raw ?? "", required: true });
       else if (tipo === "bajada") control = Object.assign(document.createElement("textarea"), { name: "bajada", rows: 2, value: it.excerpt?.raw ?? "" });
-      else if (tipo === "area") control = Object.assign(document.createElement("textarea"), { name: k, rows: 3, value: it.meta?.[k] ?? "" });
+      else if (tipo === "area") control = Object.assign(document.createElement("textarea"), { name: k, rows: k === "ad_destacados" ? 4 : 3, value: it.meta?.[k] ?? "", placeholder: k === "ad_destacados" ? "5 Juegos Olímpicos\n39 medallas en Sudamericanos de natación (récord)" : "" });
       else if (tipo === "cuerpo") { control = editorTexto(it.content?.raw ?? ""); extras.cuerpo = control; }
       else if (tipo === "atletas") { control = selector(k, "atletas", (it.meta?.[k] || []).map(Number).filter(Boolean), true); extras[k] = control; }
       else if (tipo === "otras") { control = otrasMedallas(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
