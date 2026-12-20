@@ -353,7 +353,7 @@
     };
     cont.innerHTML = `<p class="ayuda">${est.total} ${est.estado === "draft" ? "para revisar" : "publicados"}</p>`;
     if (est.seccion === "medallas" && est.estado === "draft") cont.prepend(herramientaNombres(lista));
-    if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista));
+    if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista), herramientaReconectar(lista));
     if (!est.items.length) cont.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá.</p>`);
     for (const it of est.items) cont.append(tarjeta(it, lista));
     if (est.items.length < est.total) {
@@ -532,8 +532,80 @@
     return caja;
   }
 
+  // ---------- Reconectar medallas: las que apuntan a un perfil en la papelera pasan al perfil vivo con el mismo nombre ----------
+  // Caso: el 07/12 se mandaron perfiles viejos a la papelera y después el Excel creó perfiles nuevos con el mismo nombre
+  // (Cecilia Biagioli 90 → 11864). Mismo nombre = igual sin tildes, o mismo primer nombre y mismo apellido final
+  // ("Elke Josselinne Karsten" = "Elke Karsten"), y un solo candidato. Baja una copia antes de guardar.
+  function herramientaReconectar(lista) {
+    const caja = document.createElement("div"); caja.className = "w-herramienta";
+    caja.innerHTML = `<button type="button" class="btn-crear">Reconectar medallas de perfiles borrados</button>
+      <p class="ayuda">Busca medallas conectadas a un perfil que está en la papelera y las pasa al perfil activo (o para revisar) con el mismo nombre. Te muestra la lista antes de guardar.</p><div class="w-vista"></div>`;
+    const btn = $("button", caja), vista = $(".w-vista", caja);
+    const leerTodo = async (ruta, campos) => {
+      const todo = [];
+      for (let pag = 1; ; pag++) {
+        const { datos, total } = await api(`${ruta}${ruta.includes("?") ? "&" : "?"}context=edit&per_page=100&page=${pag}&_fields=${campos}`);
+        todo.push(...datos); vista.innerHTML = `<p class="vacio">Leyendo ${ruta.split("?")[0]}… ${todo.length} de ${total}</p>`;
+        if (todo.length >= total || datos.length < 100) break;
+      }
+      return todo;
+    };
+    const nombreDe = (a) => sinT(a.title?.raw || a.title?.rendered || "").replace(/[^a-z0-9ñ ]/g, " ").replace(/\s+/g, " ").trim();
+    const mismo = (x, y) => {
+      if (x === y) return true;
+      const a = x.split(" "), b = y.split(" ");
+      if (a.length < 2 || b.length < 2 || a[0] !== b[0] || a.at(-1) !== b.at(-1)) return false;
+      const [corto, largo] = a.length <= b.length ? [a, b] : [b, a];
+      return corto.every((w) => largo.includes(w));
+    };
+    btn.onclick = async () => {
+      btn.disabled = true;
+      try {
+        const papelera = await leerTodo("atletas?status=trash", "id,title");
+        const vivos = await leerTodo("atletas?status=any", "id,title,status");
+        const destino = new Map(); // id en papelera → perfil vivo
+        for (const t of papelera) {
+          const n = nombreDe(t); if (!n) continue;
+          const cand = vivos.filter((v) => mismo(n, nombreDe(v)));
+          if (cand.length === 1) destino.set(t.id, cand[0]);
+        }
+        if (!destino.size) { vista.innerHTML = `<p class="vacio">Ningún perfil de la papelera tiene un perfil nuevo con el mismo nombre.</p>`; btn.disabled = false; return; }
+        const medallas = await leerTodo("medallas?status=any", "id,title,meta");
+        const cambios = [];
+        for (const m of medallas) {
+          const viejos = [].concat(m.meta?.ad_atleta || []).map(Number);
+          if (!viejos.some((id) => destino.has(id))) continue;
+          const nuevos = [...new Set(viejos.map((id) => destino.get(id)?.id ?? id))];
+          cambios.push({ id: m.id, titulo: m.title?.raw || "", viejos, nuevos, quien: viejos.filter((id) => destino.has(id)).map((id) => destino.get(id)) });
+        }
+        if (!cambios.length) { vista.innerHTML = `<p class="vacio">No hay medallas para reconectar.</p>`; btn.disabled = false; return; }
+        const copia = new Blob([JSON.stringify({ hecho: new Date().toISOString(), web: conexion().web, medallas: cambios.map(({ id, titulo, viejos }) => ({ id, titulo, ad_atleta: viejos })) }, null, 1)], { type: "application/json" });
+        const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(copia), download: `copia-medallas-reconectar-${new Date().toISOString().slice(0, 10)}.json` });
+        document.body.append(a); a.click(); a.remove();
+        const perfiles = [...new Map(cambios.flatMap((c) => c.quien).map((p) => [p.id, p])).values()];
+        vista.innerHTML = `<p><b>Copia bajada.</b> ${cambios.length} medallas de ${perfiles.length} deportistas pasan a su perfil nuevo. Destildá lo que no corresponda.</p>
+          <ul class="w-cambios">${cambios.map((c) => `<li><label><input type="checkbox" checked value="${c.id}"> ${esc(c.titulo)} <span class="w-meta">→ ${c.quien.map((p) => `${esc(p.title?.raw || "")} (ID ${p.id}${p.status === "draft" ? ", para revisar" : ""})`).join(", ")}</span></label></li>`).join("")}</ul>
+          <div class="pie"><button type="button" class="principal w-ok">Reconectar las tildadas</button><button type="button" class="cancelar">Cancelar</button></div>`;
+        $(".cancelar", vista).onclick = () => { vista.innerHTML = ""; btn.disabled = false; };
+        $(".w-ok", vista).onclick = async (ev) => {
+          const b = ev.currentTarget; b.disabled = true;
+          const ids = new Set([...vista.querySelectorAll("input:checked")].map((i) => Number(i.value)));
+          const elegidos = cambios.filter((c) => ids.has(c.id));
+          let ok = 0; const fallas = [];
+          for (const c of elegidos) {
+            try { await api(`medallas/${c.id}`, { metodo: "POST", cuerpo: { meta: { ad_atleta: c.nuevos } } }); ok++; } catch { fallas.push(c.id); }
+            if (ok % 10 === 0) b.textContent = `Guardando… ${ok} de ${elegidos.length}`;
+          }
+          vista.innerHTML = `<p class="w-hecho"><b>Listo:</b> ${ok} medallas reconectadas${fallas.length ? `. Fallaron ${fallas.length} (ids ${fallas.join(", ")}): probá de nuevo` : ""}.</p>`;
+          btn.disabled = false;
+        };
+      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo: ${esc(e.message)}</p>`; btn.disabled = false; }
+    };
+    return caja;
+  }
+
   // ---------- perfil nuevo → medallas con su nombre (en cualquier orden) para vincular de un toque ----------
-  async function sugerirMedallas(atl, lista) {
+  async function sugerirMedallas(atl, lista, avisar = false) {
     const nom = (atl.meta?.ad_nombre || "").trim(), ap = (atl.meta?.ad_apellido || "").trim();
     const palabras = sinT(nom && ap ? `${nom} ${ap}` : atl.title?.raw || "").split(" ").filter((w) => w.length > 1);
     if (palabras.length < 2) return;
@@ -551,7 +623,11 @@
         const w = new Set(sinT(p.replace(/\(.*?\)/g, "")).split(" "));
         return palabras.every((x) => w.has(x));
       }));
-      if (!hallazgos.length) { caja.remove(); return; }
+      if (!hallazgos.length) {
+        if (!avisar) { caja.remove(); return; }
+        caja.innerHTML = `<p class="vacio">No encontré medallas sin conectar con el nombre de ${esc(atl.title?.raw || "")}.</p>`;
+        setTimeout(() => caja.remove(), 5000); return;
+      }
       caja.innerHTML = `<p><b>Encontré ${hallazgos.length} medalla${hallazgos.length > 1 ? "s" : ""} con el nombre de ${esc(atl.title?.raw || "")}.</b> ¿Las vinculo a su perfil?</p>
         <ul class="w-cambios">${hallazgos.map((m) => `<li><label><input type="checkbox" checked value="${m.id}"> ${esc(m.title?.raw || "")} <span class="w-meta">${esc(String(m.meta.ad_deportistas_txt).slice(0, 120))}${m.status === "draft" ? " · para revisar" : ""}</span></label></li>`).join("")}</ul>
         <div class="pie"><button type="button" class="principal">Vincular las elegidas</button><button type="button" class="cancelar">Ahora no</button></div>`;
@@ -1095,11 +1171,14 @@
     pie.className = "pie";
     pie.innerHTML = `
       ${it.id ? `<button type="button" class="w-eliminar">Eliminar</button>` : ""}
+      ${it.id && est.seccion === "atletas" ? `<button type="button" class="w-buscar-med">Buscar sus medallas</button>` : ""}
       <button name="accion" value="guardar">${it.id ? "Guardar" : "Guardar borrador"}</button>
       ${it.status === "publish" ? `<button name="accion" value="draft">Volver a borrador</button>` : `<button name="accion" value="publish" class="principal">Guardar y publicar</button>`}`;
     form.append(pie, Object.assign(document.createElement("p"), { className: "ayuda w-msj", role: "status" }));
 
     const msj = $(".w-msj", form);
+    const bMed = $(".w-buscar-med", form);
+    if (bMed) bMed.onclick = () => { sugerirMedallas(it, lista, true); lista.scrollIntoView?.({ behavior: "smooth", block: "start" }); };
     const botones = (on) => form.querySelectorAll("button").forEach((b) => (b.disabled = !on));
 
     $(".w-eliminar", form)?.addEventListener("click", async () => {
@@ -1202,7 +1281,7 @@
           msj.textContent = "Guardado." + (aviso ? " " + aviso : "");
         }
         if (aviso && (accion === "publish" || accion === "draft" || !it.id || cuerpo.featured_media)) alert(aviso); // la tarjeta se recarga: que se vea igual
-        if (!it.id && est.seccion === "atletas") setTimeout(() => sugerirMedallas(datos, lista), 600); // perfil nuevo: ¿tiene medallas cargadas con su nombre?
+        if ((!it.id || accion === "publish") && est.seccion === "atletas") setTimeout(() => sugerirMedallas(datos, lista), 600); // perfil nuevo: ¿tiene medallas cargadas con su nombre?
       } catch (e) {
         msj.textContent = "No se pudo guardar: " + e.message;
       } finally {
