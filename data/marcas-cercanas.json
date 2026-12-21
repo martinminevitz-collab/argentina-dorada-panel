@@ -1,6 +1,6 @@
 {
   "_nota": "Pestaña 📈 Marcas cercanas. 'auto' lo escribe la tarea semanal (trig marcas cercanas): solo récords argentinos, sudamericanos o históricos de acumulados (tries, goles, partidos, medallas, títulos, presencias) con el deportista a 20% o menos del récord. 'a_mano' y 'quitados' los copia el bot de eventos a mano desde la base ([MARCA] / [QUITAR-MARCA]).",
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-21",
   "auto": [
     {
       "id": "auto-moneta-tries-svns",
@@ -31,6 +31,21 @@
       "al_dia": "2026-12-06",
       "logrado": "",
       "nota": "184 antes de Dubái (ESPN) + 8 en Dubái (Sudáfrica 3, EE.UU. 2, Australia 1, Francia 2) + 4 en Ciudad del Cabo (España 2, Australia 1, Francia 1). Desglose partido por partido de svns.com."
+    },
+    {
+      "id": "auto-alvarez-partidos-svns",
+      "deportista": "Santiago Álvarez Fourcade",
+      "deporte": "Rugby 7s",
+      "que": "Argentino con más partidos en el Circuito Mundial de Seven",
+      "actual": 402,
+      "record": 494,
+      "unidad": "partidos",
+      "poseedor": "Gastón Revol",
+      "proxima": "HSBC SVNS Singapur (30 y 31 de enero de 2027)",
+      "fuente": "https://www.lanueva.com/nota/2026-12-5-16-40-0-los-pumas-7-s-van-por-el-oro-con-santiago-alvarez-fourcade",
+      "al_dia": "2026-12-06",
+      "logrado": "",
+      "nota": "392 antes de Dubái (UAR) + 5 en Dubái + 3 en la fase de grupos de Ciudad del Cabo (España, Sudáfrica, Australia) = 400 confirmados por La Nueva + 2 en Ciudad del Cabo (semifinal Francia, final Sudáfrica; Marca Personal). Récord de Revol: 494 según las notas de su retiro (La Nación/Yahoo, Tercer Tiempo); ESPN da 492. Confirmar antes de publicar."
     }
   ],
   "a_mano": [],
