@@ -930,7 +930,9 @@ details.prox-multi summary b { text-transform: none; }
 .prog-sug { font: inherit; font-size: 12.5px; font-weight: 400; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--borde); background: var(--suave); color: var(--texto); cursor: pointer; }
 .w-otras .w-cambios { max-height: 320px; overflow: auto; padding-left: 18px; font-size: 14px; display: grid; gap: 6px; }
 .w-otras > button + div:empty { display: none; }
-.w-foto.w-foto-perfil { width: 200px; aspect-ratio: 4 / 5; cursor: grab; touch-action: none; user-select: none; }
+.w-foto.w-foto-perfil { position: relative; width: 220px; aspect-ratio: 1 / 1; cursor: grab; touch-action: none; user-select: none; }
+/* v143: cuadrado como en la web, con el círculo de la página de atletas marcado (lo de afuera se ve más oscuro) */
+.w-foto.w-foto-perfil:has(img)::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 200px rgba(12,26,44,.5); outline: 2px solid rgba(212,174,92,.9); outline-offset: -1px; pointer-events: none; }
 .w-foto.w-foto-perfil:active { cursor: grabbing; }
 .w-foto.w-foto-perfil img { pointer-events: none; -webkit-user-drag: none; }
 .w-centrar-foto { justify-self: start; margin: 6px 0; }
