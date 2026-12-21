@@ -353,6 +353,7 @@
     };
     cont.innerHTML = `<p class="ayuda">${est.total} ${est.estado === "draft" ? "para revisar" : "publicados"}</p>`;
     if (est.seccion === "medallas" && est.estado === "draft") cont.prepend(herramientaNombres(lista));
+    if (est.seccion === "medallas") cont.prepend(herramientaImportarMedallas(lista));
     if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista), herramientaReconectar(lista));
     if (!est.items.length) cont.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá.</p>`);
     for (const it of est.items) cont.append(tarjeta(it, lista));
@@ -525,6 +526,95 @@
             if (ok % 5 === 0) b.textContent = `Creando… ${ok} de ${nuevos.length}`;
           }
           vista.innerHTML = `<p class="w-hecho"><b>Listo: ${ok} perfiles creados, desactivados</b> (están en "Para revisar").</p>${fallas.length ? `<p class="ayuda">No se pudieron crear ${fallas.length}: ${fallas.slice(0, 10).map(esc).join("; ")}${fallas.length > 10 ? "…" : ""}</p>` : ""}`;
+          inp.value = ""; est.pagina = 1; setTimeout(() => dibujar(lista), 2500);
+        };
+      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo leer: ${esc(e.message)}</p>`; inp.value = ""; }
+    };
+    return caja;
+  }
+
+  // ---------- 📥 Crear medallas desde un Excel (para completar el medallero sin cargar una por una) ----------
+  // Columnas: COMPETENCIA (Juegos Paralímpicos…), EDICIÓN (París 2024), METAL (Dorada/Plateada/Bronce u oro/plata/bronce),
+  // DEPORTE, PRUEBA, EQUIPO (opcional: Los Murciélagos), DEPORTISTAS (separados por coma). Quedan "para revisar" (borrador).
+  // Conecta solas a los perfiles con el mismo nombre (o mismo primer nombre + último apellido) y saltea las que ya están.
+  function herramientaImportarMedallas(lista) {
+    const caja = document.createElement("div"); caja.className = "w-herramienta";
+    caja.innerHTML = `<label class="btn-crear w-importar">Crear medallas desde un Excel<input type="file" accept=".xlsx,.xls,.csv" hidden></label>
+      <p class="ayuda">Columnas: Competencia, Edición, Metal, Deporte, Prueba, Equipo (opcional) y Deportistas (separados por coma). Quedan <b>para revisar</b>, conectadas a los perfiles que encuentre. Las que ya están se saltean.</p><div class="w-vista"></div>`;
+    const inp = $("input", caja), vista = $(".w-vista", caja);
+    const limpio = (t) => sinT(t).replace(/[^a-z0-9ñ ]/g, " ").replace(/\s+/g, " ").trim();
+    const METAL = { oro: "oro", dorada: "oro", plata: "plata", plateada: "plata", bronce: "bronce" };
+    const mismoNombre = (a, b) => {
+      if (a === b) return true;
+      const x = a.split(" "), y = b.split(" ");
+      if (x.length < 2 || y.length < 2 || x[0] !== y[0] || x.at(-1) !== y.at(-1)) return false;
+      const [c, l] = x.length <= y.length ? [x, y] : [y, x];
+      return c.every((w) => l.includes(w));
+    };
+    inp.onchange = async () => {
+      const archivo = inp.files[0]; if (!archivo) return;
+      vista.innerHTML = `<p class="vacio">Leyendo el Excel…</p>`;
+      try {
+        await cargarXLSX(); await apoyo();
+        const libro = XLSX.read(await archivo.arrayBuffer(), { type: "array" });
+        const filas = XLSX.utils.sheet_to_json(libro.Sheets[libro.SheetNames[0]], { defval: "", raw: false });
+        const col = (f, ...nombres) => { for (const k of Object.keys(f)) if (nombres.some((n) => sinT(k).startsWith(n))) return String(f[k]).trim(); return ""; };
+        const problemas = [], items = [];
+        for (const [i, f] of filas.entries()) {
+          const comp = col(f, "competencia", "juegos"), edi = col(f, "edicion"), metal = METAL[sinT(col(f, "metal", "medalla"))];
+          const depTxt = col(f, "deporte"), prueba = col(f, "prueba"), equipo = col(f, "equipo"), gente = col(f, "deportistas", "atletas");
+          if (!edi && !metal && !gente) continue;
+          const ed = est.ediciones.filter((e) => limpio(e.nombre) === limpio(edi) && (!comp || limpio(e.grupo).includes(limpio(comp)) || limpio(comp).includes(limpio(e.grupo))));
+          if (ed.length !== 1) { problemas.push(`Fila ${i + 2}: no encontré la edición "${comp} › ${edi}"${ed.length > 1 ? " (hay más de una: poné la competencia)" : ""}`); continue; }
+          if (!metal) { problemas.push(`Fila ${i + 2}: el metal "${col(f, "metal", "medalla")}" no es Dorada, Plateada o Bronce`); continue; }
+          let depNom = depTxt; if (typeof nombreDeporte === "function" && depNom) depNom = nombreDeporte(depNom);
+          const dep = est.deportes.find((d) => limpio(d.name) === limpio(depNom));
+          if (!dep) { problemas.push(`Fila ${i + 2}: el deporte "${depTxt}" no está en la web (crealo primero o corregí el nombre)`); continue; }
+          items.push({ fila: i + 2, ed: ed[0], metal, dep, prueba, equipo, gente: gente.split(/[,;]/).map((g) => g.trim()).filter(Boolean) });
+        }
+        // perfiles (para conectar) y medallas que ya están en esas ediciones (para no repetir)
+        vista.innerHTML = `<p class="vacio">Buscando perfiles y medallas que ya están…</p>`;
+        const perfiles = [];
+        for (let pag = 1; ; pag++) {
+          const { datos, total } = await api(`atletas?status=any&context=edit&per_page=100&page=${pag}&_fields=id,title`);
+          perfiles.push(...datos); if (perfiles.length >= total || datos.length < 100) break;
+        }
+        const yaEstan = [];
+        const eds = [...new Set(items.map((x) => x.ed.id))];
+        for (const id of eds) for (let pag = 1, leidas = 0; ; pag++) {
+          const { datos, total } = await api(`medallas?status=any&ediciones=${id}&context=edit&per_page=100&page=${pag}&_fields=id,deportes,meta,ediciones`);
+          yaEstan.push(...datos); leidas += datos.length; if (leidas >= total || datos.length < 100) break;
+        }
+        const nuevos = [], repetidas = [];
+        for (const x of items) {
+          const nombres = x.gente.map(limpio);
+          const rep = yaEstan.find((m) => (m.ediciones || []).includes(x.ed.id) && (m.deportes || []).includes(x.dep.id) && m.meta?.ad_metal === x.metal &&
+            (limpio(m.meta?.ad_prueba) === limpio(x.prueba) || String(m.meta?.ad_deportistas_txt || "").split(",").map(limpio).some((n) => nombres.some((g) => mismoNombre(n, g)))));
+          if (rep) { repetidas.push(x); continue; }
+          x.atletas = []; x.sinPerfil = [];
+          for (const g of nombres) {
+            const c = perfiles.filter((p) => mismoNombre(limpio(p.title?.raw || ""), g));
+            if (c.length === 1) x.atletas.push(c[0].id); else x.sinPerfil.push(g);
+          }
+          nuevos.push(x);
+        }
+        const metalTxt = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
+        vista.innerHTML = `<p><b>${nuevos.length} medallas para crear</b> (para revisar)${repetidas.length ? ` · ${repetidas.length} ya estaban y se saltean` : ""}.</p>
+          ${problemas.length ? `<p class="ayuda"><b>No se van a crear:</b><br>${problemas.map(esc).join("<br>")}</p>` : ""}
+          <ul class="w-cambios">${nuevos.map((x) => `<li><b>${metalTxt[x.metal]}</b> · ${esc(x.ed.grupo)} ${esc(x.ed.nombre)} · ${esc(x.dep.name)} · ${esc(x.prueba)} · ${esc(x.equipo || x.gente.join(", "))}
+            <span class="w-meta">${x.atletas.length ? `conecta ${x.atletas.length} perfil${x.atletas.length > 1 ? "es" : ""}` : "sin perfil"}${x.sinPerfil.length && x.atletas.length ? ` (sin perfil: ${x.sinPerfil.length})` : ""}</span></li>`).join("")}</ul>
+          ${nuevos.length ? `<div class="pie"><button type="button" class="principal w-ok">Crear las ${nuevos.length} medallas</button><button type="button" class="cancelar">Cancelar</button></div>` : `<div class="pie"><button type="button" class="cancelar">Cerrar</button></div>`}`;
+        $(".cancelar", vista).onclick = () => { vista.innerHTML = ""; inp.value = ""; };
+        const ok$ = $(".w-ok", vista);
+        if (ok$) ok$.onclick = async () => {
+          ok$.disabled = true; let ok = 0; const fallas = [];
+          for (const x of nuevos) {
+            const cuerpo = { title: "Medalla", status: "draft", deportes: [x.dep.id], ediciones: [x.ed.id],
+              meta: { ad_metal: x.metal, ad_prueba: x.prueba, ad_equipo: x.equipo, ad_atleta: x.atletas, ad_deportistas_txt: x.gente.join(", ") } };
+            try { await api("medallas", { metodo: "POST", cuerpo }); ok++; } catch (e) { fallas.push(`fila ${x.fila} (${e.message})`); }
+            ok$.textContent = `Creando… ${ok} de ${nuevos.length}`;
+          }
+          vista.innerHTML = `<p class="w-hecho"><b>Listo: ${ok} medallas creadas</b> (están en "Para revisar").</p>${fallas.length ? `<p class="ayuda">No se pudieron crear: ${fallas.map(esc).join(", ")}</p>` : ""}`;
           inp.value = ""; est.pagina = 1; setTimeout(() => dibujar(lista), 2500);
         };
       } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo leer: ${esc(e.message)}</p>`; inp.value = ""; }
