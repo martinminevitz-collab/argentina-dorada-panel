@@ -784,6 +784,38 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-16T16:54:08.335972+00:00"
+  },
+  {
+   "ref": "5c03a33b",
+   "evento_id": "52d33f882efe",
+   "evento_titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
+   "tipo": "dato",
+   "texto": "Josefina Rolt fue la unica de Argentina en completar la carrera con un tiempo de 9:07:20 y finalizó 26ª\nBeatriz Muriel, Gonzalo Heredia, Martina Spelanzón y Carolina Muriel no pudieron finalizar la carrera\nSerra y Ballester no aparecen asi que no las nombramos.",
+   "creado_en": "2026-12-21T14:05:34.644376+00:00"
+  },
+  {
+   "ref": "11517401",
+   "evento_id": "52d33f882efe",
+   "evento_titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-21T14:05:37.162606+00:00"
+  },
+  {
+   "ref": "1236d7ce",
+   "evento_id": "52d33f882efe",
+   "evento_titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
+   "tipo": "dato",
+   "texto": "@josefinarolt (Su IG)",
+   "creado_en": "2026-12-21T14:06:30.50523+00:00"
+  },
+  {
+   "ref": "679383e8",
+   "evento_id": "52d33f882efe",
+   "evento_titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
+   "tipo": "dato",
+   "texto": "Etiquetar tambien a @jcendurance",
+   "creado_en": "2026-12-21T14:06:55.50797+00:00"
   }
  ],
  "noticias": [

@@ -1,7 +1,171 @@
 {
- "leido": "2026-12-20T23:07-03:00",
- "actualizado_doc": "20/12/2026 22:56",
+ "leido": "2026-12-21T11:07-03:00",
+ "actualizado_doc": "21/12/2026 10:56",
  "eventos": [
+  {
+   "titulo": "BIATLÓN - IBU CUP EN OBERTILLIACH, AUSTRIA",
+   "deporte": "BIATLÓN",
+   "evento": "IBU CUP EN OBERTILLIACH, AUSTRIA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.xc-ski.de/aktuelles/ergebnisse/fis-rennen/biathlon-ergebnisse-ibu-cup-obertilliach-2026/",
+       "href": "https://www.xc-ski.de/aktuelles/ergebnisse/fis-rennen/biathlon-ergebnisse-ibu-cup-obertilliach-2026/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo del 17 al 20 de diciembre. Es la segunda división del circuito mundial"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sprint 10km Masculino (jueves 17/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Javier Giménez fue 103° con 28:45.1 y 2 fallos en el tiro"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Axel Ciuffo fue 122° con 33:19.0 y 2 fallos en el tiro"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sprint 7,5km Femenino (jueves 17/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sofía Kydasiouk fue 103ª con 28:51.4 y 5 fallos en el tiro"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Relevo mixto individual (domingo 20/12)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.biathlonworld.com/results/BT2627SIBUCP03MXSR",
+       "href": "https://www.biathlonworld.com/results/BT2627SIBUCP03MXSR"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Axel Ciuffo y Sofía Kydasiouk estaban en la lista de largada. Falta el resultado"
+      }
+     ]
+    }
+   ],
+   "id": "a96e0f336599",
+   "version": "ac6b980eea",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-21"
+  },
+  {
+   "titulo": "TENIS - JUNIOR ORANGE BOWL SUB 12 Y SUB 14 EN MIAMI, ESTADOS UNIDOS",
+   "deporte": "TENIS",
+   "evento": "JUNIOR ORANGE BOWL SUB 12 Y SUB 14 EN MIAMI, ESTADOS UNIDOS",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "http://tenniskalamazoo.blogspot.com/",
+       "href": "http://tenniskalamazoo.blogspot.com/"
+      },
+      {
+       "t": " (Resultados)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó del 12 al 19 de diciembre. Es uno de los torneos juveniles más importantes del mundo"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Singles Masculino Sub 14",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juan Ignacio Assi llegó a semis: en 4tos le ganó 4-0 y 5-4 (5) al 1° preclasificado, Novak Palombo (AUS), y perdió 6-4 y 6-1 con Patricio Álvarez Chávez (MEX)"
+      }
+     ]
+    }
+   ],
+   "id": "65181f27b05a",
+   "version": "e86fd1119f",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-21"
+  },
   {
    "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "deporte": "BREAKING",
@@ -109,6 +273,26 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://vive.click/constanza-y-consuelo-martinez-nuevamente-convocadas-a-la-seleccion-argentina-de-kayak-polo/",
+       "href": "https://vive.click/constanza-y-consuelo-martinez-nuevamente-convocadas-a-la-seleccion-argentina-de-kayak-polo/"
+      },
+      {
+       "t": " (Concentración)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La concentración sirvió para evaluar a los convocados y armar el equipo para el Campeonato Panamericano de 2027 en Brasil. Entre las convocadas estuvieron las hermanas Constanza y Consuelo Martínez"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
@@ -121,7 +305,7 @@
     "f33a1c19"
    ],
    "id": "2cc6948af7c6",
-   "version": "a3d1ece450",
+   "version": "b0af108f1b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-20"
   },
@@ -372,8 +556,7 @@
        "href": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion"
       },
       {
-       "t": " (Récords del miércoles 16)",
-       "c": "gris"
+       "t": " (Récords del miércoles 16)"
       }
      ]
     },
@@ -385,8 +568,7 @@
        "href": "https://www.lcr.com.ar/noticias/2026/12/17/62146-natacion-federico-bottos-quebro-dos-veces-el-record-nacional-de-cadetes-en-el-argentino-open"
       },
       {
-       "t": " (Récords de Federico Bottos)",
-       "c": "gris"
+       "t": " (Récords de Federico Bottos)"
       }
      ]
     },
@@ -398,8 +580,7 @@
        "href": "https://lacapitalmdp.com/un-titulo-y-un-record-mas-para-matias-chaillou"
       },
       {
-       "t": " (Récords de Matías Chaillou)",
-       "c": "gris"
+       "t": " (Récords de Matías Chaillou)"
       }
      ]
     },
@@ -527,10 +708,34 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://cadda.org.ar/",
+       "href": "https://cadda.org.ar/"
+      },
+      {
+       "t": " (Récords de 50m y 400m libre)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "http://www.lanueva.com/nota/2026-12-21-5-0-1-espectacular-doble-record-nacional-para-el-nadador-bahiense-inaki-echeverria-que-suena-con-el-mundial",
+       "href": "http://www.lanueva.com/nota/2026-12-21-5-0-1-espectacular-doble-record-nacional-para-el-nadador-bahiense-inaki-echeverria-que-suena-con-el-mundial"
+      },
+      {
+       "t": " (Récords de Iñaki Echeverría)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta la marca de Federico Bottos en los 50m libre y confirmar si hubo récords el viernes"
+       "t": "Falta confirmar si hubo récords el viernes y qué días nadó Iñaki Echeverría"
       }
      ]
     },
@@ -595,7 +800,35 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Federico Bottos (50m libre): nuevo récord argentino de cadetes"
+       "t": "Federico Bottos (50m libre) 23.36: nuevo récord argentino de cadetes"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Día a confirmar",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Iñaki Echeverría (800m libre) 8:09.72: nuevo récord argentino junior (el anterior era 8:10.12, de Gian Franco Turco, desde 2022)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Iñaki Echeverría (1500m libre) 15:33.38: nuevo récord argentino junior (el anterior era 15:34.91, de Joaquín Moreno, desde 2018)"
       }
      ]
     }
@@ -605,7 +838,7 @@
     "3448a17c"
    ],
    "id": "422b2b4a623a",
-   "version": "fd268d9474",
+   "version": "e9cfbdda7d",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19"
   },
@@ -1378,6 +1611,14 @@
    "ya_publicado": false,
    "bloques": [
     {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Empieza a las 21hs"
+      }
+     ]
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
@@ -1733,7 +1974,7 @@
     "1aecf6e2"
    ],
    "id": "051702656cd1",
-   "version": "160e37ff00",
+   "version": "725154a936",
    "publicado_en_doc": false
   },
   {
@@ -1757,7 +1998,36 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Argentina integra el Grupo F con Bélgica y España"
+       "t": "Argentina integra el Grupo F con Bélgica y España, en Sídney (Ken Rosewall Arena)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://fmradiouno.net/",
+       "href": "https://fmradiouno.net/"
+      },
+      {
+       "t": " (Días y horarios)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs Bélgica el sábado 2/1 a las 20:30hs",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "vs España el lunes 4/1, no antes de las 3:30hs"
       }
      ]
     }
@@ -1766,7 +2036,7 @@
     "7a46917e"
    ],
    "id": "7a7ae83319ac",
-   "version": "3a7cf95340",
+   "version": "de8df519bf",
    "publicado_en_doc": false
   },
   {
@@ -2104,6 +2374,73 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27 FEMENINA EN ROSARIO, ARGENTINA (10 al 14 de febrero de 2027)",
+   "deporte": "HOCKEY",
+   "evento": "FIH PRO LEAGUE 2026-27 FEMENINA EN ROSARIO, ARGENTINA",
+   "fechas": "10 al 14 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://es-us.noticias.yahoo.com/deportes/partidos-leonas-cu%C3%A1ndo-juegan-pro-182052307.html",
+       "href": "https://es-us.noticias.yahoo.com/deportes/partidos-leonas-cu%C3%A1ndo-juegan-pro-182052307.html"
+      },
+      {
+       "t": " (Fixture)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Las Leonas juegan en el estadio Luciana Aymar:"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "vs India el miércoles 10/2",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "vs Alemania el jueves 11/2"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "vs India el sábado 13/2"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "vs Alemania el domingo 14/2"
+      }
+     ]
+    }
+   ],
+   "id": "e7ddf0f9e5d7",
+   "version": "25352b911d",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "SUMO - HAKUHO CUP EN TOKIO, JAPÓN (13 al 14 de febrero de 2027)",
    "deporte": "SUMO",
    "evento": "HAKUHO CUP EN TOKIO, JAPÓN",
@@ -2219,6 +2556,74 @@
    ],
    "id": "5a1aaf857ad0",
    "version": "a48840193d",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS PUERTO RICO EN PUERTO RICO (25 de febrero de 2027)",
+   "deporte": "BÁSQUET",
+   "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS PUERTO RICO EN PUERTO RICO",
+   "fechas": "25 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-de-basquet-vencio-a-canada-y-se-clasifico-al-mundial-de-qatar-2027/",
+       "href": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-de-basquet-vencio-a-canada-y-se-clasifico-al-mundial-de-qatar-2027/"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina ya está clasificada al Mundial"
+      }
+     ]
+    }
+   ],
+   "id": "195b2269b825",
+   "version": "68d3cf85cb",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS BAHAMAS EN BAHAMAS (28 de febrero de 2027)",
+   "deporte": "BÁSQUET",
+   "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS BAHAMAS EN BAHAMAS",
+   "fechas": "28 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-de-basquet-vencio-a-canada-y-se-clasifico-al-mundial-de-qatar-2027/",
+       "href": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-de-basquet-vencio-a-canada-y-se-clasifico-al-mundial-de-qatar-2027/"
+      },
+      {
+       "t": " (Calendario)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es el último partido de Argentina en los Clasificatorios"
+      }
+     ]
+    }
+   ],
+   "id": "17fbbe02fbe2",
+   "version": "51fac43ea5",
    "publicado_en_doc": false
   },
   {
@@ -2573,6 +2978,70 @@
       "partes": [
        {
         "t": "Próximo evento multideportivo con argentinos"
+       }
+      ]
+     }
+    ],
+    "medallero": null,
+    "resumen_final": "",
+    "dias": [],
+    "deportes": []
+   },
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "JUEGOS PARAPANAMERICANOS LIMA 2027, PERÚ (20 al 29 de agosto de 2027)",
+   "deporte": "",
+   "evento": "JUEGOS PARAPANAMERICANOS LIMA 2027, PERÚ",
+   "fechas": "20 al 29 de agosto de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://elperuano.pe/noticia/310755-lima-2027-comite-paralimpico-canadiense-reconoce-infraestructura-y-accesibilidad-de-las-sedes",
+       "href": "https://elperuano.pe/noticia/310755-lima-2027-comite-paralimpico-canadiense-reconoce-infraestructura-y-accesibilidad-de-las-sedes"
+      },
+      {
+       "t": " (Fechas)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Habrá 17 deportes y más de 2.200 deportistas de 34 países"
+      }
+     ]
+    }
+   ],
+   "id": "b7775bb72f97",
+   "version": "bc0605d312",
+   "multideportivo": true,
+   "multi": {
+    "nombre": "Parapanamericanos Lima 2027",
+    "general": [
+     {
+      "tipo": "link",
+      "partes": [
+       {
+        "t": "https://elperuano.pe/noticia/310755-lima-2027-comite-paralimpico-canadiense-reconoce-infraestructura-y-accesibilidad-de-las-sedes",
+        "href": "https://elperuano.pe/noticia/310755-lima-2027-comite-paralimpico-canadiense-reconoce-infraestructura-y-accesibilidad-de-las-sedes"
+       },
+       {
+        "t": " (Fechas)"
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "partes": [
+       {
+        "t": "Habrá 17 deportes y más de 2.200 deportistas de 34 países"
        }
       ]
      }

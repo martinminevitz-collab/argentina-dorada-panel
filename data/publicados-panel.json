@@ -2,9 +2,14 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
+   "evento_id": "187ed38eae67",
+   "marcado_en": "2026-12-21T13:38:23.582+00:00"
+  },
+  {
    "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
    "evento_id": "422b2b4a623a",
-   "marcado_en": "2026-12-20T22:25:29.541+00:00"
+   "marcado_en": "2026-12-21T13:37:45.33+00:00"
   },
   {
    "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ",
