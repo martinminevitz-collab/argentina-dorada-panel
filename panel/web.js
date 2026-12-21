@@ -935,8 +935,23 @@
     botonBio(caja, lista, fila, bio, propuestasMedallasBio, (m) => `<b>${METAL[m.metal]}</b> · ${esc(m.evento)}${m.anio ? " · " + m.anio : ""}`, "metal", "No encontré medallas ni títulos fuera de los Juegos en la biografía.");
     caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
       .filter((m) => m.metal && m.evento)
-      .map((m) => ({ ...m, anio: /^\d{4}$/.test(m.anio) ? m.anio : "", fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
+      .map((m) => ({ ...diploma(m), anio: /^\d{4}$/.test(m.anio) ? m.anio : "", fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
+    // al salir del campo ya se ve el "(Diploma)" agregado
+    lista.addEventListener("focusout", (ev) => { const d = ev.target.closest(".w-otra"); if (!d) return;
+      const r = d.querySelector('[data-c="resultado"]'), ev2 = d.querySelector('[data-c="evento"]');
+      r.value = diploma({ resultado: r.value, evento: ev2.value }).resultado; });
     return caja;
+  }
+  // Juegos Olímpicos, Olímpicos de la Juventud y Paralímpicos: del 4° al 8° es diploma olímpico → "4° (Diploma)"
+  function diploma(m) {
+    const r = m.resultado || "";
+    if (/diploma/i.test(r) || !/ol[ií]mpic|paral[ií]mpic/i.test(m.evento || "") || /no ol[ií]mpic/i.test(m.evento || "")) return m;
+    const ORD = /\b(cuart|quint|sext|s[eé]ptim|octav)[oa]\b/i, NUM = /\b([4-8])\s*(°|º|ª|o\b|a\b)/;
+    const x = r.match(NUM) || r.match(ORD);
+    if (!x) return m;
+    let fin = x.index + x[0].length;
+    const sigue = r.slice(fin).match(/^\s*(puesto|lugar)\b/i); if (sigue) fin += sigue[0].length;
+    return { ...m, resultado: (r.slice(0, fin) + " (Diploma)" + r.slice(fin)).replace(/\s{2,}/g, " ").trim() };
   }
 
   // "Otros resultados" del atleta (meta ad_otros_resultados): grandes resultados sin medalla, una fila por resultado; se manda la lista entera
