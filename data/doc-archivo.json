@@ -456,7 +456,7 @@
    "version": "136de8ca03",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "26199b37b342": {
    "titulo": "PELOTA VASCA - CAMPEONATO PANAMERICANO EN LIMA, PERÚ - CLASIFICATORIO A LIMA 2027",
@@ -1168,7 +1168,7 @@
    "version": "a3d1ece450",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-20",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "422b2b4a623a": {
    "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
@@ -1423,7 +1423,7 @@
    "version": "fd268d9474",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "43988702391a": {
    "titulo": "FÚTBOL - COPA UC SUB 16 EN SANTIAGO, CHILE",
@@ -1620,7 +1620,7 @@
    "version": "bd8c83e1e9",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-20",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "52d33f882efe": {
    "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
@@ -1743,7 +1743,7 @@
    "version": "3e8f87c2dc",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "57a618d7caca": {
    "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
@@ -2128,7 +2128,7 @@
    "version": "c772650bfb",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "7749c05218ce": {
    "titulo": "SALVAMENTO ACUÁTICO - CAMPEONATO MUNDIAL EN PORT ELIZABETH, SUDÁFRICA",
@@ -4287,83 +4287,6 @@
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-17"
   },
-  "bab4fe06c52b": {
-   "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN DAVOS, SUIZA",
-   "deporte": "ESQUÍ CROSS COUNTRY",
-   "evento": "COPA DEL MUNDO EN DAVOS, SUIZA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52103",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52103"
-      },
-      {
-       "t": " (Resultados sprint)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52101",
-       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52101"
-      },
-      {
-       "t": " (Resultados 5km)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Sprint libre (sábado 12/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Dal Farra fue 82° en la clasificación con 2:38.89"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "5km libre con salida en masa (domingo 13/12)",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Franco Dal Farra fue 85° con 12:06.3"
-      }
-     ]
-    }
-   ],
-   "id": "bab4fe06c52b",
-   "version": "2a9f706397",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-15",
-   "visto": "2026-12-15"
-  },
   "c367d727fc5d": {
    "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ",
    "deporte": "ESQUÍ ALPINO",
@@ -4889,7 +4812,7 @@
    "version": "181a09d891",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-18",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   "ec25c9c75c41": {
    "titulo": "HOCKEY - FIH PRO LEAGUE 2026-27: VENTANA EN CÓRDOBA, ARGENTINA",
