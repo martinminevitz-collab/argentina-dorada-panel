@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "7e614ed6",
-   "evento_id": "cde49e99022c",
-   "evento_titulo": "JUDO - CAMPEONATO MUNDIAL JUNIOR EN TASHKENT, UZBEKISTÁN (19 al 22 de noviembre)",
-   "tipo": "dato",
-   "texto": "Ignacio Landolfi ( -81 kg) \nPerdió en primera ronda ante el polaco Szulik por IPPON. (Fuente: https://ijf.org/judoka/100377/contests)",
-   "creado_en": "2026-11-21T20:00:56.789038+00:00"
-  },
-  {
    "ref": "0f07c2d0",
    "evento_id": "manual:fe2c6321",
    "evento_titulo": "Campeonato Sudamericano",
