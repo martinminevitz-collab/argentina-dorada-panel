@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "TENIS - JUNIOR ORANGE BOWL SUB 12 Y SUB 14 EN MIAMI, ESTADOS UNIDOS",
+   "evento_id": "65181f27b05a",
+   "marcado_en": "2026-12-21T21:28:29.25+00:00"
+  },
+  {
+   "titulo": "UGF GRAPPLING SUPERFIGHTS",
+   "evento_id": "manual:b7524f5e",
+   "marcado_en": "2026-12-21T21:23:30.544+00:00"
+  },
+  {
    "titulo": "Rebeca Landa, convocada a preselección de flag football",
    "evento_id": "n:81f6713f8ddd",
    "marcado_en": "2026-12-21T14:23:31.496+00:00"
