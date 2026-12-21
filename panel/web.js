@@ -547,9 +547,9 @@
     const mismoNombre = (a, b) => {
       if (a === b) return true;
       const x = a.split(" "), y = b.split(" ");
-      if (x.length < 2 || y.length < 2 || x[0] !== y[0] || x.at(-1) !== y.at(-1)) return false;
+      if (x.length < 2 || y.length < 2 || x[0] !== y[0]) return false;
       const [c, l] = x.length <= y.length ? [x, y] : [y, x];
-      return c.every((w) => l.includes(w));
+      return c.every((w) => l.includes(w)); // "Santiago Giménez" = "Santiago Giménez Losso"; "Elke Karsten" = "Elke Josselinne Karsten"
     };
     inp.onchange = async () => {
       const archivo = inp.files[0]; if (!archivo) return;
@@ -644,9 +644,9 @@
     const mismo = (x, y) => {
       if (x === y) return true;
       const a = x.split(" "), b = y.split(" ");
-      if (a.length < 2 || b.length < 2 || a[0] !== b[0] || a.at(-1) !== b.at(-1)) return false;
+      if (a.length < 2 || b.length < 2 || a[0] !== b[0]) return false;
       const [corto, largo] = a.length <= b.length ? [a, b] : [b, a];
-      return corto.every((w) => largo.includes(w));
+      return corto.every((w) => largo.includes(w)); // mismo primer nombre y el nombre corto entero dentro del largo
     };
     btn.onclick = async () => {
       btn.disabled = true;
@@ -715,7 +715,9 @@
         const ws = new Set(w);
         if (palabras.every((x) => ws.has(x))) return true;
         // nombres más cortos o más largos: "Rodrigo Romero" = perfil "Rodrigo Nahuel Romero" (primer nombre y último apellido)
-        return w.length >= 2 && ws.has(palabras[0]) && ws.has(palabras.at(-1)) && w.every((x) => palabras.includes(x) || w.length > palabras.length);
+        if (w.length >= 2 && ws.has(palabras[0]) && ws.has(palabras.at(-1))) return true;
+        // la medalla tiene menos palabras que el perfil: "Santiago Giménez" = perfil "Santiago Giménez Losso" (mismo primer nombre y todas sus palabras están en el perfil)
+        return w.length >= 2 && w.some((x) => x === palabras[0]) && w.every((x) => palabras.includes(x));
       }));
       if (!hallazgos.length) {
         if (!avisar) { caja.remove(); return; }
