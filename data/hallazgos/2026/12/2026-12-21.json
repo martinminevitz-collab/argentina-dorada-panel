@@ -1,5 +1,33 @@
 [
  {
+  "id": "8adb191737bb",
+  "titulo": "El futbolista Rodrigo De Paul y la cantante Tini Stoessel celebran su boda en Argentina",
+  "resumen": "El futbolista Rodrigo De Paul y la cantante Tini Stoessel celebran su boda en Argentina El Potosí",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1FUVzk0MEw2U3UwdVN1ay0yZF9Tc2tUczRGejE2MHVmbzUyYnFpLWVSYjhrMnhuMktlQk1zNklvS09Majc0eWFhR1B4REdSS2dfODc5X2dLU2loY25udlV1N1FXRDZodlF5VkFFaXdpTWYxSi1VQUs2N3F1ZllsN0RycDNONTdnTWs5dkxnR05uYjFzUmhoeHZ5WkpTbGpkN21FV1I4M0JGUkl1X29aQ0lIU0wtY3p3clZEZkFtWVYwSGg2R01F?oc=5",
+  "fuente": "El Potosí",
+  "deporte": "Karate",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-21T03:51+00:00",
+  "encontrado": "2026-12-21T03:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "8b95b0de18b5",
+  "titulo": "El argentino Eduardo Coudet, nuevo entrenador del Elche",
+  "resumen": "El argentino Eduardo Coudet, nuevo entrenador del Elche elineanoticias.com",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUkJLYXdreVc0TWJ3ZHRBOUJ5TkVGU0FlX1V5a1RxdHpLTDIxRUxPYU54OGNsNVZ4Z2hnM0hMOXkwVWhHS1NYQVpHcm9YVVNPR05lOV96T1ZYOEZpY3FpcEFsVXk0N3J2RkVyZU51OXV4VGFCd0hvZGNZUmE2MUMxUTc2a25GODF0WVE?oc=5",
+  "fuente": "elineanoticias.com",
+  "deporte": "Futbol para ciegos",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-21T01:34+00:00",
+  "encontrado": "2026-12-21T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "15d9e87d9c59",
   "titulo": "El argentino Carlos Tevez se despide del fútbol entre ovaciones en La Bombonera",
   "resumen": "El argentino Carlos Tevez se despide del fútbol entre ovaciones en La Bombonera Diario El Mundo",
@@ -178,6 +206,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-20T15:26+00:00",
   "encontrado": "2026-12-21T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "0354009820d2",
+  "titulo": "La Fórmula 1 eligió una salvada de Franco Colapinto como la mejor maniobra del año",
+  "resumen": "La Fórmula 1 eligió una salvada de Franco Colapinto como la mejor maniobra del año Diario El Argentino de Gualeguaychú",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWJIU1hMZ3ZKYjdFVWdTMXhTMl9aVXV2R2FTeWkzSDZXZzdNR0VFaV9ST1MwaTJSdVNYeHdXbmdURW9PdnoyblFKSUJmN2NOZ1E2eGNKUVdaNXJPSXItam5aN3Rncm0xR1lLZlpHVWd5OUtSeWstakh2a2ZSVmNtRTJXbHJNRGFuYUw4cnI4S05VOWYtOVZMVEMwQ00xWU5yNjNUdnEzT0lqcDJXQWI2RElmYzVXbUdyMHpXVjhB?oc=5",
+  "fuente": "Diario El Argentino de Gualeguaychú",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-20T14:08+00:00",
+  "encontrado": "2026-12-21T03:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
