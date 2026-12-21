@@ -1,7 +1,130 @@
 {
- "leido": "2026-12-20T11:07-03:00",
- "actualizado_doc": "20/12/2026 10:54",
+ "leido": "2026-12-20T23:07-03:00",
+ "actualizado_doc": "20/12/2026 22:56",
  "eventos": [
+  {
+   "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
+   "deporte": "BREAKING",
+   "evento": "WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://wfads.org/breaking/",
+       "href": "https://wfads.org/breaking/"
+      },
+      {
+       "t": " (Info del evento)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.youtube.com/watch?v=mdh2IyWYwIA",
+       "href": "https://www.youtube.com/watch?v=mdh2IyWYwIA"
+      },
+      {
+       "t": " (Video del sábado 19/12: B-Girls y B-Boys)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo del 18 al 20 de diciembre en el Dubai World Trade Centre"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Estaban clasificados Bianca Chimento ("
+      },
+      {
+       "t": "https://www.instagram.com/_violettaqueen/",
+       "href": "https://www.instagram.com/_violettaqueen/"
+      },
+      {
+       "t": ") y Supa Dee ("
+      },
+      {
+       "t": "https://www.instagram.com/supadeeism/",
+       "href": "https://www.instagram.com/supadeeism/"
+      },
+      {
+       "t": "), por el Dubai Open Breaking: Clasificatorio Argentina"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La categoría de los dos argentinos (adultos, mayores de 16) se hizo el sábado 19/12. Faltan sus resultados"
+      }
+     ]
+    }
+   ],
+   "id": "49a715b10ded",
+   "version": "bd8c83e1e9",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-20"
+  },
+  {
+   "titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
+   "deporte": "KAYAK POLO",
+   "evento": "CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
+   "fechas": null,
+   "etiqueta": "mas_info",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/p/Dg8iayPxtbt/",
+       "href": "https://www.instagram.com/p/Dg8iayPxtbt/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se jugó en el CeNADE de Ezeiza: el 18/12 fue la concentración de las selecciones y el 19 y 20/12 las competencias. Al mismo tiempo se jugó la Copa Binacional vs Brasil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan los resultados"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "f33a1c19"
+   ],
+   "id": "2cc6948af7c6",
+   "version": "a3d1ece450",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-20"
+  },
   {
    "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
    "deporte": "PÁDEL",
@@ -249,7 +372,8 @@
        "href": "https://www.espn.com.ar/otros-deportes/nota/_/id/17649585/agostina-hein-batio-records-campeonato-argentina-open-natacion"
       },
       {
-       "t": " (Récords del miércoles 16)"
+       "t": " (Récords del miércoles 16)",
+       "c": "gris"
       }
      ]
     },
@@ -261,7 +385,8 @@
        "href": "https://www.lcr.com.ar/noticias/2026/12/17/62146-natacion-federico-bottos-quebro-dos-veces-el-record-nacional-de-cadetes-en-el-argentino-open"
       },
       {
-       "t": " (Récords de Federico Bottos)"
+       "t": " (Récords de Federico Bottos)",
+       "c": "gris"
       }
      ]
     },
@@ -273,7 +398,8 @@
        "href": "https://lacapitalmdp.com/un-titulo-y-un-record-mas-para-matias-chaillou"
       },
       {
-       "t": " (Récords de Matías Chaillou)"
+       "t": " (Récords de Matías Chaillou)",
+       "c": "gris"
       }
      ]
     },
@@ -281,7 +407,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se nadó del 16 al 19 de diciembre en el Parque Olímpico de Villa Lugano. Faltan las marcas de los récords de Matías Chaillou del miércoles y del jueves, y confirmar si hubo otros récords el viernes y el sábado"
+       "t": "Se nadó del 16 al 19 de diciembre en el Parque Olímpico de Villa Lugano.",
+       "c": "gris"
       }
      ]
     },
@@ -290,7 +417,8 @@
      "partes": [
       {
        "t": "Récords del miércoles 16/12",
-       "b": true
+       "b": true,
+       "c": "gris"
       }
      ]
     },
@@ -298,7 +426,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)"
+       "t": "Agostina Hein (100m libre) 55.36: nuevo récord argentino absoluto y junior (el anterior era 55.56, de Nadia Colovini, desde 2009)",
+       "c": "gris"
       }
      ]
     },
@@ -306,7 +435,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Agostina Hein (200m combinado) 2:10.62: nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca, de mayo de 2026)"
+       "t": "Agostina Hein (200m combinado) 2:10.62: nuevo récord sudamericano y argentino absoluto (mejoró por una centésima su propia marca, de mayo de 2026)",
+       "c": "gris"
       }
      ]
     },
@@ -314,7 +444,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Federico Bottos (200m combinado) 2:06.11: nuevo récord argentino de cadetes (en las series ya lo había bajado con 2:09.27) (Creo que fue el miércoles)"
+       "t": "Federico Bottos (200m combinado) 2:06.11: nuevo récord argentino de cadetes (en las series ya lo había bajado con 2:09.27) (Creo que fue el miércoles)",
+       "c": "gris"
       }
      ]
     },
@@ -322,7 +453,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Matías Chaillou (100m libre): nuevo récord argentino juvenil y junior"
+       "t": "Matías Chaillou (100m libre): nuevo récord argentino juvenil y junior",
+       "c": "gris"
       }
      ]
     },
@@ -334,7 +466,8 @@
      "partes": [
       {
        "t": "Récords del jueves 17/12",
-       "b": true
+       "b": true,
+       "c": "gris"
       }
      ]
     },
@@ -342,7 +475,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Matías Chaillou (200m libre): nuevo récord argentino juvenil"
+       "t": "Matías Chaillou (200m libre): nuevo récord argentino juvenil",
+       "c": "gris"
       }
      ]
     },
@@ -350,7 +484,8 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Federico Bottos (200m libre) 1:54.41: nuevo récord argentino de cadetes (Creo que fue el jueves)"
+       "t": "Federico Bottos (200m libre) 1:54.41: nuevo récord argentino de cadetes (Creo que fue el jueves)",
+       "c": "gris"
       }
      ]
     },
@@ -362,6 +497,48 @@
      "partes": [
       {
        "t": "Récords del sábado 19/12",
+       "b": true,
+       "c": "gris"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Chaillou (50m libre) 22.58: nuevo récord argentino juvenil (el anterior era 22.72, de Matías Santiso, desde 2022)",
+       "c": "gris"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.lacapitalmdp.com/impresionante-chaillou-con-records-y-marcas-minimas/",
+       "href": "https://www.lacapitalmdp.com/impresionante-chaillou-con-records-y-marcas-minimas/"
+      },
+      {
+       "t": " (Marcas de Matías Chaillou)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta la marca de Federico Bottos en los 50m libre y confirmar si hubo récords el viernes"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Miércoles 16/12",
        "b": true
       }
      ]
@@ -370,13 +547,65 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Matías Chaillou (50m libre) 22.58: nuevo récord argentino juvenil (el anterior era 22.72, de Matías Santiso, desde 2022)"
+       "t": "Matías Chaillou (100m libre) 49.12: nuevo récord argentino juvenil y junior (el juvenil anterior era 49.56, también suyo, de este año, y el junior era 49.37, de Matías Santiso)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Jueves 17/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Matías Chaillou (200m libre) 1:50.12: nuevo récord argentino juvenil (el anterior era 1:51.30, también suyo)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sábado 19/12",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Thiago Pizzini Paz (400m libre) 3:52.93: nuevo récord argentino juvenil"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Federico Bottos (50m libre): nuevo récord argentino de cadetes"
       }
      ]
     }
    ],
+   "refs_panel": [
+    "442dd5e6",
+    "3448a17c"
+   ],
    "id": "422b2b4a623a",
-   "version": "6f782b21b5",
+   "version": "fd268d9474",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19"
   },
@@ -466,10 +695,30 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://horseacademy.com/es/tendencias/mundial-de-enduro-ecuestre-2026-resultados",
+       "href": "https://horseacademy.com/es/tendencias/mundial-de-enduro-ecuestre-2026-resultados"
+      },
+      {
+       "t": " (Resumen)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan las posiciones de los argentinos y del equipo: todavía no están publicadas"
+       "t": "Argentina quedó fuera del podio por equipos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Faltan las posiciones de los argentinos y del equipo"
       }
      ]
     }
@@ -478,7 +727,7 @@
     "577a6f84"
    ],
    "id": "52d33f882efe",
-   "version": "1a7511c0a3",
+   "version": "3e8f87c2dc",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19"
   },
@@ -1120,128 +1369,6 @@
    "terminado_desde": "2026-12-18"
   },
   {
-   "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS (18 al 20 de diciembre)",
-   "deporte": "BREAKING",
-   "evento": "WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
-   "fechas": "18 al 20 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://wfads.org/breaking/",
-       "href": "https://wfads.org/breaking/"
-      },
-      {
-       "t": " (Info del evento)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se hace en el Dubai World Trade Centre"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compiten Bianca Chimento ("
-      },
-      {
-       "t": "https://www.instagram.com/_violettaqueen/",
-       "href": "https://www.instagram.com/_violettaqueen/"
-      },
-      {
-       "t": ") y Supa Dee ("
-      },
-      {
-       "t": "https://www.instagram.com/supadeeism/",
-       "href": "https://www.instagram.com/supadeeism/"
-      },
-      {
-       "t": "), clasificados en el Dubai Open Breaking: Clasificatorio Argentina"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Sábado 19 de diciembre: B-Boys y B-Girls adultos (mayores de 16), la categoría de los dos argentinos",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Viernes 18: categorías de 10 a 15 años. Domingo 20: crews 5x5"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: web de la WFADS "
-      },
-      {
-       "t": "https://wfads.org/breaking/live/",
-       "href": "https://wfads.org/breaking/live/"
-      }
-     ]
-    }
-   ],
-   "id": "49a715b10ded",
-   "version": "d793bcd9c9",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA (18 al 20 de diciembre)",
-   "deporte": "KAYAK POLO",
-   "evento": "CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
-   "fechas": "18 al 20 de diciembre",
-   "etiqueta": "en_curso",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.instagram.com/p/Dg8iayPxtbt/",
-       "href": "https://www.instagram.com/p/Dg8iayPxtbt/"
-      },
-      {
-       "t": " (Info)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se juega en el CeNADE de Ezeiza. El 18 es la concentración de las selecciones y el 19 y 20 son las competencias. Al mismo tiempo se juega la Copa Binacional vs Brasil"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "f33a1c19"
-   ],
-   "id": "2cc6948af7c6",
-   "version": "e2ceed1c6f",
-   "publicado_en_doc": false
-  },
-  {
    "titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES (21 de diciembre)",
    "deporte": "",
    "evento": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES",
@@ -1752,6 +1879,40 @@
    ],
    "id": "dd6443c4055f",
    "version": "c565addf86",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - JUEGOS MUNDIALES UNIVERSITARIOS DE INVIERNO EN CHANGCHUN, CHINA (15 al 25 de enero de 2027)",
+   "deporte": "PATINAJE ARTÍSTICO SOBRE HIELO",
+   "evento": "JUEGOS MUNDIALES UNIVERSITARIOS DE INVIERNO EN CHANGCHUN, CHINA",
+   "fechas": "15 al 25 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://changchun2027.fisu.net/",
+       "href": "https://changchun2027.fisu.net/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es el próximo objetivo de Michelle Di Cicco (@diciccomichelle)"
+      }
+     ]
+    }
+   ],
+   "id": "961f1e2067dc",
+   "version": "7ef001780f",
    "publicado_en_doc": false
   },
   {
