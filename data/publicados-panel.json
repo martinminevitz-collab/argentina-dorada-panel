@@ -2,6 +2,131 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Rebeca Landa, convocada a preselección de flag football",
+   "evento_id": "n:81f6713f8ddd",
+   "marcado_en": "2026-12-21T14:23:31.496+00:00"
+  },
+  {
+   "titulo": "Natación: Federico Bottos quebró dos veces el récord nacional de Cadetes en el Argentino Open",
+   "evento_id": "n:df20c4e5324a",
+   "marcado_en": "2026-12-21T14:23:07.501+00:00"
+  },
+  {
+   "titulo": "VIDEO | El Autoritarismo Avanza: Argentina cayó 58 puestos en el ranking mundial de libertad de prensa con Milei",
+   "evento_id": "n:b434427ff50e",
+   "marcado_en": "2026-12-21T14:23:01.987+00:00"
+  },
+  {
+   "titulo": "Lucía Tagliaferro conquistó cinco medallas de oro y batió un recórd argentino",
+   "evento_id": "n:689b3a7582b4",
+   "marcado_en": "2026-12-21T14:22:55.749+00:00"
+  },
+  {
+   "titulo": "Helena Arbeleche subcampeona argentina en 200 metros pecho con récord personal - La Opinión",
+   "evento_id": "n:a3fd6716f671",
+   "marcado_en": "2026-12-21T14:22:54.499+00:00"
+  },
+  {
+   "titulo": "🌊🇦🇷 ¡RÉCORD NACIONAL Y PRIMER TÍTULO P",
+   "evento_id": "n:2569ba233607",
+   "marcado_en": "2026-12-21T14:22:53.209+00:00"
+  },
+  {
+   "titulo": "⚡🇦🇷 ¡DOBLE RÉCORD EN UN MISMO DÍA PARA",
+   "evento_id": "n:503f73dcfb92",
+   "marcado_en": "2026-12-21T14:22:51.866+00:00"
+  },
+  {
+   "titulo": "🌊🇦🇷 ¡RÉCORD NACIONAL PARA YACARÉ! 🏆",
+   "evento_id": "n:97c76ddb2e29",
+   "marcado_en": "2026-12-21T14:22:49.875+00:00"
+  },
+  {
+   "titulo": "Colapinto vuelve a la Argentina y será uno de los invitados a la despedida de Carlos Tevez en La Bombonera",
+   "evento_id": "n:a9cfb449a31a",
+   "marcado_en": "2026-12-21T14:22:47.163+00:00"
+  },
+  {
+   "titulo": "Gustavo FernÃ¡ndez, ganador del Premio Paradeportes de Oro 2026",
+   "evento_id": "n:21ba3c0e45bb",
+   "marcado_en": "2026-12-21T14:22:37.504+00:00"
+  },
+  {
+   "titulo": "Agostina Hein brilló en Soldati: dos títulos y un récord argentino",
+   "evento_id": "n:60f4bd2dd0c0",
+   "marcado_en": "2026-12-21T14:22:35.459+00:00"
+  },
+  {
+   "titulo": "Agostina Hein ganó dos oros y rompió un récord argentino que tenía 17 años",
+   "evento_id": "n:5d7053f43a14",
+   "marcado_en": "2026-12-21T14:22:35.27+00:00"
+  },
+  {
+   "titulo": "Marcos Moneta, de Los Pumas 7s, corrió los 100 metros en 10,25: a cuánto quedó del récord",
+   "evento_id": "n:e13c8f2d3326",
+   "marcado_en": "2026-12-21T14:22:32.703+00:00"
+  },
+  {
+   "titulo": "Premios Losauro: lo más destacado del año en el boxeo argentino",
+   "evento_id": "n:66da3db27aa5",
+   "marcado_en": "2026-12-21T14:22:28.784+00:00"
+  },
+  {
+   "titulo": "Constanza y Consuelo Martínez, nuevamente convocadas a la Selección Argentina de Kayak Polo",
+   "evento_id": "n:d9fbbc11732f",
+   "marcado_en": "2026-12-21T14:22:24.925+00:00"
+  },
+  {
+   "titulo": "Vernice es el Mejor Deportista del Año para el Comité Olímpico Argentino",
+   "evento_id": "n:29fbe3baf073",
+   "marcado_en": "2026-12-21T14:22:21.776+00:00"
+  },
+  {
+   "titulo": "⚡🇦🇷 ¡FEDE BOTTOS NO PARA DE BATIR RÉCORD",
+   "evento_id": "n:7eaa381463bd",
+   "marcado_en": "2026-12-21T14:22:19.413+00:00"
+  },
+  {
+   "titulo": "La nadadora argentina que ganó todos los oros y recibió una distinción olímpica",
+   "evento_id": "n:727d61bd3788",
+   "marcado_en": "2026-12-21T14:22:16.592+00:00"
+  },
+  {
+   "titulo": "Un carlospacense premiado como el mejor en Vela por el Comité Olímpico Argentino",
+   "evento_id": "n:342b6352cdad",
+   "marcado_en": "2026-12-21T14:22:11.428+00:00"
+  },
+  {
+   "titulo": "Aldana Gómez y Matías Etchevers premiados por el Comité Olímpico Argentino",
+   "evento_id": "n:ad2e121c0445",
+   "marcado_en": "2026-12-21T14:22:11.234+00:00"
+  },
+  {
+   "titulo": "La distinción de Lucha Aymar en Las Leonas que igualó Matías Rey con Los Leones",
+   "evento_id": "n:cdf41ec0de09",
+   "marcado_en": "2026-12-21T14:22:07.591+00:00"
+  },
+  {
+   "titulo": "Córdoba cerró el Campeonato Argentino con medallas de oro, un nuevo récord y una despedida especial",
+   "evento_id": "n:1481ba7d8bac",
+   "marcado_en": "2026-12-21T14:21:21.711+00:00"
+  },
+  {
+   "titulo": "Cuatro deportistas de Mar del Plata y dos de Miramar fueron distinguidos en la Gala del Deporte Olímpico Argentino - QZ",
+   "evento_id": "n:ebfcd2a80af7",
+   "marcado_en": "2026-12-21T14:21:16.389+00:00"
+  },
+  {
+   "titulo": "Dos paranaenses fueron distinguidos por el Comité Olímpico Argentino",
+   "evento_id": "n:5ce41427965f",
+   "marcado_en": "2026-12-21T14:21:16.205+00:00"
+  },
+  {
+   "titulo": "Benjamín Gader fue distinguido en la gala de los 70 años del patín argentino",
+   "evento_id": "n:4c3951ec4ba7",
+   "marcado_en": "2026-12-21T14:21:13.535+00:00"
+  },
+  {
    "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
    "evento_id": "187ed38eae67",
    "marcado_en": "2026-12-21T13:38:23.582+00:00"
