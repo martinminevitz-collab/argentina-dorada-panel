@@ -621,8 +621,11 @@
       }
       const tiene = (m) => [].concat(m.meta?.ad_atleta || []).map(Number);
       const hallazgos = todas.filter((m) => !tiene(m).includes(atl.id) && String(m.meta?.ad_deportistas_txt || "").split(",").some((p) => {
-        const w = new Set(sinT(p.replace(/\(.*?\)/g, "")).split(" "));
-        return palabras.every((x) => w.has(x));
+        const w = sinT(p.replace(/\(.*?\)/g, "")).replace(/[^a-z0-9ñ ]/g, " ").split(" ").filter((x) => x.length > 1);
+        const ws = new Set(w);
+        if (palabras.every((x) => ws.has(x))) return true;
+        // nombres más cortos o más largos: "Rodrigo Romero" = perfil "Rodrigo Nahuel Romero" (primer nombre y último apellido)
+        return w.length >= 2 && ws.has(palabras[0]) && ws.has(palabras.at(-1)) && w.every((x) => palabras.includes(x) || w.length > palabras.length);
       }));
       if (!hallazgos.length) {
         if (!avisar) { caja.remove(); return; }
