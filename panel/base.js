@@ -42,6 +42,8 @@
       if (error) throw error;
     },
     async programar(fila) { const { error } = await cliente.from("programados").insert(fila); if (error) throw error; },
+    // "Publicar ahora": despierta al bot Publicador al toque (función publicar_ya en Supabase). Devuelve false si falta el SQL.
+    async publicarYa() { const { error } = await cliente.rpc("publicar_ya"); if (error) { console.warn(error); return false; } return true; },
     async programados() {
       const { data, error } = await cliente.from("programados").select("*").order("cuando", { ascending: false }).limit(80);
       if (error) throw error; return data;

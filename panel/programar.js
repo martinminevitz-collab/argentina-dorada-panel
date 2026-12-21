@@ -50,7 +50,7 @@
         <span class="prog-sugeridos"></span></label>
       <label class="prog-fb"><input type="checkbox" name="facebook" checked> También en la página de Facebook (Threads se repite solo desde Instagram)</label>
       <p class="prog-msj" role="status"></p>
-      <div class="g-acciones"><button value="cancelar" formnovalidate>Cancelar</button><button class="principal" value="ok">Programar</button></div>
+      <div class="g-acciones"><button value="cancelar" formnovalidate>Cancelar</button><button value="ya" formnovalidate>Publicar ahora</button><button class="principal" value="ok">Programar</button></div>
     </form>`;
     document.body.append(dlg);
     const f = dlg.querySelector("form"), msj = dlg.querySelector(".prog-msj");
@@ -74,13 +74,15 @@
     const cerrar = () => { urls.forEach(URL.revokeObjectURL); dlg.remove(); };
     dlg.addEventListener("close", cerrar);
     f.addEventListener("submit", async (ev) => {
-      if (ev.submitter?.value !== "ok") return;
+      const ya = ev.submitter?.value === "ya";
+      if (ev.submitter?.value !== "ok" && !ya) return;
       ev.preventDefault();
-      const tipo = f.tipo.value, cuando = new Date(f.cuando.value);
+      if (ya && !confirm(`¿Publicar ahora en Instagram${f.tipo.value !== "historia" && f.facebook.checked ? " y Facebook" : ""}? Sale en 1 o 2 minutos.`)) return;
+      const tipo = f.tipo.value, cuando = ya ? new Date() : new Date(f.cuando.value);
       const videos = archivos.filter((a) => a.type.startsWith("video"));
       if (tipo === "reel" && (archivos.length !== 1 || !videos.length)) return (msj.textContent = "El reel tiene que ser un solo video (armalo con 🎬 Video animado).");
       if (tipo === "feed" && archivos.length > 10) return (msj.textContent = "Instagram deja hasta 10 páginas por carrusel.");
-      if (cuando - Date.now() < 2 * 60e3) return (msj.textContent = "Elegí una hora de acá a por lo menos unos minutos.");
+      if (!ya && cuando - Date.now() < 2 * 60e3) return (msj.textContent = "Elegí una hora de acá a por lo menos unos minutos.");
       const boton = ev.submitter; boton.disabled = true;
       const id = crypto.randomUUID(), subidos = [];
       try {
@@ -94,8 +96,14 @@
         }
         const colaboradores = tipo === "historia" ? [] : f.colab.value.split(/[\s,]+/).map((c) => c.replace(/^@/, "")).filter(Boolean).slice(0, 3);
         await Base.programar({ id, tipo, archivos: subidos, ...(colaboradores.length ? { colaboradores } : {}), texto: tipo === "historia" ? "" : f.texto.value.trim(), cuando: cuando.toISOString(), facebook: tipo !== "historia" && f.facebook.checked });
-        msj.textContent = "¡Listo! Queda en la pestaña 📅 Programados.";
-        setTimeout(() => dlg.close(), 1200);
+        if (ya) {
+          const alToque = await Base.publicarYa();
+          msj.textContent = alToque ? "Saliendo: en 1 o 2 minutos está publicado. Lo ves en la pestaña Programados." : "Guardado para ya. Sale en la próxima pasada del bot (máximo 15 minutos).";
+          setTimeout(() => dlg.close(), 2500);
+        } else {
+          msj.textContent = "¡Listo! Queda en la pestaña 📅 Programados.";
+          setTimeout(() => dlg.close(), 1200);
+        }
       } catch (e) {
         console.error(e);
         await Base.borrarArchivosProgramado({ archivos: subidos }).catch(() => {});
@@ -152,7 +160,7 @@
       accion("Cancelar", async () => { if (!confirm("¿Cancelar esta publicación?")) return; await Base.cambiarProgramado(f.id, { estado: "cancelado" }); await Base.borrarProgramado(f); });
     }
     if (f.estado === "error") {
-      accion("Reintentar ahora", () => Base.cambiarProgramado(f.id, { estado: "programado", cuando: new Date().toISOString(), resultado: null }), "principal");
+      accion("Reintentar ahora", async () => { await Base.cambiarProgramado(f.id, { estado: "programado", cuando: new Date().toISOString(), resultado: null }); Base.publicarYa(); }, "principal");
       accion("Borrar", () => Base.borrarProgramado(f));
     }
     if (f.estado === "publicado") {
