@@ -129,7 +129,7 @@ async function cargar() {
   }
   // la 1ª vez espera a la base (publicados, a mano, datos agregados; máx. 3 s): si no, se veía 1 segundo lo viejo de los archivos y "saltaba"
   if (!estado.listo) { await Promise.race([baseLista, new Promise((r) => setTimeout(r, 3000))]); estado.listo = true; }
-  mostrarEstado(); llenarDeportes(); dibujar();
+  mostrarEstado(); llenarDeportes(); dibujar(); irAlEvento();
 }
 
 function haceCuanto(iso) {
@@ -803,7 +803,7 @@ function dibujar() {
 }
 
 function tarjetaEvento(e, tpl) {
-  const t = tpl.content.firstElementChild.cloneNode(true);
+  const t = tpl.content.firstElementChild.cloneNode(true); t.dataset.evento = e.id;
   const dep = t.querySelector(".deporte");
   dep.textContent = e.deporte; dep.hidden = !e.deporte;
   const et = t.querySelector(".etiqueta");
@@ -2226,6 +2226,18 @@ pintarBotonTema();
 // al volver a la pestaña se actualizan los datos, pero sin redibujar si estás escribiendo una nota o armando una gráfica (se perdía lo abierto)
 document.addEventListener("visibilitychange", () => { if (!document.hidden) enFondo(cargar); });
 function enFondo(fn) { estado.fondo = true; try { const r = fn(); if (r?.finally) r.finally(() => (estado.fondo = false)); else estado.fondo = false; } catch (e) { estado.fondo = false; throw e; } }
+
+// links que abren una pestaña o un evento (los usa el widget de Android): #ver=marcas · #ver=resultados:<id>
+function abrirDesdeLink() {
+  const m = location.hash.match(/^#ver=(resultados|agenda|marcas)(?::([\w-]+))?$/); if (!m) return;
+  history.replaceState(null, "", location.pathname + location.search);
+  estado.tab = m[1]; estado.eligioTab = true; if (m[2]) estado.abiertos.add(m[2]);
+  estado.irA = m[2] || null;
+  if (estado.listo) { llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); irAlEvento(); }
+}
+function irAlEvento() { if (!estado.irA) return; const id = estado.irA; estado.irA = null;
+  document.querySelector(`#lista [data-evento="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "center" }); }
+window.addEventListener("hashchange", abrirDesdeLink); abrirDesdeLink();
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {});
