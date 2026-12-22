@@ -2,31 +2,31 @@
  "_nota": "Resultados vistos en el Doc en los últimos 5 días (incluye los ya publicados que el agente sacó).",
  "eventos": {
   "051702656cd1": {
-   "titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES (21 de diciembre)",
+   "titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES",
    "deporte": "",
    "evento": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES",
-   "fechas": "21 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
-     "tipo": "texto",
+     "tipo": "link",
      "partes": [
       {
-       "t": "La ceremonia arrancó a las 21hs y sigue en curso"
+       "t": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
+       "href": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/"
+      },
+      {
+       "t": " (Todos los ganadores)"
       }
      ]
     },
     {
-     "tipo": "link",
+     "tipo": "texto",
      "partes": [
       {
-       "t": "https://www.directvsports.com/futbol/se-entregan-los-premios-olimpia-2026-conoce-todos-los-ganadores-20261221-0042.html",
-       "href": "https://www.directvsports.com/futbol/se-entregan-los-premios-olimpia-2026-conoce-todos-los-ganadores-20261221-0042.html"
-      },
-      {
-       "t": " (Ganadores en vivo)"
+       "t": "Se entregaron el lunes 21/12 en Tango Porteño: fue la 73ª edición de los premios del Círculo de Periodistas Deportivos"
       }
      ]
     },
@@ -34,7 +34,7 @@
      "tipo": "sub",
      "partes": [
       {
-       "t": "Primeros Olimpia de Plata confirmados",
+       "t": "Olimpia de Oro: Leandro Paredes",
        "b": true
       }
      ]
@@ -43,7 +43,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Béisbol: Agustín Tissera (Creo)"
+       "t": "Olimpia de Brillantes: Juan Román Riquelme"
       }
      ]
     },
@@ -51,7 +51,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Boxeo: Nicolás Peralta (Creo)"
+       "t": "Olimpia Infinito: Juan Manuel Fangio"
       }
      ]
     },
@@ -59,7 +59,19 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Canotaje: Agustín Vernice (Creo)"
+       "t": "Menciones especiales: Lionel Scaloni y su cuerpo técnico, Claudio Tapia y Las Murciélagas. Hubo homenajes a los campeones de la Copa Davis 2016, a los campeones mundiales juveniles de 2001, a los campeones del mundo de México 1986 y a los medallistas de oro de Río 2016 (Paula Pareto, Santiago Lange, Cecilia Carranza y Los Leones)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Olimpia de Plata",
+       "b": true
       }
      ]
     },
@@ -67,7 +79,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Esquí Náutico: Eugenia De Armas (Creo)"
+       "t": "Artes Marciales Mixtas: Kevin Vallejos"
       }
      ]
     },
@@ -75,7 +87,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Esports (equipo): 9Z Globant (Creo)"
+       "t": "Atletismo: Micaela Levaggi"
       }
      ]
     },
@@ -83,7 +95,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Esports (jugador): Luchov (Counter-Strike 2) (Creo)"
+       "t": "Automovilismo: Franco Colapinto"
       }
      ]
     },
@@ -91,7 +103,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Futsal: Facundo Fontanella (Creo)"
+       "t": "Básquet: Leandro Bolmaro"
       }
      ]
     },
@@ -99,7 +111,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Gimnasia: Julieta Lucas (Creo)"
+       "t": "Béisbol: Agustín Tissera"
       }
      ]
     },
@@ -107,7 +119,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Hockey sobre Césped: Sofía Cairó (Creo)"
+       "t": "Billar: Gustavo Torregiani"
       }
      ]
     },
@@ -115,7 +127,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Judo: Joaquín Tovagliari (Creo)"
+       "t": "Bochas: Renzo Farías"
       }
      ]
     },
@@ -123,7 +135,303 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Falta el resto de los ganadores y el Olimpia de Oro"
+       "t": "Boxeo: Nicolás Peralta"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Canotaje: Agustín Vernice"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cestoball: Juliana Zolezzi"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ciclismo: Julieta Benedetti"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Deportes de Invierno: Enrique Plantey"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equitación: José María Larocca (h)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esgrima: Jesús Lugones Ruggeri"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esquí Náutico: Eugenia De Armas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esports (equipo): 9Z Globant"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esports (jugador): Luciano Herrera (Luchov)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fútbol: Lionel Messi y Leandro Paredes (compartido)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Futsal: Facundo Fontanella"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gimnasia: Julieta Lucas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Golf: Mateo Pulcini"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Handball: Diego Simonet"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hockey sobre Césped: Sofía Cairó"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Judo: Joaquín Tovagliari"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Karate: Kevin Molina Santillán (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucha: Agustín Destribats"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Motociclismo: Luciano Benavides"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natación: Agostina Hein"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pádel: Delfina Brea"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Patín: Facundo Nieva Biza"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pato: Martín Lemme"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pelota: Lucía Lumini"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Polo: Camilo Castagnola"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Racquetball: María José Vargas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Remo: Santino Menín"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Rugby: Mateo Carreras"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Softbol: Violeta Figueroa"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Surf: Juliette Duhaime"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Taekwondo: José Luis Acuña"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tenis: Gustavo Fernández"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tenis de Mesa: Horacio Cifuentes"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tiro: Julián Gutiérrez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Turf: William Pereyra"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Vóleibol: Agustín Loser"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Yachting: Julián Somodi"
       }
      ]
     },
@@ -466,18 +774,6 @@
        "t": "Yachting: Julián Somodi, Catalina Turienzo y Lucía Falasca"
       }
      ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Transmisión: TyC Sports "
-      },
-      {
-       "t": "https://www.mejorinformado.com/deportes/entrega-premios-olimpia-2026-confirmaron-fecha-sede_1795556577",
-       "href": "https://www.mejorinformado.com/deportes/entrega-premios-olimpia-2026-confirmaron-fecha-sede_1795556577"
-      }
-     ]
     }
    ],
    "refs_panel": [
@@ -486,8 +782,9 @@
     "1aecf6e2"
    ],
    "id": "051702656cd1",
-   "version": "e6ed59bacb",
+   "version": "3d617e088f",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-22",
    "visto": "2026-12-22"
   },
   "066c3036061d": {
@@ -1225,7 +1522,7 @@
    "deporte": "KAYAK POLO",
    "evento": "CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1270,19 +1567,65 @@
      ]
     },
     {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Copa Binacional vs Brasil",
+       "b": true
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan los resultados"
+       "t": "Argentina empató 3-3 con Brasil en tiempo regular y perdió 4-3 con gol de oro"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Campeonato Argentino",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "APACA se consagró "
+      },
+      {
+       "t": "CAMPEÓN",
+       "b": true
+      },
+      {
+       "t": " en masculino y CRNBE Azul en femenino"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hay fotos en el chat de IG con @kayakpoloarg"
       }
      ]
     }
    ],
    "refs_panel": [
-    "f33a1c19"
+    "f33a1c19",
+    "acf183e6",
+    "e1bcd968"
    ],
    "id": "2cc6948af7c6",
-   "version": "b0af108f1b",
+   "version": "ef8cdc2065",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-20",
    "visto": "2026-12-22"
@@ -1715,7 +2058,7 @@
    "deporte": "BREAKING",
    "evento": "WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1777,13 +2120,33 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "La categoría de los dos argentinos (adultos, mayores de 16) se hizo el sábado 19/12. Faltan sus resultados"
+       "t": "La categoría de los dos argentinos (adultos, mayores de 16) se hizo el sábado 19/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Supa Dee quedó eliminado en la etapa de clasificación: fue 74° entre 133 competidores"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bianca Chimento (Violetta) no pudo meterse en 8vos y terminó 29ª entre 42 competidoras"
       }
      ]
     }
    ],
+   "refs_panel": [
+    "1f67ad31",
+    "19b7b57f"
+   ],
    "id": "49a715b10ded",
-   "version": "bd8c83e1e9",
+   "version": "16d31a3978",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-20",
    "visto": "2026-12-22"

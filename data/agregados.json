@@ -776,38 +776,6 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-16T16:54:08.335972+00:00"
-  },
-  {
-   "ref": "acf183e6",
-   "evento_id": "2cc6948af7c6",
-   "evento_titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
-   "tipo": "dato",
-   "texto": "El partido vs Brasil terminó 3-3 en tiempo regular y ganó Brasil con gol de oro (4-3 fue el resultado final)\nEn las competencias nacionales APACA se consagró **CAMPEÓN** en el masculino y CRNBE AZUL en el femenino\n\nHay fotos en el chat de IG con @kayakpoloarg",
-   "creado_en": "2026-12-22T03:18:13.732508+00:00"
-  },
-  {
-   "ref": "e1bcd968",
-   "evento_id": "2cc6948af7c6",
-   "evento_titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
-   "tipo": "correccion",
-   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
-   "creado_en": "2026-12-22T03:18:18.549442+00:00"
-  },
-  {
-   "ref": "1f67ad31",
-   "evento_id": "49a715b10ded",
-   "evento_titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
-   "tipo": "dato",
-   "texto": "Supa Dee quedó eliminado en la etapa de clasificación quedando en el puesto 74 de 133 competidores\nVioletta no pudo meterse en 8vos y finalizó 29ª de 42 competidoras",
-   "creado_en": "2026-12-22T03:20:45.12382+00:00"
-  },
-  {
-   "ref": "19b7b57f",
-   "evento_id": "49a715b10ded",
-   "evento_titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
-   "tipo": "correccion",
-   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
-   "creado_en": "2026-12-22T03:20:47.364006+00:00"
   }
  ],
  "noticias": [
