@@ -986,6 +986,8 @@
       cab.setAttribute("aria-expanded", String(abierta));
       det.hidden = !abierta;
     };
+    const abrirYa = it.id && est.abrirId === it.id;
+    if (abrirYa) { est.abrirId = null; abrioBorrador = true; setTimeout(() => { if (det.hidden) cab.click(); art.scrollIntoView({ block: "start" }); }, 50); }
     const bor = borradores()[claveBorr(it)];
     if (bor) {
       $(".chips", art).insertAdjacentHTML("afterbegin", `<span class="chip w-sin-guardar">Sin guardar</span>`);
@@ -1298,6 +1300,7 @@
       ${it.status === "publish" ? `<button name="accion" value="draft">Volver a borrador</button>` : `<button name="accion" value="publish" class="principal">Guardar y publicar</button>`}`;
     form.append(pie, Object.assign(document.createElement("p"), { className: "ayuda w-msj", role: "status" }));
 
+    if (it.id && s.categoria) setTimeout(() => cajaClaude(it, form), 0);
     const msj = $(".w-msj", form);
     const bMed = $(".w-buscar-med", form);
     if (bMed) bMed.onclick = () => { $(".w-med-caja", form)?.remove(); sugerirMedallas(it, lista, true, pie); };
@@ -1508,8 +1511,68 @@
     return { seccion, id: datos.id, atletas: atletas.length, deporte: Boolean(deporte) };
   }
 
+  // ---------- resultado → nota (v155) ----------
+  // Al tocar "Convertir en nota" queda un borrador en Web → Notas. Si Claude ya la escribió (data/notas-web.json) sale esa;
+  // si no, sale una versión simple armada con los renglones del Doc y se le pide a Claude ([NOTA] en la base; escribe 11:37 y 23:37).
+  const LIMPIOS = new Set(["P", "H2", "UL", "LI", "STRONG", "B", "EM", "I", "BLOCKQUOTE", "BR"]);
+  function limpiarHTML(html) { // solo texto con formato: nada de scripts, estilos ni atributos
+    const d = new DOMParser().parseFromString(String(html || ""), "text/html").body;
+    const pasar = (n) => [...n.childNodes].map((x) => x.nodeType === 3 ? esc(x.data) : x.nodeType !== 1 || /^(SCRIPT|STYLE)$/.test(x.tagName) ? ""
+      : !LIMPIOS.has(x.tagName) ? pasar(x) : x.tagName === "BR" ? "<br>" : `<${x.tagName.toLowerCase()}>${pasar(x)}</${x.tagName.toLowerCase()}>`).join("");
+    return pasar(d);
+  }
+  const notasClaude = async () => { try { return (await (await fetch(DATA + "notas-web.json?t=" + Date.now(), { cache: "no-store" })).json()).notas || []; } catch { return []; } };
+  function notaRapida(e, titulo) {
+    const bl = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub")
+      .map((b) => ({ sub: b.tipo === "sub", t: (b.partes || []).filter((x) => !x.href).map((x) => x.t).join("").replace(/\(\s*\)/g, "").replace(/\s+/g, " ").trim() })).filter((b) => b.t && !/^(ref panel|transmisi[oó]n)/i.test(b.t));
+    const out = []; let lista = [];
+    const cerrar = () => { if (lista.length > 2) out.push(`<ul>${lista.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>`); else lista.forEach((t) => out.push(`<p>${esc(t)}</p>`)); lista = []; };
+    for (const b of bl) { if (!b.sub && b.t.length < 90 && /^[^.:]{2,40}: \S/.test(b.t)) { lista.push(b.t); continue; } cerrar(); out.push(b.sub ? `<h2>${esc(b.t)}</h2>` : `<p>${esc(/[.!?]$/.test(b.t) ? b.t : b.t + ".")}</p>`); }
+    cerrar();
+    return { titulo, bajada: bl.find((b) => !b.sub && b.t.length > 40)?.t.slice(0, 220) || "", cuerpo: out.join("") };
+  }
+  async function notaDesdeDoc(e, { titulo, postAnterior } = {}) {
+    if (!conexion()) throw new Error("Primero conectá tu usuario en el menú Web.");
+    await apoyo();
+    if (postAnterior) { // ya se convirtió: se abre la misma, no se crea otra
+      const ya = await api(`posts/${postAnterior}?context=edit&_fields=id,status`).then((r) => r.datos).catch(() => null);
+      if (ya && ya.status !== "trash") return { id: ya.id, status: ya.status, repetida: true };
+    }
+    const cat = est.cat.notas?.id; if (!cat) throw new Error("no encontré la sección Notas en la web");
+    const deClaude = (await notasClaude()).find((n) => n.evento_id === e.id);
+    const n = deClaude || notaRapida(e, titulo || e.evento || e.titulo);
+    const cuerpo = limpiarHTML(n.cuerpo), deporte = await deporteWeb(e.deporte);
+    const txt = " " + norm(new DOMParser().parseFromString([n.titulo, n.bajada, cuerpo.replace(/</g, " <")].join(" "), "text/html").body.textContent).replace(/[^\p{L}\d]+/gu, " ") + " ";
+    const atletas = (await todosLosAtletas()).filter((a) => { const x = norm(a.title.raw).replace(/[^\p{L}\d]+/gu, " ").trim(); return x.includes(" ") && txt.includes(` ${x} `); }).map((a) => a.id);
+    const { datos } = await api("posts?context=edit", { metodo: "POST", cuerpo: { title: n.titulo, excerpt: n.bajada, content: cuerpo, status: "draft", categories: [cat], deportes: deporte ? [deporte.id] : [], meta: { ad_atleta: atletas } } });
+    return { id: datos.id, status: "draft", atletas: atletas.length, claude: Boolean(deClaude) };
+  }
+  function abrirNota(id, status = "draft") { irA("notas"); est.estado = status === "publish" ? "publish" : "draft"; est.abrirId = id; }
+  // dentro del borrador: ofrece la versión de Claude y muestra lo que hay que revisar antes de publicar
+  async function cajaClaude(it, form) {
+    const pedido = (window.pedidosNota?.() || []).find((p) => p.post === it.id);
+    const n = (await notasClaude()).find((x) => x.post === it.id || (pedido && x.evento_id === pedido.evento_id));
+    if (!form.isConnected || (!n && !pedido)) return;
+    const c = document.createElement("div"); c.className = "w-recuperado w-claude";
+    if (!n) { if (it.status === "publish") return; c.textContent = "Claude está por escribir una versión mejor de esta nota: aparece acá después de las 11:37 o de las 23:37."; form.prepend(c); return; }
+    const plano = (h) => norm(new DOMParser().parseFromString(h || "", "text/html").body.textContent);
+    const igual = norm(it.title?.raw) === norm(n.titulo) || plano(it.content?.raw).includes(plano(n.cuerpo).slice(0, 80)); // ya es la de Claude
+    if (igual && !n.revisar?.length) return;
+    if (it.status === "publish") return;
+    c.innerHTML = `<div><b>${igual ? "Antes de publicar, revisá" : "Claude ya escribió esta nota"}</b>${n.revisar?.length ? `<ul>${n.revisar.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}</div>${igual ? "" : `<button type="button">Usar esta versión</button>`}`;
+    const b = c.querySelector("button");
+    if (b) b.onclick = () => {
+      if (form.dataset.tocado && !confirm("Reemplaza el título, la bajada y el texto que tenés ahora. ¿Seguimos?")) return;
+      form.elements.titulo.value = n.titulo; form.elements.bajada.value = n.bajada || "";
+      form.querySelector(".w-editor").innerHTML = limpiarHTML(n.cuerpo);
+      form.dispatchEvent(new Event("input", { bubbles: true }));
+      b.remove(); c.querySelector("b").textContent = "Lista: agregale la foto, revisá y guardá";
+    };
+    form.prepend(c);
+  }
+
   // Al volver de un "A la web": mostrar los borradores de esa sección.
   function irABorradores(seccion) { irA(seccion); est.estado = "draft"; }
 
-  window.Web = { dibujar, irA, irABorradores, desdeDoc, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
+  window.Web = { dibujar, irA, irABorradores, desdeDoc, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
 })();

@@ -283,7 +283,7 @@ function combinar() {
   const todos = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => !refs.has(refDe(a)));
   // marcas especiales (se guardan como "correccion" con [ELIMINAR] / [PUBLICABLE] adelante: no hace falta tocar la base)
   const esMarca = (a, m) => a.tipo === m.toLowerCase() || String(a.texto || "").startsWith(`[${m}]`);
-  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTICIA") && !esMarca(a, "NOTICIA-EDIT") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
+  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTA") && !esMarca(a, "NOTICIA") && !esMarca(a, "NOTICIA-EDIT") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
   // noticias cargadas a mano en la pestaña 📰 Noticias (se guardan como dato con [NOTICIA] adelante)
   estado.noticiasMano = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => esMarca(a, "NOTICIA")).map((a) => {
     let d = {}; try { d = JSON.parse(String(a.texto).replace(/^\[NOTICIA\]\s*/, "")); } catch {}
@@ -802,6 +802,13 @@ function dibujar() {
   for (const e of eventos) lista.append(tarjetaEvento(e, tpl));
 }
 
+// notas pedidas con "Convertir en nota": [NOTA] {evento_id, post} en la base
+function pedidosNota() {
+  return (estado.agregadosBase ?? []).filter((a) => String(a.texto || "").startsWith("[NOTA]"))
+    .map((a) => { try { return JSON.parse(String(a.texto).slice(6)); } catch { return null; } }).filter((p) => p?.evento_id && p.post);
+}
+window.pedidosNota = pedidosNota;
+
 function tarjetaEvento(e, tpl) {
   const t = tpl.content.firstElementChild.cloneNode(true); t.dataset.evento = e.id;
   const dep = t.querySelector(".deporte");
@@ -843,6 +850,23 @@ function tarjetaEvento(e, tpl) {
       } catch (err) { avisar("No se pudo pasar: " + err.message); w.disabled = false; w.textContent = "🌐 A la web"; }
     });
     t.querySelector(".pie").insertBefore(w, t.querySelector(".pie .publicado") || null);
+  }
+  if (window.Web?.conectado() && e.seccion === "resultados" && (e.archivado || e.etiqueta === "publicable" || e.pasadoAPublicable)) {
+    const previo = pedidosNota().find((p) => p.evento_id === e.id);
+    const n = boton(previo ? "Ver la nota" : "Convertir en nota", async () => {
+      const txt = n.textContent; n.disabled = true; n.textContent = "Escribiendo…";
+      try {
+        const r = await Web.notaDesdeDoc({ ...e, bloques: sinPrevias(e) }, { titulo: tituloLindo(e.evento || e.titulo), postAnterior: previo?.post });
+        if (!r.repetida) {
+          // el pedido a Claude: si no se puede guardar, la nota igual quedó creada
+          try { await Base.agregarDato({ evento_id: "nota:" + e.id, evento_titulo: e.titulo.slice(0, 200), tipo: "dato", texto: "[NOTA] " + JSON.stringify({ evento_id: e.id, post: r.id }) }); }
+          catch (err) { console.warn("pedido de nota", err); if (!r.claude) avisar("La nota quedó creada, pero no se pudo pedir la versión de Claude."); }
+          avisar(r.claude ? "Nota escrita: agregale las fotos y revisala." : "Borrador listo. La versión de Claude aparece después de las 11:37 o de las 23:37.");
+        }
+        Web.abrirNota(r.id, r.status); estado.tab = "web"; dibujar(); window.scrollTo({ top: 0 });
+      } catch (err) { avisar("No se pudo crear la nota: " + err.message); n.disabled = false; n.textContent = txt; }
+    });
+    t.querySelector(".pie").insertBefore(n, t.querySelector(".pie .publicado") || null);
   }
   if (!e.manual && !e.archivado && !e.id.startsWith("ba:")) botonEliminar(e, t);
   if (!e.archivado && e.etiqueta !== "agenda") selectorEstado(e, t);

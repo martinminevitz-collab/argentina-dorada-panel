@@ -1415,3 +1415,7 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-records img.g-ad-logo.g-s-head { top: 36px; width: 110px; height: 110px; }
 .g-records .g-ag-cab { top: 170px; } .g-records .g-ag-zona { top: 420px; bottom: 60px; }
 .g-s-records .g-ag-cab { top: 390px; } .g-s-records .g-ag-zona { top: 650px; bottom: 300px; } .g-s-records .g-rc-titulo { font-size: 110px; }
+
+/* v155: aviso de la versión de Claude dentro del borrador de una nota */
+.w-claude { justify-content: space-between; }
+.w-claude ul { margin: 4px 0 0; padding-left: 18px; color: var(--texto); }

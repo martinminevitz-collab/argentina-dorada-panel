@@ -77,7 +77,7 @@ def agregados(refs):
     except Exception as e:
         print(f"⚠️  No se pudieron leer los datos agregados: {e}")
         return
-    pendientes, eliminados, noticias, clasif, marcas, dias = [], [], [], [], [], []
+    pendientes, eliminados, noticias, clasif, marcas, dias, notas = [], [], [], [], [], [], []
     for f in filas:
         ref = f["id"].replace("-", "")[:REF]
         if str(f.get("texto") or "").startswith(("[CLASIFICADO]", "[QUITAR-CLASIFICADO]")):  # pestaña 🎯: no va al Doc
@@ -88,6 +88,9 @@ def agregados(refs):
             continue
         if str(f.get("texto") or "").startswith(("[DIA]", "[QUITAR-DIA]")):  # pestaña 📅 Días del: no va al Doc
             dias.append(f)
+            continue
+        if str(f.get("texto") or "").startswith("[NOTA]"):  # "Convertir en nota": lo escribe la tarea "Notas para la web", no va al Doc
+            notas.append(f)
             continue
         if str(f.get("texto") or "").startswith("[NOTICIA]"):  # noticia cargada a mano en 📰 Noticias: es solo para el panel, no va al Doc
             noticias.append({k: f.get(k) for k in ("id", "evento_id", "evento_titulo", "tipo", "texto", "creado_en")})
@@ -109,6 +112,7 @@ def agregados(refs):
     guardar_clasificados(clasif)
     guardar_marcas(marcas)
     guardar_dias(dias)
+    guardar_notas(notas)
     # vencidos.json lo arma el lector del Doc (corre antes); acá se le suman los eliminados desde el panel
     rv = guardar.DATA / "vencidos.json"
     v = guardar.leer(rv, {"vencidos": []})
@@ -201,6 +205,25 @@ def guardar_dias(filas):
     if nuevo != datos:
         guardar.escribir(ruta, nuevo)
     print(f"📅 Días a mano: {len(a_mano)} · quitados: {len(quitados)}")
+
+
+def guardar_notas(filas):
+    """data/notas-pedidas.json: notas pedidas desde el panel que Claude todavía no escribió (las escribe en data/notas-web.json)."""
+    escritas = {n.get("evento_id") for n in guardar.leer(guardar.DATA / "notas-web.json", {}).get("notas", [])}
+    pedidas = {}
+    for f in filas:
+        try:
+            d = json.loads(str(f.get("texto")).split("]", 1)[1])
+            fila = {"evento_id": str(d["evento_id"])[:80], "post": int(d["post"]), "titulo": str(f.get("evento_titulo") or "")[:200], "pedida": f.get("creado_en")}
+        except (ValueError, KeyError, TypeError):
+            continue
+        if fila["evento_id"] not in escritas:
+            pedidas[fila["evento_id"]] = fila
+    lista = sorted(pedidas.values(), key=lambda x: str(x["pedida"]))
+    ruta = guardar.DATA / "notas-pedidas.json"
+    if guardar.leer(ruta, {}).get("pendientes") != lista:
+        guardar.escribir(ruta, {"_nota": "Notas pedidas con 'Convertir en nota' que Claude todavía no escribió.", "pendientes": lista})
+    print(f"📝 Notas pedidas sin escribir: {len(lista)}")
 
 
 def _hace_29_dias():
