@@ -1316,7 +1316,7 @@
     const clave = claveBorr(it);
     const tomar = () => { const c = {}; for (const el of form.querySelectorAll("input[name], textarea[name], select[name]")) {
       if (el.type === "file" || el.type === "submit") continue; c[el.name] = el.type === "checkbox" ? el.checked : el.value; }
-      return { campos: c, cuerpo: extras.cuerpo?.valor?.() ?? null, titulo: c.titulo || it.title?.raw || "" }; };
+      return { campos: c, cuerpo: extras.cuerpo?.valor?.() ?? null, titulo: c.titulo || it.title?.raw || "", foto: !!form.querySelector('input[type="file"][name="foto"]')?.files?.length }; };
     let tBorr; const anotar = () => { clearTimeout(tBorr); tBorr = setTimeout(() => form.isConnected && guardarBorr(clave, tomar()), 600); };
     form.addEventListener("input", anotar); form.addEventListener("change", anotar);
     const alOcultar = () => { if (document.hidden && form.isConnected && form.dataset.tocado) guardarBorr(clave, tomar()); };
