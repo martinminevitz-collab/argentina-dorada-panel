@@ -1,13 +1,75 @@
 {
- "leido": "2026-12-21T11:07-03:00",
- "actualizado_doc": "21/12/2026 10:56",
+ "leido": "2026-12-21T23:07-03:00",
+ "actualizado_doc": "21/12/2026 22:55",
  "eventos": [
+  {
+   "titulo": "GRAPPLING - UGF GRAPPLING SUPERFIGHTS EN MONTERREY, MÉXICO",
+   "deporte": "GRAPPLING",
+   "evento": "UGF GRAPPLING SUPERFIGHTS EN MONTERREY, MÉXICO",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.youtube.com/watch?v=5vQyYkMnB0M",
+       "href": "https://www.youtube.com/watch?v=5vQyYkMnB0M"
+      },
+      {
+       "t": " (Transmisión de los combates)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo el domingo 20/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ailín Pérez (@ailinperezufc), #2 del ranking de la UFC, le ganó a Alejandra Lara (COL) por pausa médica: en un derribo de Pérez, la colombiana cayó y se le salió de lugar el brazo (3h38 del video)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sofía Montenegro (@sofiimontenegromma) le ganó a Victoria Alba (MEX) por sumisión (1h20 del video)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Silvana Gómez Juárez (@silvanalamalvada_ufc) perdió por decisión con Tracy Cortez (USA) en la pelea estelar de la noche (última pelea del video)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "b7524f5e"
+   ],
+   "id": "c196a3d7be1e",
+   "version": "28fb9680df",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-21"
+  },
   {
    "titulo": "BIATLÓN - IBU CUP EN OBERTILLIACH, AUSTRIA",
    "deporte": "BIATLÓN",
    "evento": "IBU CUP EN OBERTILLIACH, AUSTRIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -27,7 +89,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se hizo del 17 al 20 de diciembre. Es la segunda división del circuito mundial"
+       "t": "Se hizo del 17 al 20 de diciembre. Fue la segunda división del circuito mundial"
       }
      ]
     },
@@ -104,65 +166,13 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Axel Ciuffo y Sofía Kydasiouk estaban en la lista de largada. Falta el resultado"
+       "t": "Axel Ciuffo y Sofía Kydasiouk estaban anotados pero no largaron (figuran DNS)"
       }
      ]
     }
    ],
    "id": "a96e0f336599",
-   "version": "ac6b980eea",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-21"
-  },
-  {
-   "titulo": "TENIS - JUNIOR ORANGE BOWL SUB 12 Y SUB 14 EN MIAMI, ESTADOS UNIDOS",
-   "deporte": "TENIS",
-   "evento": "JUNIOR ORANGE BOWL SUB 12 Y SUB 14 EN MIAMI, ESTADOS UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "http://tenniskalamazoo.blogspot.com/",
-       "href": "http://tenniskalamazoo.blogspot.com/"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó del 12 al 19 de diciembre. Es uno de los torneos juveniles más importantes del mundo"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Singles Masculino Sub 14",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Juan Ignacio Assi llegó a semis: en 4tos le ganó 4-0 y 5-4 (5) al 1° preclasificado, Novak Palombo (AUS), y perdió 6-4 y 6-1 con Patricio Álvarez Chávez (MEX)"
-      }
-     ]
-    }
-   ],
-   "id": "65181f27b05a",
-   "version": "e86fd1119f",
+   "version": "381d3b61bf",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-21"
   },
@@ -308,236 +318,6 @@
    "version": "b0af108f1b",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-20"
-  },
-  {
-   "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
-   "deporte": "PÁDEL",
-   "evento": "FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se jugó en el Premium APA Center de Tortuguitas vs Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina",
-       "href": "https://delatribunatv.com/deportes/padel/los-misioneros-santino-contreras-y-facundo-lopez-disputaran-la-final-de-la-america-padel-cup-con-la-seleccion-argentina"
-      },
-      {
-       "t": " (Convocados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino: Facundo López, Ramiro Valenzuela y Teo Gamondi"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino: Daiara Valenzuela, María Belén Mosca e Irene Jiménez"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Masculino Sub 18: Santino Contreras, Agustín Silva y Jeremías Pucheta"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Femenino Sub 18: Victoria Vilchez, Fiorella Propato y Antonella D'Angelo"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://ahoracalafate.com.ar/contenido/68602/argentina-le-gano-a-brasil-y-se-consagro-bicampeon-de-la-american-padel-cup",
-       "href": "https://ahoracalafate.com.ar/contenido/68602/argentina-le-gano-a-brasil-y-se-consagro-bicampeon-de-la-american-padel-cup"
-      },
-      {
-       "t": " (Resultado final)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina le ganó la serie 5-3 a Brasil y se consagró "
-      },
-      {
-       "t": "BICAMPEONA DE LA AMERICA PADEL CUP",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://xn--sealcalafate-bhb.com/contenido/26249/argentina-2-1-brasil-fiorella-propato-disputo-el-primer-punto-de-la-america-pade",
-       "href": "https://xn--sealcalafate-bhb.com/contenido/26249/argentina-2-1-brasil-fiorella-propato-disputo-el-primer-punto-de-la-america-pade"
-      },
-      {
-       "t": " (Resultados del jueves)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Jueves 17/12: Argentina 2 - Brasil 1",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sub 18 femenino: Fiorella Propato y Jazmín Dos Santos perdieron 7-6 (7-4) y 6-3 con Martina Hossen y Julia Giusti Gomes (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sub 18 masculino: Agustín Silva y Santino Contreras le ganaron 6-2 y 6-3 a Lucas Bareño Nieto y Nathan De Barros Duval (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Absoluta femenina: Daiara Valenzuela e Irene Jiménez le ganaron 6-4 y 6-1 a Lima y Barros (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://unoarrecifes.com/con-una-descollante-belen-mosca-argentina-iguala-la-final-con-brasil/",
-       "href": "https://unoarrecifes.com/con-una-descollante-belen-mosca-argentina-iguala-la-final-con-brasil/"
-      },
-      {
-       "t": " (Resultados del viernes)"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Viernes 18/12: la serie quedó 3-3",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Absoluta mixta: Belén Mosca y Facundo López le ganaron 6-4 y 6-3 a Lucas Campagnolo y Cristina Cirne Lima (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sub 18 femenino: Fiorella Propato y Antonella D'Angelo perdieron con Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Absoluta masculina: ganó Brasil"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Sábado 19/12: Argentina ganó los dos puntos que definieron la serie",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Sub 18 masculino: Agustín Silva y Santino Contreras le ganaron 6-4 y 7-6 a Nathan De Barros Duval y Lucas Bareño Nieto (BRA)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Absoluta femenina: Daiara Valenzuela y Belén Mosca le ganaron 6-0 y 6-2 a la pareja brasileña y sellaron el título"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://unoarrecifes.com/padel-belen-mosca-bicampeona-de-america-con-argentina/",
-       "href": "https://unoarrecifes.com/padel-belen-mosca-bicampeona-de-america-con-argentina/"
-      },
-      {
-       "t": " (Belén Mosca)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "8c4e975b"
-   ],
-   "id": "187ed38eae67",
-   "version": "136de8ca03",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-19"
   },
   {
    "titulo": "NATACIÓN - CAMPEONATO ARGENTINO OPEN EN BUENOS AIRES, ARGENTINA",
@@ -847,7 +627,7 @@
    "deporte": "EQUITACIÓN",
    "evento": "CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -860,70 +640,6 @@
       },
       {
        "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se corrió el sábado 19/12: 160 km en el desierto. Argentina compitió con siete integrantes:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Beatriz Muriel (caballo: Ras Platón)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Carolina Muriel (Box Ascot)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Martina Spelanzon (Ghepard)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Rolt (HCE Magsodia)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gonzalo Heredia (AG Lubumba)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Florencia Serra (HT Zaria)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Ballester (Box Presumida)"
       }
      ]
     },
@@ -943,6 +659,30 @@
      "tipo": "texto",
      "partes": [
       {
+       "t": "Se corrió el sábado 19/12: 160 km en el desierto"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Josefina Rolt (@josefinarolt), con HCE Magsodia, fue la única argentina en completar la carrera: terminó 26ª con 9:07:20"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Beatriz Muriel (Ras Platón), Carolina Muriel (Box Ascot), Martina Spelanzón (Ghepard) y Gonzalo Heredia (AG Lubumba) no pudieron finalizar la carrera"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
        "t": "Argentina quedó fuera del podio por equipos"
       }
      ]
@@ -951,402 +691,22 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan las posiciones de los argentinos y del equipo"
+       "t": "Etiquetar también a @jcendurance"
       }
      ]
     }
    ],
    "refs_panel": [
-    "577a6f84"
+    "577a6f84",
+    "5c03a33b",
+    "11517401",
+    "1236d7ce",
+    "679383e8"
    ],
    "id": "52d33f882efe",
-   "version": "3e8f87c2dc",
+   "version": "672a52b294",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19"
-  },
-  {
-   "titulo": "ESPORTS - CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
-   "deporte": "ESPORTS",
-   "evento": "CAMPEONATO MUNDIAL IESF EN BANTEN, INDONESIA",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://wec.iesf.org/",
-       "href": "https://wec.iesf.org/"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://iesf.gg/public/event/284/sub/285?tab=stages&status=brackets",
-       "href": "https://iesf.gg/public/event/284/sub/285?tab=stages&status=brackets"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina compitió en 4 juegos"
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Counter-Strike 2",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: BK1, Fakzwall, Nacho, Reversive y Righi"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300",
-       "href": "https://www.diariohuarpe.com/nota/argentina-debuto-en-cs2-con-triunfo-ante-australia-en-su-estreno-mundial-20261215121300"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 13-11 a Australia en el debut (martes 15/12), en el mapa Dust II"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 13-3 a Sudáfrica y perdió 13-6 con Irán (miércoles 16/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd",
-       "href": "https://www.sofascore.com/es/esports/match/romania-argentina/gDIdsQiVd"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió con Rumania (jueves 17/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://esports.ru/counter-strike-2/tournaments/iesf-world-championship-2026/",
-       "href": "https://esports.ru/counter-strike-2/tournaments/iesf-world-championship-2026/"
-      },
-      {
-       "t": " (Posiciones)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó a Mongolia en el último partido del grupo (viernes 18/12) y terminó 4° del Grupo B con 3 triunfos y 2 derrotas"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "En 4tos perdió 2-0 con Kazajistán (viernes 18/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Dota 2",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: Shifu, Hermit, Gorca, Un Gato y Runaway"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 1-0 con Bielorrusia y 1-0 con Sudáfrica (miércoles 16/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.esportagenda.com/es/dota-2/results",
-       "href": "https://www.esportagenda.com/es/dota-2/results"
-      },
-      {
-       "t": " (Resultados)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 1-0 a Nueva Zelanda y perdió 1-0 con Grecia (jueves 17/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.strafe.com/match/iran-vs-argentina-group-b-iesf-world-championship-2026-878d64/",
-       "href": "https://www.strafe.com/match/iran-vs-argentina-group-b-iesf-world-championship-2026-878d64/"
-      },
-      {
-       "t": " (Resultado vs Irán)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 1-0 con Irán en el cierre del grupo, clasificó a 4tos y perdió 2-0 con Indonesia (viernes 18/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "eFootball",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Benjamín Alderete (KingBemyia)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700",
-       "href": "https://www.diariohuarpe.com/nota/argentina-abrio-con-victoria-y-empate-su-camino-en-el-mundial-de-esports-2026-20261215113700"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó 2-0 a Baréin y empató 1-1 con Yibuti (martes 15/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Le ganó a Moldavia (4-1 y 3-0), le ganó 2-1 y empató 2-2 con Malasia, y le ganó a Bosnia y Herzegovina (2-1 y 4-3) (miércoles 16/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.bernama.com/en/sports/news.php?id=2648914",
-       "href": "https://www.bernama.com/en/sports/news.php?id=2648914"
-      },
-      {
-       "t": " (Clasificación)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://culturageek.com.ar/argentina-iesf-wec-2026/",
-       "href": "https://culturageek.com.ar/argentina-iesf-wec-2026/"
-      },
-      {
-       "t": " (Playoffs)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Ganó el Grupo F con 25 puntos, en 16avos le ganó 2-0 a Libia y en 8vos perdió 2-1 con Irak (jueves 17/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Mobile Legends: Bang Bang Femenino",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Equipo: HawksHawks, Pachu, Mizz, Myzhlet y Rizaa"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600",
-       "href": "https://www.diariohuarpe.com/nota/argentina-cayo-ante-egipto-en-su-debut-de-los-playoffs-de-mobile-legends-20261215130600"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Egipto en el debut (martes 15/12)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800",
-       "href": "https://www.diariohuarpe.com/nota/la-seleccion-argentina-tuvo-una-jornada-intensa-de-competencia-en-el-wec26-20261216100800"
-      },
-      {
-       "t": " (Resultado)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Perdió 2-0 con Turquía (miércoles 16/12) y terminó 4ª"
-      }
-     ]
-    }
-   ],
-   "id": "57a618d7caca",
-   "version": "c772650bfb",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-18"
   },
   {
    "titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
@@ -1606,17 +966,129 @@
    "deporte": "",
    "evento": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES",
    "fechas": "21 de diciembre",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
     {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Empieza a las 21hs"
+       "t": "La ceremonia arrancó a las 21hs y sigue en curso"
       }
      ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.directvsports.com/futbol/se-entregan-los-premios-olimpia-2026-conoce-todos-los-ganadores-20261221-0042.html",
+       "href": "https://www.directvsports.com/futbol/se-entregan-los-premios-olimpia-2026-conoce-todos-los-ganadores-20261221-0042.html"
+      },
+      {
+       "t": " (Ganadores en vivo)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Primeros Olimpia de Plata confirmados",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Béisbol: Agustín Tissera (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Boxeo: Nicolás Peralta (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Canotaje: Agustín Vernice (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esquí Náutico: Eugenia De Armas (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esports (equipo): 9Z Globant (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esports (jugador): Luchov (Counter-Strike 2) (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Futsal: Facundo Fontanella (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gimnasia: Julieta Lucas (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hockey sobre Césped: Sofía Cairó (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Judo: Joaquín Tovagliari (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resto de los ganadores y el Olimpia de Oro"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
     },
     {
      "tipo": "sub",
@@ -1974,7 +1446,7 @@
     "1aecf6e2"
    ],
    "id": "051702656cd1",
-   "version": "725154a936",
+   "version": "e6ed59bacb",
    "publicado_en_doc": false
   },
   {

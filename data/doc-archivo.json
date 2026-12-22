@@ -1,6 +1,495 @@
 {
  "_nota": "Resultados vistos en el Doc en los últimos 5 días (incluye los ya publicados que el agente sacó).",
  "eventos": {
+  "051702656cd1": {
+   "titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES (21 de diciembre)",
+   "deporte": "",
+   "evento": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES",
+   "fechas": "21 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "La ceremonia arrancó a las 21hs y sigue en curso"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.directvsports.com/futbol/se-entregan-los-premios-olimpia-2026-conoce-todos-los-ganadores-20261221-0042.html",
+       "href": "https://www.directvsports.com/futbol/se-entregan-los-premios-olimpia-2026-conoce-todos-los-ganadores-20261221-0042.html"
+      },
+      {
+       "t": " (Ganadores en vivo)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Primeros Olimpia de Plata confirmados",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Béisbol: Agustín Tissera (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Boxeo: Nicolás Peralta (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Canotaje: Agustín Vernice (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esquí Náutico: Eugenia De Armas (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esports (equipo): 9Z Globant (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esports (jugador): Luchov (Counter-Strike 2) (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Futsal: Facundo Fontanella (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gimnasia: Julieta Lucas (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hockey sobre Césped: Sofía Cairó (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Judo: Joaquín Tovagliari (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta el resto de los ganadores y el Olimpia de Oro"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Ternados",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Artes Marciales Mixtas: Kevin Vallejos, Ailín Pérez y Esteban Ribovics"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Atletismo: Micaela Levaggi, Belén Casetta y Nélida Peñaflor"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Básquet: Leandro Bolmaro, Melisa Gretter y Nicolás Laprovittola"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Béisbol: Agustín Tissera, Juan Ignacio Borras y Agustín Figueras"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Billar: Gustavo Torregiani, Mateo Buccella y Santiago López"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bochas: Renzo Farías, Pascual Ramírez y Daniel Bogado"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Boxeo: Nicolás Peralta, Nahuel Espíndola y Karim Crucce"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Canotaje: Agustín Vernice, Brenda Rojas y Manuel Tripano"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Cestoball: Juliana Zolezzi, Paula Bianchi e Ignacio Morales Ibarra"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ciclismo: Julieta Benedetti, Fernando Contreras y Lucas Vilar"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Deportes de Invierno: Nicole Begue, Owen Haiek y Enrique Plantey"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Equitación: Juan Benítez Gallardo, José María Larocca (h) y Tomás Galilea"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esgrima: Jesús Lugones Ruggeri, Isabel Di Tella y María Alicia Perroni"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Esquí Náutico: Eugenia De Armas, Tobías Giorgis y Ulf Ditsch"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fútbol: Lionel Messi, Leandro Paredes y Enzo Fernández"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Futsal: Facundo Fontanella, Bautista Caso y Lorenzo Sampedro"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gimnasia: Julieta Lucas, Emilia Acosta y Celeste D’Arcángelo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Golf: Mateo Pulcini, Ana Giuliano y Emiliano Grillo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Handball: Pedro Martínez, Diego Simonet y Rosario Urban"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Hockey sobre Césped: Sofía Cairó, Tomás Dómene, Cristina Cosentino y Zoe Díaz"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Judo: Joaquín Tovagliari, Agustín Gil y Paula Gómez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Karate: Diego Ojeda, Kevin Molina Santillán y María Ichiki"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lucha: Agustín Destribats, Arsen Julfalakyan y Benjamín Casas"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Motociclismo: Luciano Benavides, Leandro Mercado y Marco Morelli"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Natación: Cecilia Dieleke, Agostina Hein y Macarena Ceballos"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pádel: Agustín Tapia, Federico Chingotto y Delfina Brea"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Patín: Facundo Nieva Biza, Julieta Fernández y Lucas Martínez"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Pelota: Lucía Lumini, Federico Fernández y Mateo Billorou"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Polo: Poroto Cambiaso, Camilo Castagnola y Bartolomé Castagnola (h)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Racquetball: María José Vargas, Natalia Méndez y Diego García"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Remo: Santino Menín, Rodrigo Enríquez y Sonia Baluzzo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Rugby: Mateo Carreras, Gonzalo Gutiérrez Taboada y Justo Piccardo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Softbol: Violeta Figueroa, Matías Etchevers y Khalil Luna"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Surf: Juliette DuHaime, Santino Basaldella e Isabella Assmann"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Taekwondo: José Luis Acuña, Brenda Ruiz Díaz y Santino Policelli"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tenis: Gustavo Fernández, Horacio Zeballos y Francisco Cerúndolo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tenis de Mesa: Horacio Cifuentes, Santiago Lorenzo y Giselle Muñoz"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Tiro: Julián Gutiérrez, Fernanda Russo y Alexis Eberhardt"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Turf: William Pereyra, Gonzalo Borda y Martín Valle"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Vóleibol: Agustín Loser, Bianca Cugno y Luciano De Cecco"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Yachting: Julián Somodi, Catalina Turienzo y Lucía Falasca"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: TyC Sports "
+      },
+      {
+       "t": "https://www.mejorinformado.com/deportes/entrega-premios-olimpia-2026-confirmaron-fecha-sede_1795556577",
+       "href": "https://www.mejorinformado.com/deportes/entrega-premios-olimpia-2026-confirmaron-fecha-sede_1795556577"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "5e117001",
+    "1c78607f",
+    "1aecf6e2"
+   ],
+   "id": "051702656cd1",
+   "version": "e6ed59bacb",
+   "publicado_en_doc": false,
+   "visto": "2026-12-21"
+  },
   "066c3036061d": {
    "titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA",
    "deporte": "DODGEBALL",
@@ -1696,7 +2185,7 @@
    "deporte": "EQUITACIÓN",
    "evento": "CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -1709,70 +2198,6 @@
       },
       {
        "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se corrió el sábado 19/12: 160 km en el desierto. Argentina compitió con siete integrantes:"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Beatriz Muriel (caballo: Ras Platón)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Carolina Muriel (Box Ascot)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Martina Spelanzon (Ghepard)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Rolt (HCE Magsodia)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Gonzalo Heredia (AG Lubumba)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Florencia Serra (HT Zaria)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Ballester (Box Presumida)"
       }
      ]
     },
@@ -1792,6 +2217,30 @@
      "tipo": "texto",
      "partes": [
       {
+       "t": "Se corrió el sábado 19/12: 160 km en el desierto"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Josefina Rolt (@josefinarolt), con HCE Magsodia, fue la única argentina en completar la carrera: terminó 26ª con 9:07:20"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Beatriz Muriel (Ras Platón), Carolina Muriel (Box Ascot), Martina Spelanzón (Ghepard) y Gonzalo Heredia (AG Lubumba) no pudieron finalizar la carrera"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
        "t": "Argentina quedó fuera del podio por equipos"
       }
      ]
@@ -1800,16 +2249,20 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Faltan las posiciones de los argentinos y del equipo"
+       "t": "Etiquetar también a @jcendurance"
       }
      ]
     }
    ],
    "refs_panel": [
-    "577a6f84"
+    "577a6f84",
+    "5c03a33b",
+    "11517401",
+    "1236d7ce",
+    "679383e8"
    ],
    "id": "52d33f882efe",
-   "version": "3e8f87c2dc",
+   "version": "672a52b294",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19",
    "visto": "2026-12-21"
@@ -3888,7 +4341,7 @@
    "deporte": "BIATLÓN",
    "evento": "IBU CUP EN OBERTILLIACH, AUSTRIA",
    "fechas": null,
-   "etiqueta": "mas_info",
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -3908,7 +4361,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se hizo del 17 al 20 de diciembre. Es la segunda división del circuito mundial"
+       "t": "Se hizo del 17 al 20 de diciembre. Fue la segunda división del circuito mundial"
       }
      ]
     },
@@ -3985,13 +4438,13 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Axel Ciuffo y Sofía Kydasiouk estaban en la lista de largada. Falta el resultado"
+       "t": "Axel Ciuffo y Sofía Kydasiouk estaban anotados pero no largaron (figuran DNS)"
       }
      ]
     }
    ],
    "id": "a96e0f336599",
-   "version": "ac6b980eea",
+   "version": "381d3b61bf",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-21",
    "visto": "2026-12-21"
@@ -4521,6 +4974,69 @@
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-13",
    "visto": "2026-12-17"
+  },
+  "c196a3d7be1e": {
+   "titulo": "GRAPPLING - UGF GRAPPLING SUPERFIGHTS EN MONTERREY, MÉXICO",
+   "deporte": "GRAPPLING",
+   "evento": "UGF GRAPPLING SUPERFIGHTS EN MONTERREY, MÉXICO",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.youtube.com/watch?v=5vQyYkMnB0M",
+       "href": "https://www.youtube.com/watch?v=5vQyYkMnB0M"
+      },
+      {
+       "t": " (Transmisión de los combates)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se hizo el domingo 20/12"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Ailín Pérez (@ailinperezufc), #2 del ranking de la UFC, le ganó a Alejandra Lara (COL) por pausa médica: en un derribo de Pérez, la colombiana cayó y se le salió de lugar el brazo (3h38 del video)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sofía Montenegro (@sofiimontenegromma) le ganó a Victoria Alba (MEX) por sumisión (1h20 del video)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Silvana Gómez Juárez (@silvanalamalvada_ufc) perdió por decisión con Tracy Cortez (USA) en la pelea estelar de la noche (última pelea del video)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "b7524f5e"
+   ],
+   "id": "c196a3d7be1e",
+   "version": "28fb9680df",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-21",
+   "visto": "2026-12-21"
   },
   "c367d727fc5d": {
    "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ",
