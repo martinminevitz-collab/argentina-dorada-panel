@@ -1211,6 +1211,7 @@
     });
     const soltar = () => { ini = null; };
     marco.addEventListener("pointerup", soltar); marco.addEventListener("pointercancel", soltar);
+    label._fijarPos = (p, zz) => { const m = String(p || "").match(/^(\d{1,3}(?:\.\d+)?)% (\d{1,3}(?:\.\d+)?)%$/); if (m) { x = +m[1]; y = +m[2]; } z = Math.min(3, Math.max(1, Number(zz) || 1)); pintar(); };
     pintar();
   }
 
@@ -1218,9 +1219,16 @@
   const BORR = "ad-web-borradores";
   const borradores = () => { try { return JSON.parse(localStorage.getItem(BORR) || "{}"); } catch { return {}; } };
   const claveBorr = (it) => `${est.seccion}:${it.id || "nuevo"}`;
-  function guardarBorr(clave, datos) { const b = borradores(); if (datos) b[clave] = { ...datos, ts: Date.now() }; else delete b[clave];
-    for (const [k, v] of Object.entries(b)) if (Date.now() - v.ts > 3 * 86400e3) delete b[k]; // más de 3 días: se descarta
+  function guardarBorr(clave, datos) { const b = borradores(); if (datos) b[clave] = { ...datos, ts: Date.now() }; else { delete b[clave]; fotoBorr?.sacar(clave); }
+    for (const [k, v] of Object.entries(b)) if (Date.now() - v.ts > 3 * 86400e3) { delete b[k]; fotoBorr?.sacar(k); } // más de 3 días: se descarta
     try { localStorage.setItem(BORR, JSON.stringify(b)); } catch {} }
+  // la foto elegida no entra en localStorage: va a IndexedDB (lugar grande del navegador), así no hay que volver a elegirla
+  const idbW = (modo, fn) => new Promise((ok, mal) => { const r = indexedDB.open("ad-panel", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("cosas"); r.onerror = () => mal(r.error);
+    r.onsuccess = () => { const t = r.result.transaction("cosas", modo), q = fn(t.objectStore("cosas")); t.oncomplete = () => ok(q?.result); t.onerror = () => mal(t.error); }; });
+  const fotoBorr = { poner: (k, f) => idbW("readwrite", (st) => st.put(f, "web-foto:" + k)).catch(() => {}),
+    leer: (k) => idbW("readonly", (st) => st.get("web-foto:" + k)).catch(() => null),
+    sacar: (k) => idbW("readwrite", (st) => st.delete("web-foto:" + k)).catch(() => {}) };
   let abrioBorrador = false;
   function formulario(it, s, campos, mini, art, lista) {
     const form = document.createElement("form");
@@ -1313,6 +1321,9 @@
     form.addEventListener("input", anotar); form.addEventListener("change", anotar);
     const alOcultar = () => { if (document.hidden && form.isConnected && form.dataset.tocado) guardarBorr(clave, tomar()); };
     form.addEventListener("input", () => (form.dataset.tocado = "1"), { once: true });
+    const inFoto = form.querySelector('input[type="file"][name="foto"]');
+    inFoto?.addEventListener("change", () => { const f = inFoto.files[0]; if (!f) return; form.dataset.tocado = "1";
+      fotoBorr.poner(clave, f).then(() => guardarBorr(clave, { ...tomar(), foto: true })); });
     document.addEventListener("visibilitychange", alOcultar);
     const previo = borradores()[clave];
     if (previo) {
@@ -1322,7 +1333,14 @@
       form.dataset.tocado = "1";
       const hora = new Date(previo.ts).toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
       const av = document.createElement("p"); av.className = "w-recuperado";
-      av.innerHTML = `Recuperé lo que estabas escribiendo (${hora}). Si subiste una foto, volvé a elegirla. <button type="button">Descartar</button>`;
+      av.innerHTML = `Recuperé lo que estabas escribiendo (${hora}). <button type="button">Descartar</button>`;
+      if (previo.foto && inFoto) fotoBorr.leer(clave).then((f) => {
+        if (!f) { av.firstChild.textContent += " La foto no se pudo recuperar: volvé a elegirla. "; return; }
+        try { const dt = new DataTransfer(); dt.items.add(f instanceof File ? f : new File([f], "foto.jpg", { type: f.type || "image/jpeg" })); inFoto.files = dt.files; } catch { return; }
+        const marco = form.querySelector(".w-foto"); if (marco) marco.innerHTML = `<img src="${URL.createObjectURL(f)}" alt="">`;
+        const lab = inFoto.closest("label, .w-campo"); lab?._fijarPos?.(previo.campos?.ad_foto_pos, previo.campos?.ad_foto_zoom);
+        av.firstChild.textContent = av.firstChild.textContent.replace(").", ", con la foto).");
+      });
       av.querySelector("button").onclick = () => { guardarBorr(clave, null); form.replaceWith(formulario(it, s, campos, mini, art, lista)); };
       form.prepend(av);
     }
