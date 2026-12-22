@@ -1,5 +1,19 @@
 [
  {
+  "id": "f507c6c3fb9b",
+  "titulo": "Agostina Hein, de un 2025 brillante a un 2026 histórico: la nadadora argentina que no deja de superarse",
+  "resumen": "Agostina Hein, de un 2025 brillante a un 2026 histórico: la nadadora argentina que no deja de superarse DeporTV",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdEhybWpUdkdzRG1QSTljZEF6Nkl0enNEcGxzQ19sYnNCTDYtRHdMZ1dtRDg4dDdicWhpSTF2d3hiU00tNk5udnQ0Z1ItWlZFdEhDSVo3NXl1azdoX3lnWUJ3T01VYWZSZVNlYlB3Z1RLckVFNE1xUmJ5TjRfLWZPSEpmQ29PalpaY2lILVE1NUJPLVBsaWlsWElIOXpDOE1DS2NMZWlNMzRCeXhfMm8zVHZRcndWb3o3amdPNkJKU0NSZw?oc=5",
+  "fuente": "DeporTV",
+  "deporte": "Natacion",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-22T10:00+00:00",
+  "encontrado": "2026-12-22T07:25-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "8e1d40a0ceb5",
   "titulo": "A la par de los grandes deportistas argentinos, Tomás Galilea en las ternas de los Olimpia. El de Oro fue para Leandro Paredes - LU24",
   "resumen": "A la par de los grandes deportistas argentinos, Tomás Galilea en las ternas de los Olimpia. El de Oro fue para Leandro Paredes LU24 – Radio Tres Arroyos",
@@ -12,6 +26,20 @@
   "encontrado": "2026-12-22T06:18-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "13558d4d3f89",
+  "titulo": "El sueño de recorrer el mundo en bicicleta: el argentino que visitó Europa en 900 días y ahora va por los otros continentes",
+  "resumen": "El sueño de recorrer el mundo en bicicleta: el argentino que visitó Europa en 900 días y ahora va por los otros continentes Clarin.com",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUTZZVm9zM2Q5bTBYM3dGeExSWENwejhaUVcwTGg2S0RoMU9TbG9FdUc0cWtFLU8zQ3E2c2VVNWNZZi1ycTUwNkV1OVl6UndFOWI2TlptYmpzMExkcDZQUjdta2JvX3FLbFZ4TG9sZEtoNHhkazBJdjlGSjJDMVhlNS15ZXNQQmVsTXM4UWd6bmFvOEtzUjM3OHd1YjZ5SF9IVVVWRDNYazNTOGRNS1RFQUpQTU82Z2NJLVotdEJSaHRNa2xLV2xSOW1nNELSAdIBQVVfeXFMT1pkc2JWVTNhWUtsaGRGdldsWTZPYk5oWGZxanMtZ3dwT3FCVkx3Z1lyOXYtcUFfVDVZR0JQWjVKQ3B3QWlTczh3ckMwTmhacXBLZzVFQnYxT2U0TVdTNlJYWHVhcUZ1ZUh1eDFXU2VmVEZzVnpKZG1ucXZaYW81U1FkMVBWbWJNdXoyTl9jU2F4MF9XLWFLYzk1bDlGQS1KSWpRN2tpUlBRc05KdHA4ZklaSnJBVXdfX3VxV0diOGNod2NYVWNaREluYmpnSDZMU0h3?oc=5",
+  "fuente": "Clarin.com",
+  "deporte": "Ciclismo de ruta",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-22T09:00+00:00",
+  "encontrado": "2026-12-22T07:24-03:00",
+  "bot": "resultados",
+  "noticia": false
  },
  {
   "id": "6fed3c2244b8",
