@@ -811,6 +811,84 @@
     return art;
   }
 
+  // ---------- recortar fotos (v156) ----------
+  // Ventana para elegir qué parte de la foto se ve: arrastrar, zoom (barra, rueda o dos dedos) y formato.
+  // Devuelve { x, y, w, h } en fracciones de la foto, { entera: true } o null si se cancela.
+  const FORMATOS = { "16:9": 16 / 9, "3:2": 3 / 2, "1:1": 1, "4:5": 4 / 5 };
+  const NOMBRE_FORMATO = { "16:9": "Apaisada", "3:2": "Horizontal", "1:1": "Cuadrada", "4:5": "Vertical" };
+  function recortador(src, { fijo = "", entera = false, previo = null } = {}) {
+    return new Promise((listo) => {
+      const d = document.createElement("dialog"); d.className = "prog-dialogo w-recorte"; d.setAttribute("aria-label", "Recortar foto");
+      d.innerHTML = `<h3>Acomodá la foto</h3>
+        ${fijo ? "" : `<div class="w-rec-formatos" role="group" aria-label="Formato">${entera ? `<button type="button" data-f="entera">Entera</button>` : ""}${Object.keys(FORMATOS).map((f) => `<button type="button" data-f="${f}">${NOMBRE_FORMATO[f]}</button>`).join("")}</div>`}
+        <div class="w-rec-area" tabindex="0" aria-label="Arrastrá para mover la foto. También con las flechas."><img alt="" draggable="false"><div class="w-rec-marco"></div></div>
+        <div class="w-zoom-foto"><span>Zoom</span><input type="range" min="1" max="4" step="0.02" value="1" aria-label="Zoom"><span class="w-zoom-txt"></span></div>
+        <p class="ayuda w-rec-aviso" role="status"></p>
+        <div class="w-rec-pie"><button type="button" data-no>Cancelar</button><button type="button" class="principal" data-si>Usar así</button></div>`;
+      document.body.append(d);
+      const area = $(".w-rec-area", d), img = $("img", area), marco = $(".w-rec-marco", d), rango = $("input", d), txt = $(".w-zoom-txt", d), aviso = $(".w-rec-aviso", d);
+      let f = fijo || previo?.f || (entera ? "entera" : "16:9"), z = previo?.z || 1, cx = previo?.cx ?? .5, cy = previo?.cy ?? .5, geo = null, fin = false;
+      const cerrar = (r) => { if (fin) return; fin = true; removeEventListener("resize", pintar); d.close(); d.remove(); listo(r); };
+      const pintar = () => {
+        const nw = img.naturalWidth, nh = img.naturalHeight; if (!nw) return;
+        const W = area.clientWidth, H = area.clientHeight, es = f === "entera", rel = es ? nw / nh : FORMATOS[f], M = 20;
+        let fw = W - 2 * M, fh = fw / rel; if (fh > H - 2 * M) { fh = H - 2 * M; fw = fh * rel; }
+        if (es) { z = 1; cx = cy = .5; }
+        const k = Math.max(fw / nw, fh / nh) * z, mx = fw / (2 * nw * k), my = fh / (2 * nh * k);
+        cx = Math.min(1 - mx, Math.max(mx, cx)); cy = Math.min(1 - my, Math.max(my, cy));
+        geo = { k, nw, nh, x: cx - mx, y: cy - my, w: 2 * mx, h: 2 * my };
+        Object.assign(marco.style, { width: fw + "px", height: fh + "px", left: (W - fw) / 2 + "px", top: (H - fh) / 2 + "px" });
+        Object.assign(img.style, { width: nw * k + "px", height: nh * k + "px", left: W / 2 - cx * nw * k + "px", top: H / 2 - cy * nh * k + "px" });
+        rango.value = z; rango.disabled = es; txt.textContent = Math.round(z * 100) + "%";
+        d.querySelectorAll("[data-f]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.f === f)));
+        const px = Math.round(geo.w * nw);
+        aviso.textContent = es ? "Va completa, sin recortar." : px < 1000 ? `Así queda chica (${px} px de ancho): en la compu se puede ver borrosa. Probá con menos zoom o una foto más grande.` : "Se ve lo que queda dentro del marco.";
+      };
+      d.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { f = b.dataset.f; z = 1; pintar(); }));
+      const zoom = (n) => { if (f !== "entera") { z = Math.min(4, Math.max(1, n)); pintar(); } };
+      rango.oninput = () => zoom(Number(rango.value));
+      area.addEventListener("wheel", (ev) => { ev.preventDefault(); zoom(z * (ev.deltaY < 0 ? 1.06 : 1 / 1.06)); }, { passive: false });
+      const dedos = new Map(); let pinza = 0;
+      const dist = () => { const [a, b] = [...dedos.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+      area.addEventListener("pointerdown", (ev) => { ev.preventDefault(); area.focus(); area.setPointerCapture(ev.pointerId); dedos.set(ev.pointerId, { x: ev.clientX, y: ev.clientY }); if (dedos.size === 2) pinza = dist() / z; });
+      area.addEventListener("pointermove", (ev) => {
+        const a = dedos.get(ev.pointerId); if (!a || !geo) return;
+        const dx = ev.clientX - a.x, dy = ev.clientY - a.y; dedos.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+        if (dedos.size === 2) return zoom(dist() / pinza);
+        cx -= dx / (geo.nw * geo.k); cy -= dy / (geo.nh * geo.k); pintar();
+      });
+      ["pointerup", "pointercancel"].forEach((t) => area.addEventListener(t, (ev) => dedos.delete(ev.pointerId)));
+      area.addEventListener("keydown", (ev) => { const p = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[ev.key]; if (!p || !geo) return; ev.preventDefault(); cx += p[0] * geo.w * .03; cy += p[1] * geo.h * .03; pintar(); });
+      $("[data-no]", d).onclick = () => cerrar(null);
+      d.addEventListener("cancel", (ev) => { ev.preventDefault(); cerrar(null); });
+      $("[data-si]", d).onclick = () => { if (geo) cerrar({ ...(f === "entera" ? { entera: true } : { x: geo.x, y: geo.y, w: geo.w, h: geo.h }), estado: { f, z, cx, cy } }); };
+      img.onload = pintar;
+      img.onerror = () => { aviso.textContent = "El navegador no puede mostrar esta foto (pasa con las HEIC del iPhone). Pasala a JPG y probá de nuevo."; $("[data-si]", d).disabled = true; };
+      addEventListener("resize", pintar); d.showModal(); img.src = src;
+    });
+  }
+  // corta el archivo en el navegador, antes de subirlo. Tope 1800 px de ancho: más grande, WordPress le vuelve a recortar los costados
+  async function cortarArchivo(archivo, r) {
+    const url = URL.createObjectURL(archivo);
+    try {
+      const im = new Image(); im.src = url; await im.decode();
+      const sw = im.naturalWidth * r.w, sh = im.naturalHeight * r.h, k = Math.min(1, 1800 / sw);
+      const c = Object.assign(document.createElement("canvas"), { width: Math.round(sw * k), height: Math.round(sh * k) }), g = c.getContext("2d");
+      g.fillStyle = "#0C1A2C"; g.fillRect(0, 0, c.width, c.height); g.imageSmoothingQuality = "high";
+      g.drawImage(im, im.naturalWidth * r.x, im.naturalHeight * r.y, sw, sh, 0, 0, c.width, c.height);
+      const b = await new Promise((ok) => c.toBlob(ok, "image/jpeg", .9)); if (!b) throw new Error("no se pudo recortar la foto");
+      return new File([b], archivo.name.replace(/\.\w+$/, "") + ".jpg", { type: "image/jpeg" });
+    } finally { URL.revokeObjectURL(url); }
+  }
+  // foto que ya está en la web: la recorta WordPress y queda como una foto nueva (la original no se toca)
+  const mediaDe = async (id) => (await api(`media/${id}?context=edit&_fields=id,source_url`)).datos;
+  const pc = (n) => Math.min(100, Math.max(0, Math.round(n * 1e4) / 100));
+  async function cortarEnWeb(m, r) {
+    const { datos } = await api(`media/${m.id}/edit`, { metodo: "POST", cuerpo: { src: m.source_url, modifiers: [{ type: "crop", args: { left: pc(r.x), top: pc(r.y), width: Math.min(pc(r.w), 100 - pc(r.x)), height: Math.min(pc(r.h), 100 - pc(r.y)) } }] } });
+    return datos;
+  }
+  const originales = new Map(); // fotos del texto subidas en esta sesión: id → { archivo, estado }, para volver a recortar desde la original
+
   // ---------- editor de texto (negrita, cursiva, subtítulo, lista, cita, link, foto) ----------
   function editorTexto(html) {
     const caja = document.createElement("div");
@@ -881,22 +959,49 @@
       ed.querySelectorAll(".w-foto-ctrl").forEach((x) => x.remove());
       const fig = ev.target.closest("figure"); if (!fig) return;
       const c = document.createElement("span"); c.className = "w-foto-ctrl"; c.contentEditable = "false";
-      c.innerHTML = `<button type="button" data-m="arriba">↑ Subir</button><button type="button" data-m="abajo">↓ Bajar</button><button type="button" data-m="sacar">Sacar</button>`;
+      c.innerHTML = `<button type="button" data-m="arriba">↑ Subir</button><button type="button" data-m="abajo">↓ Bajar</button>${fig.querySelector("img") ? `<button type="button" data-m="recortar">Recortar</button>` : ""}<button type="button" data-m="sacar">Sacar</button>`;
       c.onclick = (e2) => { e2.stopPropagation(); const m = e2.target.dataset.m; c.remove();
         if (m === "arriba" && fig.previousElementSibling) fig.previousElementSibling.before(fig);
         if (m === "abajo" && fig.nextElementSibling) fig.nextElementSibling.after(fig);
-        if (m === "sacar") fig.remove(); };
+        if (m === "sacar") fig.remove();
+        if (m === "recortar") recortarDelTexto(fig.querySelector("img"));
+        ed.dispatchEvent(new Event("input", { bubbles: true })); };
       fig.prepend(c);
     });
+    const cambiarFoto = (im, media) => { ["srcset", "sizes", "width", "height"].forEach((a) => im.removeAttribute(a)); im.className = `wp-image-${media.id}`; im.src = media.source_url; ed.dispatchEvent(new Event("input", { bubbles: true })); };
+    async function recortarDelTexto(im) {
+      const id = Number(im.className.match(/wp-image-(\d+)/)?.[1]); if (!id) { alert("Esta foto no está en la biblioteca de la web: sacala y volvé a subirla para recortarla."); return; }
+      const o = originales.get(id); im.style.opacity = .4;
+      try {
+        const m = o ? null : await mediaDe(id), url = o ? URL.createObjectURL(o.archivo) : m.source_url;
+        const r = await recortador(url, { entera: true, previo: o?.estado });
+        if (o) URL.revokeObjectURL(url);
+        if (r && !(r.entera && !o)) {
+          const media = o ? (await api("media", { metodo: "POST", archivo: r.entera ? o.archivo : await cortarArchivo(o.archivo, r) })).datos : await cortarEnWeb(m, r);
+          if (o) originales.set(media.id, { archivo: o.archivo, estado: r.estado });
+          cambiarFoto(im, media);
+        }
+      } catch (e) { alert("No se pudo recortar: " + e.message); }
+      im.style.opacity = ""; if (!im.getAttribute("style")) im.removeAttribute("style");
+    }
     $(".w-subir-img input", caja).onchange = async (ev) => {
       const archivo = ev.target.files[0];
       if (!archivo) return;
-      const donde = rango;
+      ev.target.value = "";
+      const donde = rango, etiqueta = $(".w-subir-img", caja);
       try {
-        const { datos: media } = await api("media", { metodo: "POST", archivo });
+        let subir = archivo, r = null;
+        if (archivo.type !== "image/gif") { // los GIF animados van como están
+          const url = URL.createObjectURL(archivo); r = await recortador(url, { entera: true }); URL.revokeObjectURL(url);
+          if (!r) return;
+          if (!r.entera) subir = await cortarArchivo(archivo, r);
+        }
+        etiqueta.firstChild.textContent = "Subiendo…";
+        const { datos: media } = await api("media", { metodo: "POST", archivo: subir });
+        if (r) originales.set(media.id, { archivo, estado: r.estado });
         insertarBloque(`<figure><img class="wp-image-${media.id}" src="${esc(media.source_url)}" alt=""><figcaption>Epígrafe</figcaption></figure>`, donde);
       } catch (e) { alert("No se pudo subir la foto: " + e.message); }
-      ev.target.value = "";
+      finally { etiqueta.firstChild.textContent = "Foto"; }
     };
     // video propio: se sube a la biblioteca de la web y va con su reproductor donde estaba el cursor
     $(".w-subir-video input", caja).onchange = async (ev) => {
@@ -1231,6 +1336,42 @@
   const fotoBorr = { poner: (k, f) => idbW("readwrite", (st) => st.put(f, "web-foto:" + k)).catch(() => {}),
     leer: (k) => idbW("readonly", (st) => st.get("web-foto:" + k)).catch(() => null),
     sacar: (k) => idbW("readwrite", (st) => st.delete("web-foto:" + k)).catch(() => {}) };
+  // Foto principal de notas: se recorta apaisada (16:9), que es como la muestra la web
+  function recorteDePortada(label, it, extras) {
+    const input = label.querySelector('input[type="file"]'), marco = label.querySelector(".w-foto"); marco.classList.add("w-foto-portada");
+    const b = Object.assign(document.createElement("button"), { type: "button", className: "w-centrar-foto w-recortar", textContent: "Acomodar recorte" });
+    marco.after(b); b.hidden = !marco.querySelector("img");
+    let original = null, estado = null, propio = false;
+    const ver = (url) => { marco.innerHTML = `<img src="${esc(url)}" alt="">`; b.hidden = false; };
+    const poner = (archivo) => { const dt = new DataTransfer(); if (archivo) dt.items.add(archivo); input.files = dt.files; delete input.dataset.eligiendo; propio = true; input.dispatchEvent(new Event("change", { bubbles: true })); propio = false; };
+    async function recortar(archivo) {
+      const url = URL.createObjectURL(archivo);
+      const r = await recortador(url, { fijo: "16:9", previo: archivo === original ? estado : null });
+      URL.revokeObjectURL(url); if (!r) return false;
+      const listo = await cortarArchivo(archivo, r);
+      original = archivo; estado = r.estado; extras.fotoWeb = null; poner(listo); ver(URL.createObjectURL(listo)); return true;
+    }
+    let anterior = null; // la que estaba elegida antes, por si se cancela
+    input.addEventListener("change", async () => {
+      if (propio) { anterior = input.files[0] || null; return; }
+      const f = input.files[0]; if (!f) { if (anterior) poner(anterior); return; }
+      input.dataset.eligiendo = "1"; // todavía sin recortar: el borrador no la guarda
+      try { if (!(await recortar(f))) poner(anterior); } catch (e) { alert("No se pudo recortar la foto: " + e.message); poner(anterior); }
+    });
+    b.onclick = async (ev) => {
+      ev.preventDefault(); b.disabled = true;
+      try {
+        const f = original || input.files[0];
+        if (f) await recortar(f);
+        else if (it.featured_media) { // ya está en la web
+          const m = await mediaDe(it.featured_media), r = await recortador(m.source_url, { fijo: "16:9" });
+          if (r) { b.textContent = "Recortando…"; const n = await cortarEnWeb(m, r); extras.fotoWeb = n.id; ver(n.source_url); label.dispatchEvent(new Event("input", { bubbles: true })); }
+        }
+      } catch (e) { alert("No se pudo recortar: " + e.message); }
+      b.textContent = "Acomodar recorte"; b.disabled = false;
+    };
+  }
+
   let abrioBorrador = false;
   function formulario(it, s, campos, mini, art, lista) {
     const form = document.createElement("form");
@@ -1252,11 +1393,12 @@
           ${mini ? `<button type="button" class="w-sacar-foto">Sacar foto</button>` : ""}`;
         const bSacar = label.querySelector(".w-sacar-foto");
         if (bSacar) bSacar.onclick = (ev) => { ev.preventDefault();
-          extras.sacarFoto = !extras.sacarFoto;
+          extras.sacarFoto = !extras.sacarFoto; extras.fotoWeb = null;
           label.querySelector(".w-foto").innerHTML = extras.sacarFoto ? `<span>Sin foto (se saca al guardar)</span>` : `<img src="${esc(mini)}" alt="">`;
           bSacar.textContent = extras.sacarFoto ? "Dejar la foto" : "Sacar foto"; };
         label.querySelector('input[type="file"]').addEventListener("change", () => { if (extras.sacarFoto) bSacar?.click(); });
         if (campos.some((c) => c[2] === "fotopos")) acomodarFoto(label, it.meta?.ad_foto_pos, it.meta?.ad_foto_zoom);
+        else recorteDePortada(label, it, extras);
         form.append(label); continue;
       }
       if (tipo === "fotopos") continue; // va dentro del campo Foto (input oculto)
@@ -1325,7 +1467,7 @@
     const alOcultar = () => { if (document.hidden && form.isConnected && form.dataset.tocado) guardarBorr(clave, tomar()); };
     form.addEventListener("input", () => (form.dataset.tocado = "1"), { once: true });
     const inFoto = form.querySelector('input[type="file"][name="foto"]');
-    inFoto?.addEventListener("change", () => { const f = inFoto.files[0]; if (!f) return; form.dataset.tocado = "1";
+    inFoto?.addEventListener("change", () => { const f = inFoto.files[0]; if (!f || inFoto.dataset.eligiendo) return; form.dataset.tocado = "1";
       fotoBorr.poner(clave, f).then(() => guardarBorr(clave, { ...tomar(), foto: true })); });
     document.addEventListener("visibilitychange", alOcultar);
     const previo = borradores()[clave];
@@ -1341,6 +1483,7 @@
         if (!f) { av.firstChild.textContent += " La foto no se pudo recuperar: volvé a elegirla. "; return; }
         try { const dt = new DataTransfer(); dt.items.add(f instanceof File ? f : new File([f], "foto.jpg", { type: f.type || "image/jpeg" })); inFoto.files = dt.files; } catch { return; }
         const marco = form.querySelector(".w-foto"); if (marco) marco.innerHTML = `<img src="${URL.createObjectURL(f)}" alt="">`;
+        const bRec = form.querySelector(".w-recortar"); if (bRec) bRec.hidden = false;
         const lab = inFoto.closest("label, .w-campo"); lab?._fijarPos?.(previo.campos?.ad_foto_pos, previo.campos?.ad_foto_zoom);
         av.firstChild.textContent = av.firstChild.textContent.replace(").", ", con la foto).");
       });
@@ -1382,6 +1525,7 @@
           msj.textContent = "Subiendo foto…";
           cuerpo.featured_media = (await api("media", { metodo: "POST", archivo })).datos.id;
         } else if (extras.sacarFoto) cuerpo.featured_media = 0; // sin foto de portada
+        else if (extras.fotoWeb) cuerpo.featured_media = extras.fotoWeb; // la misma foto, con otro recorte
         msj.textContent = "Guardando…";
         let { datos } = await api(it.id ? `${s.ruta}/${it.id}?context=edit` : `${s.ruta}?context=edit`, { metodo: "POST", cuerpo });
         // control: si la web igual le puso otra fecha (pasa con notas viejas o al publicar un borrador), se le vuelve a mandar la buena

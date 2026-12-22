@@ -1419,3 +1419,20 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 /* v155: aviso de la versión de Claude dentro del borrador de una nota */
 .w-claude { justify-content: space-between; }
 .w-claude ul { margin: 4px 0 0; padding-left: 18px; color: var(--texto); }
+
+/* v156: recortar fotos de las notas dentro del panel */
+.w-foto.w-foto-portada { width: 260px; max-width: 100%; aspect-ratio: 16 / 9; }
+.w-recorte { width: min(680px, 96vw); padding: 20px; }
+.w-recorte h3 { margin: 0 0 12px; }
+.w-rec-formatos { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.w-rec-formatos button, .w-rec-pie button { min-height: 40px; padding: 0 14px; border: 1px solid var(--borde); border-radius: 8px; background: none; color: var(--texto); font: 500 14px var(--f-texto); cursor: pointer; }
+.w-rec-formatos button[aria-pressed="true"] { border-color: var(--oro); box-shadow: inset 0 0 0 1px var(--oro); }
+.w-rec-area { position: relative; height: min(420px, 48vh); overflow: hidden; border-radius: 8px; background: #0A1626; cursor: grab; touch-action: none; user-select: none; }
+.w-rec-area:active { cursor: grabbing; }
+.w-rec-area img { position: absolute; max-width: none; pointer-events: none; }
+.w-rec-marco { position: absolute; border: 2px solid #D4AE5C; box-shadow: 0 0 0 2000px rgba(10, 22, 38, .72); pointer-events: none; }
+.w-recorte .w-zoom-foto { margin: 12px 0 4px; }
+.w-recorte .w-zoom-foto input { flex: 1; }
+.w-rec-aviso { min-height: 40px; margin: 4px 0 8px; }
+.w-rec-pie { display: flex; justify-content: flex-end; gap: 8px; }
+.w-rec-pie .principal { background: var(--oro); border-color: var(--oro); color: #0C1A2C; font-weight: 600; }
