@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-12-22T03:22-03:00",
-  "nuevos": 7,
-  "resultado": 2,
+  "cuando": "2026-12-22T06:22-03:00",
+  "nuevos": 1,
+  "resultado": 1,
   "agenda": 0,
-  "otro": 5,
-  "noticias": 2,
+  "otro": 0,
+  "noticias": 1,
   "en_buenos_aires": 0,
-  "revisadas": 3081,
+  "revisadas": 3147,
   "viejas": 362,
-  "no_argentinas": 898,
-  "excluidas": 30,
-  "repetidas": 250,
+  "no_argentinas": 914,
+  "excluidas": 35,
+  "repetidas": 273,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -21,7 +21,6 @@
    "wbsc.org",
    "bowling.sport",
    "uci.org",
-   "bmxargentina.com",
    "cricketargentina.com",
    "fei.org",
    "fencingtimelive.com",
@@ -34,7 +33,6 @@
    "infinity.worldskate.org",
    "hyroxargentina.com",
    "wkf.net",
-   "karatefak.com.ar",
    "uww.org",
    "ocrlatam.com",
    "pentathlonmodernoybiathlon.com.ar",
@@ -43,10 +41,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 296
+  "segundos": 295
  },
  "doc": {
-  "cuando": "2026-12-22T06:07-03:00",
+  "cuando": "2026-12-22T06:22-03:00",
   "ok": true,
   "eventos": 32,
   "publicable": 4,
