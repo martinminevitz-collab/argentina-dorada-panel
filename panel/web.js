@@ -721,8 +721,11 @@
       }));
       if (!hallazgos.length) {
         if (!avisar) { caja.remove(); return; }
-        caja.innerHTML = `<p class="vacio">No encontré medallas sin conectar con el nombre de ${esc(atl.title?.raw || "")}.</p>`;
-        setTimeout(() => caja.remove(), 5000); return;
+        const ya = todas.filter((m) => tiene(m).includes(atl.id));
+        caja.innerHTML = ya.length
+          ? `<p><b>Ya tiene ${ya.length} medalla${ya.length > 1 ? "s" : ""} conectada${ya.length > 1 ? "s" : ""}</b> y no encontré otras con su nombre:</p><ul class="w-cambios">${ya.map((m) => `<li>${esc(m.title?.raw || "")}${m.status === "draft" ? " <span class=\"w-meta\">(medalla para revisar)</span>" : ""}</li>`).join("")}</ul>${atl.status === "draft" ? `<p class="ayuda">El perfil está para revisar: en la web se ven cuando lo publiques.</p>` : ""}`
+          : `<p class="vacio">No encontré medallas con el nombre de ${esc(atl.title?.raw || "")}.</p>`;
+        setTimeout(() => caja.remove(), ya.length ? 15000 : 5000); return;
       }
       caja.innerHTML = `<p><b>Encontré ${hallazgos.length} medalla${hallazgos.length > 1 ? "s" : ""} con el nombre de ${esc(atl.title?.raw || "")}.</b> ¿Las vinculo a su perfil?</p>
         <ul class="w-cambios">${hallazgos.map((m) => `<li><label><input type="checkbox" checked value="${m.id}"> ${esc(m.title?.raw || "")} <span class="w-meta">${esc(String(m.meta.ad_deportistas_txt).slice(0, 120))}${m.status === "draft" ? " · para revisar" : ""}</span></label></li>`).join("")}</ul>
