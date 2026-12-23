@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
+   "evento_id": "52d33f882efe",
+   "marcado_en": "2026-12-23T14:24:20.413+00:00"
+  },
+  {
    "titulo": "Valentina Aguado fue distinguida por el Comité Olímpico Argentino y cerró un año de grandes logros",
    "evento_id": "n:424356b5d9ef",
    "marcado_en": "2026-12-22T23:50:04.448+00:00"
