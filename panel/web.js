@@ -1102,20 +1102,84 @@
   }
 
   // Perfil de atleta en pestañas: cada campo va a su parte; "Guardar" guarda todo junto.
-  function partesAtleta(form) {
-    const PARTES = [["datos", "Datos y foto"], ["otras", "Otras medallas y títulos"], ["otros", "Otros resultados"]];
+  function partesAtleta(form, it) {
+    const PARTES = [["datos", "Datos y foto"], ["otras", "Otras medallas y títulos"], ["otros", "Otros resultados"], ["notas", "Notas vinculadas"]];
+    const vinculadas = notasVinculadas(it); form.append(vinculadas);
     const campos = [...form.children];
-    campos.forEach((el) => { el.dataset.parte = el.querySelector(".w-otras") ? (el.textContent.startsWith("Otras medallas") ? "otras" : "otros") : "datos"; });
+    campos.forEach((el) => { el.dataset.parte = el === vinculadas ? "notas" : el.querySelector(".w-otras") ? (el.textContent.startsWith("Otras medallas") ? "otras" : "otros") : "datos"; });
     const nav = document.createElement("div"); nav.className = "w-partes"; nav.setAttribute("role", "tablist");
     nav.innerHTML = PARTES.map(([k, t], i) => `<button type="button" role="tab" data-parte="${k}" aria-selected="${i === 0}">${t}</button>`).join("");
     nav.onclick = (ev) => {
       const b = ev.target.closest("button[data-parte]"); if (!b) return;
       nav.querySelectorAll("button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
       campos.forEach((el) => (el.hidden = el.dataset.parte !== b.dataset.parte));
+      if (b.dataset.parte === "notas") vinculadas.cargar();
       nav.scrollTo({ left: nav.scrollLeft + b.getBoundingClientRect().left - nav.getBoundingClientRect().left - (nav.clientWidth - b.offsetWidth) / 2, behavior: "smooth" });
     };
     form.prepend(nav);
     campos.forEach((el) => (el.hidden = el.dataset.parte !== "datos"));
+  }
+
+  // "Notas vinculadas": las notas que tienen a este atleta en "Atletas de la nota" (filtro ?atleta= del plugin).
+  // Sumar o quitar se guarda en el momento, en la nota (no espera al botón Guardar del perfil).
+  function notasVinculadas(it) {
+    const caja = document.createElement("div"); caja.className = "w-campo w-vinculadas";
+    if (!it.id) { caja.innerHTML = `<p class="ayuda">Primero guardá el perfil: después vas a poder vincularle notas.</p>`; caja.cargar = () => {}; return caja; }
+    caja.innerHTML = `<p class="ayuda">Las notas donde figura este atleta. Salen en su perfil de la web. Sumar o quitar se guarda en el momento.</p>
+      <ul class="w-vinc-lista"></ul><p class="ayuda w-vinc-msj" role="status"></p>
+      <div class="w-selector"><input type="search" placeholder="Buscar una nota para sumar" aria-label="Buscar una nota para sumar"><div class="w-opciones"></div></div>`;
+    const ul = $(".w-vinc-lista", caja), msj = $(".w-vinc-msj", caja), buscar = $("input", caja), opciones = $(".w-opciones", caja);
+    const CAMPOS_N = "context=edit&_fields=id,title,date,status,link,meta";
+    const deLaNota = (n) => [].concat(n.meta?.ad_atleta || []).map(Number).filter(Boolean);
+    const titulo = (n) => n.title?.raw || "(sin título)";
+    let notas = null;
+    // Se lee la nota recién antes de guardar, para no pisar un cambio hecho en otro lado.
+    const guardar = async (id, si) => {
+      const { datos } = await api(`posts/${id}?${CAMPOS_N}`);
+      const ids = deLaNota(datos).filter((x) => x !== it.id); if (si) ids.push(it.id);
+      if (si !== deLaNota(datos).includes(it.id)) await api(`posts/${id}`, { metodo: "POST", cuerpo: { meta: { ad_atleta: ids } } });
+      return datos;
+    };
+    const pintar = () => {
+      ul.innerHTML = notas.map((n) => `<li><span><b>${esc(titulo(n))}</b><small>${esc(new Date(n.date).toLocaleDateString("es-AR", { day: "numeric", month: "short", year: "numeric" }))}${n.status === "publish" ? "" : " · Borrador"}</small></span>
+        ${n.status === "publish" && /^https?:/i.test(n.link || "") ? `<a href="${esc(n.link)}" target="_blank" rel="noopener">Ver</a>` : ""}<button type="button" class="borrar" data-id="${n.id}" aria-label="Quitar «${esc(titulo(n))}»">Quitar</button></li>`).join("");
+      msj.textContent = notas.length ? "" : "Todavía no tiene notas vinculadas.";
+      ul.querySelectorAll("button").forEach((b) => (b.onclick = async () => {
+        const n = notas.find((x) => x.id === Number(b.dataset.id)); b.disabled = true;
+        try { await guardar(n.id, false); notas = notas.filter((x) => x !== n); pintar(); msj.textContent = `Se quitó «${titulo(n)}».`; }
+        catch (e) { msj.textContent = "No se pudo quitar: " + e.message; b.disabled = false; }
+      }));
+    };
+    caja.cargar = async () => {
+      if (notas) return;
+      msj.textContent = "Buscando sus notas…";
+      try { notas = (await todo(`posts?atleta=${it.id}&status=publish,draft,pending,future,private&${CAMPOS_N}`)).filter((n) => deLaNota(n).includes(it.id)); pintar(); }
+      catch (e) { msj.textContent = "No pude buscar sus notas: " + e.message; }
+    };
+    let espera, vuelta = 0;
+    const cerrar = () => { vuelta++; clearTimeout(espera); opciones.innerHTML = ""; };
+    buscar.oninput = () => {
+      cerrar(); const q = buscar.value.trim(), esta = vuelta; if (q.length < 2) return;
+      espera = setTimeout(async () => {
+        try {
+          const { datos } = await api(`posts?search=${encodeURIComponent(q)}&status=publish,draft,pending,future,private&per_page=8&${CAMPOS_N}`);
+          if (esta !== vuelta) return; // ya se escribió otra cosa
+          const libres = datos.filter((n) => !deLaNota(n).includes(it.id));
+          opciones.innerHTML = libres.map((n) => `<button type="button" data-id="${n.id}">${esc(titulo(n))}</button>`).join("") || `<span class="ayuda">${datos.length ? "Las que encontré ya están vinculadas" : "Sin resultados"}</span>`;
+          opciones.querySelectorAll("button").forEach((b) => (b.onclick = async () => {
+            opciones.querySelectorAll("button").forEach((x) => (x.disabled = true)); msj.textContent = "Vinculando…";
+            try {
+              const n = await guardar(Number(b.dataset.id), true);
+              if (notas) { notas = [n, ...notas.filter((x) => x.id !== n.id)].sort((a, z) => z.date.localeCompare(a.date)); pintar(); }
+              buscar.value = ""; cerrar(); msj.textContent = `Se sumó «${titulo(n)}».`;
+            } catch (e) { msj.textContent = "No se pudo sumar: " + e.message; opciones.querySelectorAll("button").forEach((x) => (x.disabled = false)); }
+          }));
+        } catch (e) { if (esta === vuelta) opciones.innerHTML = `<span class="ayuda">No pude buscar: ${esc(e.message)}</span>`; }
+      }, 300);
+    };
+    buscar.onkeydown = (ev) => { if (ev.key === "Enter") ev.preventDefault(); }; // Enter no guarda el perfil
+    for (const t of ["input", "change"]) caja.addEventListener(t, (ev) => ev.stopPropagation()); // buscar no cuenta como cambio sin guardar
+    return caja;
   }
 
   // "Otras medallas" del atleta (meta ad_otras_medallas): una fila por medalla; se manda la lista entera
@@ -1432,7 +1496,7 @@
         <small class="ayuda">${it.id ? "Queda la que tiene. Cambiala solo si querés otra." : "Vacía = la fecha y hora en que se publique."}</small>`;
       form.append(lf);
     }
-    if (est.seccion === "atletas") partesAtleta(form);
+    if (est.seccion === "atletas") partesAtleta(form, it);
     const pie = document.createElement("div");
     pie.className = "pie";
     pie.innerHTML = `
