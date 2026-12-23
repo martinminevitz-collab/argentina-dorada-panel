@@ -776,6 +776,14 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-16T16:54:08.335972+00:00"
+  },
+  {
+   "ref": "5becaf56",
+   "evento_id": "1aa5db5b91c3",
+   "evento_titulo": "SPORTS SUMMIT 2027 EN EL CEC, BUENOS AIRES, ARGENTINA (17 al 18 de marzo de 2027)",
+   "tipo": "dato",
+   "texto": "https://sportssummit.com.ar/",
+   "creado_en": "2026-12-22T23:45:38.248415+00:00"
   }
  ],
  "noticias": [

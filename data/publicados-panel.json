@@ -2,6 +2,106 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Valentina Aguado fue distinguida por el Comité Olímpico Argentino y cerró un año de grandes logros",
+   "evento_id": "n:424356b5d9ef",
+   "marcado_en": "2026-12-22T23:50:04.448+00:00"
+  },
+  {
+   "titulo": "Catamarca será sede del “Abierto Argentino de XCO-XCC” en el mes de febrero",
+   "evento_id": "n:b218ebdcd184",
+   "marcado_en": "2026-12-22T23:50:01.086+00:00"
+  },
+  {
+   "titulo": "El deporte argentino corona hoy a sus grandes figuras: cuatro nombres sobresalen en la carrera por el Olimpia de Oro",
+   "evento_id": "n:3ed8145f3cd2",
+   "marcado_en": "2026-12-22T23:49:59.539+00:00"
+  },
+  {
+   "titulo": "Sofía Cairó con Olé en los Olimpia: \"Lo que estamos viviendo con Las Leonas es una locura\"",
+   "evento_id": "n:5cfd8278008b",
+   "marcado_en": "2026-12-22T23:49:59.319+00:00"
+  },
+  {
+   "titulo": "Leandro Paredes ganó el Olimpia de Oro en una noche en la gran fiesta del deporte argentino",
+   "evento_id": "n:65e8eb07d748",
+   "marcado_en": "2026-12-22T23:49:59.108+00:00"
+  },
+  {
+   "titulo": "Con Paredes como flamante galardonado, todos los ganadores del Olimpia de Oro",
+   "evento_id": "n:5579b2f08b61",
+   "marcado_en": "2026-12-22T23:49:58.757+00:00"
+  },
+  {
+   "titulo": "Premios Olimpia 2026: Leandro Paredes se llevó el de Oro y Riquelme ganó el de Brillantes",
+   "evento_id": "n:8b2a452cf80e",
+   "marcado_en": "2026-12-22T23:49:58.504+00:00"
+  },
+  {
+   "titulo": "Leandro Paredes ganó el Olimpia de Oro en la gran fiesta del deporte argentino",
+   "evento_id": "n:77219d7f6392",
+   "marcado_en": "2026-12-22T23:49:58.264+00:00"
+  },
+  {
+   "titulo": "Leandro Paredes se quedó con el Premio Olimpia de Oro al mejor deportista argentino del 2026",
+   "evento_id": "n:3e3d7f41f82e",
+   "marcado_en": "2026-12-22T23:49:58.026+00:00"
+  },
+  {
+   "titulo": "Premios Olimpia 2026: el deporte argentino celebra su gran noche - Diario El Norte",
+   "evento_id": "n:6fed3c2244b8",
+   "marcado_en": "2026-12-22T23:49:57.772+00:00"
+  },
+  {
+   "titulo": "A la par de los grandes deportistas argentinos, Tomás Galilea en las ternas de los Olimpia. El de Oro fue para Leandro Paredes - LU24",
+   "evento_id": "n:8e1d40a0ceb5",
+   "marcado_en": "2026-12-22T23:49:57.567+00:00"
+  },
+  {
+   "titulo": "Paredes se quedó con el Olimpia de Oro: todos los ganadores de los premios al deporte argentino",
+   "evento_id": "n:df4a6fcf4769",
+   "marcado_en": "2026-12-22T23:49:57.344+00:00"
+  },
+  {
+   "titulo": "Mateo Carreras, ganador del Olimpia de Plata en rugby",
+   "evento_id": "n:d64dfb89de57",
+   "marcado_en": "2026-12-22T23:49:57.096+00:00"
+  },
+  {
+   "titulo": "El Consejo Publicitario Argentino entregó los premios Obrar Nacional y Estudiantes 2026",
+   "evento_id": "n:84018db43c45",
+   "marcado_en": "2026-12-22T23:49:54.316+00:00"
+  },
+  {
+   "titulo": "Una luchadora argentina ganó un combate pero no pudo disfrutarlo cuando notó la severa lesión de su contrincante",
+   "evento_id": "n:23b34d9ba10d",
+   "marcado_en": "2026-12-22T23:49:50.262+00:00"
+  },
+  {
+   "titulo": "La reacción de la luchadora argentina Ailín Pérez al ver la escalofriante lesión que sufrió su rival en pleno combate",
+   "evento_id": "n:63a16791009f",
+   "marcado_en": "2026-12-22T23:49:47.202+00:00"
+  },
+  {
+   "titulo": "Triunfo y polémica para la luchadora argentina Ailín Pérez: ganó por fractura de su rival y su festejo ence...",
+   "evento_id": "n:2326b9863b5f",
+   "marcado_en": "2026-12-22T23:49:46.957+00:00"
+  },
+  {
+   "titulo": "La impactante reacción de Ailín Pérez al ver la fractura de su rival en México",
+   "evento_id": "n:f16e193ca560",
+   "marcado_en": "2026-12-22T23:49:46.711+00:00"
+  },
+  {
+   "titulo": "GRAPPLING - UGF GRAPPLING SUPERFIGHTS EN MONTERREY, MÉXICO",
+   "evento_id": "c196a3d7be1e",
+   "marcado_en": "2026-12-22T23:12:35.698+00:00"
+  },
+  {
+   "titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES",
+   "evento_id": "051702656cd1",
+   "marcado_en": "2026-12-22T23:10:42.424+00:00"
+  },
+  {
    "titulo": "BIATLÓN - IBU CUP EN OBERTILLIACH, AUSTRIA",
    "evento_id": "a96e0f336599",
    "marcado_en": "2026-12-22T22:38:28.903+00:00"
