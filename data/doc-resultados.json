@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-22T23:07-03:00",
+ "leido": "2026-12-23T00:07-03:00",
  "actualizado_doc": "22/12/2026 22:54",
  "eventos": [
   {
@@ -851,7 +851,8 @@
    "id": "ccf51a09eabf",
    "version": "181a09d891",
    "publicado_en_doc": false,
-   "terminado_desde": "2026-12-18"
+   "terminado_desde": "2026-12-18",
+   "vencido": true
   },
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
