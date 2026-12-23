@@ -138,6 +138,22 @@
    "creado_en": "2026-12-01T02:34:45.244266+00:00"
   },
   {
+   "ref": "1c78607f",
+   "evento_id": "051702656cd1",
+   "evento_titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES (21 de diciembre)",
+   "tipo": "dato",
+   "texto": "Deportistas ternados al Premio Olimpia 2026 \n\n Ajedrez: Faustino Oro, Candela Francisco, Claudia Amura y Diego Flores \n\n Artes Marciales Mixtas: Kevin Vallejos, Ailín Pérez y Esteban Ribovics \n\n Atletismo: Micaela Levaggi, Belén Casetta y Nélida Peñaflor \n\n Básquet: Leandro Bolmaro, Melisa Gretter, Nicolás Laprovittola \n\n Béisbol: Agustín Tissera, Juan Ignacio Borras y Agustín Figueras \n\n Billar: Gustavo Torregiani, Mateo Buccella y Santiago López \n\n Bochas: Renzo Farías, Pascual Ramírez y Daniel Bogado \n\n Boxeo: Nicolás Peralta, Nahuel Espíndola y Karim Crucce \n\n Canotaje: Agustín Vernice, Brenda Rojas y Manuel Tripano \n\n Cestoball: Juliana Zolezzi, Paula Bianchi e Ignacio Morales Ibarra \n\nCiclismo: Julieta Benedetti, Fernando Contreras y Lucas Vilar \n\nDeportes de Invierno: Nicole Begue, Owen Haiek y Enrique Plantey \n\nEquitación: Juan Benítez Gallardo, José María Larocca (h) y Tomás Galilea \n\nEsgrima: Jesús Lugones Ruggeri, Isabel Di Tella y María Alicia Perroni \n\nEsquí Náutico: Eugenia De Armas, Tobías Giorgis y Ulf Ditsch \n\nFútbol: Lionel Messi, Leandro Paredes y Enzo Fernández \n\nFutsal: Facundo Fontanella, Bautista Caso y Lorenzo Sampedro \n\nGimnasia: Julieta Lucas, Emilia Acosta y Celeste D’Arcángelo \n\nGolf: Mateo Pulcini, Ana Giuliano y Emiliano Grillo \n\nHandball: Pedro Martínez, Diego Simonet y Rosario Urban \n\nHockey sobre Césped: Sofía Cairó, Tomás Dómene, Cristina Cosentino y Zoe Díaz \n\nJudo: Joaquín Tovagliari, Agustín Gil y Paula Gómez \n\nKarate: Diego Ojeda, Kevin Molina Santillán y María Ichiki \n\nLucha: Agustín Destribats, Arsen Julfalakyan y Benjamín Casas \n\nMotociclismo: Luciano Benavides, Leandro Mercado y Marco Morelli \n\nNatación: Cecilia Dieleke, Agostina",
+   "creado_en": "2026-12-01T19:11:53.747225+00:00"
+  },
+  {
+   "ref": "1aecf6e2",
+   "evento_id": "051702656cd1",
+   "evento_titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES (21 de diciembre)",
+   "tipo": "dato",
+   "texto": "Hein y Macarena Ceballos \n\nPádel: Agustín Tapia, Federico Chingotto y Delfina Brea \n\nPatín: Facundo Nieva Biza, Julieta Fernández y Lucas Martínez \n\nPelota: Lucía Lumini, Federico Fernández y Mateo Billorou \n\nPolo: Poroto Cambiaso, Camilo Castagnola y Bartolomé Castagnola (h) \n\nRacquetball: María José Vargas, Natalia Méndez y Diego García \n\nRemo: Santino Menín, Rodrigo Enríquez y Sonia Baluzzo \n\nRugby: Mateo Carreras, Gonzalo Gutiérrez Taboada y Justo Piccardo \n\nSoftbol: Violeta Figueroa, Matías Etchevers y Khalil Luna \n\nSurf: Juliette DuHaime, Santino Basaldella e Isabella Assmann \n\nTaekwondo: José Luis Acuña, Brenda Ruiz Díaz y Santino Policelli \n\nTenis: Gustavo Fernández, Horacio Zeballos y Francisco Cerúndolo \n\nTenis de Mesa: Horacio Cifuentes, Santiago Lorenzo y Giselle Muñoz \n\nTiro: Julián Gutiérrez, Fernanda Russo y Alexis Eberhardt \n\nTurf: William Pereyra, Gonzalo Borda y Martín Valle \n\nVóleibol: Agustín Loser, Bianca Cugno y Luciano De Cecco \n\nYachting: Julián Somodi, Catalina Turienzo y Lucía Falasca",
+   "creado_en": "2026-12-01T19:13:34.293664+00:00"
+  },
+  {
    "ref": "8111ebf9",
    "evento_id": "c5e59897c0ef",
    "evento_titulo": "BEACH HANDBALL - SUR-CENTRO JUVENIL EN PUNTA ROCAS, PERÚ (2 al 5 de diciembre)",
@@ -776,14 +792,6 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-16T16:54:08.335972+00:00"
-  },
-  {
-   "ref": "5becaf56",
-   "evento_id": "1aa5db5b91c3",
-   "evento_titulo": "SPORTS SUMMIT 2027 EN EL CEC, BUENOS AIRES, ARGENTINA (17 al 18 de marzo de 2027)",
-   "tipo": "dato",
-   "texto": "https://sportssummit.com.ar/",
-   "creado_en": "2026-12-22T23:45:38.248415+00:00"
   }
  ],
  "noticias": [
