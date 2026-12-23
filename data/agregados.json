@@ -586,6 +586,14 @@
    "creado_en": "2026-12-10T19:05:02.933279+00:00"
   },
   {
+   "ref": "f91830c6",
+   "evento_id": "ccf51a09eabf",
+   "evento_titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL (11 al 19 de diciembre)",
+   "tipo": "dato",
+   "texto": "Se hizo una competencia de equpos mixto de ILCA. Julieta Benedetto y Lucas Vogt se consagrarón **CAMPEONES**",
+   "creado_en": "2026-12-10T20:18:22.938739+00:00"
+  },
+  {
    "ref": "98e1ef63",
    "evento_id": "manual:45b4cda2",
    "evento_titulo": "Sky Grace Cup",
@@ -792,6 +800,22 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-16T16:54:08.335972+00:00"
+  },
+  {
+   "ref": "dabd3d71",
+   "evento_id": "ccf51a09eabf",
+   "evento_titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
+   "tipo": "dato",
+   "texto": "WINDSURF\nValentina Maestri (@valenmaestri_) terminó 29º con 248 puntos\n\n470 masculino/mixto\nJoaquin Blousson (@j_blousson) y Franco Blousson (@f_blousson) terminaron en el puesto 10 con 77 puntos\n\n49er\nFélix Llauró (@felixllauro) y Lucas Cozar (@lucascozar_) terminaron 7º con 100 puntos\n\nWINDSURF\nValentina Maestri (@valenmaestri_) terminó 24ª con 228 puntos\n\nILCA 7\nLucas Vogt (@lucasvogtt_) terminó 17º con 140 puntos\n\nILCA 6\nJulieta Benedetto (@julietaabenedetto) terminó 27ª con 177 puntos\n\n470 femenino\nJuliana Magnani y Defina Cots terminaron 13ª con 82 puntos\n\n49er FX\nClara Sabattini (@clasabattini) y Maria Emilia Dottavia (@memi_dottavio) terminaron 10ª con 116 puntos",
+   "creado_en": "2026-12-19T16:05:57.238542+00:00"
+  },
+  {
+   "ref": "be914a05",
+   "evento_id": "ccf51a09eabf",
+   "evento_titulo": "VELA - MUNDIAL JUVENIL EN VILAMOURA, PORTUGAL",
+   "tipo": "correccion",
+   "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
+   "creado_en": "2026-12-19T16:06:00.071367+00:00"
   }
  ],
  "noticias": [
