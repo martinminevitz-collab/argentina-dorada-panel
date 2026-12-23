@@ -820,14 +820,6 @@
  ],
  "noticias": [
   {
-   "id": "00a55e6c-750e-4108-b482-ad2e498b05b4",
-   "evento_id": "noticia:mwtfsh8r",
-   "evento_titulo": "Copa Mundial Femenina 2031",
-   "tipo": "dato",
-   "texto": "[NOTICIA] {\"deporte\":\"FUTBOL\",\"titulo\":\"Copa Mundial Femenina 2031\",\"link\":\"\",\"resumen\":\"El torneo se disputará en EEUU, Mexico, Costa Rica y Jamaica\"}",
-   "creado_en": "2026-11-23T15:44:46.854677+00:00"
-  },
-  {
    "id": "6e5a9060-e6b5-4920-84ec-7480f30c6962",
    "evento_id": "noticia:mx80mltx",
    "evento_titulo": "Nuevos deportes para Lima 2027",
