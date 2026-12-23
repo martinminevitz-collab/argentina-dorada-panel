@@ -314,7 +314,12 @@
       // filtro por deporte (en las secciones que tienen deporte)
       if (CAMPOS[est.seccion]?.some((c) => c[2] === "deporte") && est.deportes?.length) {
         const sd = document.createElement("select"); sd.className = "w-filtro-deporte"; sd.setAttribute("aria-label", "Filtrar por deporte");
-        sd.innerHTML = `<option value="">Todos los deportes</option>` + est.deportes.map((d) => `<option value="${d.id}"${String(d.id) === String(est.deporte) ? " selected" : ""}>${esc(d.name)}</option>`).join("");
+        const llenar = (deps) => (sd.innerHTML = `<option value="">Todos los deportes</option>` + deps.map((d) => `<option value="${d.id}"${String(d.id) === String(est.deporte) ? " selected" : ""}>${esc(d.name)}</option>`).join(""));
+        llenar(est.deportes);
+        // solo los deportes que tienen algo en esta sección (el elegido queda siempre). Si la web todavía no lo sabe responder, quedan todos.
+        const TIPO = { atletas: "atleta", medallas: "medalla", agenda: "evento", resultados: "resultado" };
+        api(`../../ad/v1/deportes-usados?tipo=${TIPO[est.seccion] || "post"}&estado=${est.estado}&categoria=${s.categoria ? est.cat[s.categoria]?.id || 0 : 0}`)
+          .then(({ datos }) => llenar(est.deportes.filter((d) => datos.includes(d.id) || String(d.id) === String(est.deporte)))).catch(() => {});
         sd.onchange = () => { est.deporte = sd.value; est.pagina = 1; dibujar(lista); };
         $("form", barra)?.append(sd);
       }
