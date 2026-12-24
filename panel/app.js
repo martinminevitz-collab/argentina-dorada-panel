@@ -176,18 +176,18 @@ function tituloLindo(t) {
   const letras = t.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, "");
   if (!letras || letras !== letras.toUpperCase()) return t; // ya viene con minúsculas: no se toca
   let i = 0, ant = "";
-  return t.replace(/[A-Za-zÁÉÍÓÚÑÜáéíóúñü0-9]+/g, (w) => {
+  return t.replace(/[\p{L}\d]+/gu, (w) => {
     const pos = i++, prev = ant; ant = w.toLowerCase();
     if (ant === "vs") return "vs";
     if (prev === "en" && ["la", "las", "el", "los"].includes(ant)) return ant[0].toUpperCase() + ant.slice(1); // en La Plata, en Los Ángeles
-    if (SIGLAS.has(w) || (w.length > 1 && /[A-ZÁÉÍÓÚÑ]/.test(w) && !/[AEIOUÁÉÍÓÚ]/.test(w)) || /^[A-Z]{2,4}$/.test(w) && ["HSBC", "SVNS", "AMB", "FIFA", "COA", "ODESUR", "WBC", "WBA", "IBF", "WBO"].includes(w)) return w;
+    if (SIGLAS.has(w) || /^[IVX]{2,}$/.test(w) || (w.length > 1 && /[A-ZÁÉÍÓÚÑ]/.test(w) && !/[AEIOUÁÉÍÓÚ]/.test(w)) || /^[A-Z]{2,4}$/.test(w) && ["HSBC", "SVNS", "AMB", "FIFA", "COA", "ODESUR", "WBC", "WBA", "IBF", "WBO"].includes(w)) return w;
     const m = w.toLowerCase();
     if (pos > 0 && MINUS_TIT.has(m)) return m;
     if (/^\d/.test(m)) return m; // 5ta, 2026
     return m[0].toUpperCase() + m.slice(1);
   });
 }
-const SIGLAS = new Set(["BMX", "MMA", "ATP", "WTA", "HYROX", "3X3", "F1", "UCI", "FIBA", "II", "III", "OCR", "UFC", "FEI", "IBU", "UGF", "IESF", "WFADS", "IPSF", "FIE", "FIH", "ITF"]);
+const SIGLAS = new Set(["BMX", "MMA", "ATP", "WTA", "HYROX", "3X3", "F1", "UCI", "FIBA", "II", "III", "OCR", "UFC", "FEI", "IBU", "UGF", "IESF", "WFADS", "IPSF", "FIE", "FIH", "ITF", "ILCA", "PSA", "FIS", "ISA", "FESA", "FIP", "STU", "WALA"]);
 const SINONIMO = { "flag football": "flag fútbol", "basquetbol": "básquet", "basquet 3x3": "básquet 3x3", "voleibol": "vóley", "voley playa": "beach vóley",
   "futbol de playa": "fútbol playa", "softball": "sóftbol", "baseball": "béisbol", "equitacion": "equitación",
   "gimnasia en trampolin": "gimnasia trampolín", "orientatlon": "orientación", "rugby y rugby 7s": "rugby",
@@ -844,10 +844,12 @@ function tarjetaEvento(e, tpl) {
       w.disabled = true; w.textContent = "Pasando…";
       try {
         const r = await Web.desdeDoc(e);
+        if (r.cancelado) { w.disabled = false; w.textContent = "🌐 A la web"; return; }
         const donde = r.seccion === "agenda" ? "Agenda" : "Resultados";
-        if (r.repetido) avisar(`Ya estaba en Web → ${donde}`);
+        if (r.aviso) alert(r.aviso);
+        if (r.repetido) avisar(`Ya estaba en Web → ${donde}${r.id ? ": lo abrí" : ""}`);
         else avisar(`Quedó como borrador en Web → ${donde}${r.atletas ? ` (con ${r.atletas} atleta${r.atletas > 1 ? "s" : ""})` : ""}. Revisalo y publicalo.`);
-        Web.irABorradores(r.seccion, r.status); estado.tab = "web"; dibujar(); window.scrollTo({ top: 0 });
+        Web.irABorradores(r.seccion, r.status, r.seccion === "resultados" ? r.id : null); estado.tab = "web"; dibujar(); window.scrollTo({ top: 0 });
       } catch (err) { avisar("No se pudo pasar: " + err.message); w.disabled = false; w.textContent = "🌐 A la web"; }
     });
     w.classList.add("b-web");

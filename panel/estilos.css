@@ -1450,3 +1450,6 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .evento.ya-publicado:has(.b-web) { opacity: 1; }
 .evento.ya-publicado:has(.b-web) > .cabeza, .evento.ya-publicado:has(.b-web) .pie > :not(.b-web) { opacity: .55; }
 .evento.ya-publicado .b-web { border-color: var(--celeste); color: var(--celeste); }
+
+.w-editor h3 { font-size: 15px; font-weight: 600; color: var(--celeste); margin: 14px 0 4px; }
+.w-editor h3 + p, .w-editor p { margin: 4px 0; }

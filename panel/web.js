@@ -32,7 +32,9 @@
     agenda: [["titulo", "Evento", "titulo"], ["ad_inicio", "Empieza", "fecha"], ["ad_fin", "Termina", "fecha"], ["ad_lugar", "Lugar", "texto"],
       ["ad_link", "Link oficial", "url"], ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas que participan", "atletas"], ["cuerpo", "Detalle", "cuerpo"]],
     resultados: [["titulo", "Título interno", "titulo"], ["ad_fecha", "Fecha", "fecha"], ["ad_competencia", "Torneo / competencia", "texto"],
-      ["ad_resultado", "Resultado", "texto"], ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas", "atletas"], ["ad_nota", "Nota relacionada", "nota"]],
+      ["ad_resultado", "Lo principal (una frase)", "texto"],
+      ["cuerpo", "Detalle (un renglón por resultado, con barras: puesto | prueba o deportista | marca. Ej.: Bronce | 400 m combinado | 4:22.66. Medallas: Dorada, Plateada o Bronce. «Grupo» arma los subtítulos. Sin barras sale como texto)", "detalle"],
+      ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas", "atletas"], ["ad_nota", "Nota relacionada", "nota"]],
   };
 
   const est = { seccion: (() => { try { return localStorage.getItem("ad-web-seccion") || "notas"; } catch { return "notas"; } })(), estado: "draft", buscar: "", deporte: "", edicion: "", competencia: "", pagina: 1, total: 0, items: [], cat: null, deportes: null, ediciones: null };
@@ -895,7 +897,7 @@
   const originales = new Map(); // fotos del texto subidas en esta sesión: id → { archivo, estado }, para volver a recortar desde la original
 
   // ---------- editor de texto (negrita, cursiva, subtítulo, lista, cita, link, foto) ----------
-  function editorTexto(html) {
+  function editorTexto(html, detalle) { // detalle = Resultados: renglones con barras y grupos <h3>, sin fotos ni videos
     const caja = document.createElement("div");
     caja.className = "w-texto";
     caja.innerHTML = `
@@ -913,7 +915,13 @@
       </div>
       <div class="w-editor" contenteditable="true"></div>`;
     const ed = $(".w-editor", caja);
+    if (detalle) {
+      const h = $('[data-bloque="h2"]', caja); h.dataset.bloque = "h3"; h.textContent = "Grupo"; h.title = "Subtítulo para agrupar renglones";
+      $('[data-bloque="p"]', caja).textContent = "Renglón";
+      caja.querySelectorAll('[data-cmd="insertUnorderedList"], [data-bloque="blockquote"], [data-video], .w-subir-img, .w-subir-video').forEach((x) => (x.style.display = "none"));
+    }
     ed.innerHTML = html || "<p></p>";
+    try { document.execCommand("defaultParagraphSeparator", false, "p"); } catch {}
     const hacer = (cmd, valor) => { ed.focus(); document.execCommand(cmd, false, valor); };
     caja.querySelectorAll("[data-cmd]").forEach((b) => (b.onclick = () => hacer(b.dataset.cmd)));
     // bloque donde está el cursor (párrafo, subtítulo, cita…)
@@ -1452,7 +1460,7 @@
     for (const [k, etiqueta, tipo] of campos) {
       // El editor y los buscadores no van dentro de <label>: el navegador toma cualquier click adentro
       // como un click en su primer botón (la "N" de negrita, o la × del primer atleta).
-      const compuesto = ["cuerpo", "atletas", "nota", "otras", "edicion", "deporte"].includes(tipo);
+      const compuesto = ["cuerpo", "detalle", "atletas", "nota", "otras", "edicion", "deporte"].includes(tipo);
       const label = document.createElement(compuesto ? "div" : "label");
       if (compuesto) label.className = "w-campo";
       label.textContent = etiqueta;
@@ -1481,7 +1489,7 @@
       else if (tipo === "titulo") control = Object.assign(document.createElement("input"), { name: "titulo", value: it.title?.raw ?? "", required: true });
       else if (tipo === "bajada") control = Object.assign(document.createElement("textarea"), { name: "bajada", rows: 2, value: it.excerpt?.raw ?? "" });
       else if (tipo === "area") control = Object.assign(document.createElement("textarea"), { name: k, rows: k === "ad_destacados" ? 4 : 3, value: it.meta?.[k] ?? "", placeholder: k === "ad_destacados" ? "5 Juegos Olímpicos\n39 medallas en Sudamericanos de natación (récord)" : "" });
-      else if (tipo === "cuerpo") { control = editorTexto(it.content?.raw ?? ""); extras.cuerpo = control; }
+      else if (tipo === "cuerpo" || tipo === "detalle") { control = editorTexto(it.content?.raw ?? "", tipo === "detalle"); extras.cuerpo = control; }
       else if (tipo === "atletas") { control = selector(k, "atletas", (it.meta?.[k] || []).map(Number).filter(Boolean), true); extras[k] = control; }
       else if (tipo === "otras") { control = otrasMedallas(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
       else if (tipo === "otrosres") { control = otrosResultados(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
@@ -1568,7 +1576,7 @@
         if (tipo === "titulo") cuerpo.title = f.get("titulo");
         else if (tipo === "bajada") cuerpo.excerpt = f.get("bajada");
         else if (tipo === "destacada") cuerpo.sticky = f.get("sticky") === "on";
-        else if (tipo === "cuerpo") cuerpo.content = extras.cuerpo.valor();
+        else if (tipo === "cuerpo" || tipo === "detalle") cuerpo.content = extras.cuerpo.valor();
         else if (tipo === "seccion") cuerpo.categories = [Number(f.get("seccion"))];
         else if (tipo === "deporte") cuerpo.deportes = f.get("deporte") ? [Number(f.get("deporte"))] : [];
         else if (tipo === "edicion") cuerpo.ediciones = f.get("edicion") ? [Number(f.get("edicion"))] : [];
@@ -1710,6 +1718,21 @@
     }
     return hallados.filter((f) => f >= desde && f <= tope).sort().at(-1) || e.terminado_desde || "";
   }
+  function pedirFecha(evento) {
+    const hoy = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
+    for (let msj = ""; ;) {
+      const t = prompt(`${msj}¿Qué día terminó «${evento}»? (día/mes, ej. 20/12)`, ""); if (t === null) return "";
+      const m = t.trim().match(/^(\d{1,2})[/-](\d{1,2})(?:[/-](\d{2}|\d{4}))?$/);
+      if (m) {
+        let a = m[3] ? Number(m[3].length === 2 ? "20" + m[3] : m[3]) : Number(hoy.slice(0, 4));
+        const f = () => `${a}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+        if (!m[3] && f() > hoy) a--; // en enero, "28/12" es del año pasado
+        const d = new Date(f() + "T12:00:00Z");
+        if (!isNaN(d) && d.toISOString().slice(0, 10) === f() && f() <= hoy) return f();
+      }
+      msj = "Esa fecha no va: poné un día que ya pasó. ";
+    }
+  }
   // Atletas con perfil que nombra el texto: nombre completo, o primer nombre + último apellido si no hay dos perfiles iguales
   // ("Cecilia Dieleke" = "Cecilia Mabel Dieleke"). Palabra entera; si después sigue otro apellido es otra persona.
   // No cuentan los rivales con país ("Patricio Álvarez Chávez (MEX)") ni los dueños del récord anterior.
@@ -1722,58 +1745,16 @@
     const veces = {}; for (const a of todos) veces[corto(a.n)] = (veces[corto(a.n)] || 0) + 1;
     return todos.filter((a) => txt.includes(` ${a.n} `) || (veces[corto(a.n)] === 1 && esta(corto(a.n)))).map((a) => a.id);
   }
-  // Renglón "Resultado": primero título o medalla, después podio, récord, puesto, instancia y recién al final un partido suelto.
-  function puntosResultado(l) {
-    const t = norm(l);
-    if (/^(se (jug|corri|disput|hizo|hicier|nad|entreg)|equipo:|estaba|la concentracion|falta|hay fotos|etiquetar|transmision|menciones|ref panel)/.test(t)) return 0;
-    if (/^olimpia de oro:/.test(t)) return 1000;
-    const lista = t.match(/^(dorada|plateada|bronce)s?: ./); if (lista) return { dorada: 895, plateada: 845, bronce: 795 }[lista[1]];
-    const baja = /\b(perdi|cayo|cayeron|elimin|no pudo|no pudieron|no larg)/.test(t);
-    if (/\bsub ?campeon/.test(t) || /\bperdi\w* (en )?la final\b/.test(t) || (/\bmedallas? (de plata|platead)/.test(t))) return 850;
-    if (/\b(consagr\w*|sali\w*|fue|fueron|es|son|quedo|quedaron|se corono|se coronaron)\s+(\w+\s+){0,2}(bi|tri|tetra|penta)?campeon/.test(t) || (!baja && /\bgan\w* (el|la|su|sus) (\w+ )?(titulo|torneo|medalla|oro|final)\b/.test(t)) || /\bmedallas? (de oro|dorad)/.test(t)) return 900 + (/argentina/.test(t) ? 10 : 0);
-    if (/\bmedallas? (de )?bronce/.test(t) || /\b(podio|tercer puesto)\b/.test(t) && !/fuera del podio|sin podio/.test(t)) return 800;
-    if (/\brecord\b/.test(t)) return 700 + (/mundial/.test(t) ? 40 : /sudamericano|panamericano/.test(t) ? 30 : /absoluto/.test(t) ? 20 : 0);
-    const puesto = [...t.matchAll(/\b(\d{1,3})\s?[°ºª](?!\s*(preclasificad|del grupo|en (el|su) grupo|en (la|su) (bateria|serie)|en (el|su) heat|del ranking|puesto del grupo))/g)].map((m) => Number(m[1])).filter(Boolean);
-    const instancia = /\bfinal\b/.test(t) ? 8 : /\bsemi/.test(t) ? 7 : /\b(4tos|cuartos)\b/.test(t) ? 6 : /\b(8vos|octavos)\b/.test(t) ? 5 : /\b16avos\b/.test(t) ? 4 : 0;
-    if (puesto.length && !baja) return 600 - Math.min(...puesto) / 2; // 1° = 599, 100° = 550
-    if (instancia && !/no (pudo|pudieron)/.test(t)) return 500 + instancia;
-    if (puesto.length) return 480 - Math.min(...puesto) / 4;
-    if (/\b(gano|ganaron)\b/.test(t)) return 300;
-    if (/\b(empat|perdi|elimin)/.test(t)) return 200;
-    return /^[^:]{2,60}: /.test(t) ? 20 : 10;
-  }
-  function renglonResultado(e) {
-    let sub = "", mejor = null;
-    for (const b of e.bloques || []) {
-      if (b.tipo === "espacio") { sub = ""; continue; }
-      if (b.tipo !== "texto" && b.tipo !== "sub") continue;
-      const l = (b.partes || []).filter((p) => !p.href).map((p) => p.t).join("").replace(/\s+/g, " ").trim();
-      if (!l) continue;
-      const esSub = b.tipo === "sub"; if (esSub) sub = l;
-      const puntos = esSub && !/^olimpia de oro:/i.test(l) ? puntosResultado(l) - 5 : puntosResultado(l);
-      if (puntos > (mejor?.puntos || 0)) mejor = { l, puntos, sub: esSub ? "" : sub };
-    }
-    if (!mejor || mejor.puntos < 100) return ""; // nada que parezca un resultado: mejor vacío que un renglón cualquiera
-    // sin @cuentas, links, "(Creo)" ni minutos del video; CAMPEONA → campeona
-    let txt = mejor.l.replace(/\s*\((@|https?:|creo|[^()]*\bvideo\b|[^()]*\banterior era\b)[^()]*\)/gi, "").replace(/\s*\([a-záéíóú]+ \d{1,2}\/\d{1,2}\)/gi, "")
-      .replace(/\p{Lu}{2,}(\s+\p{Lu}+(?!\p{Ll}))*/gu, (m) => m.split(/(\s+)/).map((w, i, todo) => /^((BI|TRI|TETRA|PENTA|SUB)?CAMPE|DORADA|PLATEADA|BRONCE|PUESTO|CLASIFIC)/.test(w) ? w.toLowerCase() : todo.length < 3 ? w // sigla suelta (ILCA)
-        : /^(DE|LA|EL|EN|DEL|A|AL)$/.test(w) ? w.toLowerCase() : typeof tituloLindo === "function" ? tituloLindo(w) : w).join(""))
-      .replace(/\s*\(\s*\)/g, "").replace(/\s+([.,;:])/g, "$1").replace(/\s+/g, " ").trim().replace(/\.$/, "");
-    // si es un puesto o una instancia, aclara la prueba ("Sprint 10km Masculino")
-    const prueba = mejor.sub.replace(/\s*\([^()]*\d[^()]*\)/g, "").split(":")[0].trim();
-    if (prueba && mejor.puntos < 700 && !/^(lunes|martes|miercoles|jueves|viernes|sabado|domingo|dia|resultado|argentina|copa)/.test(norm(prueba)) && !norm(txt).includes(norm(prueba))) txt = `${prueba}: ${txt[0].toUpperCase()}${txt.slice(1)}`;
-    return txt;
-  }
   // ¿Ya está en la web? Aunque le hayan cambiado el título: también mira el torneo y la dirección (slug) con la que se creó.
   // Con más de 20 días de diferencia es otra edición del mismo torneo.
-  async function resultadoRepetido(ruta, evento, slug, fecha) {
-    const base = `${ruta}?status=publish,draft,pending,future&context=edit&_fields=id,title,slug,status,meta`;
+  async function resultadoRepetido(ruta, evento, slug, fecha, deporteId) {
+    const base = `${ruta}?status=publish,draft,pending,future&context=edit&_fields=id,title,slug,status,meta,deportes`;
     const listas = await Promise.all([api(`${base}&slug=${slug}`), api(`${base}&per_page=20&search=${encodeURIComponent(evento)}`), api(`${base}&per_page=100&orderby=date&order=desc`)]);
     const ev = norm(evento);
     return listas.flatMap((l) => l.datos).find((x) => {
       const f = x.meta?.ad_fecha;
       if (f && fecha && Math.abs(Date.parse(f) - Date.parse(fecha)) > 20 * 864e5) return false;
-      return String(x.slug || "").replace(/-\d$/, "") === slug || norm(x.title?.raw) === ev || norm(x.meta?.ad_competencia) === ev;
+      return String(x.slug || "").replace(/-\d$/, "") === slug || norm(x.title?.raw) === ev || norm(x.meta?.ad_competencia) === ev || (norm(x.meta?.ad_competencia) === norm(DetalleWeb.corto(evento)) && (!deporteId || (x.deportes || []).includes(deporteId)));
     });
   }
 
@@ -1785,20 +1766,25 @@
     const ruta = SECCIONES[seccion].ruta;
     const evento = (e.evento || e.titulo || "").trim();
     const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => (b.partes || []).map((p) => p.t).join("").trim()).filter(Boolean);
-    const fecha = agenda ? "" : fechaResultado(e, lineas);
-    const slug = `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4) || new Date().getFullYear()}`;
+    let fecha = agenda ? "" : fechaResultado(e, lineas);
+    const slugDe = () => `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4) || new Date().getFullYear()}`;
+    let slug = slugDe();
     // ¿Ya se pasó? (lo puede haber hecho otra persona del equipo)
     if (agenda) {
       const { datos: hay } = await api(`${ruta}?search=${encodeURIComponent(evento)}&status=publish,draft,pending&context=edit&per_page=20&_fields=id,title`);
       if (hay.some((x) => norm(x.title.raw) === norm(evento))) return { seccion, repetido: true };
     } else {
-      const ya = await resultadoRepetido(ruta, evento, slug, fecha);
-      if (ya) return { seccion, repetido: true, status: ya.status };
+      const ya = await resultadoRepetido(ruta, evento, slug, fecha, est.deportes.find((d) => norm(d.name) === norm(e.deporte))?.id || (e.deporte ? -1 : 0));
+      if (ya) return { seccion, repetido: true, id: ya.id, status: ya.status };
     }
 
+    if (!agenda && !fecha) { // la web la necesita: muestra solo los últimos 7 días
+      fecha = pedirFecha(evento); if (!fecha) return { seccion, cancelado: true };
+      slug = slugDe();
+    }
     const link = (e.bloques || []).flatMap((b) => b.partes || []).find((p) => p.href)?.href || "";
     const deporte = await deporteWeb(e.deporte);
-    const resultado = agenda ? "" : renglonResultado(e);
+    const detalle = agenda ? null : DetalleWeb.armar(e), resultado = detalle?.principal || "";
     // Premios (Olimpia…): decenas de nombres de todos los deportes; se conecta solo a quien aparece en el Resultado.
     const nombran = !agenda && /\bpremios\b/i.test(evento) ? resultado : [evento, ...lineas].join(" | ");
     const atletas = atletasEn(nombran, await todosLosAtletas());
@@ -1810,11 +1796,14 @@
       cuerpo.content = lineas.map((l) => `<p>${esc(l)}</p>`).join("");
     } else {
       const lindo = typeof tituloLindo === "function" ? tituloLindo(evento) : evento; // el torneo se ve en la web: sin MAYÚSCULAS
-      Object.assign(cuerpo.meta, { ad_fecha: fecha, ad_competencia: lindo, ad_resultado: resultado });
-      cuerpo.title = lindo; cuerpo.slug = slug;
+      Object.assign(cuerpo.meta, { ad_fecha: fecha, ad_competencia: DetalleWeb.corto(evento), ad_resultado: resultado });
+      cuerpo.title = lindo; cuerpo.slug = slug; cuerpo.content = detalle.html;
     }
     const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo });
-    return { seccion, id: datos.id, atletas: atletas.length, deporte: Boolean(deporte) };
+    const avisos = [];
+    if (!agenda && detalle.html && !datos.content?.raw) avisos.push("La web no guardó el detalle: todavía le falta la actualización de la página Resultados. Subila y volvé a pasarlo (borrá antes este borrador).");
+    if (!agenda && Date.now() - Date.parse(fecha + "T00:00:00-03:00") > 8 * 864e5) avisos.push("Ojo: terminó hace más de 7 días y la web solo muestra los de la última semana. Queda guardado, pero no se va a ver.");
+    return { seccion, id: datos.id, status: "draft", atletas: atletas.length, deporte: Boolean(deporte), aviso: avisos.join("\n\n") };
   }
 
   // ---------- resultado → nota (v155) ----------
@@ -1878,7 +1867,7 @@
   }
 
   // Al volver de un "A la web": mostrar los borradores de esa sección.
-  function irABorradores(seccion, status) { irA(seccion); est.estado = status === "publish" ? "publish" : "draft"; }
+  function irABorradores(seccion, status, id) { irA(seccion); if (id) est.abrirId = id; est.estado = status === "publish" ? "publish" : "draft"; }
 
   window.Web = { dibujar, irA, irABorradores, desdeDoc, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
 })();
