@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
+   "evento_id": "49a715b10ded",
+   "marcado_en": "2026-12-24T02:12:16.5+00:00"
+  },
+  {
    "titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
    "evento_id": "2cc6948af7c6",
    "marcado_en": "2026-12-24T01:17:46.744+00:00"
