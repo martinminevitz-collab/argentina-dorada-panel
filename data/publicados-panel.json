@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "KAYAK POLO - CAMPEONATO ARGENTINO Y COPA BINACIONAL VS BRASIL EN EZEIZA, ARGENTINA",
+   "evento_id": "2cc6948af7c6",
+   "marcado_en": "2026-12-24T01:17:46.744+00:00"
+  },
+  {
    "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
    "evento_id": "52d33f882efe",
    "marcado_en": "2026-12-23T14:24:20.413+00:00"
@@ -595,11 +600,6 @@
    "titulo": "MMA - MUNDIAL DE ARTES MARCIALES MIXTAS EN TURQUÍA",
    "evento_id": "53cb3400bb17",
    "marcado_en": "2026-12-09T02:39:03.573+00:00"
-  },
-  {
-   "titulo": "FÚTBOL - MUNDIAL SUB 17 MASCULINO EN DOHA, QATAR",
-   "evento_id": "da9041c32bff",
-   "marcado_en": "2026-12-09T01:37:34.699+00:00"
   }
  ]
 }

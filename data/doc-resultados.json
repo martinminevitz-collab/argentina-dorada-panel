@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-23T11:07-03:00",
- "actualizado_doc": "23/12/2026 10:54",
+ "leido": "2026-12-23T23:07-03:00",
+ "actualizado_doc": "23/12/2026 22:54",
  "eventos": [
   {
    "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
@@ -511,92 +511,6 @@
    ],
    "id": "422b2b4a623a",
    "version": "e9cfbdda7d",
-   "publicado_en_doc": false,
-   "terminado_desde": "2026-12-19"
-  },
-  {
-   "titulo": "EQUITACIÓN - CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
-   "deporte": "EQUITACIÓN",
-   "evento": "CAMPEONATO MUNDIAL FEI DE ENDURANCE EN BUTHEEB, EMIRATOS ÁRABES UNIDOS",
-   "fechas": null,
-   "etiqueta": "publicable",
-   "seccion": "resultados",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fei.org/events/2026_CH-M_0004/Butheeb#events",
-       "href": "https://www.fei.org/events/2026_CH-M_0004/Butheeb#events"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://horseacademy.com/es/tendencias/mundial-de-enduro-ecuestre-2026-resultados",
-       "href": "https://horseacademy.com/es/tendencias/mundial-de-enduro-ecuestre-2026-resultados"
-      },
-      {
-       "t": " (Resumen)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Se corrió el sábado 19/12: 160 km en el desierto"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Josefina Rolt (@josefinarolt), con HCE Magsodia, fue la única argentina en completar la carrera: terminó 26ª con 9:07:20"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Beatriz Muriel (Ras Platón), Carolina Muriel (Box Ascot), Martina Spelanzón (Ghepard) y Gonzalo Heredia (AG Lubumba) no pudieron finalizar la carrera"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Argentina quedó fuera del podio por equipos"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Etiquetar también a @jcendurance"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "577a6f84",
-    "5c03a33b",
-    "11517401",
-    "1236d7ce",
-    "679383e8"
-   ],
-   "id": "52d33f882efe",
-   "version": "672a52b294",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-19"
   },
