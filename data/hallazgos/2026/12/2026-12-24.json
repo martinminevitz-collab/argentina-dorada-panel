@@ -350,6 +350,20 @@
   "noticia": false
  },
  {
+  "id": "07700f7ecf51",
+  "titulo": "El base argentino Facundo Campazzo sufre una fractura de una costilla",
+  "resumen": "El base argentino Facundo Campazzo sufre una fractura de una costilla Teleprensa",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaVJLYnFwM3ZxdVNyOXVzTlhTVHRCN3NzM2k2QTZYUC0xSXgzay1mdERTTk9lRkc5ZjlLbUt4LTNNQkVUT25DNDVhM2NDTzN0MWxMR2ptZWtfZElPZW4tSlJpVUd5aEdnanN5SXNVbXhLb2NCQkZLLURxYmdQNTBXWnlRRzlKUE1SNFZrdHYxSF80WFZndlBOUHNvSTZwNk84TzBUMTNMdnhnQlh4cElrcFd6NnVRc29mcnfSAb8BQVVfeXFMTU9XNHRoNWRDR3plZlRiNjVrQ2E5eGVRY3h3OVllWVU2V24ySXRiS2plZHpIZjhTWmZpNExhTmJNSU9MbzVKbFZfaDVNc3gtOUxYeV9PRE9sWlJ5YTNXUnlGZmpKd2ZDMjdkTGd1XzI0SGNhTWUwNFRpQzVuNXNFalp2MlZzRFdiZDB1bnBuVTBYX2JIWXZ6WS1mRC1NQ2RUaHNxNFBMZVZndmhTWHZaUWp4ZzM0UEoyeGR0cWVhQm8?oc=5",
+  "fuente": "Teleprensa",
+  "deporte": "Flag football",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-24T12:47+00:00",
+  "encontrado": "2026-12-24T15:52-03:00",
+  "bot": "resultados",
+  "noticia": true
+ },
+ {
   "id": "1e567da3abeb",
   "titulo": "Milei relaciona su alianza con Trump con el reclamo argentino sobre Malvinas",
   "resumen": "Milei relaciona su alianza con Trump con el reclamo argentino sobre Malvinas Radio Ancoa",
@@ -794,6 +808,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-23T19:11+00:00",
   "encontrado": "2026-12-24T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "141f31ede5aa",
+  "titulo": "Carlos Alcaraz comparó a Rafael Nadal con Roger Federer y confesó sus pendientes",
+  "resumen": "Carlos Alcaraz comparó a Rafael Nadal con Roger Federer y confesó sus pendientes ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkMydDU2UTZNc1c5eXQyVXp4aVRyYXctX1VMYXhrZ2xPOWVsNENQS1dkOVA4dnhxRDFDdTA4aTJ5ZEpIbllsRWF5NGFvakttM1VvbDhEamxvMndiLUQwR0oxY3o3bmd4LXhqZkFPTnJXZ2MyUkxhSHZlVHh6YnJmby1TLUdKbk5UMzNCcVNCaHR6QmU5bG4yRTg3Y2FnSlJOUjhRMldLUm1lVVFaUVdKV3VwYmltM0xRRV9KanFqRGM2cG5oclZtNA?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Tenis",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-23T18:07+00:00",
+  "encontrado": "2026-12-24T15:53-03:00",
   "bot": "resultados",
   "noticia": false
  },
