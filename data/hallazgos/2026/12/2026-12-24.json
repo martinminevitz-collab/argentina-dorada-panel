@@ -1,5 +1,19 @@
 [
  {
+  "id": "06c593b2434d",
+  "titulo": "Raúl Alanís renovó su lugar en la Federación Argentina de Ciclismo",
+  "resumen": "Raúl Alanís renovó su lugar en la Federación Argentina de Ciclismo El Esquiu",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdHhaM2ZFdWYwVlNMSTVhLWdQRUdjWVR2aHpaOGtMUl82Nk5UQWYwd0c2UTVZcWJFeXBwWGJXQ0tPeGxxTUV1c0lNRVdGNXZCSzRMOWd4ZENwT0tfU1VXR3o2SFYxeVF3OTRDd0xVNDROU3hYbVB3Tlc0RThyNGQwU0JsdUVZcEM2S2J3OTBQaFJGWHhGTXJtSjgyT2RpWEQ3X2dSVkhENFRnbVFJU1ZxVXJ3clhIa3UyZTJGYUNTR0I?oc=5",
+  "fuente": "El Esquiu",
+  "deporte": "Ciclismo de pista",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-24T03:22+00:00",
+  "encontrado": "2026-12-24T03:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "f8e80bb7e841",
   "titulo": "Los Ñires cerró un año histórico y ya se prepara para el desafío del Torneo Argentino 2027",
   "resumen": "Los Ñires cerró un año histórico y ya se prepara para el desafío del Torneo Argentino 2027 Provincia 23",
@@ -10,6 +24,34 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-24T03:00+00:00",
   "encontrado": "2026-12-24T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "1505240f28ec",
+  "titulo": "La intimidad de la Selección Argentina de básquet: la CAB presentó un documental rumbo al Mundial 2027",
+  "resumen": "La intimidad de la Selección Argentina de básquet: la CAB presentó un documental rumbo al Mundial 2027 Diario Hoy En la noticia",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnBZel9BOVNvY0U0NW9NTkxSYkMzOS0yak9OLU45LU9HTmhfbGU3LVZ1OW5xaUJBWGZHOWpzSkhpdk5EUHdJUDdwUURlWnRyci1sU1BqcFhBYUYtTHZMMUIzUWNkaTdVcl9yLXo3T3p0dGw3bUpyaEdfemZUSV90UnlDUjR1LUZVaGZ5LWVheDRQdUlCMzJzakV3M0owT0stNk9IeFdHUlphYUEtZENtTjRGUUtNOXc1OW1YazVNZFdjRUc4QjlPNFViYUxzcG1lc0t6YnR0QljSAd4BQVVfeXFMUDBjVlcwdXlCX3JTbWE3My1Cb2RCdWF1OXhJckhDRUpTNjB3T0NnbGREMGpwazF4QWQzQWwtU1d0dVUtMG1EWVh3cEZKUUN5T0c3M1U5TDIwckJSU2lNTm9YWnFFLXNXMXo0cEZjOXVGanVPcHlyY1lOWV84UzBSX2huZFBYamVROG12TWtzVTJTU2M4d216eFlnZzVhMTZ2WEswdlc4UkJUUW5NeWJLdWJVckJPV3pWejM3a29DSmJvM2Zzdk4zU3puTURXc3VpS2loMEdUNzU0RUxtNUt3?oc=5",
+  "fuente": "Diario Hoy En la noticia",
+  "deporte": "Basquet",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-24T03:00+00:00",
+  "encontrado": "2026-12-24T03:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "12ff9013c076",
+  "titulo": "Tenis: la Copa Davis volverá a Neuquén, Argentina recibirá a Eslovaquia sobre polvo de ladrillo",
+  "resumen": "Tenis: la Copa Davis volverá a Neuquén, Argentina recibirá a Eslovaquia sobre polvo de ladrillo Diario Hoy En la noticia",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaldrekNjNmNsVENRaVRQZUYtLTZZalQ4LUtydFdhTzktRzVQM2QzMGNuNmVGenFVZEVsTFRxcnRfblV0djVPNDBSTDNxaFoyM091T2ctQkUxVi11bGdFTFU2aTBiQTlqN1RqNjFCOXNzQ1ZfZVBEeEJ1LW1MWTUxcGg5eFVSZkE1OUdreDJXcFNsNTRXdGd0Yy1reXVhZDJhb2hqR3I3WklYVEpRUXktSTVLNmVkaFM1YzQxS0lJNDF4ODlyNkhLQnBCaGpEQdIB0wFBVV95cUxQNjFMV1pDX1N5UDdZWFpmaHNzUS1FeVZPRlhGYUJ4OEFCRW9pbURXd3p5VmswYlU2Sl91MDczaGVrY1JMUXgzYTlJVUsyMHlOT0Z0YkRTc0lBVHdPd2V5WGNpOHhtdGdBeHVUdERwSkxuaTRPU3lyZjNfNnh4dnNiTklTWWlIWlZQR0E5OS1JN0g5N1NWTVUtRE9GQ3NQTE9xWHJOVW0zU1JObXpqX0RodXl1YnFnMVlOYXlXYy14dHBlbGx2cm5XbXBKRm1fcjdiRVJV?oc=5",
+  "fuente": "Diario Hoy En la noticia",
+  "deporte": "Tenis",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-24T03:00+00:00",
+  "encontrado": "2026-12-24T03:20-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -52,6 +94,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-24T01:53+00:00",
   "encontrado": "2026-12-24T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "8340a1c61be4",
+  "titulo": "EN SU PAUSA VERANIEGA EN LA ARGENTINA, COLAPINTO NO PISA EL FRENO",
+  "resumen": "EN SU PAUSA VERANIEGA EN LA ARGENTINA, COLAPINTO NO PISA EL FRENO Visión Auto",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVZPSEFaVjhZa1ZhNkFPWEFIQWJHVHJHMU01MVpmNm85a0J6RG5pS2NZSzl4RHdsaGdrLWdlS1oySkpydHRhYzRIM0tRODd5TS1TRGlTUlAwcWl6enY3S0IwcXkzaUVkakZhdU5fdlJyR3h2ZlY3YzNaeVdOTEJCUlpTa3dLdGdzS2VBMUtBbDY0d3hzbnc?oc=5",
+  "fuente": "Visión Auto",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-24T00:43+00:00",
+  "encontrado": "2026-12-24T03:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -334,6 +390,20 @@
   "encontrado": "2026-12-24T00:17-03:00",
   "bot": "resultados",
   "noticia": false
+ },
+ {
+  "id": "7fcafa3e79da",
+  "titulo": "Histórico: Gualeguay será sede por primera vez del Rally Argentino en 2027",
+  "resumen": "Histórico: Gualeguay será sede por primera vez del Rally Argentino en 2027 Desde Entre Ríos",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXNfZ1RpdHdtUzRIUjVKRlJ6OGY0SFlSdE5KYzJvTWNTa1dnU2V1NFRUQ0dXUzBES1RaX2tRLWxDU0pSbjNYM2xNVTZldS1SeDZPb0lJb05fMXVQaVVPVFhfek5Lc2JjS1Y2cG9fVjZCM3lnRHF0LW4wdGhXREc0UW11MGw1ajlGRTJUbkRYbVpKa1k5T2FxZ09NNEtsbFZZN3F5Q1phZTE1MzBB?oc=5",
+  "fuente": "Desde Entre Ríos",
+  "deporte": "Hockey sobre patines",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-22T20:32+00:00",
+  "encontrado": "2026-12-24T03:18-03:00",
+  "bot": "resultados",
+  "noticia": true
  },
  {
   "id": "865f99a2d14d",
