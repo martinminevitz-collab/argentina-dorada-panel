@@ -1445,3 +1445,8 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .w-rec-aviso { min-height: 40px; margin: 4px 0 8px; }
 .w-rec-pie { display: flex; justify-content: flex-end; gap: 8px; }
 .w-rec-pie .principal { background: var(--oro); border-color: var(--oro); color: #0C1A2C; font-weight: 600; }
+
+/* v159 resultados ya publicados: la tarjeta sigue apagada, pero "A la web" se ve prendido (todavía se puede usar) */
+.evento.ya-publicado:has(.b-web) { opacity: 1; }
+.evento.ya-publicado:has(.b-web) > .cabeza, .evento.ya-publicado:has(.b-web) .pie > :not(.b-web) { opacity: .55; }
+.evento.ya-publicado .b-web { border-color: var(--celeste); color: var(--celeste); }

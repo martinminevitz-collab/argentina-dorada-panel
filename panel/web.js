@@ -1678,11 +1678,12 @@
   async function deporteWeb(nombre) {
     const n = norm(nombre);
     if (!n) return null;
-    const hay = est.deportes.find((d) => norm(d.name) === (ALIAS_DEPORTE[n] || n));
+    // 1° igual; 2° la misma variante según la lista del panel ("Beach volley" = "Beach vóley"); 3° los alias de la web
+    const panel = (x) => norm(typeof nombreDeporte === "function" ? nombreDeporte(x) : x);
+    const hay = est.deportes.find((d) => norm(d.name) === n) || est.deportes.find((d) => panel(d.name) === panel(nombre))
+      || est.deportes.find((d) => norm(d.name) === ALIAS_DEPORTE[n]);
     if (hay) return hay;
-    // "PÁDEL" → "Pádel", "FÓRMULA 1" → "Fórmula 1"; siglas cortas quedan en mayúscula ("UFC").
-    const nuevo = String(nombre).trim().toLowerCase().split(/\s+/).map((p, i) =>
-      (p.length <= 3 && /\p{L}/u.test(p) && !["de", "en", "y", "del"].includes(p) ? p.toUpperCase() : i && ["de", "en", "y", "del"].includes(p) ? p : p[0].toUpperCase() + p.slice(1))).join(" ");
+    const nuevo = typeof nombreDeporte === "function" ? nombreDeporte(nombre) : String(nombre).trim();
     const { datos } = await api("deportes", { metodo: "POST", cuerpo: { name: nuevo } });
     est.deportes.push({ id: datos.id, name: datos.name });
     return datos;
@@ -1693,6 +1694,89 @@
     return est.atletas;
   }
 
+  // Fecha del resultado: el último día que nombra el texto ("del 17 al 20 de diciembre", "sábado 19/12").
+  // `terminado_desde` es el día en que el bot lo vio terminado: suele venir 1 o 2 días tarde, así que es el plan B.
+  function fechaResultado(e, lineas) {
+    const tope = e.terminado_desde || new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10); // hoy en Argentina
+    const desde = new Date(Date.parse(tope) - 14 * 864e5).toISOString().slice(0, 10);
+    const [anio, mesTope] = tope.split("-").map(Number);
+    const hallados = [];
+    for (const l of [e.fechas || "", ...lineas].map(norm)) {
+      for (const m of l.matchAll(/\b(\d{1,2})(?:\/(\d{1,2})\b| de ([a-z]+))/g)) {
+        const mes = m[2] ? Number(m[2]) : MESES.indexOf(m[3]) + 1;
+        if (mes < 1 || mes > 12 || m[1] < 1 || m[1] > 31) continue;
+        hallados.push(`${mes > mesTope ? anio - 1 : anio}-${String(mes).padStart(2, "0")}-${m[1].padStart(2, "0")}`);
+      }
+    }
+    return hallados.filter((f) => f >= desde && f <= tope).sort().at(-1) || e.terminado_desde || "";
+  }
+  // Atletas con perfil que nombra el texto: nombre completo, o primer nombre + último apellido si no hay dos perfiles iguales
+  // ("Cecilia Dieleke" = "Cecilia Mabel Dieleke"). Palabra entera; si después sigue otro apellido es otra persona.
+  // No cuentan los rivales con país ("Patricio Álvarez Chávez (MEX)") ni los dueños del récord anterior.
+  function atletasEn(texto, perfiles) {
+    const plano = (t) => String(t ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['’-]/g, " ").replace(/[^\p{L}\d\s]+/gu, " | ").replace(/\s+/g, " ").trim();
+    const conMayus = ` ${plano(texto.replace(/\([^()]*\banterior era\b[^()]*\)/gi, " | ").replace(/(\p{Lu}[\p{L}'’-]+\s+)+\((?!ARG)[A-Z]{3}\)/gu, " | "))} `;
+    const txt = conMayus.toLowerCase(), corto = (x) => { const p = x.split(" "); return `${p[0]} ${p.at(-1)}`; };
+    const esta = (n) => { for (let i = txt.indexOf(` ${n} `); i >= 0; i = txt.indexOf(` ${n} `, i + 1)) if (!/\p{Lu}/u.test(conMayus[i + n.length + 2] || "")) return true; return false; };
+    const todos = perfiles.map((a) => ({ id: a.id, n: plano(a.title.raw).toLowerCase() })).filter((a) => a.n.includes(" "));
+    const veces = {}; for (const a of todos) veces[corto(a.n)] = (veces[corto(a.n)] || 0) + 1;
+    return todos.filter((a) => txt.includes(` ${a.n} `) || (veces[corto(a.n)] === 1 && esta(corto(a.n)))).map((a) => a.id);
+  }
+  // Renglón "Resultado": primero título o medalla, después podio, récord, puesto, instancia y recién al final un partido suelto.
+  function puntosResultado(l) {
+    const t = norm(l);
+    if (/^(se (jug|corri|disput|hizo|hicier|nad|entreg)|equipo:|estaba|la concentracion|falta|hay fotos|etiquetar|transmision|menciones|ref panel)/.test(t)) return 0;
+    if (/^olimpia de oro:/.test(t)) return 1000;
+    const lista = t.match(/^(dorada|plateada|bronce)s?: ./); if (lista) return { dorada: 895, plateada: 845, bronce: 795 }[lista[1]];
+    const baja = /\b(perdi|cayo|cayeron|elimin|no pudo|no pudieron|no larg)/.test(t);
+    if (/\bsub ?campeon/.test(t) || /\bperdi\w* (en )?la final\b/.test(t) || (/\bmedallas? (de plata|platead)/.test(t))) return 850;
+    if (/\b(consagr\w*|sali\w*|fue|fueron|es|son|quedo|quedaron|se corono|se coronaron)\s+(\w+\s+){0,2}(bi|tri|tetra|penta)?campeon/.test(t) || (!baja && /\bgan\w* (el|la|su|sus) (\w+ )?(titulo|torneo|medalla|oro|final)\b/.test(t)) || /\bmedallas? (de oro|dorad)/.test(t)) return 900 + (/argentina/.test(t) ? 10 : 0);
+    if (/\bmedallas? (de )?bronce/.test(t) || /\b(podio|tercer puesto)\b/.test(t) && !/fuera del podio|sin podio/.test(t)) return 800;
+    if (/\brecord\b/.test(t)) return 700 + (/mundial/.test(t) ? 40 : /sudamericano|panamericano/.test(t) ? 30 : /absoluto/.test(t) ? 20 : 0);
+    const puesto = [...t.matchAll(/\b(\d{1,3})\s?[°ºª](?!\s*(preclasificad|del grupo|en (el|su) grupo|en (la|su) (bateria|serie)|en (el|su) heat|del ranking|puesto del grupo))/g)].map((m) => Number(m[1])).filter(Boolean);
+    const instancia = /\bfinal\b/.test(t) ? 8 : /\bsemi/.test(t) ? 7 : /\b(4tos|cuartos)\b/.test(t) ? 6 : /\b(8vos|octavos)\b/.test(t) ? 5 : /\b16avos\b/.test(t) ? 4 : 0;
+    if (puesto.length && !baja) return 600 - Math.min(...puesto) / 2; // 1° = 599, 100° = 550
+    if (instancia && !/no (pudo|pudieron)/.test(t)) return 500 + instancia;
+    if (puesto.length) return 480 - Math.min(...puesto) / 4;
+    if (/\b(gano|ganaron)\b/.test(t)) return 300;
+    if (/\b(empat|perdi|elimin)/.test(t)) return 200;
+    return /^[^:]{2,60}: /.test(t) ? 20 : 10;
+  }
+  function renglonResultado(e) {
+    let sub = "", mejor = null;
+    for (const b of e.bloques || []) {
+      if (b.tipo === "espacio") { sub = ""; continue; }
+      if (b.tipo !== "texto" && b.tipo !== "sub") continue;
+      const l = (b.partes || []).filter((p) => !p.href).map((p) => p.t).join("").replace(/\s+/g, " ").trim();
+      if (!l) continue;
+      const esSub = b.tipo === "sub"; if (esSub) sub = l;
+      const puntos = esSub && !/^olimpia de oro:/i.test(l) ? puntosResultado(l) - 5 : puntosResultado(l);
+      if (puntos > (mejor?.puntos || 0)) mejor = { l, puntos, sub: esSub ? "" : sub };
+    }
+    if (!mejor || mejor.puntos < 100) return ""; // nada que parezca un resultado: mejor vacío que un renglón cualquiera
+    // sin @cuentas, links, "(Creo)" ni minutos del video; CAMPEONA → campeona
+    let txt = mejor.l.replace(/\s*\((@|https?:|creo|[^()]*\bvideo\b|[^()]*\banterior era\b)[^()]*\)/gi, "").replace(/\s*\([a-záéíóú]+ \d{1,2}\/\d{1,2}\)/gi, "")
+      .replace(/\p{Lu}{2,}(\s+\p{Lu}+(?!\p{Ll}))*/gu, (m) => m.split(/(\s+)/).map((w, i, todo) => /^((BI|TRI|TETRA|PENTA|SUB)?CAMPE|DORADA|PLATEADA|BRONCE|PUESTO|CLASIFIC)/.test(w) ? w.toLowerCase() : todo.length < 3 ? w // sigla suelta (ILCA)
+        : /^(DE|LA|EL|EN|DEL|A|AL)$/.test(w) ? w.toLowerCase() : typeof tituloLindo === "function" ? tituloLindo(w) : w).join(""))
+      .replace(/\s*\(\s*\)/g, "").replace(/\s+([.,;:])/g, "$1").replace(/\s+/g, " ").trim().replace(/\.$/, "");
+    // si es un puesto o una instancia, aclara la prueba ("Sprint 10km Masculino")
+    const prueba = mejor.sub.replace(/\s*\([^()]*\d[^()]*\)/g, "").split(":")[0].trim();
+    if (prueba && mejor.puntos < 700 && !/^(lunes|martes|miercoles|jueves|viernes|sabado|domingo|dia|resultado|argentina|copa)/.test(norm(prueba)) && !norm(txt).includes(norm(prueba))) txt = `${prueba}: ${txt[0].toUpperCase()}${txt.slice(1)}`;
+    return txt;
+  }
+  // ¿Ya está en la web? Aunque le hayan cambiado el título: también mira el torneo y la dirección (slug) con la que se creó.
+  // Con más de 20 días de diferencia es otra edición del mismo torneo.
+  async function resultadoRepetido(ruta, evento, slug, fecha) {
+    const base = `${ruta}?status=publish,draft,pending,future&context=edit&_fields=id,title,slug,status,meta`;
+    const listas = await Promise.all([api(`${base}&slug=${slug}`), api(`${base}&per_page=20&search=${encodeURIComponent(evento)}`), api(`${base}&per_page=100&orderby=date&order=desc`)]);
+    const ev = norm(evento);
+    return listas.flatMap((l) => l.datos).find((x) => {
+      const f = x.meta?.ad_fecha;
+      if (f && fecha && Math.abs(Date.parse(f) - Date.parse(fecha)) > 20 * 864e5) return false;
+      return String(x.slug || "").replace(/-\d$/, "") === slug || norm(x.title?.raw) === ev || norm(x.meta?.ad_competencia) === ev;
+    });
+  }
+
   async function desdeDoc(e) {
     if (!conexion()) throw new Error("Primero conectá tu usuario en el menú Web.");
     await apoyo();
@@ -1700,15 +1784,24 @@
     const seccion = agenda ? "agenda" : "resultados";
     const ruta = SECCIONES[seccion].ruta;
     const evento = (e.evento || e.titulo || "").trim();
-    // ¿Ya se pasó? (lo puede haber hecho otra persona del equipo)
-    const { datos: hay } = await api(`${ruta}?search=${encodeURIComponent(evento)}&status=publish,draft,pending&context=edit&per_page=20&_fields=id,title`);
-    if (hay.some((x) => norm(x.title.raw) === norm(evento))) return { seccion, repetido: true };
-
     const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => (b.partes || []).map((p) => p.t).join("").trim()).filter(Boolean);
+    const fecha = agenda ? "" : fechaResultado(e, lineas);
+    const slug = `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4) || new Date().getFullYear()}`;
+    // ¿Ya se pasó? (lo puede haber hecho otra persona del equipo)
+    if (agenda) {
+      const { datos: hay } = await api(`${ruta}?search=${encodeURIComponent(evento)}&status=publish,draft,pending&context=edit&per_page=20&_fields=id,title`);
+      if (hay.some((x) => norm(x.title.raw) === norm(evento))) return { seccion, repetido: true };
+    } else {
+      const ya = await resultadoRepetido(ruta, evento, slug, fecha);
+      if (ya) return { seccion, repetido: true, status: ya.status };
+    }
+
     const link = (e.bloques || []).flatMap((b) => b.partes || []).find((p) => p.href)?.href || "";
     const deporte = await deporteWeb(e.deporte);
-    const todoTexto = norm([evento, ...lineas].join(" "));
-    const atletas = (await todosLosAtletas()).filter((a) => a.title.raw && todoTexto.includes(norm(a.title.raw))).map((a) => a.id);
+    const resultado = agenda ? "" : renglonResultado(e);
+    // Premios (Olimpia…): decenas de nombres de todos los deportes; se conecta solo a quien aparece en el Resultado.
+    const nombran = !agenda && /\bpremios\b/i.test(evento) ? resultado : [evento, ...lineas].join(" | ");
+    const atletas = atletasEn(nombran, await todosLosAtletas());
     const cuerpo = { title: evento, status: "draft", deportes: deporte ? [deporte.id] : [], meta: { ad_atleta: atletas } };
     if (agenda) {
       const [ini, fin] = fechasDoc(e.fechas || "");
@@ -1716,9 +1809,9 @@
       Object.assign(cuerpo.meta, { ad_inicio: ini || "", ad_fin: fin && fin !== ini ? fin : "", ad_lugar: lugar, ad_link: link });
       cuerpo.content = lineas.map((l) => `<p>${esc(l)}</p>`).join("");
     } else {
-      // El renglón más largo suele ser el resultado ("Gustavo Fernández le ganó la final…"); se revisa antes de publicar.
-      const resultado = lineas.filter((l) => !/^se (jug|corri|disput)/i.test(l)).sort((a, b) => b.length - a.length)[0] || "";
-      Object.assign(cuerpo.meta, { ad_fecha: e.terminado_desde || "", ad_competencia: evento, ad_resultado: resultado });
+      const lindo = typeof tituloLindo === "function" ? tituloLindo(evento) : evento; // el torneo se ve en la web: sin MAYÚSCULAS
+      Object.assign(cuerpo.meta, { ad_fecha: fecha, ad_competencia: lindo, ad_resultado: resultado });
+      cuerpo.title = lindo; cuerpo.slug = slug;
     }
     const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo });
     return { seccion, id: datos.id, atletas: atletas.length, deporte: Boolean(deporte) };
@@ -1785,7 +1878,7 @@
   }
 
   // Al volver de un "A la web": mostrar los borradores de esa sección.
-  function irABorradores(seccion) { irA(seccion); est.estado = "draft"; }
+  function irABorradores(seccion, status) { irA(seccion); est.estado = status === "publish" ? "publish" : "draft"; }
 
   window.Web = { dibujar, irA, irABorradores, desdeDoc, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
 })();
