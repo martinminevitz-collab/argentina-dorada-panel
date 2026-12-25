@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-24T11:07-03:00",
- "actualizado_doc": "24/12/2026 10:54",
+ "leido": "2026-12-24T23:07-03:00",
+ "actualizado_doc": "24/12/2026 22:54",
  "eventos": [
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
@@ -1169,6 +1169,31 @@
    ],
    "id": "e50ed2c57db9",
    "version": "2471533fd6",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "KICKBOXING - OPEN INTERNACIONAL EN BUENOS AIRES, ARGENTINA (9 al 10 de octubre de 2027)",
+   "deporte": "KICKBOXING",
+   "evento": "OPEN INTERNACIONAL EN BUENOS AIRES, ARGENTINA",
+   "fechas": "9 al 10 de octubre de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "El evento también es la 3ra etapa clasificatoria para formar parte de la selección"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "d5953836"
+   ],
+   "id": "8dec5098aa2c",
+   "version": "a367dd94fe",
    "publicado_en_doc": false
   }
  ]
