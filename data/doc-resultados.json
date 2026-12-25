@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-24T23:07-03:00",
- "actualizado_doc": "24/12/2026 22:54",
+ "leido": "2026-12-25T11:07-03:00",
+ "actualizado_doc": "25/12/2026 11:05",
  "eventos": [
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
@@ -15,7 +15,22 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Equipo: Tomás Etcheverry, Guido Andreozzi, Mariano Kestelboim, Solana Sierra, Jazmín Ortenzi y Nicole Fossa Huergo"
+       "t": "Equipo: Tomás Etcheverry, Guido Andreozzi, Mariano Kestelboim, Solana Sierra, Lourdes Carlé y Nicole Fossa Huergo"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lourdes Carlé entró en lugar de Jazmín Ortenzi, que había sido anunciada al principio "
+      },
+      {
+       "t": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/18/214462-argentina-confirmo-su-equipo-para-la-united-cup-2027-con-un-cambio",
+       "href": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/18/214462-argentina-confirmo-su-equipo-para-la-united-cup-2027-con-un-cambio"
+      },
+      {
+       "t": " (Equipo confirmado)"
       }
      ]
     },
@@ -55,13 +70,25 @@
        "t": "vs España el lunes 4/1, no antes de las 3:30hs"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: TyC Sports "
+      },
+      {
+       "t": "https://blog.siete.com/tenis/united-cup/",
+       "href": "https://blog.siete.com/tenis/united-cup/"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "7a46917e"
    ],
    "id": "7a7ae83319ac",
-   "version": "de8df519bf",
+   "version": "5fd564cd92",
    "publicado_en_doc": false
   },
   {
@@ -320,10 +347,10 @@
    "publicado_en_doc": false
   },
   {
-   "titulo": "TENIS - COPA DAVIS 2027: QUALIFIERS ARGENTINA VS ESLOVAQUIA EN NEUQUÉN, ARGENTINA (5 al 7 de febrero de 2027)",
+   "titulo": "TENIS - COPA DAVIS 2027: QUALIFIERS ARGENTINA VS ESLOVAQUIA EN NEUQUÉN, ARGENTINA (5 al 6 de febrero de 2027)",
    "deporte": "TENIS",
    "evento": "COPA DAVIS 2027: QUALIFIERS ARGENTINA VS ESLOVAQUIA EN NEUQUÉN, ARGENTINA",
-   "fechas": "5 al 7 de febrero de 2027",
+   "fechas": "5 al 6 de febrero de 2027",
    "etiqueta": "agenda",
    "seccion": "agenda",
    "ya_publicado": false,
@@ -353,10 +380,22 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.teraz.sk/tenis/slovaci-nastupia-proti-argentine-na-a/1017023-clanok.html",
+       "href": "https://www.teraz.sk/tenis/slovaci-nastupia-proti-argentine-na-a/1017023-clanok.html"
+      },
+      {
+       "t": " (Fechas confirmadas)"
+      }
+     ]
+    },
+    {
      "tipo": "texto",
      "partes": [
       {
-       "t": "Primera ronda de los Qualifiers: Argentina es local vs Eslovaquia, en polvo de ladrillo. Se juega el 5-6 o el 6-7/2 (a confirmar) en el estadio Ruca Che de Neuquén. Capitán: Javier Frana"
+       "t": "Primera ronda de los Qualifiers: Argentina es local vs Eslovaquia, en polvo de ladrillo. Se juega el viernes 5 y el sábado 6/2 en el estadio Ruca Che de Neuquén (capacidad 3.500). Capitán: Javier Frana"
       }
      ]
     },
@@ -370,7 +409,7 @@
     }
    ],
    "id": "67a5bd70cabf",
-   "version": "961120dd4c",
+   "version": "15d3bf8651",
    "publicado_en_doc": false
   },
   {
