@@ -2,22 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "0f07c2d0",
-   "evento_id": "manual:fe2c6321",
-   "evento_titulo": "Campeonato Sudamericano",
-   "tipo": "dato",
-   "texto": "✍️ 🇦🇷 ¡ARGENTINA HIZO HISTORIA EN EL SUDAMERICANO DE PICKLEBALL! 🏆 El 21 y 22 de noviembre quedarán grabados en la historia del pickleball argentino. Nuestra Selección alcanzó tres podios en tres categorías: Open, Senior y Junior, llevando la bandera argentina a lo más alto de la competencia. 🇦🇷 🥉 Categoría Open 🥈 Categoría Senior 🥉 Categoría Junior",
-   "creado_en": "2026-11-25T00:02:30.09947+00:00"
-  },
-  {
-   "ref": "da07196c",
-   "evento_id": "manual:b716fff1",
-   "evento_titulo": "Guatemala International Series",
-   "tipo": "dato",
-   "texto": "Compiten Nicolas Oliva, Santiago Otero, Iona Gualdi, Ailen Oliva (Fuente: https://bwfbadminton.com/tournament/5755/guatemala-international-series-2026/draws/)",
-   "creado_en": "2026-11-25T00:05:06.120034+00:00"
-  },
-  {
    "ref": "7d1b4711",
    "evento_id": "066c3036061d",
    "evento_titulo": "DODGEBALL - CAMPEONATO MUNDIAL EN BANGKOK, TAILANDIA (5 al 13 de diciembre)",
