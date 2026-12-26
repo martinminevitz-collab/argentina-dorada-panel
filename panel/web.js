@@ -361,7 +361,7 @@
     cont.innerHTML = `<p class="ayuda">${est.total} ${est.estado === "draft" ? "para revisar" : "publicados"}</p>`;
     if (est.seccion === "medallas" && est.estado === "draft") cont.prepend(herramientaNombres(lista));
     if (est.seccion === "medallas") cont.prepend(herramientaImportarMedallas(lista));
-    if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista), herramientaReconectar(lista));
+    if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista), herramientaReconectar(lista), herramientaCasi());
     if (!est.items.length) cont.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá.</p>`);
     for (const it of est.items) cont.append(tarjeta(it, lista));
     if (est.items.length < est.total) {
@@ -730,8 +730,34 @@
   // cambia una palabra dentro de un nombre respetando MAYÚSCULAS ("POLICELI" → "POLICELLI")
   const cambiarPalabra = (nombre, mal, nueva) => nombre.replace(/[\p{L}\p{M}\d'’´`]+/gu, (x) => palabrasDe(x)[0] !== mal ? x : x.length > 2 && x === x.toUpperCase() ? nueva.toUpperCase() : nueva);
 
+  // nombres de las medallas que son "casi" el del perfil: [{ nombre, mal, bien, medallas, dudas }], los dudosos al final
+  function gruposCasi(atl, palabras, medallas, perfiles) {
+    const grupos = new Map();
+    for (const m of medallas) for (const p of String(m.meta?.ad_deportistas_txt || "").split(",")) {
+      const w = palabrasDe(p), c = casiNombre(w, palabras); if (!c) continue;
+      const nombre = p.replace(/\(.*?\)/g, "").trim();
+      if (!grupos.has(nombre)) {
+        // si ese nombre ya es el de otro perfil, es otra persona
+        const deOtro = perfiles.some((a) => { if (a.id === atl.id) return false; const q = a._pal ||= palabrasDe(a.title?.raw); return q.length > 1 && calzaNombre(w, q); });
+        grupos.set(nombre, deOtro ? null : { nombre, ...c, medallas: [], ya: new Set(), dudas: [] });
+      }
+      const g = grupos.get(nombre); if (!g || g.medallas.includes(m)) continue;
+      g.medallas.push(m); if ([].concat(m.meta?.ad_atleta || []).map(Number).includes(atl.id)) g.ya.add(m.id);
+    }
+    const sal = [...grupos.values()].filter(Boolean), dep = (atl.deportes || [])[0];
+    for (const g of sal) {
+      const raiz = (x) => x.replace(/[aeo]?s?$/, "");
+      if (palabras[0] === g.bien && raiz(g.mal) === raiz(g.bien)) g.dudas.push("puede ser otro nombre, no un error");
+      if (dep && !g.medallas.some((m) => (m.deportes || []).includes(dep))) g.dudas.push("la medalla es de otro deporte");
+    }
+    return sal.sort((x, y) => x.dudas.length - y.dudas.length);
+  }
+  // correcciones hechas en este navegador: para pasárselas a Code (si recarga el medallero desde los archivos, vuelven los nombres viejos)
+  const leerLista = (k) => { try { return JSON.parse(localStorage.getItem(k)) || []; } catch { return []; } };
+  const sumarLista = (k, x) => { try { localStorage.setItem(k, JSON.stringify([...new Set([...leerLista(k), x])])); } catch { /* sin espacio: no pasa nada */ } };
+
   // tarjeta aparte para cada nombre parecido: se confirma de a uno, con "cómo se escribe realmente"
-  function tarjetaCasi(g, atl, form) {
+  function tarjetaCasi(g, atl, form, alCerrar = () => {}) { // alCerrar("si" | "no")
     const perfil = () => `${atl.meta?.ad_nombre || ""} ${atl.meta?.ad_apellido || ""}`.trim() || atl.title?.raw || "";
     const deBien = (t) => (t.match(/[\p{L}\p{M}\d'’´`]+/gu) || []).find((x) => palabrasDe(x)[0] === g.bien) || "";
     const sugerido = cambiarPalabra(g.nombre, g.mal, deBien(perfil())), n = g.medallas.length;
@@ -739,7 +765,7 @@
     div.innerHTML = `<p><b>¿Es la misma persona?</b> Cambia una letra.</p>
       <p class="w-casi-dos"><span>Medallero <b>${esc(g.nombre)}</b></span><span>Perfil <b>${esc(perfil())}</b></span></p>
       ${g.dudas.length ? `<p class="w-casi-ojo">Ojo: ${esc(g.dudas.join(" y "))}.</p>` : ""}
-      <ul class="w-cambios">${g.medallas.map((m) => `<li>${esc(m.title?.raw || "")}${m._ya ? ` <span class="w-meta">(ya vinculada, falta corregir el nombre)</span>` : ""}</li>`).join("")}</ul>
+      <ul class="w-cambios">${g.medallas.map((m) => `<li>${esc(m.title?.raw || "")}${g.ya.has(m.id) ? ` <span class="w-meta">(ya vinculada, falta corregir el nombre)</span>` : ""}</li>`).join("")}</ul>
       <label>Cómo se escribe realmente<input type="text" value="${esc(sugerido)}"></label><p class="ayuda w-casi-que"></p>
       <div class="pie"><button type="button" class="principal">Sí, vincular y corregir</button><button type="button" class="cancelar">No es</button></div>`;
     const inp = $("input", div), que = $(".w-casi-que", div), ok = $(".principal", div);
@@ -761,7 +787,7 @@
     };
     inp.oninput = contar; contar();
     inp.onkeydown = (ev) => { if (ev.key === "Enter") { ev.preventDefault(); if (!ok.disabled) ok.click(); } }; // adentro del perfil, Enter guardaría el formulario
-    $(".cancelar", div).onclick = () => div.remove();
+    $(".cancelar", div).onclick = () => { div.remove(); alCerrar("no"); };
     ok.onclick = async () => {
       const p = plan(); ok.disabled = true; ok.textContent = "Guardando…";
       let listas = 0; const fallas = [];
@@ -786,9 +812,73 @@
         } catch (e) { errPerfil = ` El perfil no se pudo corregir: ${e.message}.`; }
       }
       if (fallas.length) { ok.disabled = false; ok.textContent = "Probar de nuevo"; que.textContent = `Se guardaron ${listas} de ${n}. No se pudo: ${fallas.join("; ")}.${errPerfil}`; return; }
+      if (p.cambiaMedalla) sumarLista("ad-nombres-corregidos", `${g.nombre} → ${p.real}`);
       div.innerHTML = `<p class="w-hecho">Listo: ${listas} medalla${listas > 1 ? "s" : ""} de ${esc(p.real)} vinculada${listas > 1 ? "s" : ""}${p.cambiaMedalla ? " y corregida" + (listas > 1 ? "s" : "") + " en el medallero" : ""}${p.cambiaPerfil && !errPerfil ? ". También se corrigió el perfil" : ""}.${esc(errPerfil)}</p>`;
+      alCerrar("si");
     };
     return div;
+  }
+
+  // ---------- todos los perfiles de una: medallas con el nombre escrito con una letra distinta ----------
+  function herramientaCasi() {
+    const caja = document.createElement("div"); caja.className = "w-herramienta w-med-caja";
+    caja.innerHTML = `<button type="button" class="btn-crear">Revisar nombres con una letra distinta</button>
+      <p class="ayuda">Compara todos los perfiles con el medallero y te muestra solo los nombres que cambian en una letra. No cambia nada hasta que confirmes cada uno.</p><div class="w-vista"></div>`;
+    const btn = $("button", caja), vista = $(".w-vista", caja), NO = "ad-casi-no";
+    const buscar = async (conDescartados = false) => {
+      btn.disabled = true; vista.innerHTML = `<p class="vacio">Leyendo perfiles y medallas…</p>`;
+      try {
+        const leer = async (ruta, campos, que) => {
+          const sal = [];
+          for (let pag = 1; ; pag++) {
+            const { datos, total } = await api(`${ruta}&context=edit&per_page=100&page=${pag}&_fields=${campos}`);
+            sal.push(...datos); vista.innerHTML = `<p class="vacio">Leyendo ${que}… ${sal.length} de ${total}</p>`;
+            if (sal.length >= total || datos.length < 100) return sal;
+          }
+        };
+        const perfiles = await leer("atletas?status=publish,draft", "id,title,status,meta,deportes", "perfiles");
+        const medallas = await leer("medallas?status=any", "id,title,status,meta,deportes", "medallas");
+        vista.innerHTML = `<p class="vacio">Comparando nombres…</p>`; await new Promise((ok) => setTimeout(ok, 30));
+        // índice por palabra: a cada perfil se lo compara solo con medallas que comparten nombre o apellido
+        const porPalabra = new Map();
+        for (const m of medallas) for (const w of new Set(palabrasDe(String(m.meta?.ad_deportistas_txt || "").replace(/,/g, " ")))) (porPalabra.get(w) || porPalabra.set(w, new Set()).get(w)).add(m);
+        const no = new Set(leerLista(NO)), casos = []; let descartados = 0;
+        for (const a of perfiles) {
+          const pal = palabrasDe(`${a.meta?.ad_nombre || ""} ${a.meta?.ad_apellido || ""}`.trim() || a.title?.raw); if (pal.length < 2) continue;
+          const cerca = new Set(pal.flatMap((w) => [...(porPalabra.get(w) || [])])); if (!cerca.size) continue;
+          for (const g of gruposCasi(a, pal, cerca, perfiles)) {
+            if (no.has(`${a.id}|${g.nombre}`)) { descartados++; if (!conDescartados) continue; }
+            casos.push({ a, g });
+          }
+        }
+        casos.sort((x, y) => x.g.dudas.length - y.g.dudas.length || (x.a.title?.raw || "").localeCompare(y.a.title?.raw || "", "es"));
+        const claros = casos.filter((c) => !c.g.dudas.length), dudosos = casos.filter((c) => c.g.dudas.length);
+        vista.innerHTML = `<p class="w-casi-cuenta"></p><div class="w-casi-lista"></div>
+          <details${claros.length ? "" : " open"}${dudosos.length ? "" : " hidden"}><summary></summary><div class="w-casi-lista"></div></details>
+          <div class="pie"><button type="button" class="w-copiar-code" hidden></button><button type="button" class="w-ver-no" hidden></button><button type="button" class="cancelar">Cerrar</button></div>`;
+        let f1 = claros.length, f2 = dudosos.length;
+        const [l1, l2] = vista.querySelectorAll(".w-casi-lista"), copiar = $(".w-copiar-code", vista), verNo = $(".w-ver-no", vista);
+        const contar = () => {
+          $(".w-casi-cuenta", vista).innerHTML = casos.length ? `Revisé ${perfiles.length} perfiles y ${medallas.length} medallas. Faltan confirmar <b>${f1}</b>${dudosos.length ? ` y ${f2} con dudas` : ""}.` : `Revisé ${perfiles.length} perfiles y ${medallas.length} medallas: no hay nombres con una letra distinta.`;
+          $("summary", vista).textContent = `Con dudas (${f2}): puede ser otra persona`;
+          const n = leerLista("ad-nombres-corregidos").length; copiar.hidden = !n; copiar.textContent = `Copiar correcciones para Code (${n})`;
+          verNo.hidden = conDescartados || !descartados; verNo.textContent = `Ver los que descarté (${descartados})`;
+        };
+        const poner = (donde, lista, bajar) => donde.append(...lista.map(({ a, g }) => tarjetaCasi(g, a, null, (r) => {
+          bajar(); if (r === "no") { sumarLista(NO, `${a.id}|${g.nombre}`); descartados++; } contar();
+        })));
+        poner(l1, claros, () => f1--); poner(l2, dudosos, () => f2--); contar();
+        copiar.onclick = async () => {
+          const txt = `Correcciones de nombres del medallero (mal → bien):\n${leerLista("ad-nombres-corregidos").join("\n")}`;
+          try { await navigator.clipboard.writeText(txt); copiar.textContent = "Copiado"; } catch { prompt("Copiá la lista:", txt); }
+        };
+        verNo.onclick = () => buscar(true);
+        $(".pie:last-child .cancelar", vista).onclick = () => { vista.innerHTML = ""; };
+      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo: ${esc(e.message)}</p>`; }
+      btn.disabled = false;
+    };
+    btn.onclick = () => buscar();
+    return caja;
   }
 
   // ---------- perfil nuevo → medallas con su nombre (en cualquier orden) para vincular de un toque ----------
@@ -809,27 +899,7 @@
       const tiene = (m) => [].concat(m.meta?.ad_atleta || []).map(Number);
       const hallazgos = todas.filter((m) => !tiene(m).includes(atl.id) && String(m.meta?.ad_deportistas_txt || "").split(",").some((p) => calzaNombre(palabrasDe(p), palabras)));
       // parecidos por una letra: no se mezclan con los demás, cada nombre se confirma aparte
-      const grupos = new Map(), exactas = new Set(hallazgos.map((m) => m.id));
-      for (const m of todas) {
-        if (exactas.has(m.id)) continue;
-        for (const p of String(m.meta?.ad_deportistas_txt || "").split(",")) {
-          const c = casiNombre(palabrasDe(p), palabras); if (!c) continue;
-          const nombre = p.replace(/\(.*?\)/g, "").trim();
-          if (!grupos.has(nombre)) grupos.set(nombre, { nombre, ...c, medallas: [], dudas: [] });
-          m._ya = tiene(m).includes(atl.id); grupos.get(nombre).medallas.push(m);
-        }
-      }
-      if (grupos.size) {
-        // si ese nombre ya es el de otro perfil, es otra persona
-        const otros = new Set((await todosLosAtletas()).filter((a) => a.id !== atl.id).map((a) => palabrasDe(a.title?.raw).join(" ")));
-        for (const [k, g] of grupos) {
-          if (otros.has(palabrasDe(k).join(" "))) { grupos.delete(k); continue; }
-          if (g.bien === palabras[0] && (/[ao]$/.test(g.mal + g.bien) && g.mal.replace(/[aeo]s?$/, "") === g.bien.replace(/[aeo]s?$/, ""))) g.dudas.push("puede ser otro nombre, no un error");
-          const dep = (atl.deportes || [])[0];
-          if (dep && !g.medallas.some((m) => (m.deportes || []).includes(dep))) g.dudas.push("la medalla es de otro deporte");
-        }
-      }
-      const casi = [...grupos.values()].sort((a, b) => a.dudas.length - b.dudas.length);
+      const casi = gruposCasi(atl, palabras, todas, await todosLosAtletas());
       const ponerCasi = () => {
         const cc = document.createElement("div"); cc.className = "w-casi-lista";
         cc.append(...casi.map((g) => tarjetaCasi(g, atl, donde?.closest("form"))));

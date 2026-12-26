@@ -1466,3 +1466,6 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .w-casi .pie button { flex: 0 1 auto; width: auto; }
 .w-med-caja .w-cambios label { display: block; }
 .w-med-caja .w-cambios input[type="checkbox"] { width: auto; display: inline-block; margin: 0 6px 0 0; vertical-align: middle; }
+.w-med-caja details summary { cursor: pointer; margin-top: 14px; color: var(--oro); }
+.w-med-caja .w-vista > .pie { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.w-med-caja .w-vista > .pie button { width: auto; flex: 0 1 auto; }
