@@ -1424,10 +1424,11 @@
       .map((m) => ({ ...m, anio: temporada(m.anio), fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
     return caja;
   }
-  // Juegos Olímpicos, Olímpicos de la Juventud y Paralímpicos: del 4° al 8° es diploma olímpico → "4° (Diploma)"
+  // SOLO Juegos Olímpicos y Paralímpicos (Martín, 26/12): del 4° al 8° es diploma → "4° (Diploma)". Ni Juventud ni Preolímpicos.
   function diploma(m) {
     const r = m.resultado || "";
-    if (/diploma/i.test(r) || !/ol[ií]mpic|paral[ií]mpic/i.test(m.evento || "") || /no ol[ií]mpic/i.test(m.evento || "")) return m;
+    const ev = sinT(m.evento || "");
+    if (/diploma/i.test(r) || !/\bjuegos (paral|ol)impicos\b|\bjj\.? ?(oo|pp)\b/.test(ev) || /juventud|clasific|preolimpic|preparalimpic|\bseries?\b|semifinal|eliminatoria|\bheat\b/.test(`${ev} ${sinT(r)} ${sinT(m.prueba || "")}`)) return m;
     const ORD = /\b(cuart|quint|sext|s[eé]ptim|octav)[oa]\b/i, NUM = /\b([4-8])\s*(°|º|ª|o\b|a\b)/;
     const x = r.match(NUM) || r.match(ORD);
     if (!x) return m;
@@ -1462,7 +1463,7 @@
     // al salir del campo ya se ve el "(Diploma)" agregado
     lista.addEventListener("focusout", (ev) => { const d = ev.target.closest(".w-otra"); if (!d) return;
       const r = d.querySelector('[data-c="resultado"]'), ev2 = d.querySelector('[data-c="evento"]');
-      r.value = diploma({ resultado: r.value, evento: ev2.value }).resultado; });
+      r.value = diploma({ resultado: r.value, evento: ev2.value, prueba: d.querySelector('[data-c="prueba"]').value }).resultado; });
     return caja;
   }
 
