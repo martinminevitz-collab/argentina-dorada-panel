@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-25T23:07-03:00",
- "actualizado_doc": "25/12/2026 22:55",
+ "leido": "2026-12-26T11:07-03:00",
+ "actualizado_doc": "26/12/2026 10:54",
  "eventos": [
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
@@ -235,6 +235,43 @@
    ],
    "id": "961f1e2067dc",
    "version": "7ef001780f",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "PARACAIDISMO - MUNDIAL DE AERIAL INDOOR RACING EN ABU DABI, EMIRATOS ÁRABES UNIDOS (18 al 24 de enero de 2027)",
+   "deporte": "PARACAIDISMO",
+   "evento": "MUNDIAL DE AERIAL INDOOR RACING EN ABU DABI, EMIRATOS ÁRABES UNIDOS",
+   "fechas": "18 al 24 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://air-championships.com/",
+       "href": "https://air-championships.com/"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Marcos Darman (@darmanmarcos)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "691d8673"
+   ],
+   "id": "aff0c27639c2",
+   "version": "7d8ffeda10",
    "publicado_en_doc": false
   },
   {
@@ -833,6 +870,68 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "HOCKEY SUBACUÁTICO - MUNDIAL CMAS EN CLERMONT-FERRAND, FRANCIA (14 al 24 de abril de 2027)",
+   "deporte": "HOCKEY SUBACUÁTICO",
+   "evento": "MUNDIAL CMAS EN CLERMONT-FERRAND, FRANCIA",
+   "fechas": "14 al 24 de abril de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/argentina.uwh/",
+       "href": "https://www.instagram.com/argentina.uwh/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Selección Femenina",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Guillermina Ariza, Josefina Burtnik, Tristana Gandolfo, María Guadalupe Gómez, Florencia Lavanchy, Ianela Leguizamón, Candelaria Martínez, Emilia Mautino, Agustina Paz, Bianca Ragusa, Rocío Robles y Joana Ruano"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "3dc46c21"
+   ],
+   "id": "7b3dd56c93f2",
+   "version": "be8a6d5057",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "PARA ATLETISMO - TORNEO NACIONAL DE MAYORES Y JUVENILES EN EL CENARD, BUENOS AIRES, ARGENTINA (15 de mayo de 2027)",
+   "deporte": "PARA ATLETISMO",
+   "evento": "TORNEO NACIONAL DE MAYORES Y JUVENILES EN EL CENARD, BUENOS AIRES, ARGENTINA",
+   "fechas": "15 de mayo de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [],
+   "refs_panel": [
+    "b861f361"
+   ],
+   "id": "c5a8ed2c872c",
+   "version": "97d170e155",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "VÓLEY - NATIONS LEAGUE MASCULINO (SEMANA 1) EN BRASIL (9 al 13 de junio de 2027)",
    "deporte": "VÓLEY",
    "evento": "NATIONS LEAGUE MASCULINO (SEMANA 1) EN BRASIL",
@@ -1064,6 +1163,22 @@
     "dias": [],
     "deportes": []
    },
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "PARA ATLETISMO - TORNEO NACIONAL DE MAYORES Y JUVENILES EN EL CENARD, BUENOS AIRES, ARGENTINA (31 de julio de 2027)",
+   "deporte": "PARA ATLETISMO",
+   "evento": "TORNEO NACIONAL DE MAYORES Y JUVENILES EN EL CENARD, BUENOS AIRES, ARGENTINA",
+   "fechas": "31 de julio de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [],
+   "refs_panel": [
+    "abd32e4f"
+   ],
+   "id": "c5a8ed2c872c",
+   "version": "97d170e155",
    "publicado_en_doc": false
   },
   {
