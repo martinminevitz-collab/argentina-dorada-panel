@@ -1,5 +1,19 @@
 [
  {
+  "id": "33223886fb27",
+  "titulo": "Los partidos de hoy viernes 25 de diciembre: horarios y dónde ver",
+  "resumen": "Los partidos de hoy viernes 25 de diciembre: horarios y dónde ver ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3YxYmZKM3RybXY0ZlRWNTRnM2QtQkZ0RU11MXB5azdRdWluNFIwcHp4UG9xbk96dEtGd2Y1aGJVb0tOaWZNNk55VkRjd2I3LVZfQV9ZbXhyX1d6MnJ2bFZCLXV6UnRWMjVuWTdYbHgzLW9PblgtV1BzWU9TcVppeTM5dndtOTB5a0RjNlVDc3ZobXFwM3VYVEdwbnJEa1JTQkhMQ0dXakRjUkxuNmRqc19fbXdvWG5zanNhdmg1QVgtZ3BkSktN?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Esgrima",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-26T03:03+00:00",
+  "encontrado": "2026-12-26T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "3d9c53abfee1",
   "titulo": "Un barilochense se convirtió en entrenador de la selección argentina de remo",
   "resumen": "Un barilochense se convirtió en entrenador de la selección argentina de remo Bariloche2000",
@@ -318,6 +332,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-24T10:56+00:00",
   "encontrado": "2026-12-26T00:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "35e06493f8f4",
+  "titulo": "Balonmano: Egipto - Argentina, directo | Torneo",
+  "resumen": "Balonmano: Egipto - Argentina, directo | Torneo RTVE.es",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0pua2Q3WDVoczI1clJ0VTh0aG5QWmFUT3kyNkV4VXRwTldfbzhGMHlwYnoyUElpUF82ZDhDWEdLN1d1RmxxSkNDRVdaamQzd3NxdjUxTUpObE45T1lxaUZZNkh0T0pncWR1c3pFVXY3cG5VNEJGYVMxY3ZjYTNYNzdWR0tXRlFyRXkxX19XNXh1Yjgzb3c5YjRCeWw2WVU?oc=5",
+  "fuente": "RTVE.es",
+  "deporte": "Invierno",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-24T10:13+00:00",
+  "encontrado": "2026-12-26T03:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
