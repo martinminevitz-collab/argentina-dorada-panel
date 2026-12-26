@@ -1453,3 +1453,16 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 
 .w-editor h3 { font-size: 15px; font-weight: 600; color: var(--celeste); margin: 14px 0 4px; }
 .w-editor h3 + p, .w-editor p { margin: 4px 0; }
+
+/* v161 medallas con el nombre escrito con una letra distinta: confirmación aparte, en dorado */
+.w-casi-lista { display: grid; gap: 12px; margin-top: 12px; }
+.w-casi { border: 1px solid var(--oro); border-radius: 10px; padding: 14px; display: grid; gap: 10px; }
+.w-casi p { margin: 0; }
+.w-casi-dos { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.w-casi-dos b { font-size: 17px; }
+.w-casi-ojo { color: var(--oro); }
+.w-casi label { display: grid; gap: 6px; }
+.w-casi .pie { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; }
+.w-casi .pie button { flex: 0 1 auto; width: auto; }
+.w-med-caja .w-cambios label { display: block; }
+.w-med-caja .w-cambios input[type="checkbox"] { width: auto; display: inline-block; margin: 0 6px 0 0; vertical-align: middle; }
