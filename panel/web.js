@@ -1381,6 +1381,23 @@
     return caja;
   }
 
+  // Año de un título: "2024" o la temporada "2023/24" (también acepta 23/24, 2023-24 y 2023/2024). Si no es ninguna de las dos, ""
+  function temporada(t) {
+    const m = String(t || "").trim().match(/^(\d{4}|\d{2})(?:\s*[\/–-]\s*(\d{4}|\d{2}))?$/); if (!m || (!m[2] && m[1].length === 2)) return "";
+    const ini = m[1].length === 4 ? Number(m[1]) : Number(m[1]) + (Number(m[1]) > 50 ? 1900 : 2000);
+    if (!m[2]) return m[1];
+    const sigue = ini + 1; if (m[2] !== String(sigue) && m[2] !== String(sigue).slice(2)) return ""; // tienen que ser años seguidos
+    return `${ini}/${String(sigue).slice(2)}`;
+  }
+  // el primer año (o temporada) que nombra un texto
+  const anioEn = (t) => { const m = String(t || "").match(/\b((?:19|20)\d{2})(?:[\/-]\d{2,4})?\b/); return m ? temporada(m[0]) || m[1] : ""; };
+  function campoAnio(inp) {
+    const ver = () => inp.setCustomValidity(inp.value.trim() && !temporada(inp.value) ? "Poné el año (2024) o la temporada (2023/24)." : "");
+    inp.addEventListener("input", ver);
+    inp.addEventListener("blur", () => { inp.value = temporada(inp.value) || inp.value; ver(); });
+    ver();
+  }
+
   // "Otras medallas" del atleta (meta ad_otras_medallas): una fila por medalla; se manda la lista entera
   function otrasMedallas(filas, bio = "") {
     const caja = document.createElement("div"); caja.className = "w-otras";
@@ -1388,11 +1405,12 @@
     const fila = (m = {}) => {
       const d = document.createElement("div"); d.className = "w-otra";
       d.innerHTML = `<select data-c="metal" aria-label="Medalla"><option value="">Medalla</option><option value="oro">Dorada</option><option value="plata">Plateada</option><option value="bronce">Bronce</option><option value="titulo">Título</option></select>
-        <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="Año" aria-label="Año">
+        <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" maxlength="9" placeholder="Año" aria-label="Año o temporada" title="Año (2024) o temporada (2023/24)">
         <input data-c="sede" placeholder="Sede" aria-label="Sede"><input data-c="prueba" placeholder="Prueba (opcional)" aria-label="Prueba">
         <input data-c="fuente" type="url" placeholder="Link de la fuente (opcional)" aria-label="Link de la fuente"><button type="button" class="borrar">Borrar</button>`;
       for (const el of d.querySelectorAll("[data-c]")) el.value = m[el.dataset.c] ?? "";
       d.querySelector(".borrar").onclick = () => d.remove();
+      campoAnio(d.querySelector('[data-c="anio"]'));
       lista.append(d);
     };
     (Array.isArray(filas) ? filas : []).forEach(fila);
@@ -1403,11 +1421,7 @@
     botonBio(caja, lista, fila, bio, propuestasMedallasBio, (m) => `<b>${METAL[m.metal]}</b> · ${esc(m.evento)}${m.anio ? " · " + m.anio : ""}`, "metal", "No encontré medallas ni títulos fuera de los Juegos en la biografía.");
     caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
       .filter((m) => m.metal && m.evento)
-      .map((m) => ({ ...diploma(m), anio: /^\d{4}$/.test(m.anio) ? m.anio : "", fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
-    // al salir del campo ya se ve el "(Diploma)" agregado
-    lista.addEventListener("focusout", (ev) => { const d = ev.target.closest(".w-otra"); if (!d) return;
-      const r = d.querySelector('[data-c="resultado"]'), ev2 = d.querySelector('[data-c="evento"]');
-      r.value = diploma({ resultado: r.value, evento: ev2.value }).resultado; });
+      .map((m) => ({ ...m, anio: temporada(m.anio), fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
     return caja;
   }
   // Juegos Olímpicos, Olímpicos de la Juventud y Paralímpicos: del 4° al 8° es diploma olímpico → "4° (Diploma)"
@@ -1429,11 +1443,12 @@
     const fila = (m = {}) => {
       const d = document.createElement("div"); d.className = "w-otra";
       d.innerHTML = `<input data-c="resultado" placeholder="Resultado * (ej. 4° puesto)" aria-label="Resultado">
-        <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="Año" aria-label="Año">
+        <input data-c="evento" placeholder="Evento *" aria-label="Evento"><input data-c="anio" maxlength="9" placeholder="Año" aria-label="Año o temporada" title="Año (2024) o temporada (2023/24)">
         <input data-c="sede" placeholder="Sede" aria-label="Sede"><input data-c="prueba" placeholder="Prueba (opcional)" aria-label="Prueba">
         <input data-c="fuente" type="url" placeholder="Link de la fuente (opcional)" aria-label="Link de la fuente"><button type="button" class="borrar">Borrar</button>`;
       for (const el of d.querySelectorAll("[data-c]")) el.value = m[el.dataset.c] ?? "";
       d.querySelector(".borrar").onclick = () => d.remove();
+      campoAnio(d.querySelector('[data-c="anio"]'));
       lista.append(d);
     };
     (Array.isArray(filas) ? filas : []).forEach(fila);
@@ -1443,7 +1458,11 @@
     botonBio(caja, lista, fila, bio, propuestasBio, (m) => `<b>${esc(m.resultado)}</b> · ${esc(m.evento)}${m.anio ? " · " + m.anio : ""}`, "resultado", "No encontré resultados sin medalla en la biografía (busca puestos, finales, diplomas y récords).");
     caja.valor = () => [...lista.children].map((d) => Object.fromEntries([...d.querySelectorAll("[data-c]")].map((el) => [el.dataset.c, el.value.trim()])))
       .filter((m) => m.resultado && m.evento)
-      .map((m) => ({ ...m, anio: /^\d{4}$/.test(m.anio) ? m.anio : "", fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
+      .map((m) => ({ ...diploma(m), anio: temporada(m.anio), fuente: /^https?:\/\//i.test(m.fuente) ? m.fuente : "" }));
+    // al salir del campo ya se ve el "(Diploma)" agregado
+    lista.addEventListener("focusout", (ev) => { const d = ev.target.closest(".w-otra"); if (!d) return;
+      const r = d.querySelector('[data-c="resultado"]'), ev2 = d.querySelector('[data-c="evento"]');
+      r.value = diploma({ resultado: r.value, evento: ev2.value }).resultado; });
     return caja;
   }
 
@@ -1484,7 +1503,7 @@
       // Formato de AD: "<Evento> de <Ciudad> (<País>) en <año>: Medalla DORADA en <prueba> y medalla de BRONCE en <prueba>." → una fila por medalla
       const cab = f.includes(":") ? f.slice(0, f.indexOf(":")).replace(/^[-•*–]\s*/, "") : "";
       const lugar = cab.match(/^(.*?)\s+(?:de|en)\s+([A-ZÁÉÍÓÚÑ][^()]*?)\s*\(([^)]+)\)/);
-      const anioCab = cab.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+      const anioCab = anioEn(cab);
       const evCab = lugar ? lugar[1].trim() : cab.replace(/\s+(en\s+)?(19|20)\d{2}\b.*$/, "").trim();
       const sedeCab = lugar ? `${lugar[2].trim()}, ${lugar[3].trim()}` : "";
       const RE_MED = /medalla\s+(?:de\s+)?(oro|dorada|plata|plateada|bronce)(?:\s+en\s+(.+?))?(?=\s+y\s+(?:la\s+)?medalla|\s*[,;.]|$)/gi;
@@ -1492,7 +1511,7 @@
       if (meds.length && (cab || meds.length > 1)) {
         const hallado = (cab || f).match(EVENTO)?.[0] || "";
         const evento = evCab || hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").trim() || f.slice(0, 80);
-        const anio = anioCab || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+        const anio = anioCab || anioEn(f);
         for (const m of meds) {
           const metal = { oro: "oro", dorada: "oro", plata: "plata", plateada: "plata", bronce: "bronce" }[m[1].toLowerCase()];
           out.push({ metal, evento, anio, sede: sedeCab, prueba: (m[2] || "").trim(), fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
@@ -1506,7 +1525,7 @@
       if (!metal) continue; // subcampeón / finalista sin medalla → van en Otros resultados
       const hallado = f.match(EVENTO)?.[0] || "";
       const ev = hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").replace(/\s+(con|tras|donde|y|en la|en el|al vencer|ante|frente)\s.*$/i, "").trim();
-      const anio = hallado.match(/\b(19|20)\d{2}\b/)?.[0] || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+      const anio = anioEn(hallado) || anioEn(f);
       const prueba = (f.match(/medalla\s+(?:de\s+)?(?:oro|dorada|plata|plateada|bronce)\s+en\s+(.+?)(?=\s*[,;.]|$)/i)?.[1] || "").trim();
       out.push({ metal, evento: evCab || ev || f.slice(0, 80), anio: anioCab || anio, sede: sedeCab, prueba: /juegos|campeonato|mundial|copa/i.test(prueba) ? "" : prueba, fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
     }
@@ -1537,7 +1556,7 @@
       let ev = hallado.replace(/\s+(19|20)\d{2}\b.*$/, "").replace(/\s+(con|tras|donde|y|en la|en el)\s.*$/i, "").trim();
       const sede = sinRec.match(/\ben ([A-ZÁÉÍÓÚ][\wáéíóúñ]+(?: [A-ZÁÉÍÓÚ][\wáéíóúñ]+)?) (?:19|20)\d{2}\b/)?.[1] || "";
       if (!ev && sede) ev = /ol[ií]mpico/i.test(res) ? `Juegos Olímpicos de ${sede}` : /paral[ií]mpico/i.test(res) ? `Juegos Paralímpicos de ${sede}` : sede;
-      const anio = hallado.match(/\b(19|20)\d{2}\b/)?.[0] || f.match(/\b(19|20)\d{2}\b/)?.[0] || "";
+      const anio = anioEn(hallado) || anioEn(f);
       out.push({ resultado: res, evento: ev || f.slice(0, 80), anio, sede: "", prueba: "", fuente: "", frase: f.length > 160 ? f.slice(0, 157) + "…" : f });
     }
     return out;
@@ -1797,6 +1816,14 @@
           datos = (await api(`${s.ruta}/${datos.id}?context=edit`, { metodo: "POST", cuerpo: arreglo })).datos || datos;
           if (datos?.date && datos.date.slice(0, 16) !== cuerpo.date.slice(0, 16))
             alert(`Ojo: la web le cambió la fecha (quedó ${datos.date.slice(0, 16).replace("T", " ")} en vez de ${cuerpo.date.slice(0, 16).replace("T", " ")}). Puede ser un ajuste de la web: avisale a Code.`);
+        }
+        // temporadas ("2023/24"): si la web todavía no las acepta las deja vacías → se guarda el año en que terminó y se avisa
+        const sinAnio = ["ad_otras_medallas", "ad_otros_resultados"].filter((k) => (cuerpo.meta[k] || []).some((x, i) => x.anio.includes("/") && datos.meta?.[k]?.[i] && !datos.meta[k][i].anio));
+        if (sinAnio.length) {
+          const meta = Object.fromEntries(sinAnio.map((k) => [k, cuerpo.meta[k].map((x) => ({ ...x, anio: x.anio.includes("/") ? String(Number(x.anio.slice(0, 4)) + 1) : x.anio }))]));
+          datos = (await api(`${s.ruta}/${datos.id}?context=edit`, { metodo: "POST", cuerpo: { meta } })).datos || datos;
+          for (const k of sinAnio) extras[k]?.querySelectorAll('[data-c="anio"]').forEach((el) => { if (el.value.includes("/")) el.value = String(Number(el.value.slice(0, 4)) + 1); });
+          alert("La web todavía no acepta temporadas (2023/24): guardé el año en que terminó. Falta que Code haga el cambio en la web.");
         }
         const escrito = (f.get("credito") ?? credito).trim();
         // foto nueva con el campo vacío: se conserva el crédito que ya tenía (no se borra)
