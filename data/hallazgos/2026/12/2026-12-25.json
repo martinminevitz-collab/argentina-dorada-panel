@@ -1,5 +1,19 @@
 [
  {
+  "id": "5c6cac3489c2",
+  "titulo": "Franco Colapinto y los campeones que marcaron el año del automovilismo argentino",
+  "resumen": "Franco Colapinto y los campeones que marcaron el año del automovilismo argentino Ecos Diarios Necochea",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb1dlUHBMdXlUTWc5SUVXQ0Q3c1hDcWF4Tnh0bDZadkd2WDcxbmhQOGQyaWVKOVd1am5MZ3FTOGlNcDJsODhzWjdaUW1WeUFGeF9sX25STURfMHhFSzRVODZocW5NZ19xdXFuV3NLUWdzZHV4MlloVTQzdVozczBpbFdNMzBqVVpWeUtIOEJEeUM0NGVFNmJrSkwtb1NpR3NGU2xXbg?oc=5",
+  "fuente": "Ecos Diarios Necochea",
+  "deporte": "Formula 1",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-25T22:43+00:00",
+  "encontrado": "2026-12-25T21:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "805422e4f502",
   "titulo": "Santa Fe acumula 277 milímetros de lluvia en diciembre, casi el doble de la media",
   "resumen": "Santa Fe acumula 277 milímetros de lluvia en diciembre, casi el doble de la media Cadena 3 Argentina",
@@ -112,6 +126,20 @@
   "noticia": false
  },
  {
+  "id": "101e07cae00d",
+  "titulo": "Murió atropellado por un boxeador argentino: quién era Ednaldo da Silva",
+  "resumen": "Murió atropellado por un boxeador argentino: quién era Ednaldo da Silva Bardeo.news",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU3RDWjdnYkM3Rl9OUFBFdDFRRzhKRGZVVEY5WVczMmZGa3EzRnRvTmdWNkFZaWNOMUZIdUxtVnBta1QzT25xR1RMLVloZHhTaFBMc1BUNTJOZzZ5ZG9TcjVnb3FfbHh2a1liNVlGU19sUFRyNE9OSElweHNvb1J3R3NuanRwSHd1aTZReTF6aU5ISExiVTVfVHVUMl9nbDZHeXdnTHdSU3hxTnlOZ2FzTVhBY3Y3UjBUTmlrdEVYdlhCZVRxLWFUZE5wSdIB2gFBVV95cUxNXy16c2xlWU81OEh1QndQYkpFT2xhSFU2aUd5dXNxakU3MWRSSTZQUTlZeVNud09EcU9kOTZBR3dBaktuekJuZUtXakJMZFNCNzZJcGxISmZ3MmNZV09qTHpTeXpiVGpRUlNzNFJ5VDIyU1JpaG9LSWYyN3AzaW54QlpEN3M4Mk1NMlpHRGhEN01oZE53VkJUSzB3SVlwVldxTDNqZkYwaFV5Z2ctS0lVMUFUSUU4UzVOSjI3MWlFS2VwRm9TaEJ6OGxNYzZyOHBSSlVoZVRMX25Zdw?oc=5",
+  "fuente": "Bardeo.news",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-25T14:00+00:00",
+  "encontrado": "2026-12-25T21:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "e2240f7e27bf",
   "titulo": "Mateo Carreras, el tryman de Los Pumas en 2026: las cuatro conquistas del tucumano",
   "resumen": "Mateo Carreras, el tryman de Los Pumas en 2026: las cuatro conquistas del tucumano ESPN Argentina",
@@ -150,6 +178,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-25T12:30+00:00",
   "encontrado": "2026-12-25T18:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "03b73f6ebfdb",
+  "titulo": "Club de Golf Los Leones: por qué el SAG no pudo analizar las aves muertas y qué investiga ahora",
+  "resumen": "Club de Golf Los Leones: por qué el SAG no pudo analizar las aves muertas y qué investiga ahora DUPLOS.CL",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0JqT0FVVExOYUZLY0VJLUZWSDM5TWd0b0FjMTVabm9fVG5SNzdmZ1ZjaWN6MnJoN0hVS3d1Mjlkd1NEdHRWZDA3VHlNdTJoMmZlOFlsX2lhSHF5R2NXYlc2ZTBMdmpteHBXQnhRbmhMcmdPMElxZjRSbjRBQ0ZFb0ZzSVE4UDFHaWhUNGVCa0xyaGhKRFItcTdaUGdhdmJzQVFxZFVEbVpFMW1zdTJ6c2h5REMwY1d5dUE2RHowMlM5anFUZUNTNQ?oc=5",
+  "fuente": "DUPLOS.CL",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-25T01:20+00:00",
+  "encontrado": "2026-12-25T21:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
