@@ -2227,7 +2227,7 @@ function chips(id, clave) {
 chips("#filtro-estado", "filtroEstado");
 chips("#filtro-tipo", "filtroTipo");
 document.querySelectorAll(".pestanas button[data-tab]").forEach((b) => (b.onclick = () => {
-  estado.tab = b.dataset.tab; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 });
+  estado.tab = b.dataset.tab; const f = estado.fondo; estado.fondo = 0; llenarDeportes(); dibujar(); estado.fondo = f; window.scrollTo({ top: 0 });
 }));
 ["#buscar", "#deporte"].forEach((s) => $(s).addEventListener("input", dibujar));
 $("#ver-publicados").addEventListener("change", dibujar);
@@ -2253,7 +2253,8 @@ $("#tema").onclick = () => {
 pintarBotonTema();
 // al volver a la pestaña se actualizan los datos, pero sin redibujar si estás escribiendo una nota o armando una gráfica (se perdía lo abierto)
 document.addEventListener("visibilitychange", () => { if (!document.hidden) enFondo(cargar); });
-function enFondo(fn) { estado.fondo = true; try { const r = fn(); if (r?.finally) r.finally(() => (estado.fondo = false)); else estado.fondo = false; } catch (e) { estado.fondo = false; throw e; } }
+// (es un contador: si dos cosas corren a la vez, la que termina primero no habilita a la otra a redibujar)
+function enFondo(fn) { estado.fondo = (estado.fondo || 0) + 1; const fin = () => (estado.fondo = Math.max(0, estado.fondo - 1)); try { const r = fn(); if (r?.finally) r.finally(fin); else fin(); } catch (e) { fin(); throw e; } }
 
 // links que abren una pestaña o un evento (los usa el widget de Android): #ver=marcas · #ver=resultados:<id>
 function abrirDesdeLink() {
@@ -2272,7 +2273,7 @@ if ("serviceWorker" in navigator) {
   // versión nueva del panel: ya no se recarga sola (cortaba lo que estabas cargando). Aparece un aviso con "Actualizar";
   // si la pestaña está en segundo plano y no hay nada abierto a medio cargar, se actualiza al volver.
   let avisado = false;
-  const ocupado = () => estado.tab === "graficas" || !!document.querySelector("form.crear, .w-editar, .acred-form, .g-editor, [contenteditable='true']:focus") || [...document.querySelectorAll("input, textarea")].some((el) => el.type !== "search" && el.type !== "hidden" && el.value && el.closest("form"));
+  const ocupado = () => estado.tab === "graficas" || !!document.querySelector("form.crear, .w-pl, .w-editar, .acred-form, .g-editor, [contenteditable='true']:focus") || [...document.querySelectorAll("input, textarea")].some((el) => el.type !== "search" && el.type !== "hidden" && el.value && el.closest("form"));
   navigator.serviceWorker.addEventListener("controllerchange", () => {
     if (avisado) return; avisado = true;
     const bar = document.createElement("div"); bar.className = "aviso-version";

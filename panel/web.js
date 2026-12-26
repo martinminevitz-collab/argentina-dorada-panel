@@ -552,25 +552,27 @@
     const [c, l] = x.length <= y.length ? [x, y] : [y, x];
     return c.length > 1 ? c.every((p) => l.includes(p)) : l.length === 1;
   }
+  let planillaVuelta = false; // ya se dibujó una vez desde que abrió la página
   function herramientaCompletar() {
     const caja = document.createElement("div"); caja.className = "w-herramienta w-planilla";
     caja.innerHTML = `<label class="btn-crear w-importar">Completar perfiles desde planilla<input type="file" accept=".xlsx,.xls,.csv" hidden></label>
-      <p class="ayuda">Solo llena campos vacíos de perfiles para revisar. No crea perfiles, no cambia lo que ya está y no publica nada. Antes de guardar ves todo y elegís.</p>
+      <p class="ayuda">Solo llena campos vacíos de perfiles para revisar. No crea perfiles, no cambia lo que ya está y no publica nada. Los ves de a uno y se carga solo el que confirmás.</p>
       <div class="w-deshacer"></div><div class="w-vista"></div>`;
-    const inp = $("input", caja), vista = $(".w-vista", caja), zonaDes = $(".w-deshacer", caja), CLAVE_T = "ad-planilla-tandas";
+    const inp = $("input", caja), vista = $(".w-vista", caja), zonaDes = $(".w-deshacer", caja), CLAVE_T = "ad-planilla-tandas", CLAVE_S = "ad-planilla-sesion";
     const tandas = () => { try { return JSON.parse(localStorage.getItem(CLAVE_T)) || []; } catch { return []; } };
-    const guardarTandas = (t) => { try { localStorage.setItem(CLAVE_T, JSON.stringify(t.slice(-10))); return true; } catch { return false; } };
+    const guardarTandas = (t) => { try { localStorage.setItem(CLAVE_T, JSON.stringify(t.slice(-400))); return true; } catch { return false; } };
     const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
     const leerPerfil = async (id) => (await api(`atletas/${id}?context=edit&_fields=id,title,status,meta`)).datos;
-    let ocupado = false;
+    let ocupado = false, alDeshacer = () => {};
 
     // ----- deshacer la última carga: vacía solo lo que sigue igual a como se cargó, y solo si el perfil no se publicó -----
     function pintarDeshacer(aviso = "") {
       const u = tandas().at(-1);
-      zonaDes.innerHTML = (aviso ? `<p class="w-hecho">${esc(aviso)}</p>` : "") + (u ? `<button type="button" class="cancelar">Deshacer la última carga (${plural(u.perfiles.length, "perfil", "perfiles")}, ${esc(new Date(u.ts).toLocaleString("es-AR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }))})</button>` : "");
+      const quien = u && (u.perfiles.length === 1 && u.perfiles[0].nombre ? u.perfiles[0].nombre : plural(u.perfiles.length, "perfil", "perfiles"));
+      zonaDes.innerHTML = (aviso ? `<p class="w-hecho">${esc(aviso)}</p>` : "") + (u ? `<button type="button" class="cancelar">Deshacer la última carga (${esc(quien)})</button>` : "");
       const b = $("button", zonaDes); if (!b) return;
       b.onclick = async () => {
-        if (ocupado || !confirm(`Se va a vaciar lo que cargó esa tanda en ${plural(u.perfiles.length, "perfil", "perfiles")}. Lo que ya hayas cambiado a mano no se toca. ¿Seguimos?`)) return;
+        if (ocupado || !confirm(`Se vacía lo último que se cargó en ${quien}. Lo que hayas cambiado a mano no se toca. ¿Seguimos?`)) return;
         ocupado = true; b.disabled = true;
         let ok = 0, dejados = 0; const quedan = [];
         for (const [i, p] of u.perfiles.entries()) {
@@ -583,14 +585,15 @@
           } catch { quedan.push(p); }
         }
         const t = tandas().filter((x) => x.ts !== u.ts); if (quedan.length) t.push({ ...u, perfiles: quedan });
-        guardarTandas(t); ocupado = false; vista.innerHTML = "";
-        pintarDeshacer(`Deshecho en ${plural(ok, "perfil", "perfiles")}.${dejados ? ` En ${dejados} quedó algo sin tocar porque lo cambiaron o ya se publicó.` : ""}${quedan.length ? ` En ${quedan.length} no se pudo: probá de nuevo.` : ""}`);
+        guardarTandas(t); ocupado = false; if (u.perfiles.length === 1 && !quedan.length) alDeshacer(u.perfiles[0].id);
+        pintarDeshacer(`${ok ? `Deshecho en ${quien}.` : `En ${quien} no se deshizo nada.`}${dejados ? ` En ${dejados} quedó algo sin tocar porque lo cambiaron o ya se publicó.` : ""}${quedan.length ? ` En ${quedan.length} no se pudo: probá de nuevo.` : ""}`);
       };
     }
     pintarDeshacer();
 
     inp.onchange = async () => {
       const archivo = inp.files[0]; inp.value = ""; if (!archivo || ocupado) return;
+      if ($(".w-pl", vista) && !confirm("Ya hay una planilla a medio revisar. Si subís otra, se pierde ese avance (lo cargado queda). ¿Seguimos?")) return;
       vista.innerHTML = `<p class="vacio">Leyendo la planilla…</p>`;
       try {
         await cargarXLSX();
@@ -643,77 +646,99 @@
           casos.push({ id, nombre, dep: String(col(f, "deporte")).trim(), dudoso, campos, bien: String(col(f, "nombre correcto")).trim(), ojo: String(col(f, "ojo")).trim(), fuente: String(col(f, "fuente")).trim() });
         }
         casos.sort((x, y) => Number(x.campos.every((c) => !c.si)) - Number(y.campos.every((c) => !c.si)));
-        mostrar(casos, { noEstan, publicados, sinNada, otroNombre });
-      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo leer: ${esc(e.message)}</p>`; }
+        if (!casos.length) throw new Error("no hay datos nuevos para sumar en los perfiles para revisar");
+        mostrar({ ts: Date.now(), pos: 0, casos, r: { noEstan, publicados, sinNada, otroNombre } });
+      } catch (e) { vista.innerHTML = `<p class="vacio">No se pudo leer: ${esc(e.message)}.</p>`; }
     };
 
-    function mostrar(casos, r) {
-      const aparte = [r.noEstan && plural(r.noEstan, "no está en la web", "no están en la web"), r.publicados && plural(r.publicados, "ya está publicado", "ya están publicados"), r.sinNada && `${r.sinNada} sin nada nuevo`].filter(Boolean);
-      vista.innerHTML = `<p><b>${plural(casos.length, "perfil", "perfiles")} con datos para sumar.</b>${aparte.length ? ` Se saltean: ${aparte.join(", ")}.` : ""}</p>
-        ${r.otroNombre.length ? `<p class="w-casi-ojo">No coincide el nombre, no se tocan: ${r.otroNombre.map(esc).join("; ")}.</p>` : ""}
-        <p class="ayuda">Destildá lo que no quieras cargar. Podés corregir el texto acá mismo. Lo dudoso viene destildado.</p>
-        <div class="w-pl-lista"></div>
-        <div class="w-pl-pie"><p class="w-pl-cuenta" aria-live="polite"></p><div class="pie"><button type="button" class="w-tres">Probar con 3</button><button type="button" class="principal w-ok">Cargar</button><button type="button" class="cancelar w-cerrar">Cerrar</button></div></div>`;
-      const cont = $(".w-pl-lista", vista), bOk = $(".w-ok", vista), bTres = $(".w-tres", vista), cuenta = $(".w-pl-cuenta", vista);
-      for (const c of casos) {
-        const div = document.createElement("div"); div.className = "w-pl"; c.div = div;
+    // ----- de a un perfil: nada se carga hasta tocar "Cargar" en ESE perfil. El avance queda guardado en este navegador -----
+    function mostrar(ses) {
+      const { casos, r } = ses, falta = (c) => !c.estado;
+      let actual = casos[ses.pos] && falta(casos[ses.pos]) ? ses.pos : casos.findIndex(falta), listo = "";
+      const guardar = () => { ses.pos = actual; ses.ts = Date.now(); try { localStorage.setItem(CLAVE_S, JSON.stringify(ses)); return true; } catch { return false; } };
+      const otro = (paso) => { // el siguiente (o anterior) que falta, dando la vuelta
+        for (let i = 1; i <= casos.length; i++) { const k = (actual + paso * i + casos.length * i) % casos.length; if (falta(casos[k])) return k; }
+        return -1;
+      };
+      const cuantos = (e) => casos.filter((c) => (c.estado || "") === e).length;
+      const enPalabras = (l) => l.length > 1 ? l.slice(0, -1).join(", ") + " y " + l.at(-1) : l[0] || "";
+      const pintar = () => {
+        const seGuarda = guardar(), c = casos[actual], salt = cuantos("salteado");
+        const aparte = [r.noEstan && plural(r.noEstan, "no está en la web", "no están en la web"), r.publicados && plural(r.publicados, "ya está publicado", "ya están publicados"), r.sinNada && `${r.sinNada} sin nada nuevo`].filter(Boolean);
+        vista.innerHTML = `<p><b>Faltan ${cuantos("")}</b> · Cargados ${cuantos("cargado")} · Salteados ${salt}</p>
+          <progress max="${casos.length}" value="${casos.length - cuantos("")}" aria-label="Avance"></progress>
+          <p class="ayuda">${seGuarda ? "El avance se guarda solo: podés salir y seguir después desde acá." : "Este navegador no deja guardar el avance: no cierres la página."}</p>
+          ${listo ? `<p class="w-hecho">${esc(listo)}</p>` : ""}
+          <div class="w-pl-uno"></div>
+          <div class="pie w-pl-fin">${salt ? `<button type="button" class="w-volver-salt">${salt === 1 ? "Volver al salteado" : `Revisar los ${salt} salteados`}</button>` : ""}<button type="button" class="cancelar w-cerrar">Cerrar la planilla</button></div>
+          ${aparte.length || r.otroNombre.length ? `<details><summary>Filas que no se tocan</summary><p class="ayuda">${aparte.map(esc).join(", ")}${r.otroNombre.length ? `${aparte.length ? ". " : ""}No coincide el nombre: ${r.otroNombre.map(esc).join("; ")}` : ""}.</p></details>` : ""}`;
+        $(".w-cerrar", vista).onclick = () => { if (ocupado || (cuantos("") && !confirm("Se cierra la planilla y se pierde el avance de la revisión. Lo que ya cargaste queda. ¿Cerrar?"))) return; try { localStorage.removeItem(CLAVE_S); } catch {} vista.innerHTML = ""; };
+        const vs = $(".w-volver-salt", vista); if (vs) vs.onclick = () => { if (ocupado) return; casos.forEach((x) => { if (x.estado === "salteado") delete x.estado; }); if (!c) actual = casos.findIndex(falta); listo = ""; pintar(); };
+        const zona = $(".w-pl-uno", vista);
+        if (!c) { zona.innerHTML = `<p><b>No queda ninguno por revisar.</b></p>`; return; }
         const fuentes = c.fuente.split(" | ").filter(Boolean).map((u, i) => /^https?:\/\//i.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">fuente ${i + 1}</a>` : esc(u)).join(", ");
-        div.innerHTML = `<p><b>${esc(c.nombre)}</b> <span class="w-meta">${esc(c.dep)}${c.dudoso ? " · hay algo a confirmar" : ""}${fuentes ? " · " + fuentes : ""}</span></p>
+        zona.innerHTML = `<div class="w-pl"><p class="w-pl-nombre"><b>${esc(c.nombre)}</b> <span class="w-meta">${esc(c.dep)}${c.dudoso ? " · hay algo a confirmar" : ""}</span></p>${fuentes ? `<p class="w-meta">De dónde salió: ${fuentes}</p>` : ""}
           ${c.bien && sinT(c.bien) !== sinT(c.nombre) ? `<p class="w-casi-ojo">Nombre correcto según la planilla: ${esc(c.bien)}. Se cambia a mano en el perfil.</p>` : ""}
           ${c.ojo ? `<p class="w-casi-ojo">Ojo: ${esc(c.ojo)}</p>` : ""}
           ${c.campos.map((x, i) => x.ocupado ? `<p class="ayuda">${x.rotulo}: el perfil tiene ${esc(x.ocupado)} y la planilla dice ${esc(x.valor)}. No se cambia.</p>`
-            : `<div class="w-pl-campo"><label><input type="checkbox" data-i="${i}"${x.si ? " checked" : ""}>${x.rotulo}</label><input type="${x.k === "ad_nacimiento" ? "date" : "text"}" data-v="${i}" aria-label="${x.rotulo} de ${esc(c.nombre)}" value="${esc(x.valor)}">${x.k === "ad_instagram" ? `<a class="w-pl-ig" href="${esc(x.valor)}" target="_blank" rel="noopener">Abrir</a>` : ""}${x.avisos.length ? `<p class="w-casi-ojo">${esc(x.avisos.join("; "))}</p>` : ""}</div>`).join("")}`;
-        const ab = $(".w-pl-ig", div); if (ab) $(`[data-v="${c.campos.findIndex((x) => x.k === "ad_instagram")}"]`, div).addEventListener("input", (ev) => { ab.href = "https://instagram.com/" + encodeURIComponent(usuarioIG(ev.target.value)); });
-        div.addEventListener("input", contar);
-        cont.append(div);
-      }
-      const elegido = (c) => { // lo tildado, con el texto como quedó
-        const meta = {};
-        c.div.querySelectorAll("[data-i]:checked").forEach((ch) => {
-          const x = c.campos[ch.dataset.i]; let v = $(`[data-v="${ch.dataset.i}"]`, c.div).value.trim();
-          if (x.k === "ad_instagram") v = usuarioIG(v) ? "https://instagram.com/" + usuarioIG(v) : "";
-          if (v) meta[x.k] = v;
-        });
-        return meta;
-      };
-      const listos = () => casos.filter((c) => !c.hecho && Object.keys(elegido(c)).length);
-      function contar() {
-        const l = listos(), n = l.reduce((s, c) => s + Object.keys(elegido(c)).length, 0);
-        cuenta.textContent = `${plural(n, "dato tildado", "datos tildados")} en ${plural(l.length, "perfil", "perfiles")}`;
-        bOk.textContent = l.length ? `Cargar ${plural(l.length, "perfil", "perfiles")}` : "Cargar"; bOk.disabled = bTres.disabled = ocupado || !l.length; bTres.hidden = l.length <= 3;
-      }
-      contar();
-      $(".w-cerrar", vista).onclick = () => { if (!ocupado) vista.innerHTML = ""; };
-      const cargarEstos = async (l) => {
-        if (ocupado || !l.length) return; ocupado = true; contar();
-        vista.querySelectorAll("input").forEach((x) => (x.disabled = true));
-        const tanda = { ts: Date.now(), perfiles: [] }, previas = tandas(); let ok = 0; const fallas = [];
-        const planes = l.map((c) => [c, elegido(c)]);
-        for (const [i, [c, quiero]] of planes.entries()) {
-          cuenta.textContent = `Cargando… ${i + 1} de ${planes.length}`;
+            : `<div class="w-pl-campo"><label><input type="checkbox" data-i="${i}"${x.si ? " checked" : ""}>${x.rotulo}</label><input type="${x.k === "ad_nacimiento" ? "date" : "text"}" data-v="${i}" aria-label="${x.rotulo} de ${esc(c.nombre)}" value="${esc(x.valor)}">${x.k === "ad_instagram" ? `<a class="w-pl-ig" href="${esc(x.valor)}" target="_blank" rel="noopener">Abrir</a>` : ""}${x.avisos.length ? `<p class="w-casi-ojo">${esc(x.avisos.join("; "))}</p>` : ""}</div>`).join("")}
+          <p class="w-pl-cuenta" aria-live="polite"></p>
+          <div class="pie"><button type="button" class="principal w-ok"></button><button type="button" class="w-saltear">Saltear</button><button type="button" class="w-ant">Anterior</button><button type="button" class="w-sig">Siguiente</button></div></div>`;
+        const bOk = $(".w-ok", zona), msj = $(".w-pl-cuenta", zona);
+        const elegido = () => Object.fromEntries(c.campos.filter((x) => x.si && !x.ocupado).map((x) => [x.k, x.k === "ad_instagram" ? (usuarioIG(x.valor) ? "https://instagram.com/" + usuarioIG(x.valor) : "") : x.valor.trim()]).filter(([, v]) => v));
+        const rotulos = (m) => enPalabras(PLANILLA.filter(([k]) => k in m).map(([, t]) => t));
+        const contar = () => { const m = elegido(); bOk.disabled = !Object.keys(m).length; bOk.textContent = bOk.disabled ? "Tildá algo para cargar" : `Cargar ${rotulos(m)}`; };
+        zona.oninput = (ev) => {
+          const { i, v } = ev.target.dataset;
+          if (i !== undefined) c.campos[i].si = ev.target.checked;
+          if (v !== undefined) c.campos[v].valor = ev.target.value;
+          guardar(); contar();
+        };
+        const ab = $(".w-pl-ig", zona);
+        if (ab) ab.onclick = (ev) => { // en la compu, ventanita aparte: el panel queda abierto atrás
+          const u = usuarioIG(c.campos.find((x) => x.k === "ad_instagram").valor); if (!u) { ev.preventDefault(); return; }
+          ab.href = "https://instagram.com/" + encodeURIComponent(u);
+          if (matchMedia("(pointer: fine)").matches && innerWidth > 800) { ev.preventDefault(); window.open(ab.href, "_blank", "popup,noopener,width=520,height=760"); }
+        };
+        contar();
+        const ir = (k) => { if (ocupado) return; actual = k; pintar(); };
+        const [bAnt, bSig] = [$(".w-ant", zona), $(".w-sig", zona)]; if (cuantos("") < 2) bAnt.hidden = bSig.hidden = true;
+        bAnt.onclick = () => { listo = ""; ir(otro(-1)); }; bSig.onclick = () => { listo = ""; ir(otro(1)); };
+        $(".w-saltear", zona).onclick = () => { if (ocupado) return; c.estado = "salteado"; listo = `${c.nombre}: salteado, no se cargó nada.`; ir(otro(1)); };
+        bOk.onclick = async () => {
+          if (ocupado) return; const quiero = elegido(); if (!Object.keys(quiero).length) return;
+          ocupado = true; zona.querySelectorAll("input, button").forEach((x) => (x.disabled = true)); msj.textContent = "Cargando…";
+          const previas = tandas(); let anotada = false;
           try {
             // se vuelve a leer justo antes: otro pudo completarlo o publicarlo mientras tanto
             const a = await leerPerfil(c.id);
-            if (a.status !== "draft") throw new Error("ya no está para revisar");
+            if (a.status !== "draft") throw new Error("el perfil ya no está para revisar");
             const meta = Object.fromEntries(Object.entries(quiero).filter(([k]) => !String(a.meta?.[k] ?? "").trim()));
-            if (!Object.keys(meta).length) throw new Error("ya estaba completo");
+            if (!Object.keys(meta).length) throw new Error("esos datos ya estaban completos en la web");
             // se anota ANTES de guardar: si se corta internet en el medio, igual se puede deshacer
-            tanda.perfiles.push({ id: c.id, meta });
-            if (!guardarTandas([...previas, tanda])) { tanda.perfiles.pop(); throw new Error("el navegador no deja anotar la carga para deshacerla"); }
+            if (!(anotada = guardarTandas([...previas, { ts: Date.now(), perfiles: [{ id: c.id, nombre: c.nombre, meta }] }]))) throw new Error("el navegador no deja anotar la carga para deshacerla");
             const { datos } = await api(`atletas/${c.id}?context=edit`, { metodo: "POST", cuerpo: { meta } });
             const mal = PLANILLA.filter(([k]) => k in meta && String(datos.meta?.[k] ?? "") !== meta[k]).map(([, t]) => t);
-            c.hecho = true; ok++;
-            c.div.innerHTML = `<p class="w-hecho"><b>${esc(c.nombre)}</b>: ${PLANILLA.filter(([k]) => k in meta).map(([k, t]) => `${t} ${esc(k === "ad_instagram" ? "@" + usuarioIG(meta[k]) : k === "ad_nacimiento" ? meta[k].split("-").reverse().join("/") : meta[k])}`).join(" · ")}${mal.length ? `. Revisá en el perfil: ${mal.join(", ")} no quedó igual` : ""}</p>`;
-          } catch (e) { fallas.push(`${c.nombre} (${e.message})`); }
-        }
-        ocupado = false;
-        vista.querySelectorAll("input").forEach((x) => (x.disabled = false));
-        contar(); pintarDeshacer();
-        cuenta.innerHTML = `<b>Listo: ${plural(ok, "perfil completado", "perfiles completados")}.</b> Siguen para revisar. ${fallas.length ? `No se cargaron: ${fallas.map(esc).join("; ")}. ` : ""}${listos().length ? `Quedan ${listos().length} tildados.` : ""}`;
+            c.estado = "cargado"; listo = `${c.nombre}: ${rotulos(meta)} cargado. Sigue para revisar, sin publicar.${mal.length ? ` Revisá en el perfil: ${mal.join(", ")} no quedó igual.` : ""}`;
+            ocupado = false; pintarDeshacer(); ir(otro(1));
+          } catch (e) {
+            ocupado = false; zona.querySelectorAll("input, button").forEach((x) => (x.disabled = false)); contar(); pintarDeshacer();
+            msj.textContent = `No se cargó: ${e.message}.`;
+          }
+        };
       };
-      bTres.onclick = () => cargarEstos(listos().slice(0, 3));
-      bOk.onclick = () => { const l = listos(); if (confirm(`Se van a completar ${plural(l.length, "perfil", "perfiles")}. No se publica nada y se puede deshacer. ¿Seguimos?`)) cargarEstos(l); };
+      alDeshacer = (id) => { const c = casos.find((x) => x.id === id); if (c) { delete c.estado; actual = casos.indexOf(c); listo = ""; pintar(); } };
+      pintar();
     }
+    // si había una planilla a medio revisar (se recargó la página, se cerró el panel…), sigue donde quedó
+    try {
+      const s = JSON.parse(localStorage.getItem(CLAVE_S));
+      if (s?.casos?.length && Date.now() - s.ts < 30 * 864e5) {
+        mostrar(s);
+        if (!planillaVuelta && Date.now() - s.ts < 36e5) setTimeout(() => $(".w-pl-uno", vista)?.scrollIntoView({ block: "center" }), 300);
+      }
+    } catch { /* sin planilla guardada */ }
+    planillaVuelta = true;
     return caja;
   }
 
