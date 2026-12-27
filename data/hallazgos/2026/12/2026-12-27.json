@@ -1,5 +1,33 @@
 [
  {
+  "id": "49b23ef6bf7d",
+  "titulo": "Chiara Ambrosini, la defensora de Las Leonas con raíces villamarienses",
+  "resumen": "Chiara Ambrosini, la defensora de Las Leonas con raíces villamarienses El Diario del centro del país",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXBuak9zY0wwV19kNWtwOFN6eFpZaWs3UXBuQU1fM2JJSUdNRHM2QnZuZ0ZKWUxOazJVY1RfTnNNcEJNdHA5dnJ0eG13TXJnMkhRTjF3anBTcHp3MFo3NDQyc3NIQ01QUWg2WEVJNUdYc0FhT3dWbm5SRHlNbERPWmlPM2s2NXpEcHZJMm5RWThnVUo2UEwyeURvWVVZSTNsRkJMWXlYbHE5ZzRqeUlIejZwUmtNdXFTWUp5Q1ltS1hVdjVhSzFVbE91T3pYSEtmUHNzUVVQVFhnRzVoc3dwTg?oc=5",
+  "fuente": "El Diario del centro del país",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T11:30+00:00",
+  "encontrado": "2026-12-27T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "3babbaa86c0e",
+  "titulo": "Una marca estadounidense de gorras abrió su segundo local en Argentina: dónde está ubicado",
+  "resumen": "Una marca estadounidense de gorras abrió su segundo local en Argentina: dónde está ubicado La 100",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNVFsSHFEaXJjQmhacExIU19XdWZ4R1c0U3Iwbll4RHFlNElzNG1KQ0NYc19uVmRPZFhxSmNkcUpuVHZNdFBQdjhsX2phY0EteVExYS1pcDlDUzlaMFRIQXlySEhGdlluTTl3eV9XeGhLaXlFa2V2Q2pHZlY5OVpyZmp4NVhfVjF1b09WWkhFb2NLWVNwSXFRR2xGVHI4Z2ROR1EtUlpVUXpJZWd1SVZEU2FuMGtyZUhMY2lBdEpEUzU3WWljT0lHV0UzU2Q?oc=5",
+  "fuente": "La 100",
+  "deporte": "Beisbol",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T11:00+00:00",
+  "encontrado": "2026-12-27T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "ab3cdcc16b06",
   "titulo": "La serie argentina \"Las reglas del boxeador\" promete revolucionar",
   "resumen": "La serie argentina \"Las reglas del boxeador\" promete revolucionar El Liberal",
@@ -238,6 +266,20 @@
   "noticia": false
  },
  {
+  "id": "aed31247512a",
+  "titulo": "Boxing Day en la Premier League: Tradición y partidos destacados para este sábado",
+  "resumen": "Boxing Day en la Premier League: Tradición y partidos destacados para este sábado Cadena 3 Argentina",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3Nzd2tmYUNTSHdydUZQUWNBQkM4dE1Ud3R3ZVI3Tk9HQzg0NDZ5TFhZQUVyVkNMRHBzQ0NfbnRxT3E1ZDlFX2JyWjJYQl9Ia0NBdjRKTjQ5ZW14OUtKMUNMSU13VjZRbjMzQmxtdkpGLXBZaE9tYW5mMDhjZlVEWVN0MFgtXy1FTldDTENIclBpc1ZTR2FnazFGR3ppR0Zmak53bEJPOHN1cXRFODNRQlM0WXl4TENjVWFZVTVpTFpzYzRyTzR30gHMAUFVX3lxTE1VSUowc2syQnhfTjc1TDJpblB2TDQ5cFpkRGxNWmhRa3g3UVNFUy1SUFQwd0tCMF9YdVpQbGpYMG53M3FFbmtEV1lKVU80SHpqRG1BdXNOZ3Nhd3ZnRVJzUVJ6ZXdfY2JRQkplQlRVRlpjY1RJTGc1Mll1UW5IdGtwZHFVOXRvbzZFNkt2UHRXdXAza183ZDg5b0t0ZFFWWm5hMUVFak9iUHRNVU8zMFp6RGhkcFpMMkU5NDkwWHBJamJtR0NYN1hHUUI2Mw?oc=5",
+  "fuente": "Cadena 3 Argentina",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-26T14:30+00:00",
+  "encontrado": "2026-12-27T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "4e9b565ef225",
   "titulo": "Murió a los 27 años Georgina Melatini, referente y pionera del surf adaptado en Argentina",
   "resumen": "Murió a los 27 años Georgina Melatini, referente y pionera del surf adaptado en Argentina AgenciaFe",
@@ -276,6 +318,34 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-26T12:21+00:00",
   "encontrado": "2026-12-27T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "2d66421586fb",
+  "titulo": "La pelea de Boloque en Barcelona se volvió a postergar: les informaron camino a Ezeiza",
+  "resumen": "La pelea de Boloque en Barcelona se volvió a postergar: les informaron camino a Ezeiza Diario El Argentino de Gualeguaychú",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGhtUUc1SVctcU9MUmFFQTN4cHllYW1wN0dxZ0NJTTRvYV9zcGhkSXl2eUU3ZkZnNklmVXVkbE1JQXJGckxOY0VvVTRGSzNUejVQMlE1WUM1d3YzNjFFd2VrREVpd1l3R0Q2MjJZNEZjNDZaWmJjVWcycnYzNnY2cURMeVE1NUVBeHJ0SEEySFBUNzAzRHlXWE1ZVUpjSUsxVzdoT0NOd0FIUWladG9tM29qUTQwRHgxZjVYSndKQ09Ndw?oc=5",
+  "fuente": "Diario El Argentino de Gualeguaychú",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-26T10:00+00:00",
+  "encontrado": "2026-12-27T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "b7a53823c031",
+  "titulo": "Del Fitz Roy al Murallón: una oportunidad de cooperación entre Argentina y Chile",
+  "resumen": "Del Fitz Roy al Murallón: una oportunidad de cooperación entre Argentina y Chile Winfo Santa Cruz",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUV3RUJnSWZQVzd2Zkx5VUV2YzdCLXZ6Y3UyUTdzSGNPN0xNS2doNU4wbnhYWENVQm5lMVFMVUdkM1dwWEFONndfaTlHNi1SWkVmTG5pLUI1V3VSZms1R3VESTFHbkFDeXNPLXFaaHRaWjRXMG9IQjdwbGNnYUo5clpaR2NFb2hycEphN1A4Rm12b2dmN0V5aDlJUlN6Tjl2VjBFVnB1RzRzYkc5NnRDNkR3?oc=5",
+  "fuente": "Winfo Santa Cruz",
+  "deporte": "Invierno",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-26T08:54+00:00",
+  "encontrado": "2026-12-27T09:18-03:00",
   "bot": "resultados",
   "noticia": false
  },
