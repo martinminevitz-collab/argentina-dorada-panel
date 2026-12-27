@@ -1,5 +1,19 @@
 [
  {
+  "id": "ab3cdcc16b06",
+  "titulo": "La serie argentina \"Las reglas del boxeador\" promete revolucionar",
+  "resumen": "La serie argentina \"Las reglas del boxeador\" promete revolucionar El Liberal",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdHBlejNPYm1CTmtRU1lIdDdRdG1mOC10bTJHVXlleGRzQTJURUNLX2tqNWg3d1FUOEJZWGUxN0lFYTNfaVhYNFprZHdiR0tENXNjUFpickl2dFNHM3VYeEhfQjdfdlQ1aUNoVTJjYXdVLXhrNUxMRE5OWS1SeXR5Rl9RdnF4cFJBcjJkNHJVNkFIUGwyLVpWRWdEY2xXanVjbktaOWlPQi1QNXcwM0YxR1pB?oc=5",
+  "fuente": "El Liberal",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T09:00+00:00",
+  "encontrado": "2026-12-27T06:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "1c3f58c0db62",
   "titulo": "Dioni Ugalde (Padel PRO Shop): \"Hace seis años estábamos empezando con una tienda de pádel y hace unas semanas, en Doha viendo a España y Argentina jugar un Mundial con nuestro logo\"",
   "resumen": "Dioni Ugalde (Padel PRO Shop): \"Hace seis años estábamos empezando con una tienda de pádel y hace unas semanas, en Doha viendo a España y Argentina jugar un Mundial con nuestro logo\" El Periódico de España",
@@ -38,6 +52,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-27T02:55+00:00",
   "encontrado": "2026-12-27T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "e9d0602a5ed0",
+  "titulo": "Las selecciones argentinas de beach handball entrenan en Ciudad Deportiva de Neuquén",
+  "resumen": "Las selecciones argentinas de beach handball entrenan en Ciudad Deportiva de Neuquén NoticiasNQN",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0pvYkcwQzZ2empuSkxUQUJYWE1PWG5KZUtERXFGUlQ2SDJucXJMQjdpS08zTzdBNmdZUTJ0TWw5OU9jb3d6US1Gelh3RjVVSWVqcW50ZlZNYTJDdC1VbXNuNW5udExnbV9kYXNydTYxT0RhV1BEdFBkcEdSUVdJbzFqc0JhSzlWNWtQaVFnTThVZ042UEtOeTB5aExaUTlJY0RiUGdCOXltRDgwdVd4Zy1zbnBNdXZXTDNURnlnMGJ0VWNqTlFpdU8xdDBxVXc4c0N1ZEVsN0ZtQdIB3wFBVV95cUxQNXhPYmVaZHFHcEtXV0FFbjFoTEEwcFhnaGJZRGhJbHRXOEM1R2taR1JhdUp4X0hDcUhDdllyNHdXS2RJUDhsQV9sTklzd1laUVdLUENId0d4OXJXdDRTa1J5TUlrMkFrNkRhQ1htRHlCVGVMTzl5czRLQVBzZEZnTG05QkhzTFZsNlFBenhrTUZkNFdCTzB4WE1FZTNtYlF6N3poaW5PNEZGZV9ubTNtb3Z2S2VSYWxqTW81VGwwTkFOd1VsdkxBQXJJakxiMUh0UkMweUdSVlhScUJyVEV3?oc=5",
+  "fuente": "NoticiasNQN",
+  "deporte": "Beach handball",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T02:18+00:00",
+  "encontrado": "2026-12-27T06:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
