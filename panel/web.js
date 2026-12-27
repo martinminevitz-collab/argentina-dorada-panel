@@ -359,9 +359,8 @@
       $("input:not([type=file]), .w-editor", nueva)?.focus();
     };
     cont.innerHTML = `<p class="ayuda">${est.total} ${est.estado === "draft" ? "para revisar" : "publicados"}</p>`;
-    if (est.seccion === "medallas" && est.estado === "draft") cont.prepend(herramientaNombres(lista));
-    if (est.seccion === "medallas") cont.prepend(herramientaImportarMedallas(lista));
-    if (est.seccion === "atletas") cont.prepend(herramientaImportar(lista), herramientaCompletar(), herramientaReconectar(lista), herramientaCasi());
+    if (est.seccion === "medallas") cont.prepend(cajaHerramientas(herramientaImportarMedallas(lista), ...(est.estado === "draft" ? [herramientaNombres(lista)] : [])));
+    if (est.seccion === "atletas") cont.prepend(cajaHerramientas(herramientaImportar(lista), herramientaCompletar(), herramientaReconectar(lista), herramientaCasi()));
     if (!est.items.length) cont.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá.</p>`);
     for (const it of est.items) cont.append(tarjeta(it, lista));
     if (est.items.length < est.total) {
@@ -371,6 +370,15 @@
       mas.onclick = () => { est.pagina++; dibujar(lista); };
       cont.append(mas);
     }
+  }
+
+  // todas las herramientas de la sección en un bloque que se cierra con la flechita; recuerda cómo quedó en cada sección
+  function cajaHerramientas(...cosas) {
+    const d = document.createElement("details"), clave = `ad-web-herramientas-${est.seccion}`; d.className = "w-caja-herr";
+    d.innerHTML = "<summary>Herramientas</summary>"; d.append(...cosas);
+    try { d.open = localStorage.getItem(clave) !== "cerrado"; } catch { d.open = true; }
+    d.addEventListener("toggle", () => { try { localStorage.setItem(clave, d.open ? "abierto" : "cerrado"); } catch { /* no se recuerda, nada más */ } });
+    return d;
   }
 
   // ---------- Medallas "Para revisar": "Apellido Nombre" → "Nombre Apellido" en "Deportistas (texto original)" ----------
@@ -450,7 +458,7 @@
     return caja;
   }
 
-  // ---------- 📥 Crear perfiles desde un Excel (se lee en el navegador, no se sube a ningún lado) ----------
+  // ---------- Crear perfiles desde un Excel (se lee en el navegador, no se sube a ningún lado) ----------
   // Columnas (como "Perfiles para crear - unificado.xlsx"): DEPORTE, DEPORTISTA, FECHA DE NACIMIENTO, LUGAR DE NACIMIENTO,
   // INSTAGRAM, TÍTULOS / MEDALLAS, ORIGEN, NOTA DE CLAUDE, FUENTE. Todos quedan DESACTIVADOS (borrador) para completar foto y datos.
   const XLSX_CDN = "https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js";
@@ -477,7 +485,7 @@
   }
   function herramientaImportar(lista) {
     const caja = document.createElement("div"); caja.className = "w-herramienta";
-    caja.innerHTML = `<label class="btn-crear w-importar">📥 Crear perfiles desde un Excel<input type="file" accept=".xlsx,.xls,.csv" hidden></label>
+    caja.innerHTML = `<label class="btn-crear w-importar">Crear perfiles desde un Excel<input type="file" accept=".xlsx,.xls,.csv" hidden></label>
       <p class="ayuda">Se crean todos <b>desactivados</b>, con nombre, deporte, nacimiento, ciudad, Instagram y los títulos en la biografía. Después les agregás la foto y los activás. Los que ya existen se saltean.</p><div class="w-vista"></div>`;
     const inp = $("input", caja), vista = $(".w-vista", caja);
     inp.onchange = async () => {
@@ -742,7 +750,7 @@
     return caja;
   }
 
-  // ---------- 📥 Crear medallas desde un Excel (para completar el medallero sin cargar una por una) ----------
+  // ---------- Crear medallas desde un Excel (para completar el medallero sin cargar una por una) ----------
   // Columnas: COMPETENCIA (Juegos Paralímpicos…), EDICIÓN (París 2024), METAL (Dorada/Plateada/Bronce u oro/plata/bronce),
   // DEPORTE, PRUEBA, EQUIPO (opcional: Los Murciélagos), DEPORTISTAS (separados por coma). Quedan "para revisar" (borrador).
   // Conecta solas a los perfiles con el mismo nombre (o mismo primer nombre + último apellido) y saltea las que ya están.
