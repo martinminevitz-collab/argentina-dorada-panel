@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "61fb2f1c",
-   "evento_id": "97985d40049c",
-   "evento_titulo": "ATLETISMO - CAMPEONATO SUDAMERICANO SUB 18 EN CUENCA, ECUADOR (11 al 13 de diciembre)",
-   "tipo": "dato",
-   "texto": "Convocados:\nBianca Araya Díaz - Heptatlón\nOlivia Conesa - 100 / 200 / 4x100\nMalena Coronel Romano - Heptatlón\nCoral Di Silvestre Vega - Lanzamiento de Martillo\nFaustina Aracy Domínguez - Salto Largo / 100 c/v\nJuana Echeverría - Lanzamiento de Garrocha\nBriza Morena Flores - 800\nPaz Francucci Obal - Relevo 4x100\nJuana Marino - Lanzamiento de Martillo\nStefania Oblak - Relevo 4x100\nIrene Saray Pernía Sissi - 800 / 1500\nOrnella Agostina Pérez - Lanzamiento de Bala / Lanzamiento de Disco\nJulieta Telias - Relevo 4x100\nLola Martina Verdini - Salto Alto\nJuan Acosta Ferrera - Lanzamiento de Disco\nLucas Nahuel Aquino - Lanzamiento de Martillo\nIan Marco Bianchi - Decatlón\nLucas Agustín Blanco - Salto Largo / Salto Triple\nFelipe Martín Bond - 800\nValentino León Bonelli - 800\nMáximo Evis - Salto Alto / Lanzamiento de Jabalina\nEmanuel Elías Quevin - Lanzamiento de Martillo\nAlex Joel Silva Balle - 110 c/v\nDilan Ariel Tevez - Lanzamiento de Jabalina",
-   "creado_en": "2026-11-27T23:27:47.396824+00:00"
-  },
-  {
    "ref": "6abf4e6c",
    "evento_id": "manual:9685d5ce",
    "evento_titulo": "Sur-Centro Juvenil",
