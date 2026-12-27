@@ -24,7 +24,7 @@
     ["sticky", "Nota destacada de la portada (si hay varias marcadas, sale la más nueva)", "destacada"]];
   const CAMPOS = {
     notas: NOTA, entrevistas: NOTA, investigaciones: NOTA,
-    atletas: [["foto", "Foto (arrastrala: el círculo es lo que se ve en la página de atletas)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_foto_zoom", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["deporte", "Deporte", "deporte"],
+    atletas: [["foto", "Foto (arrastrala: el círculo es lo que se ve en la página de atletas)", "foto"], ["ad_foto_pos", "", "fotopos"], ["ad_foto_zoom", "", "fotopos"], ["ad_nombre", "Nombre", "texto"], ["ad_apellido", "Apellido", "texto"], ["ad_apodo", "Apodo (opcional)", "texto"], ["deporte", "Deporte", "deporte"],
       ["ad_especialidad", "Especialidad / disciplina", "texto"], ["ad_nacimiento", "Fecha de nacimiento", "fecha"], ["ad_ciudad", "Ciudad", "texto"],
       ["ad_club", "Club", "texto"], ["ad_instagram", "Instagram (link)", "url"], ["ad_foto_creditos", "Créditos de la foto", "texto"], ["ad_destacados", "Datos destacados (uno por renglón; si arranca con un número, la web lo muestra grande. Ej.: 5 Juegos Olímpicos / 39 medallas en Sudamericanos de natación (récord) / Abanderada en Tokio 2020)", "area"], ["ad_otras_medallas", "Otras medallas y títulos (torneos fuera del medallero: no suman en ningún total)", "otras"], ["ad_otros_resultados", "Otros resultados (solo los grandes resultados sin medalla: finales, 4° puestos, diplomas, récords; no cada torneo)", "otrosres"], ["cuerpo", "Biografía (por ahora no se muestra en la web)", "cuerpo"]],
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
@@ -1915,6 +1915,10 @@
       else if (tipo === "deporte") control = selectorDeporte(it.deportes?.[0]);
       else if (tipo === "edicion") control = selectorEdicion(it.ediciones?.[0]); else control = Object.assign(document.createElement("input"), { name: k, type: tipo === "fecha" ? "date" : tipo === "url" ? "url" : "text", value: it.meta?.[k] ?? "" });
       label.append(control);
+      if (k === "ad_apodo") { // solo se muestra: no toca el nombre ni se usa para vincular medallas
+        const falta = it.id && it.meta && !("ad_apodo" in it.meta);
+        label.append(Object.assign(document.createElement("small"), { className: "ayuda", textContent: falta ? "La web todavía no tiene este campo: lo que pongas no se va a guardar. Falta subir el cambio de Code." : "Si tiene más de uno, separalos con comas. Sin comillas: la web las pone sola." }));
+      }
       form.append(label);
     }
     // fecha de publicación: se manda siempre la que tiene la nota, así WordPress no le pone la de hoy al editarla
@@ -1999,6 +2003,7 @@
         else if (tipo === "atletas") cuerpo.meta[k] = extras[k].valor();
         else if (tipo === "otras" || tipo === "otrosres") cuerpo.meta[k] = extras[k].valor();
         else if (tipo === "nota") cuerpo.meta[k] = extras[k].valor()[0] || 0;
+        else if (k === "ad_apodo") cuerpo.meta[k] = String(f.get(k) ?? "").replace(/["“”«»]/g, "").split(",").map((x) => x.trim()).filter(Boolean).join(", ");
         else if (tipo !== "foto" && tipo !== "credito") cuerpo.meta[k] = f.get(k) ?? "";
       }
       if (est.seccion === "atletas") cuerpo.title = `${cuerpo.meta.ad_nombre} ${cuerpo.meta.ad_apellido}`.trim();
@@ -2049,8 +2054,16 @@
         } else if (!datos.featured_media && escrito) {
           aviso = "El crédito se guarda cuando la nota tenga foto.";
         }
+        // apodo: si la web no tiene el campo lo ignora sin decir nada → se avisa (si no había apodo para guardar, no molesta)
+        if (est.seccion === "atletas") {
+          const ap = cuerpo.meta.ad_apodo, quedo = datos.meta?.ad_apodo;
+          if (quedo === undefined ? ap : Boolean(ap) !== Boolean(quedo)) {
+            const av = `Ojo: el apodo${ap ? ` «${ap}»` : ""} NO se ${ap ? "guardó" : "borró"}${quedo === undefined ? ". La web todavía no tiene ese campo: falta subir el cambio de Code" : ""}. El resto del perfil sí se guardó.`;
+            aviso = aviso ? `${aviso}\n\n${av}` : av;
+          } else if (form.elements.ad_apodo) form.elements.ad_apodo.value = ap;
+        }
         const nombre = datos.title?.raw || "Listo";
-        guardarBorr(claveBorr(it), null); delete form.dataset.tocado;
+        clearTimeout(tBorr); guardarBorr(claveBorr(it), null); delete form.dataset.tocado;
         if (accion === "publish" || accion === "draft") {
           art.replaceWith(Object.assign(document.createElement("p"), { className: "w-hecho", textContent: `«${nombre}» ${accion === "publish" ? "quedó publicado" : "volvió a borrador"}.` }));
         } else if (!it.id || cuerpo.featured_media) {
