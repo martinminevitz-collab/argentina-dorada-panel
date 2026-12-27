@@ -1,5 +1,33 @@
 [
  {
+  "id": "790bd4b81527",
+  "titulo": "Embalse ya supera los 1.200 inscriptos para el Oceanman Argentina 2027",
+  "resumen": "Embalse ya supera los 1.200 inscriptos para el Oceanman Argentina 2027 La Ribera Web",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenR3UWFUOVo2SUktR0QzSUVwUktVVHFaQ0ZDVW1tRkpYOUlad2pCNms3c2d5TFc2cWdPR0ZibWlmay1zSDRCSm9iTEFNWjJqR2VuSjYzUnR6YktsQV9TUkVWOHRTTWxWWTF4ZDlSMVEyZllDVzhtOTN5dUEyMTVyVVljMDRMMDVVYldsOEk1VllnN3ZLblgycTdLRGVfemFjNkhHazlrT3N5d0U?oc=5",
+  "fuente": "La Ribera Web",
+  "deporte": "Aguas abiertas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T12:47+00:00",
+  "encontrado": "2026-12-27T10:29-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "9a17e120a383",
+  "titulo": "El deporte argentino, entre el alivio y la preocupación: más presupuesto en 2027, pero con las heridas del ajuste todavía abiertas",
+  "resumen": "El deporte argentino, entre el alivio y la preocupación: más presupuesto en 2027, pero con las heridas del ajuste todavía abiertas elsello.info",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM2dwY1pwdFQ0LWJjRXFDNEFvaEo1S25JUENoZnpZdU5SNndqM29QZ25VUldvYlhRRERYMk9aQjhWVjFZX0kyM1RWOVpsbjkxVnE3eWRIb1MtbmJZUFJicGdmVko2THZwX3BjTjFkRE1lMnBtYUdxTmVSX3FJY0VETEhSRXBGZE5wZkFCUl9iU2FsRzR0TmZFdjB2UExEVWo3VjJUdDRMWWNVRWlBOUpMc1FSLXU4VmRsS2FGV2VfQmtUcGdyVGRPMzlsZGRabExCeDZDRElmQU00a3FuY2VqUTB6Q0xZMGNXYkxaam5MV1poQQ?oc=5",
+  "fuente": "elsello.info",
+  "deporte": "Futbol americano",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T12:33+00:00",
+  "encontrado": "2026-12-27T10:30-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "49b23ef6bf7d",
   "titulo": "Chiara Ambrosini, la defensora de Las Leonas con raíces villamarienses",
   "resumen": "Chiara Ambrosini, la defensora de Las Leonas con raíces villamarienses El Diario del centro del país",
@@ -10,6 +38,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-27T11:30+00:00",
   "encontrado": "2026-12-27T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "b529c35a657a",
+  "titulo": "El calvario de un tenista, rival de Argentina en la Davis: a los 24 años deberá someterse a una delicada operación",
+  "resumen": "El calvario de un tenista, rival de Argentina en la Davis: a los 24 años deberá someterse a una delicada operación La Nación",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeGQwTHhrcUNoN2xYLVd6cXc4QjN1NFFUUS1wd0lNQUdKSmVCRHpLMFotVmJKV3A2d3FGRHVLTHBjZXl3VXV1d0FqQXRXVkRsbV9lb2xZd2hOVWhpRFBCbWhuQmk0WFZKQWV4Vjk4OFJYVHFHRkQ4bnB5a2g4VnhhZWF3Ul9uYnJNbVJtSDJ3bGhPVUEwWjc0WlllR291WFlMd2NQdDRmaXVpX2p0cFlsR0xhdUVNSzlFRC1sSUpaVHJFRE1kamZkNlEwdlk2NmRHSmdtbFVpcXZlbGp1Um9zMnJjOA?oc=5",
+  "fuente": "La Nación",
+  "deporte": "Tenis",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T11:13+00:00",
+  "encontrado": "2026-12-27T10:32-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -164,6 +206,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-27T00:17+00:00",
   "encontrado": "2026-12-27T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "c467a27dbc42",
+  "titulo": "Denunciaron a Maduro y a Delcy Rodríguez en la justicia argentina por la detención de Giuliani",
+  "resumen": "Denunciaron a Maduro y a Delcy Rodríguez en la justicia argentina por la detención de Giuliani La Nueva Provincia",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNGo2akFGQnkyTlUxU2h1am1SSnZIbmMwNnBkQ1ZXbk5MU3VFek5oNnR6QlU1ZlZ4d25CUk14blBJRmhrR2tBY2xTcV9FY2x0OEtMMTFyaDVubkplZWVWMVZDdTJwOGEyTURWNHY2YXhGbFBOR0tNQ1JHWG40Q1BUUm53VHVNNlFkSU1pOGFHYjZjN3cxRTlxUmRMSy1WNlU5SFVxUzc5TVprY3JwbVF0NldOVUhIM3JEZnpYQzUyNzE1OWstdE00Nnp0ZktBQjRVU2JJM3M1S1o?oc=5",
+  "fuente": "La Nueva Provincia",
+  "deporte": "Surf",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T00:14+00:00",
+  "encontrado": "2026-12-27T10:32-03:00",
   "bot": "resultados",
   "noticia": false
  },
