@@ -2,30 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "f1940aaf",
-   "evento_id": "350ac4239230",
-   "evento_titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
-   "tipo": "dato",
-   "texto": "Rocío Saucedo obtuvo el oro individual y Fila Dalinger finalizó en el cuarto puesto.",
-   "creado_en": "2026-11-28T16:23:05.256139+00:00"
-  },
-  {
-   "ref": "0f01d38c",
-   "evento_id": "350ac4239230",
-   "evento_titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
-   "tipo": "dato",
-   "texto": "• Oro por equipos (GAF): El seleccionado femenino (Rocío Saucedo, Delfina Estoco, Sira Macías, Meline Mesropian, Yasmín Aizpitarte Saravia y Fila Dalinger) se consagró campeón sudamericano.\n• Oro All Around (GAF): Rocío Saucedo ganó el concurso completo individual con 51.050 puntos.\n• Plata All Around (GAF): María Delfina Estoco empató el segundo lugar con 50.650 puntos.\n• Oro en barras asimétricas (GAF): Sira Macías obtuvo el título en la final por aparatos.\n• Plata en barras asimétricas (GAF): Meline Mesropian finalizó subcampeona en el mismo aparato.\n• Bronce por equipos (GAM): El equipo masculino completó el podio continental con 296.400 puntos, detrás de Brasil y Chile.",
-   "creado_en": "2026-11-28T16:24:21.760833+00:00"
-  },
-  {
-   "ref": "405999e3",
-   "evento_id": "350ac4239230",
-   "evento_titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
-   "tipo": "dato",
-   "texto": "Categoría Prejuvenil\n\n• Oro por equipos (GAF): Argentina se llevó el título colectivo con el equipo integrado por Alma Viñas, Delfina Lucas, Luna Cesana, Ámbar Rial y Clara Biancotto.\n• Oro All Around (GAF): Alma Viñas se consagró campeona sudamericana individual.\n• Oro en viga (GAF): Alma Viñas sumó su tercer título en la final de este aparato.\n• Oro en suelo (GAF): Clara Biancotto obtuvo la medalla dorada en la final de suelo.",
-   "creado_en": "2026-11-28T16:24:56.643807+00:00"
-  },
-  {
    "ref": "86741d90",
    "evento_id": "350ac4239230",
    "evento_titulo": "GIMNASIA ARTÍSTICA - CAMPEONATO SUDAMERICANO EN LIMA, PERÚ",
