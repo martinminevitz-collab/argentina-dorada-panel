@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "6abf4e6c",
-   "evento_id": "manual:9685d5ce",
-   "evento_titulo": "Sur-Centro Juvenil",
-   "tipo": "dato",
-   "texto": "El equipo masculino (@kamikazesbh) esta conformado por:\nFelipe Álvarez, Nicolás Santa Cruz, Demian Goñi, Juan Bautista DIrr, Julían Martínez, Matías Lamas, Victorio DAmore, Daian Kwit, Lucas Sossich y Felipe González Rivero. El Dt es Andrés Bueno",
-   "creado_en": "2026-11-28T00:07:06.070646+00:00"
-  },
-  {
    "ref": "82b660f2",
    "evento_id": "manual:e5b34f6a",
    "evento_titulo": "Copa CONSADA",
