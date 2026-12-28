@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Lucuix, DT del seleccionado argentino, nominado a los premios Futsal Planet",
+   "evento_id": "n:888f2de88468",
+   "marcado_en": "2026-12-28T05:24:15.299+00:00"
+  },
+  {
+   "titulo": "La argentina Quevedo competirá por el premio anual de \"mejor jugadora del mundo\"",
+   "evento_id": "n:b646961e6430",
+   "marcado_en": "2026-12-28T05:24:14.547+00:00"
+  },
+  {
    "titulo": "Argentina será sede de dos Copas Libertadores en 2027 y la Conmebol definió las fechas",
    "evento_id": "n:0d2cd625a5d7",
    "marcado_en": "2026-12-28T03:01:57.448+00:00"
