@@ -2095,9 +2095,7 @@
   function irA(seccion) { if (SECCIONES[seccion]) { est.seccion = seccion; try { localStorage.setItem("ad-web-seccion", seccion); } catch {} est.pagina = 1; est.buscar = ""; est.deporte = ""; } }
 
   // ---------- puente Doc → web (tanda 16) ----------
-  // Una tarjeta de Redes (resultado publicable o evento de agenda) pasa a la web como BORRADOR de Resultado o Evento,
-  // con lo que se puede deducir solo: deporte, fechas, lugar, link, texto y atletas que ya existen en la web.
-  // Nada se publica: alguien lo revisa en Web → Resultados / Agenda y recién ahí lo publica.
+  // Agenda y Resultados de Redes pasan a la web con lo que se puede deducir solo: deporte, fechas, lugar, detalle y atletas que ya tienen perfil.
   const norm = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
   const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
@@ -2185,7 +2183,7 @@
   // ¿Ya está en la web? Aunque le hayan cambiado el título: también mira el torneo y la dirección (slug) con la que se creó.
   // Con más de 20 días de diferencia es otra edición del mismo torneo.
   async function resultadoRepetido(ruta, evento, slug, fecha, deporteId) {
-    const base = `${ruta}?status=publish,draft,pending,future&context=edit&_fields=id,title,slug,status,meta,deportes`;
+    const base = `${ruta}?status=publish,draft,pending,future&context=edit&_fields=id,title,slug,status,meta,deportes,content`;
     const listas = await Promise.all([api(`${base}&slug=${slug}`), api(`${base}&per_page=20&search=${encodeURIComponent(evento)}`), api(`${base}&per_page=100&orderby=date&order=desc`)]);
     const ev = norm(evento);
     return listas.flatMap((l) => l.datos).find((x) => {
@@ -2195,53 +2193,189 @@
     });
   }
 
-  async function desdeDoc(e) {
-    if (!conexion()) throw new Error("Primero conectá tu usuario en el menú Web.");
-    await apoyo();
-    const agenda = e.seccion === "agenda";
-    const seccion = agenda ? "agenda" : "resultados";
-    const ruta = SECCIONES[seccion].ruta;
+  // ---------- pase automático a la web (v169) ----------
+  // Agenda: todo evento de la pestaña Agenda se publica solo. Resultados: recién cuando alguien toca "Publicado".
+  // Lo hace el panel abierto y conectado a la web (las claves no salen de este navegador). Cada cosa que crea lleva al final del
+  // texto una marca invisible con la firma de lo que se mandó: si alguien la edita a mano la firma no da y no se pisa más.
+  const AUTO_DESDE = "2026-12-28T03:00:00Z"; // los "Publicado" de antes no se pasan solos (queda el botón)
+  const MARCA = /\s*<!-- ad-auto (\S+) (\w+) -->\s*/, SACADO = "<!-- ad-sacado -->";
+  const hoyAR = () => new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
+  const dias = (x, y) => Math.abs(Date.parse(x) - Date.parse(y)) / 864e5;
+  const METAS_AUTO = ["ad_inicio", "ad_fin", "ad_lugar", "ad_link", "ad_fecha", "ad_competencia", "ad_resultado"];
+  const llano = (t) => { const d = document.createElement("textarea"); d.innerHTML = String(t ?? "").replace(MARCA, "").replace(SACADO, "").replace(/<[^>]*>/g, " "); return d.value.replace(/\s+/g, " ").trim(); };
+  const firma = (titulo, html, meta) => huella([llano(titulo), llano(html), ...METAS_AUTO.map((k) => llano(meta?.[k]))].join("¦"));
+  const marcaDe = (x) => { const m = String(x.content?.raw || "").match(MARCA); return m ? { id: m[1], firma: m[2], intacta: firma(x.title?.raw, x.content.raw, x.meta) === m[2] } : null; };
+  const conMarca = (cuerpo, id) => ({ ...cuerpo, content: `${cuerpo.content || ""}\n<!-- ad-auto ${id} ${firma(cuerpo.title, cuerpo.content, cuerpo.meta)} -->` });
+  // estado de cada evento en la web, para dibujar los botones sin preguntar cada vez
+  const leerMapa = () => { try { return JSON.parse(localStorage.getItem("ad-autoweb-mapa")) || {}; } catch { return {}; } };
+  const ponerMapa = (cambios, limpiarAgenda) => { const m = leerMapa(); if (limpiarAgenda) for (const k in m) if (m[k].s === "agenda") delete m[k]; Object.assign(m, cambios);
+    try { localStorage.setItem("ad-autoweb-mapa", JSON.stringify(m)); } catch { /* sin espacio */ } };
+  const inicioDe = (e) => fechasDoc(e.fechas || "")[0] || "";
+  const claveAuto = (e) => e.seccion === "agenda" ? `${e.id}@${inicioDe(e)}` : e.id; // en el Doc hay eventos con el mismo id y otra fecha
+  const enWeb = (e) => leerMapa()[claveAuto(e)] || null;
+
+  async function cuerpoAgenda(e) {
+    const evento = (e.evento || e.titulo || "").trim(), [ini, fin] = fechasDoc(e.fechas || "");
+    const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => DetalleWeb.limpiar(DetalleWeb.crudo(b)))
+      .filter((l) => /\p{L}{2}/u.test(l) && !/^[^:]{3,30}:$/.test(l) && !/\(creo\b/i.test(l) && !/^(ref panel|faltan?\b|etiquetar|hay fotos|fuente\b|ojo\b|confirmar|revisar|pedir|no encontramos)/.test(norm(l)));
+    const lindo = tituloLindo(evento), deporte = await deporteWeb(e.deporte);
+    const lugar = (lindo.match(/^.*\sen\s+([^()]+?)\s*(\(|$)/i)?.[1] || "").replace(/^(el|la|los|las)\s+/i, "");
+    // "Sitio oficial" en la web: solo si el Doc dice que es la web oficial (los demás links suelen ser notas de otros medios)
+    const oficial = (e.bloques || []).find((b) => /\b(web|sitio|p[aá]gina) oficial\b/i.test((b.partes || []).map((p) => p.t).join(" ")))?.partes.find((p) => p.href)?.href || "";
+    return { title: lindo, slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`,
+      content: lineas.map((l) => `<p>${esc(/^\p{Ll}\p{Lu}/u.test(l) || /^vs\b/i.test(l) ? l.replace(/^vs\b\.?/i, "Vs.") : l[0].toUpperCase() + l.slice(1))}</p>`).join("\n"), deportes: deporte ? [deporte.id] : [],
+      meta: { ad_atleta: atletasEn([evento, ...lineas].join(" | "), await todosLosAtletas()), ad_inicio: ini, ad_fin: fin && fin !== ini ? fin : "", ad_lugar: lugar, ad_link: oficial } };
+  }
+  async function cuerpoResultado(e, preguntar) {
     const evento = (e.evento || e.titulo || "").trim();
     const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => (b.partes || []).map((p) => p.t).join("").trim()).filter(Boolean);
-    let fecha = agenda ? "" : fechaResultado(e, lineas);
-    const slugDe = () => `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4) || new Date().getFullYear()}`;
-    let slug = slugDe();
-    // ¿Ya se pasó? (lo puede haber hecho otra persona del equipo)
-    if (agenda) {
-      const { datos: hay } = await api(`${ruta}?search=${encodeURIComponent(evento)}&status=publish,draft,pending&context=edit&per_page=20&_fields=id,title`);
-      if (hay.some((x) => norm(x.title.raw) === norm(evento))) return { seccion, repetido: true };
-    } else {
-      const ya = await resultadoRepetido(ruta, evento, slug, fecha, est.deportes.find((d) => norm(d.name) === norm(e.deporte))?.id || (e.deporte ? -1 : 0));
-      if (ya) return { seccion, repetido: true, id: ya.id, status: ya.status };
-    }
-
-    if (!agenda && !fecha) { // la web la necesita: muestra solo los últimos 7 días
-      fecha = pedirFecha(evento); if (!fecha) return { seccion, cancelado: true };
-      slug = slugDe();
-    }
-    const link = (e.bloques || []).flatMap((b) => b.partes || []).find((p) => p.href)?.href || "";
-    const deporte = await deporteWeb(e.deporte);
-    const detalle = agenda ? null : DetalleWeb.armar(e), resultado = detalle?.principal || "";
+    const fecha = fechaResultado(e, lineas) || (preguntar ? pedirFecha(evento) : ""); if (!fecha) return null; // la web la necesita: muestra solo los últimos 7 días
+    const detalle = DetalleWeb.armar(e), deporte = await deporteWeb(e.deporte);
     // Premios (Olimpia…): decenas de nombres de todos los deportes; se conecta solo a quien aparece en el Resultado.
-    const nombran = !agenda && /\bpremios\b/i.test(evento) ? resultado : [evento, ...lineas].join(" | ");
-    const atletas = atletasEn(nombran, await todosLosAtletas());
-    const cuerpo = { title: evento, status: "draft", deportes: deporte ? [deporte.id] : [], meta: { ad_atleta: atletas } };
-    if (agenda) {
-      const [ini, fin] = fechasDoc(e.fechas || "");
-      const lugar = evento.match(/\sEN\s+([^()]+?)\s*(\(|$)/i)?.[1] || "";
-      Object.assign(cuerpo.meta, { ad_inicio: ini || "", ad_fin: fin && fin !== ini ? fin : "", ad_lugar: lugar, ad_link: link });
-      cuerpo.content = lineas.map((l) => `<p>${esc(l)}</p>`).join("");
-    } else {
-      const lindo = typeof tituloLindo === "function" ? tituloLindo(evento) : evento; // el torneo se ve en la web: sin MAYÚSCULAS
-      Object.assign(cuerpo.meta, { ad_fecha: fecha, ad_competencia: DetalleWeb.corto(evento), ad_resultado: resultado });
-      cuerpo.title = lindo; cuerpo.slug = slug; cuerpo.content = detalle.html;
-    }
-    const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo });
-    const avisos = [];
-    if (!agenda && detalle.html && !datos.content?.raw) avisos.push("La web no guardó el detalle: todavía le falta la actualización de la página Resultados. Subila y volvé a pasarlo (borrá antes este borrador).");
-    if (!agenda && Date.now() - Date.parse(fecha + "T00:00:00-03:00") > 8 * 864e5) avisos.push("Ojo: terminó hace más de 7 días y la web solo muestra los de la última semana. Queda guardado, pero no se va a ver.");
-    return { seccion, id: datos.id, status: "draft", atletas: atletas.length, deporte: Boolean(deporte), aviso: avisos.join("\n\n") };
+    const nombran = /\bpremios\b/i.test(evento) ? detalle.principal : [evento, ...lineas].join(" | ");
+    return { title: tituloLindo(evento), slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4)}`,
+      content: detalle.html, deportes: deporte ? [deporte.id] : [],
+      meta: { ad_atleta: atletasEn(nombran, await todosLosAtletas()), ad_fecha: fecha, ad_competencia: DetalleWeb.corto(evento), ad_resultado: detalle.principal } };
   }
+  async function crear(ruta, e, cuerpo, status) {
+    const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo: { ...conMarca(cuerpo, e.id), status } });
+    // si otra persona lo creó en el mismo momento, WordPress le agrega "-2" a la dirección: queda el primero
+    if (status === "publish" && datos.slug && datos.slug !== cuerpo.slug && /-\d$/.test(datos.slug) && datos.slug.replace(/-\d$/, "") === cuerpo.slug) {
+      const { datos: otro } = await api(`${ruta}?slug=${cuerpo.slug}&status=publish&context=edit&_fields=id,status`);
+      if (otro[0]) { await api(`${ruta}/${datos.id}`, { metodo: "DELETE" }); return { id: otro[0].id, status: "publish" }; }
+    }
+    return datos;
+  }
+  // lo que ya está: se actualiza solo si nadie lo tocó a mano y cambió algo. Devuelve true si guardó.
+  async function actualizar(ruta, e, x, cuerpo) {
+    const m = marcaDe(x); if (!m?.intacta || firma(cuerpo.title, cuerpo.content, cuerpo.meta) === m.firma) return false;
+    const { slug, ...resto } = cuerpo; // la dirección no cambia: puede estar compartida
+    resto.meta = { ...resto.meta, ad_atleta: [...new Set([...(x.meta?.ad_atleta || []).map(Number).filter(Boolean), ...resto.meta.ad_atleta])] };
+    await api(`${ruta}/${x.id}`, { metodo: "POST", cuerpo: conMarca(resto, e.id) });
+    return true;
+  }
+
+  // ---- Agenda completa ----
+  async function pasarAgenda(eventos) {
+    const ruta = SECCIONES.agenda.ruta, campos = "context=edit&_fields=id,title,slug,status,meta,deportes,content", hoy = hoyAR();
+    const vivos = await todo(`${ruta}?status=publish,draft,pending,future&${campos}`);
+    const papelera = await todo(`${ruta}?status=trash&${campos}`).catch(() => []);
+    const lista = eventos.filter((e) => { const [ini, fin] = fechasDoc(e.fechas || ""); return ini && (fin || ini) >= hoy; });
+    const usados = new Set(), mapa = {}, cuenta = { nuevos: 0, cambiados: 0, sacados: 0, borradores: 0 }, fallas = [];
+    const repetidoId = (id) => lista.filter((e) => e.id === id).length > 1;
+    const buscar = (donde, e, ini) => {
+      const ev = norm(e.evento || e.titulo), libre = donde.filter((x) => !usados.has(x.id));
+      const cerca = (x) => !x.meta?.ad_inicio || dias(x.meta.ad_inicio, ini) <= 20;
+      const esEl = (x) => String(x.slug || "").replace(/__trashed.*$/, "").replace(/-\d$/, "") === `${ev.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`
+        || (cerca(x) && (norm(llano(x.title?.raw)) === ev || marcaDe(x)?.id === e.id)) || (marcaDe(x)?.id === e.id && !repetidoId(e.id));
+      return libre.filter(esEl).sort((p, q) => dias(p.meta?.ad_inicio || ini, ini) - dias(q.meta?.ad_inicio || ini, ini))[0];
+    };
+    const pares = lista.map((e) => { const ini = inicioDe(e), x = buscar(vivos, e, ini); if (x) usados.add(x.id); return { e, ini, x }; });
+    for (const par of pares) {
+      const { e, ini } = par;
+      try {
+        if (e.eliminado) { // lo eliminaron del panel: se saca de la web lo que había pasado el panel
+          if (par.x?.status === "publish" && marcaDe(par.x)) { await sacarPost(ruta, par.x); cuenta.sacados++; }
+          continue;
+        }
+        if (!par.x) { // lo mandaron a la papelera: no vuelve solo
+          const t = buscar(papelera, e, ini); if (t) { usados.add(t.id); mapa[claveAuto(e)] = { s: "agenda", id: 0, status: "trash" }; continue; }
+        }
+        const cuerpo = await cuerpoAgenda(e);
+        if (!par.x) { // mismo deporte y mismas fechas, y no es de otro evento del Doc: le cambiaron el nombre
+          const x = cuerpo.deportes[0] && vivos.find((v) => !usados.has(v.id) && (v.deportes || []).includes(cuerpo.deportes[0]) && v.meta?.ad_inicio === ini && (v.meta?.ad_fin || "") === cuerpo.meta.ad_fin);
+          if (x) { usados.add(x.id); par.x = x; }
+        }
+        if (par.x) {
+          if (par.x.status === "publish" && await actualizar(ruta, e, par.x, cuerpo)) cuenta.cambiados++;
+          if (par.x.status !== "publish" && !String(par.x.content?.raw).includes(SACADO)) cuenta.borradores++;
+          mapa[claveAuto(e)] = { s: "agenda", id: par.x.id, status: par.x.status, sacado: String(par.x.content?.raw).includes(SACADO) };
+        } else {
+          const d = await crear(ruta, e, cuerpo, "publish"); cuenta.nuevos++; mapa[claveAuto(e)] = { s: "agenda", id: d.id, status: d.status };
+        }
+      } catch (err) { fallas.push(err.message); if (fallas.length >= 3) break; }
+    }
+    ponerMapa(mapa, !fallas.length);
+    return { ...cuenta, fallas };
+  }
+
+  // ---- un resultado ---- clic = lo acaban de marcar como Publicado (o tocaron el botón); si no, es la pasada automática
+  async function pasarResultado(e, clic) {
+    const ruta = SECCIONES.resultados.ruta, cuerpo = await cuerpoResultado(e, clic);
+    if (!cuerpo) return { hecho: "sinfecha" };
+    if (!clic && dias(cuerpo.meta.ad_fecha, hoyAR()) > 7) return { hecho: "viejo" };
+    const ev = (e.evento || e.titulo || "").trim();
+    const x = await resultadoRepetido(ruta, ev, cuerpo.slug, cuerpo.meta.ad_fecha, cuerpo.deportes[0] || 0);
+    let hecho, id, status;
+    if (x) {
+      const cambio = (x.status === "publish" || clic) && await actualizar(ruta, e, x, cuerpo);
+      if (clic && x.status !== "publish") { await volverPost(ruta, x.id); x.status = "publish"; hecho = "publicado"; } else hecho = cambio ? "actualizado" : "estaba";
+      id = x.id; status = x.status;
+    } else {
+      // sin una frase principal o sin detalle no se publica a ciegas: queda en borrador para mirarlo
+      status = cuerpo.meta.ad_resultado && cuerpo.content ? "publish" : "draft";
+      id = (await crear(ruta, e, cuerpo, status)).id; hecho = status === "publish" ? "nuevo" : "revisar";
+    }
+    ponerMapa({ [claveAuto(e)]: { s: "resultados", id, status } });
+    return { hecho, id, status, viejo: dias(cuerpo.meta.ad_fecha, hoyAR()) > 7 };
+  }
+
+  // ---- sacar / volver a poner ---- sacar = pasa a borrador con una marca, así no vuelve a subir solo
+  async function sacarPost(ruta, x) {
+    await api(`${ruta}/${x.id}`, { metodo: "POST", cuerpo: { status: "draft", content: String(x.content?.raw || "").replace(SACADO, "").trimEnd() + SACADO } });
+  }
+  async function volverPost(ruta, id) {
+    const { datos: x } = await api(`${ruta}/${id}?context=edit&_fields=id,content`);
+    await api(`${ruta}/${id}`, { metodo: "POST", cuerpo: { status: "publish", content: String(x.content?.raw || "").replace(SACADO, "") } });
+  }
+  async function sacar(e) {
+    const w = enWeb(e); if (!w?.id) return false;
+    const ruta = SECCIONES[w.s].ruta, { datos: x } = await api(`${ruta}/${w.id}?context=edit&_fields=id,status,content`);
+    if (x.status === "publish") await sacarPost(ruta, x);
+    ponerMapa({ [claveAuto(e)]: { ...w, status: "draft", sacado: true } }); return true;
+  }
+  async function poner(e) { // botón "Poner en la web"
+    await apoyo();
+    const w = enWeb(e);
+    if (w?.id) { await volverPost(SECCIONES[w.s].ruta, w.id); ponerMapa({ [claveAuto(e)]: { ...w, status: "publish", sacado: false } }); return { hecho: "publicado", id: w.id }; }
+    if (e.seccion !== "agenda") return pasarResultado(e, true);
+    if (!inicioDe(e)) throw new Error("el evento no tiene fecha");
+    const d = await crear(SECCIONES.agenda.ruta, e, await cuerpoAgenda(e), "publish");
+    ponerMapa({ [claveAuto(e)]: { s: "agenda", id: d.id, status: d.status } }); return { hecho: "nuevo", id: d.id };
+  }
+
+  // ---- la pasada ---- corre al abrir el panel y cuando cambia algo; si no cambió nada, una vez por hora
+  let pasando = false;
+  async function pasada({ agenda, resultados }) {
+    if (!conexion() || pasando) return null;
+    const clave = huella(JSON.stringify([agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado)]), resultados.map((e) => [e.id, e.version])]));
+    let antes = {}; try { antes = JSON.parse(localStorage.getItem("ad-autoweb-pasada")) || {}; } catch { /* primera vez */ }
+    if (antes.clave === clave && Date.now() - antes.ts < 36e5) return null;
+    pasando = true;
+    const anotar = (c) => { try { localStorage.setItem("ad-autoweb-pasada", JSON.stringify({ clave: c, ts: Date.now() })); } catch { /* nada */ } };
+    const correr = async () => {
+      anotar(clave); // si falla, no insiste hasta la hora o hasta que cambie algo
+      await apoyo(); est.atletas = null; // perfiles nuevos: que también se conecten
+      const r = await pasarAgenda(agenda);
+      r.resultados = 0; r.revisar = 0;
+      const desde = Date.parse(AUTO_DESDE);
+      for (const e of resultados.filter((x) => x.marcadoEn && Date.parse(x.marcadoEn) >= desde)) {
+        const w = enWeb(e); if (w && w.status !== "publish") continue; // sacado o para revisar: decide una persona
+        try { const x = await pasarResultado(e, false); if (x.hecho === "nuevo" || x.hecho === "actualizado") r.resultados++; if (x.hecho === "revisar") r.revisar++; } catch (err) { r.fallas.push(err.message); }
+      }
+      return r;
+    };
+    try { return navigator.locks ? await navigator.locks.request("ad-autoweb", { ifAvailable: true }, (l) => l ? correr() : null) : await correr(); }
+    finally { pasando = false; }
+  }
+  // borradores de Agenda que ya estaban de antes (pasados con el botón viejo): se publican todos juntos si lo piden
+  async function publicarBorradores() {
+    const m = leerMapa(); let n = 0;
+    for (const [k, w] of Object.entries(m)) if (w.s === "agenda" && w.id && w.status !== "publish" && w.status !== "trash" && !w.sacado) { await volverPost(SECCIONES.agenda.ruta, w.id); m[k].status = "publish"; n++; }
+    ponerMapa(m); return n;
+  }
+  const resumenAgenda = () => { const v = Object.values(leerMapa()).filter((w) => w.s === "agenda");
+    return { publicados: v.filter((w) => w.status === "publish").length, borradores: v.filter((w) => w.id && w.status !== "publish" && w.status !== "trash" && !w.sacado).length }; };
 
   // ---------- resultado → nota (v155) ----------
   // Al tocar "Convertir en nota" queda un borrador en Web → Notas. Si Claude ya la escribió (data/notas-web.json) sale esa;
@@ -2306,5 +2440,5 @@
   // Al volver de un "A la web": mostrar los borradores de esa sección.
   function irABorradores(seccion, status, id) { irA(seccion); if (id) est.abrirId = id; est.estado = status === "publish" ? "publish" : "draft"; }
 
-  window.Web = { dibujar, irA, irABorradores, desdeDoc, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
+  window.Web = { dibujar, irA, irABorradores, pasada, poner, sacar, enWeb, pasarResultado: async (e) => { await apoyo(); return pasarResultado(e, true); }, publicarBorradores, resumenAgenda, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
 })();

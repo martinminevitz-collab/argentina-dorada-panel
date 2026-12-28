@@ -1505,3 +1505,8 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .w-caja-herr > summary::after { content: "▾"; font-size: 18px; color: var(--texto-2); transition: transform .2s; }
 .w-caja-herr[open] > summary::after { transform: rotate(180deg); }
 .w-herramienta > .btn-crear { justify-self: start; display: inline-flex; align-items: center; }
+
+/* v169 pase automático a la web */
+.evento .b-web.puesto { border-color: var(--celeste); color: var(--celeste); }
+.w-resumen-agenda { grid-column: 1 / -1; margin: 0 0 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.w-resumen-agenda button { background: none; border: 1px solid var(--borde); border-radius: 6px; padding: 6px 12px; color: var(--texto); font: 600 13px var(--f-texto); cursor: pointer; }

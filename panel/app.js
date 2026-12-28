@@ -129,7 +129,7 @@ async function cargar() {
   }
   // la 1ª vez espera a la base (publicados, a mano, datos agregados; máx. 3 s): si no, se veía 1 segundo lo viejo de los archivos y "saltaba"
   if (!estado.listo) { await Promise.race([baseLista, new Promise((r) => setTimeout(r, 3000))]); estado.listo = true; }
-  mostrarEstado(); llenarDeportes(); dibujar(); irAlEvento();
+  mostrarEstado(); llenarDeportes(); dibujar(); irAlEvento(); programarPasada();
 }
 
 function haceCuanto(iso) {
@@ -185,9 +185,9 @@ function tituloLindo(t) {
     if (pos > 0 && MINUS_TIT.has(m)) return m;
     if (/^\d/.test(m)) return m; // 5ta, 2026
     return m[0].toUpperCase() + m.slice(1);
-  });
+  }).replace(/ en (El|La) (?=\p{Lu}{3})/gu, (x, a) => ` en ${a.toLowerCase()} `); // "en el CENARD", pero "en El Cairo"
 }
-const SIGLAS = new Set(["BMX", "MMA", "ATP", "WTA", "HYROX", "3X3", "F1", "UCI", "FIBA", "II", "III", "OCR", "UFC", "FEI", "IBU", "UGF", "IESF", "WFADS", "IPSF", "FIE", "FIH", "ITF", "ILCA", "PSA", "FIS", "ISA", "FESA", "FIP", "STU", "WALA"]);
+const SIGLAS = new Set(["BMX", "MMA", "ATP", "WTA", "HYROX", "3X3", "F1", "UCI", "FIBA", "II", "III", "OCR", "UFC", "FEI", "IBU", "UGF", "IESF", "WFADS", "IPSF", "FIE", "FIH", "ITF", "ILCA", "PSA", "FIS", "ISA", "FESA", "FIP", "STU", "WALA", "CEC", "CENARD", "CMAS"]);
 const SINONIMO = { "flag football": "flag fútbol", "basquetbol": "básquet", "basquet 3x3": "básquet 3x3", "voleibol": "vóley", "voley playa": "beach vóley",
   "futbol de playa": "fútbol playa", "softball": "sóftbol", "baseball": "béisbol", "equitacion": "equitación",
   "gimnasia en trampolin": "gimnasia trampolín", "orientatlon": "orientación", "rugby y rugby 7s": "rugby",
@@ -798,6 +798,18 @@ function dibujar() {
   barraCrear(lista);
   if (!estado.doc && !eventos.length) { lista.insertAdjacentHTML("beforeend", `<p class="vacio">Todavía no se leyó el Doc. Se carga solo en la próxima vuelta del bot.</p>`); return; }
   if (!eventos.length) { lista.insertAdjacentHTML("beforeend", `<p class="vacio">Nada por acá. Probá con "Todos" o tildá "Mostrar publicados y eliminados".</p>`); return; }
+  if (estado.tab === "agenda" && window.Web?.conectado()) {
+    const { publicados: n, borradores: b } = Web.resumenAgenda();
+    if (n || b) {
+      const c = document.createElement("p"); c.className = "ayuda w-resumen-agenda";
+      c.textContent = `La agenda sube sola a la web: ${n} publicado${n === 1 ? "" : "s"}${b ? ` y ${b} en borrador de antes. ` : "."}`;
+      if (b) c.append(boton(b === 1 ? "Publicar el borrador" : `Publicar los ${b} borradores`, async (ev) => {
+        ev.target.disabled = true;
+        try { avisar(`Publicados: ${await Web.publicarBorradores()}`); dibujar(); } catch (err) { avisar("No se pudo: " + err.message); ev.target.disabled = false; }
+      }));
+      lista.append(c);
+    }
+  }
   const tpl = $("#tpl-evento");
   for (const e of eventos) lista.append(tarjetaEvento(e, tpl));
 }
@@ -837,23 +849,9 @@ function tarjetaEvento(e, tpl) {
     g.classList.add("b-grafica");
     t.querySelector(".pie").insertBefore(g, t.querySelector(".pie .publicado"));
   }
-  // Puente a la web (tanda 16): resultados listos para publicar y eventos de agenda → borrador en la web.
-  // También en los que ya se publicaron y el agente sacó del Doc (archivados): de ahí salen los Resultados de la web.
-  if (window.Web?.conectado() && !e.eliminado && (e.seccion === "agenda" || e.archivado || e.etiqueta === "publicable" || e.pasadoAPublicable)) {
-    const w = boton("🌐 A la web", async () => {
-      w.disabled = true; w.textContent = "Pasando…";
-      try {
-        const r = await Web.desdeDoc(e);
-        if (r.cancelado) { w.disabled = false; w.textContent = "🌐 A la web"; return; }
-        const donde = r.seccion === "agenda" ? "Agenda" : "Resultados";
-        if (r.aviso) alert(r.aviso);
-        if (r.repetido) avisar(`Ya estaba en Web → ${donde}${r.id ? ": lo abrí" : ""}`);
-        else avisar(`Quedó como borrador en Web → ${donde}${r.atletas ? ` (con ${r.atletas} atleta${r.atletas > 1 ? "s" : ""})` : ""}. Revisalo y publicalo.`);
-        Web.irABorradores(r.seccion, r.status, r.seccion === "resultados" ? r.id : null); estado.tab = "web"; dibujar(); window.scrollTo({ top: 0 });
-      } catch (err) { avisar("No se pudo pasar: " + err.message); w.disabled = false; w.textContent = "🌐 A la web"; }
-    });
-    w.classList.add("b-web");
-    t.querySelector(".pie").insertBefore(w, t.querySelector(".pie .publicado") || null);
+  // Web (v169): la agenda sube sola y los resultados suben al tocar "Publicado". Acá queda el botón para sacarlo o volver a ponerlo.
+  if (window.Web?.conectado() && !e.eliminado && (e.seccion === "agenda" || estaPublicado(e) || Web.enWeb(e))) {
+    const w = botonWeb(e); t.querySelector(".pie").insertBefore(w, t.querySelector(".pie .publicado") || null);
   }
   if (window.Web?.conectado() && e.seccion === "resultados" && (e.archivado || e.etiqueta === "publicable" || e.pasadoAPublicable)) {
     const previo = pedidosNota().find((p) => p.evento_id === e.id);
@@ -892,7 +890,7 @@ function tarjetaEvento(e, tpl) {
   // Tarjeta cerrada: solo lo principal (Copiar, Gráfica, A la web, Publicado, Pasar a Publicable). Transmisión, Estado, Eliminar,
   // Convertir en nota y Borrar aparecen al abrirla (antes eran 5-6 botones por tarjeta y se desarmaba la grilla).
   // En Agenda todavía no hay resultados para copiar: a la vista queda la transmisión y Copiar pasa a "al abrir".
-  const principales = e.seccion === "agenda" ? ".b-tv, .publicado" : ".copiar, .publicado, .b-grafica, .b-web, .pasar-publicable";
+  const principales = e.seccion === "agenda" ? ".b-tv, .b-web, .publicado" : ".copiar, .publicado, .b-grafica, .b-web, .pasar-publicable";
   if (!abierto) for (const b of t.querySelector(".pie")?.children || []) if (!b.matches(principales)) b.classList.add("secundario");
 
   return t;
@@ -1607,6 +1605,53 @@ function cajaResumen(e, dia) {
   return t;
 }
 
+// "En la web · Sacar" (pide confirmar con un segundo toque) / "Poner en la web"
+function botonWeb(e) {
+  const est = Web.enWeb(e), puesto = est?.status === "publish", txt = puesto ? "En la web · Sacar" : "Poner en la web";
+  const w = boton(txt, async () => {
+    if (puesto && w.dataset.ok !== "1") { w.dataset.ok = "1"; w.textContent = "¿Sacarlo de la web?"; setTimeout(() => { w.dataset.ok = ""; if (!w.disabled) w.textContent = txt; }, 4000); return; }
+    w.disabled = true; w.textContent = puesto ? "Sacando…" : "Subiendo…";
+    try {
+      if (puesto) { await Web.sacar(e); avisar("Lo saqué de la web. No vuelve a subir solo."); }
+      else avisarWeb(await Web.poner(e));
+      dibujar();
+    } catch (err) { avisar("No se pudo: " + err.message); w.disabled = false; w.textContent = txt; }
+  });
+  w.classList.add("b-web"); if (puesto) w.classList.add("puesto");
+  return w;
+}
+function avisarWeb(r) {
+  const T = { nuevo: "Ya está en la web.", publicado: "Ya está en la web.", actualizado: "Lo actualicé en la web.", estaba: "Ya estaba en la web.",
+    revisar: "Quedó en borrador en Web → Resultados: no encontré el resultado principal. Completalo y publicalo.", sinfecha: "No subió a la web: falta la fecha en que terminó." };
+  avisar((T[r?.hecho] || "Listo.") + (r?.viejo && r.hecho !== "revisar" ? " Ojo: terminó hace más de 7 días, la web no lo muestra en la lista." : ""));
+}
+// al marcar "Publicado" el resultado pasa a la web; al desmarcarlo, se saca
+async function publicadoALaWeb(e, desmarcar) {
+  if (!window.Web?.conectado()) { if (!desmarcar) avisar("Marcado. A la web sube cuando abra el panel alguien conectado a la web."); return; }
+  try {
+    if (!desmarcar) avisarWeb(await Web.pasarResultado(e));
+    else if (Web.enWeb(e)?.status === "publish" && await Web.sacar(e)) avisar("Desmarcado: también lo saqué de la web.");
+    enFondo(dibujar);
+  } catch (err) { avisar("Quedó marcado, pero no subió a la web: " + err.message); }
+}
+// pasada automática: espera a que esté todo cargado (Doc, base) y a que haya sesión, así no sube algo que eliminaron
+let tAuto;
+function programarPasada() { clearTimeout(tAuto); tAuto = setTimeout(pasadaWeb, 5000); }
+async function pasadaWeb() {
+  if (!estado.listo || !window.Web?.conectado() || !window.Base?.activa() || llegoBase.size < 3 || !estado.doc) return;
+  const marca = (e) => (e.partes || [e]).map((x) => estado.publicados[x.id]).find(Boolean);
+  const agenda = estado.eventos.filter((e) => e.seccion === "agenda" && !e.archivado && !e.vencido);
+  const resultados = estado.eventos.filter((e) => e.seccion === "resultados" && !e.multideportivo && !e.eliminado && estaPublicado(e) && !tieneNovedades(e) && marca(e)?.en)
+    .map((e) => ({ ...e, marcadoEn: marca(e).en }));
+  try {
+    const r = await Web.pasada({ agenda, resultados }); if (!r) return;
+    const p = [r.nuevos && `${r.nuevos} evento${r.nuevos > 1 ? "s" : ""} de agenda`, r.resultados && `${r.resultados} resultado${r.resultados > 1 ? "s" : ""}`].filter(Boolean);
+    if (r.fallas.length) avisar(`Hubo cosas que no subieron a la web: ${r.fallas[0]}`);
+    else if (p.length) avisar(`Subí a la web: ${p.join(" y ")}.`);
+    if (!document.querySelector("form.crear, .w-editar, .g-editor")) enFondo(dibujar);
+  } catch (err) { avisar("No se pudo pasar a la web: " + err.message); }
+}
+
 function configurarPublicado(bPub, t, e) {
   const pub = estaPublicado(e) && !tieneNovedades(e);
   t.classList.toggle("ya-publicado", pub);
@@ -1625,6 +1670,7 @@ function configurarPublicado(bPub, t, e) {
     try {
       if (window.Base?.activa()) for (const x of lista) await (desmarcar ? Base.desmarcar(x) : Base.marcar(x));
       avisar(desmarcar ? "Desmarcado" : "Marcado como publicado");
+      if (e.seccion === "resultados" && !e.multideportivo) publicadoALaWeb(e, desmarcar); // aparte: si la web falla, la marca queda igual
     } catch (err) {
       lista.forEach((x, i) => { if (antes[i]) estado.publicados[x.id] = antes[i]; else delete estado.publicados[x.id]; });
       dibujar(); avisar("No se pudo guardar. Probá de nuevo");
@@ -2213,7 +2259,7 @@ function dibujarDias(lista) {
 // ---------- varios ----------
 function avisar(txt) {
   const a = $("#aviso"); a.textContent = txt; a.hidden = false;
-  clearTimeout(avisar.t); avisar.t = setTimeout(() => (a.hidden = true), 1600);
+  clearTimeout(avisar.t); avisar.t = setTimeout(() => (a.hidden = true), Math.max(1600, String(txt).length * 60));
 }
 function escapar(s) { return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
@@ -2287,15 +2333,15 @@ if ("serviceWorker" in navigator) {
 // la base avisa la 1ª vez (con datos o null si no hay sesión): cuando llegaron las tres, se dibuja (ver cargar())
 const llegoBase = new Set(); let baseOk; const baseLista = new Promise((r) => (baseOk = r));
 const base1 = (k) => { llegoBase.add(k); if (llegoBase.size >= 3) baseOk(); return estado.listo; };
-window.alCambiarPublicados = (mapa) => { estado.publicados = mapa ?? leerPublicados(); if (base1("p")) enFondo(dibujar); };
-window.alCambiarAgregados = (filas) => { estado.agregadosBase = filas; combinar(); if (base1("a")) enFondo(dibujar); };
+window.alCambiarPublicados = (mapa) => { estado.publicados = mapa ?? leerPublicados(); if (base1("p")) enFondo(dibujar); programarPasada(); };
+window.alCambiarAgregados = (filas) => { estado.agregadosBase = filas; combinar(); if (base1("a")) enFondo(dibujar); programarPasada(); };
 window.alCambiarContactos = (mapa) => { estado.contactos = mapa; if (estado.tab === "ba" && !document.querySelector(".acred-form")) dibujar(); };
 window.alCambiarAcred = (filas) => {
   // no redibujar mientras alguien escribe el pedido
   estado.acred = filas;
   if (estado.tab === "ba" && !document.querySelector(".acred-form")) dibujar();
 };
-window.alCambiarManuales = (filas) => { estado.manualesBase = filas; combinar(); if (base1("m")) { llenarDeportes(); enFondo(dibujar); } };
+window.alCambiarManuales = (filas) => { estado.manualesBase = filas; combinar(); if (base1("m")) { llenarDeportes(); enFondo(dibujar); } programarPasada(); };
 window.Base?.iniciar();
 cargar();
 

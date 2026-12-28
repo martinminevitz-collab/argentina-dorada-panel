@@ -226,5 +226,5 @@
     const m = t.match(/^(.+)\sen\s+(?:(?:el|la|los|las)\s+(?=\p{Ll}))?([^,()]+)(?:,[^()]*)?(\s*\([^()]*\))?$/u);
     return m ? `${m[1].replace(/,$/, "")}, ${m[2].trim()}${m[3] || ""}` : t;
   }
-  window.DetalleWeb = { armar, corto };
+  window.DetalleWeb = { armar, corto, limpiar, crudo };
 })();
