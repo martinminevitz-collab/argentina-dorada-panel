@@ -2,6 +2,26 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Copa del Mundo",
+   "evento_id": "manual:489dee95",
+   "marcado_en": "2026-12-28T16:05:01.184+00:00"
+  },
+  {
+   "titulo": "Luego de su lesión en Los Pumas, Juan Cruz Mallía volvió a jugar para Toulouse en el Top 14",
+   "evento_id": "n:8722155e8c14",
+   "marcado_en": "2026-12-28T15:37:36.873+00:00"
+  },
+  {
+   "titulo": "El DT de la Selección Argentina de Futsal, nominado al mejor del mundo",
+   "evento_id": "n:784b5565e14e",
+   "marcado_en": "2026-12-28T15:37:32.99+00:00"
+  },
+  {
+   "titulo": "El hockey argentino cierra un 2026 histórico con títulos mundiales y premios internacionales - LU9",
+   "evento_id": "n:0001063985df",
+   "marcado_en": "2026-12-28T15:37:30.052+00:00"
+  },
+  {
    "titulo": "Lucuix, DT del seleccionado argentino, nominado a los premios Futsal Planet",
    "evento_id": "n:888f2de88468",
    "marcado_en": "2026-12-28T05:24:15.299+00:00"
