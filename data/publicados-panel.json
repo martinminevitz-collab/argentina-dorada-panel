@@ -2,6 +2,26 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Argentina será sede de dos Copas Libertadores en 2027 y la Conmebol definió las fechas",
+   "evento_id": "n:0d2cd625a5d7",
+   "marcado_en": "2026-12-28T03:01:57.448+00:00"
+  },
+  {
+   "titulo": "El cerdo se ganó un lugar en la mesa navideña con un consumo récord",
+   "evento_id": "n:1e5c899d479c",
+   "marcado_en": "2026-12-28T03:01:53.806+00:00"
+  },
+  {
+   "titulo": "Luego de su lesión en Los Pumas, Juan Cruz Mallía volverá a jugar para Toulouse en el Top 14",
+   "evento_id": "n:9bfdfa07027f",
+   "marcado_en": "2026-12-28T03:01:46.546+00:00"
+  },
+  {
+   "titulo": "Argentina — Tres correntinos asistirán a un Campus de la preselección Nacional Junior",
+   "evento_id": "n:63b681fd0951",
+   "marcado_en": "2026-12-28T03:01:43.365+00:00"
+  },
+  {
    "titulo": "Franco Colapinto probó un auto de Turismo Carretera en Argentina: así fue su primera vez en un Ford Mustang",
    "evento_id": "n:d3d35a62c255",
    "marcado_en": "2026-12-26T15:57:53.045+00:00"
