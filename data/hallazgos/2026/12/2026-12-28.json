@@ -28,6 +28,20 @@
   "noticia": false
  },
  {
+  "id": "f761a9b0e7a5",
+  "titulo": "Los partidos de hoy domingo 27 de diciembre: horarios y dónde ver",
+  "resumen": "Los partidos de hoy domingo 27 de diciembre: horarios y dónde ver ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3YxYmZKM3RybXY0ZlRWNTRnM2QtQkZ0RU11MXB5azdRdWluNFIwcHp4UG9xbk96dEtGd2Y1aGJVb0tOaWZNNk55VkRjd2I3LVZfQV9ZbXhyX1d6MnJ2bFZCLXV6UnRWMjVuWTdYbHgzLW9PblgtV1BzWU9TcVppeTM5dndtOTB5a0RjNlVDc3ZobXFwM3VYVEdwbnJEa1JTQkhMQ0dXakRjUkxuNmRqc19fbXdvWG5zanNhdmg1QVgtZ3BkSktN?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-28T02:37+00:00",
+  "encontrado": "2026-12-28T03:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "8bd694559bbc",
   "titulo": "Japón lleva a cabo la ejecución de dos reos, entre ellos un autor de una masacre en 2016",
   "resumen": "Japón lleva a cabo la ejecución de dos reos, entre ellos un autor de una masacre en 2016 Cadena 3 Argentina",
@@ -66,6 +80,34 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-28T00:54+00:00",
   "encontrado": "2026-12-28T00:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "324b2f0b5fe4",
+  "titulo": "Carina, la argentina que mantiene viva una chocolatería en España",
+  "resumen": "Carina, la argentina que mantiene viva una chocolatería en España Impacto Castex",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXVVWU5jMmkySF9nTXdSTkowLU1UMHJjLTdKQVhQVjFya3JoaUpLOXpGUDV6cnE1YXhKQUdpNUlxWktlSkRuYUliSlZ3bk1EVkZZcUVFbjVOQkptU0JaWnlRdDluQU9uQ0dIU2dGREJEVHk0V1o4WV9lOTc2bDBUMVEzSWxsWkpCV2ZoZERGSzYxNDIwb1ViZmtneUI2Q05RUFZoMTlMYW5HR1prUDUtTldDZU5CUQ?oc=5",
+  "fuente": "Impacto Castex",
+  "deporte": "Invierno",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T23:30+00:00",
+  "encontrado": "2026-12-28T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "8b9ec7bc03df",
+  "titulo": "Luto en el deporte argentino: falleció a los 27 años Georgina Melatini, referente del surf adaptado",
+  "resumen": "Luto en el deporte argentino: falleció a los 27 años Georgina Melatini, referente del surf adaptado Ayacucho al Día",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0w5R3ZPZDlpTFF2MWpyQ3FuTnRockJYdS00bTVGZ01YTDRFWXZsZXdPOUU4Vm5kRUNtN0V5M0RsVlYzU09rczNtelJMNUZHNDFnelBjS0Y2Rk80Um5xOTQ3TnYtSEVORmlwam5Vbk50b1lrNVdlRmY3M0ZBR0toNDE3TlcxZHZfT3U0TF9jOGVsVUd5T05rVkVlVVdtdXNjUlE0VFBJSlZrM0pULVBKN1BjUm0wc0VMRk92eDVNTWQzcUxKSWc?oc=5",
+  "fuente": "Ayacucho al Día",
+  "deporte": "Adaptados",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T18:03+00:00",
+  "encontrado": "2026-12-28T03:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
