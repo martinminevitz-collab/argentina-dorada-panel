@@ -1,5 +1,19 @@
 [
  {
+  "id": "31acf2855381",
+  "titulo": "¡Hazaña en «El Nido»! Águilas del Zulia barre a los Leones y clasifica directo al Round Robin",
+  "resumen": "¡Hazaña en «El Nido»! Águilas del Zulia barre a los Leones y clasifica directo al Round Robin Prensa Mercosur",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQV9KUzVnR01sbFlMVFNNZlNwWm5sT1ZSV1NteVZZc1YzWnlhdTJoWW5mQVVjRjJldTYyeXJaUncxUVc1UzNxcURESUZhRlgxcGtCSjhfUFFCMzVrWXV6bHNqWVFIbDJOTTFhNnBpM2FVZUJSaUxCaFh4QlViTUF2cGpvMlNmUU1aLVFkM1RKWnhsbkt3dms0SWphTGFzcE1hSDg1aGJNOWJKeXAwcXBOU1FaWldDSkpJRUFrS1VoMDhyakotd2Fv?oc=5",
+  "fuente": "Prensa Mercosur",
+  "deporte": "Hockey",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-28T08:03+00:00",
+  "encontrado": "2026-12-28T06:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "8a5e89dab44e",
   "titulo": "El argentino de Los Pumas que jugará hoy en el escenario más emblemático del rugby internacional",
   "resumen": "El argentino de Los Pumas que jugará hoy en el escenario más emblemático del rugby internacional Rugby Champagne",
@@ -136,6 +150,48 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-27T15:40+00:00",
   "encontrado": "2026-12-28T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "8cf3e816bcde",
+  "titulo": "United Rugby Championship: Benetton se quedó el duelo entre argentinos frente a Zebre por la fecha 8",
+  "resumen": "United Rugby Championship: Benetton se quedó el duelo entre argentinos frente a Zebre por la fecha 8 ESPN Argentina",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDJSUFp5TExyNUE2bWpTbF9Lb0RMYXhwQjFhQkJvYlFqTXJ3R2x1VThwRVJOS0FTNTVEZ1lhRmJMQjJhY210LUVyeDZCUV82WGs5ZkNoUzhFeGNRWUk1b1VyUVlRbDJZU3lrQUtjZUpibXlUUjBxTXJnXzhWTjZlaFlzc3pmRXR1OGtwVWZsNnJ4MDFPRHh1aUlOUWd0YUNOUDBRVDI0bUNqQnVrLVhoVWNEQUVsemdxUEdnY3hIMjZUdm5tODRBYWZpNVFtZUxlSW9pbA?oc=5",
+  "fuente": "ESPN Argentina",
+  "deporte": "Rugby",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T14:43+00:00",
+  "encontrado": "2026-12-28T06:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "43614a619901",
+  "titulo": "En el MXGP Argentina 2027, la preventa de entradas avanza a paso firme",
+  "resumen": "En el MXGP Argentina 2027, la preventa de entradas avanza a paso firme Noticias de Bariloche",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXRBMEV3ZFpBLXBVcWVualN1TE5FMEpzcTUyOXlXZlEzMm9WZl9veEFWR2xWMTFYUHdJU2dZYjhwYmN6WnozYjB6M0dwQ1hkM0xSNUJZdmFYSldjR0MxelFpZ3duSHlOLUhteTI1YUJzUnV1SlZCallyYVFETlNXVHQ1clFBOXlDLVQ5XzFPSlhmWlNCRVpmaHotamF2WFFDMERmMnRybDVHeWVLSkHSAbMBQVVfeXFMUEJQTVRHa3ZhbzJNT1psVjZlZEhaMXNCamI3ekJBRTJWN28yck03WWxEakRFNTA1cXFnTEdNXzUtUktpb2JoTVk4V3FqUGhYci1FVTJBWFJrTTRlbW1OclN0eU1FTkNaQ19hUjJFRDJRZ1lyVFMwLS1qaUxmZWlkb1VLVnlPcWl1eTNpUV8tTkV3UmxHQXJlemZ4ZlJ0bHRkM0VTaTlCZmhHRTVnR1R5SkthdlU?oc=5",
+  "fuente": "Noticias de Bariloche",
+  "deporte": "Padel",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T05:45+00:00",
+  "encontrado": "2026-12-28T06:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "1c5623dfb9a1",
+  "titulo": "Tasas en las boletas: un juez frenó a Caputo en favor de una cooperativa",
+  "resumen": "Tasas en las boletas: un juez frenó a Caputo en favor de una cooperativa El Argentino Diario",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMjJEZjkxa1JxTzRYbnF6c2hWWjZlSzQ4Z3R5MmFlRFB3NlNtYmZiVHl0WnVQMHY3RDdjeFViUGxyTTk4ZGptd3pfQWRMN2VyV0xUMXBNOTV0eWNtSVAxbEE5UXJ6NjZsUXJHMnVuU1JFSW85NEI1b1lmMmNQYjB4VjJYRTM0aWplZjBSSDI0NmREZG15STF5dkIxTGNBSGVRUEJHdjY1eUJLUk80cExkSFJaczZqZUtiZEZN?oc=5",
+  "fuente": "El Argentino Diario",
+  "deporte": "Pesas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-26T11:14+00:00",
+  "encontrado": "2026-12-28T06:19-03:00",
   "bot": "resultados",
   "noticia": false
  }
