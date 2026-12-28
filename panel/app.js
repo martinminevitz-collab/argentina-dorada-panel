@@ -766,22 +766,24 @@ function pestanasMulti() {
 
 function dibujar() {
   try { localStorage.setItem("ad-ultima-tab", JSON.stringify({ tab: estado.tab, ts: Date.now() })); } catch {}
-  if (estado.fondo && (estado.tab === "web" || estado.tab === "graficas")) return; // no pisar lo que se está editando
+  if (estado.fondo && (estado.tab === "web" || estado.tab === "graficas" || estado.tab === "reel")) return; // no pisar lo que se está editando
   pestanasMulti();
   const esMulti = estado.tab.startsWith("m:");
   for (const b of document.querySelectorAll(".pestanas button[data-tab]")) {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
+    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "reel" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
-  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "web" || estado.tab === "numeros" || estado.tab === "programados";
+  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "reel" || estado.tab === "web" || estado.tab === "numeros" || estado.tab === "programados";
 
   const lista = $("#lista");
   lista.innerHTML = "";
-  lista.classList.remove("modo-multi", "modo-graficas", "modo-web", "modo-numeros");
+  lista.classList.remove("modo-multi", "modo-graficas", "modo-web", "modo-numeros", "modo-reel");
+  if (estado.tab === "reel") return window.Reel?.dibujar(lista);
+  window.Reel?.pausar();
   if (estado.tab === "graficas") return window.Graficas?.dibujar(lista);
   if (estado.tab === "web") return window.Web?.dibujar(lista);
   if (estado.tab === "numeros") return window.Numeros?.dibujar(lista, estado.igStats);
@@ -2319,7 +2321,7 @@ if ("serviceWorker" in navigator) {
   // versión nueva del panel: ya no se recarga sola (cortaba lo que estabas cargando). Aparece un aviso con "Actualizar";
   // si la pestaña está en segundo plano y no hay nada abierto a medio cargar, se actualiza al volver.
   let avisado = false;
-  const ocupado = () => estado.tab === "graficas" || !!document.querySelector("form.crear, .w-pl, .w-editar, .acred-form, .g-editor, [contenteditable='true']:focus") || [...document.querySelectorAll("input, textarea")].some((el) => el.type !== "search" && el.type !== "hidden" && el.value && el.closest("form"));
+  const ocupado = () => estado.tab === "graficas" || estado.tab === "reel" || !!document.querySelector("form.crear, .w-pl, .w-editar, .acred-form, .g-editor, [contenteditable='true']:focus") || [...document.querySelectorAll("input, textarea")].some((el) => el.type !== "search" && el.type !== "hidden" && el.value && el.closest("form"));
   navigator.serviceWorker.addEventListener("controllerchange", () => {
     if (avisado) return; avisado = true;
     const bar = document.createElement("div"); bar.className = "aviso-version";
