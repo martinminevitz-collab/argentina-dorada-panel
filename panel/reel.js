@@ -2,7 +2,7 @@
 // La vista previa y el archivo final usan la MISMA función (pintar), así salen iguales.
 (function () {
   const M = window.REEL_MEDIDAS;
-  const BUNNY = "https://cdn.jsdelivr.net/npm/mediabunny@1.66.8/dist/bundles/mediabunny.min.cjs"; // lee y escribe MP4 en el navegador
+  const BUNNY = "https://cdn.jsdelivr.net/npm/mediabunny@1.66.8/dist/bundles/mediabunny.min.mjs"; // lee y escribe MP4 en el navegador
   const AAC = "https://cdn.jsdelivr.net/npm/@mediabunny/aac-encoder@1.66.8/dist/bundles/mediabunny-aac-encoder.min.js"; // solo si el navegador no sabe grabar sonido AAC
   const FORMATOS = [
     { id: "placa", nombre: "Placa", para: "Video con placa de texto", listo: true },
@@ -382,7 +382,7 @@
       } catch (e) { self.postMessage({ error: String(e?.message || e) }); }
     };`;
   async function sonido16k(a, b) { // el tramo elegido, en mono y a 16 kHz (lo que pide Whisper)
-    await cargar(BUNNY); const B = window.Mediabunny;
+    await cargarBunny(); const B = window.Mediabunny;
     const input = new B.Input({ source: new B.BlobSource(est.archivo), formats: B.ALL_FORMATS });
     if (!(await input.getPrimaryAudioTrack())) throw new Error("mudo");
     const output = new B.Output({ format: new B.WavOutputFormat(), target: new B.BufferTarget() });
@@ -425,6 +425,9 @@
   const guiones = {};
   const cargar = (src) => (guiones[src] ||= new Promise((ok, mal) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => { delete guiones[src]; mal(new Error("red")); }; document.head.append(s); }));
 
+  // va como módulo: el .cjs el servidor lo manda con un tipo que Chrome no acepta como script
+  const cargarBunny = async () => { if (!window.Mediabunny) window.Mediabunny = await import(BUNNY).catch(() => { throw new Error("red"); }); };
+
   async function generar() {
     if (est.generando) return;
     pausar();
@@ -437,7 +440,7 @@
     try {
       if (!window.VideoEncoder) throw new Error("viejo");
       seguro = await navigator.wakeLock?.request("screen").catch(() => null); // que no se apague la pantalla
-      await cargar(BUNNY); await document.fonts.ready;
+      await cargarBunny(); await document.fonts.ready;
       const B = window.Mediabunny;
       const input = new B.Input({ source: new B.BlobSource(est.archivo), formats: B.ALL_FORMATS });
       const pistaA = await input.getPrimaryAudioTrack();
