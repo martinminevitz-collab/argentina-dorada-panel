@@ -1,7 +1,41 @@
 {
- "leido": "2026-12-27T11:07-03:00",
- "actualizado_doc": "27/12/2026 11:00",
+ "leido": "2026-12-27T23:07-03:00",
+ "actualizado_doc": "27/12/2026 23:00",
  "eventos": [
+  {
+   "titulo": "ATLETISMO - CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
+   "deporte": "ATLETISMO",
+   "evento": "CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Clara Macarena Baiocchi (@claritabaiocchi) fue 9ª en el femenino con 36:28"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fabián Manrique (@manrique.fabi) fue 9º en el masculino con 30:09"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "b94d4944"
+   ],
+   "id": "42b3d4a6e87f",
+   "version": "c934e1d11a",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-27"
+  },
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
    "deporte": "TENIS",
@@ -393,6 +427,43 @@
    ],
    "id": "79a196dd6971",
    "version": "a5904ed816",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "POLO - MUNDIAL FIP EN PUNTA DEL ESTE, URUGUAY (4 al 14 de febrero de 2027)",
+   "deporte": "POLO",
+   "evento": "MUNDIAL FIP EN PUNTA DEL ESTE, URUGUAY",
+   "fechas": "4 al 14 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.montevideo.com.uy/Deportes/Lanzaron-el-Mundial-de-Polo-que-sera-en-febrero-de-2027-en-Punta-del-Este-uc984333",
+       "href": "https://www.montevideo.com.uy/Deportes/Lanzaron-el-Mundial-de-Polo-que-sera-en-febrero-de-2027-en-Punta-del-Este-uc984333"
+      },
+      {
+       "t": " (Fechas y sede)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina estará en el Grupo A con España, Suiza y Estados Unidos"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "e6287e3e"
+   ],
+   "id": "6bb99c112287",
+   "version": "69f07fa87a",
    "publicado_en_doc": false
   },
   {

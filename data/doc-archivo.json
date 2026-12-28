@@ -1204,6 +1204,41 @@
    "terminado_desde": "2026-12-19",
    "visto": "2026-12-23"
   },
+  "42b3d4a6e87f": {
+   "titulo": "ATLETISMO - CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
+   "deporte": "ATLETISMO",
+   "evento": "CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
+   "fechas": null,
+   "etiqueta": "publicable",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Clara Macarena Baiocchi (@claritabaiocchi) fue 9ª en el femenino con 36:28"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fabián Manrique (@manrique.fabi) fue 9º en el masculino con 30:09"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "b94d4944"
+   ],
+   "id": "42b3d4a6e87f",
+   "version": "c934e1d11a",
+   "publicado_en_doc": false,
+   "terminado_desde": "2026-12-27",
+   "visto": "2026-12-27"
+  },
   "49a715b10ded": {
    "titulo": "BREAKING - WFADS WORLD BREAKING CHAMPIONSHIPS Y DUBAI OPEN BREAKING EN DUBÁI, EMIRATOS ÁRABES UNIDOS",
    "deporte": "BREAKING",
