@@ -32,17 +32,8 @@ def bajar(genero, w, peso):
 
 
 def corte(filas):
-    """Puntos del último que entra directo: el 17.º contando uno solo por país."""
-    paises, n = set(), 0
-    for f in sorted(filas, key=lambda f: f["place"]):
-        pais = f["federation"]["country"]["short"]
-        if pais in paises:
-            continue
-        paises.add(pais)
-        n += 1
-        if n == DIRECTOS:
-            return f["totalPoints"]
-    return None
+    """Puntos del último que entra directo, según el orden que marca la propia IJF (uno por país, sin contar a Estados Unidos, que entra por ser local)."""
+    return next((f["totalPoints"] for f in filas if (f.get("ogq") or {}).get("place") == DIRECTOS), None)
 
 
 def main():
