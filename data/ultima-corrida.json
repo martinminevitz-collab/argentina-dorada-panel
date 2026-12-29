@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2026-12-28T19:40-03:00",
-  "nuevos": 5,
-  "resultado": 2,
+  "cuando": "2026-12-28T21:22-03:00",
+  "nuevos": 8,
+  "resultado": 3,
   "agenda": 0,
-  "otro": 3,
+  "otro": 5,
   "noticias": 0,
-  "en_buenos_aires": 0,
-  "revisadas": 2797,
+  "en_buenos_aires": 1,
+  "revisadas": 2859,
   "viejas": 360,
-  "no_argentinas": 704,
-  "excluidas": 27,
-  "repetidas": 208,
+  "no_argentinas": 713,
+  "excluidas": 25,
+  "repetidas": 204,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -38,15 +38,14 @@
    "ocrlatam.com",
    "pentathlonmodernoybiathlon.com.ar",
    "iwf.sport",
-   "remodeprimera.com.ar",
    "atptour.com",
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 297
+  "segundos": 292
  },
  "doc": {
-  "cuando": "2026-12-28T21:07-03:00",
+  "cuando": "2026-12-28T21:22-03:00",
   "ok": true,
   "eventos": 38,
   "publicable": 1,
