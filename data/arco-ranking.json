@@ -91,6 +91,18 @@
      "nombre": "Irene Zapata"
     }
    ]
+  },
+  "CX": {
+   "prueba": "Compuesto mixto (países)",
+   "leido": "2026-12-29",
+   "en_lista": 83,
+   "argentinos": [
+    {
+     "puesto": 36,
+     "puntos": 72.0,
+     "nombre": "Argentina"
+    }
+   ]
   }
  }
 }
