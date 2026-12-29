@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-28T11:07-03:00",
- "actualizado_doc": "28/12/2026 10:55",
+ "leido": "2026-12-28T23:07-03:00",
+ "actualizado_doc": "28/12/2026 22:54",
  "eventos": [
   {
    "titulo": "ATLETISMO - CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
@@ -35,6 +35,73 @@
    "version": "c934e1d11a",
    "publicado_en_doc": false,
    "terminado_desde": "2026-12-27"
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA (28 al 29 de diciembre)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA",
+   "fechas": "28 al 29 de diciembre",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131608",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131608"
+      },
+      {
+       "t": " (Resultados gigante)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom Gigante",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francesca Baruzzi fue 24ª con 2:16.82 (1:08.31 y 1:08.51). Es el mejor resultado de su carrera y la mejor marca en gigante femenino de la historia argentina"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Compite en Slalom el martes 29/12: 1ra manga a las 6hs y 2da a las 9hs",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "489dee95"
+   ],
+   "id": "4b971e25b462",
+   "version": "2a80c89359",
+   "publicado_en_doc": false
   },
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
