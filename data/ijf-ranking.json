@@ -1,0 +1,249 @@
+{
+ "_nota": "Argentinos en el ranking olímpico de judo (IJF). Lo escribe un bot los martes; lo usa la tarea semanal del tracker. 'corte' = puntos del último que entra directo (17, uno por país). 'lugar': 'directly' = entra directo, 'continental quota' = lugar por América. 'cambios' = quién pasó a quién (últimos 60 días).",
+ "fuente": "https://ijf.org/world-ranking/olympic",
+ "cambios": [],
+ "categorias": {
+  "-57": {
+   "categoria": "Hasta 57 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 507,
+   "argentinos": [
+    {
+     "nombre": "Brisa Gomez",
+     "puesto": 58,
+     "puntos": 96,
+     "lugar": ""
+    },
+    {
+     "nombre": "Mayra Ximena Villanueva Gomez",
+     "puesto": 138,
+     "puntos": 18,
+     "lugar": ""
+    },
+    {
+     "nombre": "Tiara Cabrera",
+     "puesto": 138,
+     "puntos": 18,
+     "lugar": ""
+    },
+    {
+     "nombre": "Abril Flores",
+     "puesto": 163,
+     "puntos": 13,
+     "lugar": ""
+    },
+    {
+     "nombre": "Karen Bujhamer",
+     "puesto": 209,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Sasha Biondo",
+     "puesto": 216,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-78": {
+   "categoria": "Hasta 78 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 407,
+   "argentinos": [
+    {
+     "nombre": "Nicole Piscina",
+     "puesto": 94,
+     "puntos": 37,
+     "lugar": ""
+    },
+    {
+     "nombre": "Sofia Melian",
+     "puesto": 115,
+     "puntos": 18,
+     "lugar": ""
+    },
+    {
+     "nombre": "Brisa Suarez",
+     "puesto": 153,
+     "puntos": 2,
+     "lugar": ""
+    }
+   ]
+  },
+  "-70": {
+   "categoria": "Hasta 70 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 645,
+   "argentinos": [
+    {
+     "nombre": "Joaquina Nieto",
+     "puesto": 78,
+     "puntos": 68,
+     "lugar": ""
+    },
+    {
+     "nombre": "Belen Tittarelli",
+     "puesto": 140,
+     "puntos": 14,
+     "lugar": ""
+    },
+    {
+     "nombre": "Fiona Cuneo",
+     "puesto": 178,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Sandra Gorostiaga",
+     "puesto": 180,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Valentina Garro",
+     "puesto": 180,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Gabriela Santillan",
+     "puesto": 180,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-52": {
+   "categoria": "Hasta 52 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 490,
+   "argentinos": [
+    {
+     "nombre": "Agustina Lahiton",
+     "puesto": 94,
+     "puntos": 43,
+     "lugar": ""
+    },
+    {
+     "nombre": "Valentina Narvaez",
+     "puesto": 141,
+     "puntos": 14,
+     "lugar": ""
+    },
+    {
+     "nombre": "Agustina Burgos",
+     "puesto": 179,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Belen Rijas",
+     "puesto": 179,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-48": {
+   "categoria": "Hasta 48 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 301,
+   "argentinos": [
+    {
+     "nombre": "Mikaela Rojas",
+     "puesto": 73,
+     "puntos": 68,
+     "lugar": ""
+    },
+    {
+     "nombre": "Nayla Burzio",
+     "puesto": 118,
+     "puntos": 18,
+     "lugar": ""
+    },
+    {
+     "nombre": "Antonella Smartl",
+     "puesto": 177,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Victoria Perez",
+     "puesto": 177,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Zoe Miranda",
+     "puesto": 177,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Romi Santillan",
+     "puesto": 177,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-63": {
+   "categoria": "Hasta 63 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 503,
+   "argentinos": [
+    {
+     "nombre": "Agustina De Lucia",
+     "puesto": 60,
+     "puntos": 99,
+     "lugar": ""
+    },
+    {
+     "nombre": "Juana Maidana",
+     "puesto": 130,
+     "puntos": 19,
+     "lugar": ""
+    },
+    {
+     "nombre": "Valentina Ojeda",
+     "puesto": 148,
+     "puntos": 13,
+     "lugar": ""
+    },
+    {
+     "nombre": "Iara Figueroa",
+     "puesto": 192,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Agustina Rodriguez",
+     "puesto": 196,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "+78": {
+   "categoria": "Más de 78 kg",
+   "rama": "mujeres",
+   "leido": "2026-12-29",
+   "corte": 351,
+   "argentinos": [
+    {
+     "nombre": "Amanda Bredeston",
+     "puesto": 41,
+     "puntos": 145,
+     "lugar": ""
+    }
+   ]
+  }
+ }
+}

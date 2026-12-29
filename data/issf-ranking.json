@@ -1,6 +1,7 @@
 {
- "_nota": "Argentinos en el ranking olímpico de tiro (ISSF). Lo escribe un bot los lunes; lo usa la tarea semanal del tracker. Los 3 primeros de cada prueba salen aparte en la web y no se leen.",
+ "_nota": "Argentinos en el ranking olímpico de tiro (ISSF). Lo escribe un bot los lunes; lo usa la tarea semanal del tracker. Los 3 primeros de cada prueba salen aparte en la web y no se leen. 'cambios' = quién pasó a quién (últimos 60 días).",
  "fuente": "https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking",
+ "cambios": [],
  "pruebas": {
   "ARM": {
    "prueba": "Rifle de aire 10 m, varones",
