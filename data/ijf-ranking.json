@@ -244,6 +244,344 @@
      "lugar": ""
     }
    ]
+  },
+  "-60": {
+   "categoria": "Hasta 60 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 428,
+   "argentinos": [
+    {
+     "nombre": "Galo Villavicencio",
+     "puesto": 77,
+     "puntos": 76,
+     "lugar": ""
+    },
+    {
+     "nombre": "Maximo Alamo",
+     "puesto": 135,
+     "puntos": 26,
+     "lugar": ""
+    },
+    {
+     "nombre": "Esteban Maldonado",
+     "puesto": 137,
+     "puntos": 25,
+     "lugar": ""
+    },
+    {
+     "nombre": "Lautaro Peralta",
+     "puesto": 157,
+     "puntos": 20,
+     "lugar": ""
+    },
+    {
+     "nombre": "Emiliano Zualet",
+     "puesto": 176,
+     "puntos": 15,
+     "lugar": ""
+    },
+    {
+     "nombre": "Rodrigo Barrios",
+     "puesto": 223,
+     "puntos": 4,
+     "lugar": ""
+    },
+    {
+     "nombre": "Thiago Aldape",
+     "puesto": 249,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-66": {
+   "categoria": "Hasta 66 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 446,
+   "argentinos": [
+    {
+     "nombre": "Ignacio Freggiaro",
+     "puesto": 85,
+     "puntos": 77,
+     "lugar": ""
+    },
+    {
+     "nombre": "Minoru Tamashiro",
+     "puesto": 131,
+     "puntos": 42,
+     "lugar": ""
+    },
+    {
+     "nombre": "Joaquin Tovagliari",
+     "puesto": 136,
+     "puntos": 35,
+     "lugar": ""
+    },
+    {
+     "nombre": "Damian Kriscautzky",
+     "puesto": 193,
+     "puntos": 13,
+     "lugar": ""
+    },
+    {
+     "nombre": "Emanuel Peralta",
+     "puesto": 213,
+     "puntos": 10,
+     "lugar": ""
+    },
+    {
+     "nombre": "Lautaro Cruces",
+     "puesto": 288,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Thiago Carvallo",
+     "puesto": 297,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Gonzalo Romero",
+     "puesto": 297,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-73": {
+   "categoria": "Hasta 73 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 624,
+   "argentinos": [
+    {
+     "nombre": "Ivan Gomez",
+     "puesto": 65,
+     "puntos": 135,
+     "lugar": ""
+    },
+    {
+     "nombre": "Tomas Sosa",
+     "puesto": 72,
+     "puntos": 124,
+     "lugar": ""
+    },
+    {
+     "nombre": "Karim Adarvez",
+     "puesto": 111,
+     "puntos": 69,
+     "lugar": ""
+    },
+    {
+     "nombre": "Ithiel Navarrete",
+     "puesto": 252,
+     "puntos": 8,
+     "lugar": ""
+    },
+    {
+     "nombre": "Joaquin Fernandez Loza",
+     "puesto": 336,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Luciano Gimenez",
+     "puesto": 342,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Matias Pilo Lacuadra",
+     "puesto": 342,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Gonzalo Miras",
+     "puesto": 342,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Esteban Barrionuevo",
+     "puesto": 342,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Miguel Ramirez",
+     "puesto": 342,
+     "puntos": 1,
+     "lugar": ""
+    },
+    {
+     "nombre": "Gonzalo Navarro",
+     "puesto": 342,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-81": {
+   "categoria": "Hasta 81 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 478,
+   "argentinos": [
+    {
+     "nombre": "Agustin Gil",
+     "puesto": 35,
+     "puntos": 323,
+     "lugar": "continental quota"
+    },
+    {
+     "nombre": "Ivan Duarte",
+     "puesto": 139,
+     "puntos": 29,
+     "lugar": ""
+    },
+    {
+     "nombre": "Facundo Morales",
+     "puesto": 194,
+     "puntos": 13,
+     "lugar": ""
+    },
+    {
+     "nombre": "Ivan Ferreyra",
+     "puesto": 243,
+     "puntos": 7,
+     "lugar": ""
+    },
+    {
+     "nombre": "Ignacio Landolfi",
+     "puesto": 268,
+     "puntos": 3,
+     "lugar": ""
+    },
+    {
+     "nombre": "Sebastian Alonso",
+     "puesto": 291,
+     "puntos": 3,
+     "lugar": ""
+    },
+    {
+     "nombre": "Alem Yuma",
+     "puesto": 291,
+     "puntos": 3,
+     "lugar": ""
+    },
+    {
+     "nombre": "Luca Di Pascuale",
+     "puesto": 293,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Facundo De Lucia",
+     "puesto": 300,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-90": {
+   "categoria": "Hasta 90 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 464,
+   "argentinos": [
+    {
+     "nombre": "Mariano Coto Bersier",
+     "puesto": 133,
+     "puntos": 31,
+     "lugar": ""
+    },
+    {
+     "nombre": "Jeremias Fernandez",
+     "puesto": 133,
+     "puntos": 31,
+     "lugar": ""
+    },
+    {
+     "nombre": "Francesco Furnari",
+     "puesto": 183,
+     "puntos": 14,
+     "lugar": ""
+    },
+    {
+     "nombre": "Tomas Quinteros",
+     "puesto": 257,
+     "puntos": 3,
+     "lugar": ""
+    },
+    {
+     "nombre": "Agustin Bustos Fierro",
+     "puesto": 258,
+     "puntos": 2,
+     "lugar": ""
+    },
+    {
+     "nombre": "Victor Gonzalez",
+     "puesto": 269,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "-100": {
+   "categoria": "Hasta 100 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 575,
+   "argentinos": [
+    {
+     "nombre": "Ivo Dargoltz",
+     "puesto": 40,
+     "puntos": 276,
+     "lugar": ""
+    },
+    {
+     "nombre": "Gonzalo Bitz",
+     "puesto": 144,
+     "puntos": 18,
+     "lugar": ""
+    },
+    {
+     "nombre": "Ezequiel Carrizo",
+     "puesto": 162,
+     "puntos": 13,
+     "lugar": ""
+    },
+    {
+     "nombre": "Diego Martin Duarte",
+     "puesto": 212,
+     "puntos": 1,
+     "lugar": ""
+    }
+   ]
+  },
+  "+100": {
+   "categoria": "Más de 100 kg",
+   "rama": "varones",
+   "leido": "2026-12-29",
+   "corte": 490,
+   "argentinos": [
+    {
+     "nombre": "Santiago Morales",
+     "puesto": 101,
+     "puntos": 25,
+     "lugar": ""
+    },
+    {
+     "nombre": "Edgar Molina",
+     "puesto": 184,
+     "puntos": 2,
+     "lugar": ""
+    }
+   ]
   }
  }
 }
