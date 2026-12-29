@@ -33,7 +33,7 @@ def leer_triatlon(cod):
             break
     else:
         raise ValueError(f"no encontré los títulos: {filas[:6]}")
-    out = [{"puesto": int(f[rk]), "puntos": float(str(f[pts]).replace(",", "")), "pais": str(f[pais]), "nombre": " ".join(str(f[j]) for j in nom[:2] if f[j]).strip()}
+    out = [{"puesto": int(f[rk]), "puntos": round(float(str(f[pts]).replace(",", "")), 2), "pais": str(f[pais]), "nombre": " ".join(str(f[j]) for j in nom[:2] if f[j]).strip()}
            for f in filas[i + 1:] if f[rk] not in (None, "") and str(f[rk]).strip().isdigit() and f[pts] not in (None, "")]
     return out
 
@@ -43,9 +43,9 @@ def leer_arco(cod):
     items = d.get("items") if isinstance(d, dict) else d
     out = []
     for x in items or []:
-        a = x.get("Athlete") or {}
-        pais = a.get("NOC") or x.get("NOC") or (x.get("Country") or {}).get("NOC") if not isinstance(x.get("Country"), str) else x["Country"]
-        out.append({"puesto": int(x["Rnk"]), "puntos": float(x["Points"]), "pais": str(pais), "nombre": f"{a.get('GName', '')} {str(a.get('FName', '')).title()}".strip() or str(pais)})
+        a, eq = x.get("Athlete") or {}, x.get("Team") or {}
+        out.append({"puesto": int(x["Rnk"]), "puntos": float(x["Points"]), "pais": str(a.get("NOC") or eq.get("NOC")),
+                    "nombre": f"{a.get('GName', '')} {str(a.get('FName', '')).title()}".strip() or eq.get("Name", "")})
     if out and not any(f["pais"] not in ("None", "") for f in out):
         raise ValueError(f"no encontré el país: {json.dumps(items[0])[:400]}")
     return out
