@@ -207,7 +207,8 @@
     "Plazas oficiales de la ISSF",
     "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country"
    ],
-   "pu": "Plaza"
+   "pu": "Plaza",
+   "fe": "2026-11-26"
   },
   {
    "d": "tiro",
@@ -1856,6 +1857,42 @@
    "Sirve para hacer la marca mínima, si World Aquatics lo aprueba",
    "agenda",
    "camino"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Guatemala",
+   "2027-06-26",
+   "2027-06-27",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Lima",
+   "2027-09-21",
+   "2027-09-21",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Gainesville",
+   "2027-10-30",
+   "2027-10-31",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Montreal",
+   "2027-11-06",
+   "2027-11-07",
+   "Suma puntos",
+   "",
+   "puntos"
   ]
  ]
 }
