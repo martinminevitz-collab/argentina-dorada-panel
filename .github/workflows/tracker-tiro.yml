@@ -1,0 +1,38 @@
+# RANKING OLÍMPICO DE TIRO: los martes baja el ranking de la ISSF (sin IA) y guarda los argentinos en data/issf-ranking.json.
+# Lo usa la tarea semanal que mantiene "Camino a LA 2028".
+name: Ranking de tiro
+
+on:
+  schedule:
+    - cron: "23 9 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: bots/requirements.txt
+      - run: pip install -r bots/requirements.txt
+      - run: python -m bots.tracker.issf
+      - name: Guardar si cambió
+        run: |
+          git config user.name "bot-argentina-dorada"
+          git config user.email "bot@users.noreply.github.com"
+          [ -f data/issf-ranking.json ] || exit 0
+          git add data/issf-ranking.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Ranking de tiro (ISSF)"
+          git pull --rebase && git push

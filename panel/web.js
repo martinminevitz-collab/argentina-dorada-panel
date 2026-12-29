@@ -2219,11 +2219,13 @@
     const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => DetalleWeb.limpiar(DetalleWeb.crudo(b)))
       .filter((l) => /\p{L}{2}/u.test(l) && !/^[^:]{3,30}:$/.test(l) && !/\(creo\b/i.test(l) && !/^(ref panel|faltan?\b|etiquetar|hay fotos|fuente\b|ojo\b|confirmar|revisar|pedir|no encontramos)/.test(norm(l)));
     const lindo = tituloLindo(evento), deporte = await deporteWeb(e.deporte);
-    const lugar = (lindo.match(/^.*\sen\s+([^()]+?)\s*(\(|$)/i)?.[1] || "").replace(/^(el|la|los|las)\s+/i, "");
+    const lugar = e.lugar ?? (lindo.match(/^.*\sen\s+([^()]+?)\s*(\(|$)/i)?.[1] || "").replace(/^(el|la|los|las)\s+/i, "");
+    // camino a LA 2028: primer renglón, con lo que da de verdad ("Clasifica a…", "Suma puntos para…")
+    const da = e.la28 ? `<p><strong>${esc(e.la28.cartel.replace("LA 2028", "Los Ángeles 2028"))}.</strong>${e.la28.detalle ? " " + esc(e.la28.detalle.replace(/\.?$/, ".")) : ""}</p>` : "";
     // "Sitio oficial" en la web: solo si el Doc dice que es la web oficial (los demás links suelen ser notas de otros medios)
     const oficial = (e.bloques || []).find((b) => /\b(web|sitio|p[aá]gina) oficial\b/i.test((b.partes || []).map((p) => p.t).join(" ")))?.partes.find((p) => p.href)?.href || "";
     return { title: lindo, slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`,
-      content: lineas.map((l) => `<p>${esc(/^\p{Ll}\p{Lu}/u.test(l) || /^vs\b/i.test(l) ? l.replace(/^vs\b\.?/i, "Vs.") : l[0].toUpperCase() + l.slice(1))}</p>`).join("\n"), deportes: deporte ? [deporte.id] : [],
+      content: (da ? da + "\n" : "") + lineas.map((l) => `<p>${esc(/^\p{Ll}\p{Lu}/u.test(l) || /^vs\b/i.test(l) ? l.replace(/^vs\b\.?/i, "Vs.") : l[0].toUpperCase() + l.slice(1))}</p>`).join("\n"), deportes: deporte ? [deporte.id] : [],
       meta: { ad_atleta: atletasEn([evento, ...lineas].join(" | "), await todosLosAtletas()), ad_inicio: ini, ad_fin: fin && fin !== ini ? fin : "", ad_lugar: lugar, ad_link: oficial } };
   }
   async function cuerpoResultado(e, preguntar) {
@@ -2266,7 +2268,7 @@
     const buscar = (donde, e, ini) => {
       const ev = norm(e.evento || e.titulo), libre = donde.filter((x) => !usados.has(x.id));
       const cerca = (x) => !x.meta?.ad_inicio || dias(x.meta.ad_inicio, ini) <= 20;
-      const esEl = (x) => String(x.slug || "").replace(/__trashed.*$/, "").replace(/-\d$/, "") === `${ev.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`
+      const esEl = (x) => (e.la28 && marcaDe(x)?.id === e.la28.id) || String(x.slug || "").replace(/__trashed.*$/, "").replace(/-\d$/, "") === `${ev.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`
         || (cerca(x) && (norm(llano(x.title?.raw)) === ev || marcaDe(x)?.id === e.id)) || (marcaDe(x)?.id === e.id && !repetidoId(e.id));
       return libre.filter(esEl).sort((p, q) => dias(p.meta?.ad_inicio || ini, ini) - dias(q.meta?.ad_inicio || ini, ini))[0];
     };
@@ -2348,7 +2350,7 @@
   let pasando = false;
   async function pasada({ agenda, resultados }) {
     if (!conexion() || pasando) return null;
-    const clave = huella(JSON.stringify([agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado)]), resultados.map((e) => [e.id, e.version])]));
+    const clave = huella(JSON.stringify([agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
     let antes = {}; try { antes = JSON.parse(localStorage.getItem("ad-autoweb-pasada")) || {}; } catch { /* primera vez */ }
     if (antes.clave === clave && Date.now() - antes.ts < 36e5) return null;
     pasando = true;

@@ -42,6 +42,12 @@ Fuentes (WebFetch, en este orden):
 3. https://enard.org.ar/ → agenda mensual del Equipo Argentino y posteos recientes con resultados.
 Después WebSearch para cada evento puntual (web oficial, resultados, noticias "argentino" + deporte + evento).
 Para detectar argentinos: sigla ARG en la columna de países, la palabra "Argentina" o la bandera argentina.
+TORNEOS DE CAMINO A LA 2028 (tracker): bajá data/tracker-la28.json del repo y mirá solo "torneos": [deporte, nombre, desde, hasta, detalle, "agenda" o "", qué da]. Los que dicen "agenda" ya se ven solos en la Agenda del panel y en la web.
+- No los busques ni los cargues en el Doc mientras falten más de 7 días para "desde". Si ya hay un bloque de ese torneo en el Doc, dejalo y seguilo normal (no lo borres ni lo dupliques).
+- Cuando falten 7 días o menos (o ya haya empezado) y no esté en el Doc ni en la lista de YA PUBLICADOS ni en VENCIDOS: agregá su bloque en "AGENDA QUE VIENE" con el título de siempre ("# DEPORTE - NOMBRE EN SEDE (fechas con año)"), poniendo la rama si corresponde (MASCULINO / FEMENINO) y las mismas fechas del tracker, salvo que la web oficial diga otras. Sumá lo que falte: rivales, horarios, planteles y transmisión. Desde ahí se sigue como cualquier evento.
+- Si en data/agregados.json hay un dato cuyo "evento_id" empieza con "la28:", es de un torneo del tracker: agregá su bloque en ese momento, aunque falten más de 7 días, con ese dato y su "Ref panel".
+- No escribas en el bloque "Clasifica a LA 2028" ni "Suma puntos": ese cartel lo pone el panel.
+- Los torneos sin "agenda" no se cargan por el tracker; si confirmás en una fuente que va un argentino, cargalos como cualquier evento nuevo.
 Instagram de cada deportista: ponelo solo si lo encontrás confirmado. Nunca inventes un usuario.
 
 PASO 3 – EDITAR actual.txt → nuevo.txt (fusionar, no duplicar):

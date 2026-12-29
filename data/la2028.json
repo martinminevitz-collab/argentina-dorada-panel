@@ -1,5 +1,5 @@
 {
- "_nota": "Pestaña 🎯 LA 2028. Lo actualiza la tarea mensual \"LA 2028: cupos y clasificatorios\". cupos: [{deporte, cupos, argentina?, nota?}] (argentina vacío = lo cuenta el panel con los clasificados); clasificatorios: [{deporte, evento, sede, desde (AAAA-MM-DD), hasta, fechas (texto), reparte (qué plazas da)}].",
+ "_nota": "Pestaña LA 2028: cupos por deporte (los revisa la tarea mensual \"LA 2028: cupos\"). cupos: [{deporte, cupos, argentina?, nota?}] (argentina vacío = lo cuenta el panel con los clasificados). Los clasificatorios salen de tracker-la28.json; acá quedan SOLO los de deportes que el tracker todavía no tiene (el panel esconde los demás).",
  "actualizado": "2026-12-04",
  "cupos": [
   {
@@ -286,24 +286,6 @@
  ],
  "clasificatorios": [
   {
-   "deporte": "Hockey",
-   "evento": "FIH Pro League, temporada 8 (Leonas y Leones)",
-   "sede": "Varias sedes",
-   "desde": "2026-12-08",
-   "hasta": "2027-06-27",
-   "fechas": "8 de diciembre de 2026 al 27 de junio de 2027",
-   "reparte": "1 plaza por género al mejor de la tabla"
-  },
-  {
-   "deporte": "Handball",
-   "evento": "Mundial masculino 2027 (Gladiadores)",
-   "sede": "Alemania",
-   "desde": "2027-01-13",
-   "hasta": "2027-01-31",
-   "fechas": "13 al 31 de enero de 2027",
-   "reparte": "1 plaza al campeón"
-  },
-  {
    "deporte": "Vela",
    "evento": "Mundial de Vela 2027 (clases individuales)",
    "sede": "Fortaleza, Brasil",
@@ -311,15 +293,6 @@
    "hasta": "2027-01-30",
    "fechas": "enero de 2027 (20 al 30, a confirmar)",
    "reparte": "68 botes: 34 varones y 34 mujeres"
-  },
-  {
-   "deporte": "Tiro",
-   "evento": "Copa del Mundo ISSF de escopeta",
-   "sede": "Acapulco, México",
-   "desde": "2027-03-11",
-   "hasta": "2027-03-20",
-   "fechas": "11 al 20 de marzo de 2027",
-   "reparte": "4 plazas: trap y skeet, varones y mujeres"
   },
   {
    "deporte": "Rugby 7s",
@@ -347,15 +320,6 @@
    "hasta": "2027-05-30",
    "fechas": "28 al 30 de mayo de 2027",
    "reparte": "Define el top 4 (4 plazas por género)"
-  },
-  {
-   "deporte": "Fútbol",
-   "evento": "Preolímpico Sudamericano Sub-23",
-   "sede": "Ecuador",
-   "desde": "2027-06-05",
-   "hasta": "2027-06-27",
-   "fechas": "5 al 27 de junio de 2027",
-   "reparte": "2 plazas para Sudamérica"
   }
  ]
 }

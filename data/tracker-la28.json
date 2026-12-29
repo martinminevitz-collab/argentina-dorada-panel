@@ -1,0 +1,936 @@
+{
+ "actualizado": "2026-12-28",
+ "deportes": [
+  {
+   "id": "tiro",
+   "nombre": "Tiro",
+   "regla": "Las plazas se ganan en torneos y son del país, con hasta 2 por prueba. En mayo de 2028 se suma 1 por prueba según el ranking olímpico.",
+   "criterio": "Cerca: entre los 30 primeros del ranking olímpico.",
+   "fuente": [
+    "Ranking olímpico de la ISSF",
+    "https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking"
+   ],
+   "resto": "Sin la marca mínima en la lista oficial: Pedro Núñez de Arco (fosa, 72.º), Lola Sánchez (rifle de aire, 84.ª), Nicolás Gogorza (rifle 3 posiciones, 99.º), Victoria Luna Avellaneda (pistola de aire, 111.ª) y Luciano Quinteros (pistola de aire, 123.º).",
+   "reglas": [
+    "Reglamento oficial de tiro",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SHO-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "hockey",
+   "nombre": "Hockey sobre césped",
+   "regla": "Van 12 equipos por rama. Entran el mejor de la Pro League 2026/27 y el mejor de los Panamericanos. Quedan 4 plazas en los preolímpicos.",
+   "criterio": "Cerca: entre los cuatro primeros de la Pro League.",
+   "fuente": [
+    "Clasificación olímpica de hockey",
+    "https://en.wikipedia.org/wiki/Field_hockey_at_the_2028_Summer_Olympics"
+   ],
+   "reglas": [
+    "Reglamento oficial de hockey",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/HOC-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "judo",
+   "nombre": "Judo",
+   "regla": "Entran los 17 mejores de cada categoría, con uno por país. Cada país puede sumar además un solo lugar por América, para su judoca con más puntos.",
+   "criterio": "Cerca: con al menos el 40% de los puntos del último que entra directo.",
+   "fuente": [
+    "Ranking olímpico de la IJF",
+    "https://www.ijf.org/wrl_olympic"
+   ],
+   "reglas": [
+    "Reglamento oficial de judo",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/JUD-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "voley",
+   "nombre": "Vóley",
+   "regla": "Van 12 equipos por rama y ya hay 6 clasificados en cada una. Faltan 3 plazas en el Mundial 2027 y 3 por ranking mundial, en junio de 2028.",
+   "criterio": "Cerca: entre los seis mejores del ranking que todavía no tienen plaza.",
+   "fuente": [
+    "Ranking mundial de vóley",
+    "https://en.wikipedia.org/wiki/FIVB_Senior_World_Rankings"
+   ],
+   "reglas": [
+    "Reglamento oficial de vóley",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/VVO-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "futbol",
+   "nombre": "Fútbol",
+   "regla": "En femenino van 16 equipos: Sudamérica tiene 2 plazas y un repechaje con Asia. En masculino van 12 y Sudamérica tiene 2 plazas.",
+   "criterio": "Cerca: a una sola serie de la plaza.",
+   "fuente": [
+    "Clasificación olímpica de fútbol",
+    "https://en.wikipedia.org/wiki/Football_at_the_2028_Summer_Olympics"
+   ],
+   "reglas": [
+    "Reglamento de FIFA",
+    "https://digitalhub.fifa.com/m/9a2de6cb2035d5c/original/Regulations-for-the-Preliminary-Competition-of-the-Olympic-Football-Tournaments-Los-Angeles-2028.pdf"
+   ]
+  },
+  {
+   "id": "handball",
+   "nombre": "Handball",
+   "regla": "Van 12 equipos por rama. Entran el campeón mundial de 2027 y el mejor de los Panamericanos de Lima. Quedan 6 plazas en los preolímpicos.",
+   "criterio": "Cerca: entre los dos primeros del último Sudamericano y Centroamericano.",
+   "fuente": [
+    "Clasificación olímpica de handball",
+    "https://en.wikipedia.org/wiki/Handball_at_the_2028_Summer_Olympics"
+   ],
+   "reglas": [
+    "Reglamento oficial de handball",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/HBL-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "basquet",
+   "nombre": "Básquet",
+   "regla": "Van 12 equipos por rama. En masculino, el Mundial 2027 da 7 plazas (2 para América) y los preolímpicos, 4. En femenino casi todas salen de los preolímpicos.",
+   "criterio": "Cerca: con lugar asegurado en un preolímpico.",
+   "fuente": [
+    "Clasificación olímpica de básquet",
+    "https://en.wikipedia.org/wiki/Basketball_at_the_2028_Summer_Olympics"
+   ],
+   "reglas": [
+    "Reglamento oficial de básquet",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BKB-LA28-Qualification-System.pdf"
+   ]
+  }
+ ],
+ "filas": [
+  {
+   "d": "tiro",
+   "q": "Alexis Eberhardt",
+   "p": "Rifle de aire 10 m",
+   "e": 0,
+   "c": "Ganó la plaza en el Campeonato de las Américas de Lima",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ya consiguió una plaza y no puede sumar otra para Argentina.",
+    "Queda 1 lugar más para el país en esta prueba."
+   ],
+   "n": "Está 24.º en el ranking olímpico. Con la marca mínima que tiene en rifle 3 posiciones, también podría competir en esa prueba.",
+   "f": [
+    "Plazas oficiales de la ISSF",
+    "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country"
+   ],
+   "pu": "Plaza"
+  },
+  {
+   "d": "tiro",
+   "q": "Fernanda Russo",
+   "p": "Rifle de aire 10 m",
+   "e": 2,
+   "c": "1.500 puntos en el ranking olímpico",
+   "k": "rifle",
+   "n": "Bronce en el Campeonato de las Américas, que daba 1 plaza. Marca mínima cumplida: 625,0 (se piden 613,0).",
+   "pu": "15.ª",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Josefina Mella",
+   "p": "Pistola de aire 10 m",
+   "e": 2,
+   "c": "1.150 puntos en el ranking olímpico",
+   "k": "rifle",
+   "n": "Quinta en el Campeonato de las Américas. Marca mínima cumplida: 565 (se piden 560).",
+   "pu": "27.ª",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Joaquín Cisneros",
+   "p": "Fosa olímpica",
+   "e": 3,
+   "c": "604 puntos en el ranking olímpico",
+   "k": "esc",
+   "n": "Marca mínima cumplida: 111 (se piden 110).",
+   "pu": "43.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Ariel Romero",
+   "p": "Skeet",
+   "e": 3,
+   "c": "332 puntos en el ranking olímpico",
+   "k": "esc",
+   "n": "Marca mínima cumplida: 117 (se piden 112).",
+   "pu": "51.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Federico Gil",
+   "p": "Skeet",
+   "e": 3,
+   "c": "316 puntos en el ranking olímpico",
+   "k": "esc",
+   "n": "Marca mínima cumplida: 117 (se piden 112).",
+   "pu": "52.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Germán Koukas",
+   "p": "Pistola de aire 10 m",
+   "e": 3,
+   "c": "620 puntos en el ranking olímpico",
+   "k": "rifle",
+   "n": "Marca mínima cumplida justo: 565.",
+   "pu": "55.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Federico Martín Ruiz",
+   "p": "Fosa olímpica",
+   "e": 3,
+   "c": "524 puntos en el ranking olímpico",
+   "k": "esc",
+   "n": "Marca mínima cumplida justo: 110.",
+   "pu": "55.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Marcelo Zoccali",
+   "p": "Rifle de aire 10 m y 3 posiciones",
+   "e": 3,
+   "c": "En aire. 74.º en 3 posiciones",
+   "k": "rifle",
+   "n": "Marca mínima cumplida en las dos: 621,0 y 575.",
+   "pu": "61.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Marcelo Gutiérrez",
+   "p": "Rifle de aire 10 m y 3 posiciones",
+   "e": 3,
+   "c": "En aire. 70.º en 3 posiciones",
+   "k": "rifle",
+   "n": "Marca mínima cumplida en las dos: 619,3 y 574.",
+   "pu": "62.º",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Morena De La Fuente",
+   "p": "Rifle de aire 10 m",
+   "e": 3,
+   "c": "524 puntos en el ranking olímpico",
+   "k": "rifle",
+   "n": "Marca mínima cumplida: 615,5 (se piden 613,0).",
+   "pu": "66.ª",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Salma Antorena",
+   "p": "Rifle 3 posiciones",
+   "e": 3,
+   "c": "284 puntos en el ranking olímpico",
+   "k": "rifle",
+   "n": "Marca mínima cumplida justo: 567.",
+   "pu": "68.ª",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "tiro",
+   "q": "Amelia Fournel",
+   "p": "Rifle 3 posiciones",
+   "e": 3,
+   "c": "236 puntos en el ranking olímpico",
+   "k": "rifle",
+   "n": "Marca mínima cumplida: 571 (se piden 567).",
+   "pu": "76.ª",
+   "pl": "Del país si sale de un torneo; del deportista si sale del ranking."
+  },
+  {
+   "d": "hockey",
+   "q": "Las Leonas",
+   "p": "Equipo femenino",
+   "e": 2,
+   "c": "12 puntos en 4 partidos de la Pro League. Bélgica, primera, tiene 18 en 6",
+   "pl": "Del país.",
+   "k": [
+    "Pro League 2026/27: 1 plaza. Le quedan 12 partidos.",
+    "Panamericanos de Lima: entra el mejor que no esté clasificado. Si gana Estados Unidos, esa plaza pasa a los preolímpicos.",
+    "Preolímpicos, a principios de 2028: dos torneos de 8 equipos y entran los 2 primeros de cada uno."
+   ],
+   "n": "Ganó los 4 partidos de Córdoba. Ya clasificaron Estados Unidos, Países Bajos e India.",
+   "f": [
+    "Pro League femenina 2026/27",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Women%27s_FIH_Pro_League"
+   ],
+   "pu": "2.ª"
+  },
+  {
+   "d": "hockey",
+   "q": "Los Leones",
+   "p": "Equipo masculino",
+   "e": 2,
+   "c": "9 puntos en 4 partidos de la Pro League. Alemania, la mejor sin plaza, tiene 10 en 6",
+   "pl": "Del país.",
+   "k": [
+    "Pro League 2026/27: 1 plaza. Le quedan 12 partidos.",
+    "Panamericanos de Lima: entra el mejor que no esté clasificado. Si gana Estados Unidos, esa plaza pasa a los preolímpicos.",
+    "Preolímpicos, a principios de 2028: dos torneos de 8 equipos y entran los 2 primeros de cada uno."
+   ],
+   "n": "Bélgica va primera, pero ya está clasificada. También Estados Unidos e India.",
+   "f": [
+    "Pro League masculina 2026/27",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Men%27s_FIH_Pro_League"
+   ],
+   "pu": "4.º"
+  },
+  {
+   "d": "judo",
+   "q": "Agustín Gil",
+   "p": "Hasta 81 kg",
+   "e": 1,
+   "pts": 323,
+   "corte": 478,
+   "pu": "35.º",
+   "n": "Hoy entra por el lugar de América, porque es el argentino con más puntos. Lo que más le sumó fue el Mundial de Bakú: 160.",
+   "c": "323 puntos. El corte está en 478",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Ivo Dargoltz",
+   "p": "Hasta 100 kg",
+   "e": 2,
+   "pts": 276,
+   "corte": 575,
+   "pu": "40.º",
+   "n": "También pelea por el lugar de América: Gil le lleva 47 puntos. Ganó los Open de Buenos Aires, Santiago y Lima.",
+   "c": "276 puntos. El corte está en 575",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Amanda Bredeston",
+   "p": "Más de 78 kg",
+   "e": 2,
+   "pts": 145,
+   "corte": 351,
+   "pu": "41.ª",
+   "n": "Séptima en el Grand Prix de Lima y segunda en el Open de Buenos Aires.",
+   "c": "145 puntos. El corte está en 351",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Iván Gómez",
+   "p": "Hasta 73 kg",
+   "e": 3,
+   "pts": 135,
+   "corte": 596,
+   "pu": "65.º",
+   "n": "Tercero en el Open de Lima. Tomás Sosa lo sigue de cerca: 72.º, con 124 puntos.",
+   "c": "135 puntos. El corte está en 596",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Agustina De Lucía",
+   "p": "Hasta 63 kg",
+   "e": 3,
+   "pts": 99,
+   "corte": 503,
+   "pu": "60.ª",
+   "n": "Tercera en el Open de Buenos Aires.",
+   "c": "99 puntos. El corte está en 503",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Brisa Gómez",
+   "p": "Hasta 57 kg",
+   "e": 3,
+   "pts": 96,
+   "corte": 507,
+   "pu": "58.ª",
+   "n": "Segunda en el Open de Buenos Aires y tercera en el de Montreal.",
+   "c": "96 puntos. El corte está en 507",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Ignacio Freggiaro",
+   "p": "Hasta 66 kg",
+   "e": 3,
+   "pts": 77,
+   "corte": 446,
+   "pu": "85.º",
+   "c": "77 puntos. El corte está en 446",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Galo Villavicencio",
+   "p": "Hasta 60 kg",
+   "e": 3,
+   "pts": 76,
+   "corte": 403,
+   "pu": "77.º",
+   "c": "76 puntos. El corte está en 403",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Mikaela Rojas",
+   "p": "Hasta 48 kg",
+   "e": 3,
+   "pts": 68,
+   "corte": 296,
+   "pu": "73.ª",
+   "c": "68 puntos. El corte está en 296",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Joaquina Nieto",
+   "p": "Hasta 70 kg",
+   "e": 3,
+   "pts": 68,
+   "corte": 645,
+   "pu": "78.ª",
+   "c": "68 puntos. El corte está en 645",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Agustina Lahiton",
+   "p": "Hasta 52 kg",
+   "e": 3,
+   "pts": 43,
+   "corte": 490,
+   "pu": "94.ª",
+   "c": "43 puntos. El corte está en 490",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Nicole Piscina",
+   "p": "Hasta 78 kg",
+   "e": 3,
+   "pts": 37,
+   "corte": 407,
+   "pu": "94.ª",
+   "c": "37 puntos. El corte está en 407",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Mariano Coto",
+   "p": "Hasta 90 kg",
+   "e": 3,
+   "pts": 31,
+   "corte": 464,
+   "pu": "133.º",
+   "n": "Comparte puesto y puntos con Jeremías Fernández.",
+   "c": "31 puntos. El corte está en 464",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "judo",
+   "q": "Santiago Morales",
+   "p": "Más de 100 kg",
+   "e": 3,
+   "pts": 25,
+   "corte": 490,
+   "pu": "101.º",
+   "c": "25 puntos. El corte está en 490",
+   "pl": "Del deportista."
+  },
+  {
+   "d": "voley",
+   "q": "Selección masculina de vóley",
+   "p": "Equipo masculino",
+   "e": 3,
+   "c": "245,70 puntos en el ranking mundial",
+   "pl": "Del país.",
+   "k": [
+    "Mundial de Polonia 2027: 3 plazas, para los tres primeros.",
+    "Ranking mundial al 11 de junio de 2028: 3 plazas para los mejores que no hayan clasificado."
+   ],
+   "n": "Fue segunda en el Sudamericano 2026, que daba 1 plaza y ganó Brasil. Ya está en el Mundial, en el grupo de Japón, Grecia y Puerto Rico.",
+   "f": [
+    "Mundial masculino 2027",
+    "https://en.wikipedia.org/wiki/2027_FIVB_Men%27s_Volleyball_World_Cup"
+   ],
+   "pu": "14.ª"
+  },
+  {
+   "d": "voley",
+   "q": "Las Panteras",
+   "p": "Equipo femenino",
+   "e": 3,
+   "c": "207,22 puntos en el ranking mundial",
+   "pl": "Del país.",
+   "k": [
+    "Mundial de Estados Unidos y Canadá 2027: 3 plazas, para los tres primeros.",
+    "Ranking mundial al 4 de junio de 2028: 3 plazas para los mejores que no hayan clasificado."
+   ],
+   "n": "Fueron segundas en el Sudamericano 2026, que daba 1 plaza y ganó Brasil. Ya están en el Mundial, en el grupo de Japón, Rusia y Bulgaria.",
+   "f": [
+    "Mundial femenino 2027",
+    "https://en.wikipedia.org/wiki/2027_FIVB_Women%27s_Volleyball_World_Cup"
+   ],
+   "pu": "20.ª"
+  },
+  {
+   "d": "futbol",
+   "q": "Selección femenina de fútbol",
+   "p": "Equipo femenino",
+   "e": 2,
+   "c": "Tercera en la Copa América 2025. Juega el repechaje con Asia",
+   "pl": "Del país.",
+   "k": [
+    "Repechaje contra un equipo de Asia, en abril de 2028: ida y vuelta por 1 plaza."
+   ],
+   "n": "Brasil y Colombia, finalistas de esa Copa América, ya están clasificadas. El rival sale de un cruce asiático que termina en marzo de 2028.",
+   "f": [
+    "Clasificación femenina",
+    "https://en.wikipedia.org/wiki/Football_at_the_2028_Summer_Olympics_%E2%80%93_Women%27s_qualification"
+   ],
+   "pu": "3.ª"
+  },
+  {
+   "d": "futbol",
+   "q": "Selección Sub-23 de fútbol",
+   "p": "Equipo masculino",
+   "e": 3,
+   "c": "Todavía no empezó su clasificación",
+   "pl": "Del país.",
+   "k": [
+    "Preolímpico de Ecuador, en junio de 2027: 2 plazas para 10 selecciones."
+   ],
+   "n": "Pueden jugarlo los nacidos desde 2005.",
+   "f": [
+    "Clasificación masculina",
+    "https://en.wikipedia.org/wiki/Football_at_the_2028_Summer_Olympics_%E2%80%93_Men%27s_qualification"
+   ],
+   "pu": "–"
+  },
+  {
+   "d": "handball",
+   "q": "Los Gladiadores",
+   "p": "Equipo masculino",
+   "e": 2,
+   "c": "Campeones del Sudamericano y Centroamericano 2026",
+   "pl": "Del país.",
+   "k": [
+    "Mundial de Alemania 2027: 1 plaza, para el campeón. Los que siguen, hasta el 7.º, van a los preolímpicos.",
+    "Panamericanos de Lima: 1 plaza. Argentina ya está clasificada para jugarlos.",
+    "Preolímpicos, en abril de 2028: tres torneos de 4 equipos y entran los 2 primeros de cada uno."
+   ],
+   "n": "Le ganó 26-25 a Brasil en ese torneo. En el Mundial juega con Brasil, Kuwait y Francia.",
+   "f": [
+    "Mundial masculino 2027",
+    "https://en.wikipedia.org/wiki/2027_World_Men%27s_Handball_Championship"
+   ],
+   "pu": "1.º"
+  },
+  {
+   "d": "handball",
+   "q": "La Garra",
+   "p": "Equipo femenino",
+   "e": 2,
+   "c": "Subcampeona del Sudamericano y Centroamericano 2026",
+   "pl": "Del país.",
+   "k": [
+    "Panamericanos de Lima: 1 plaza. Argentina ya está clasificada para jugarlos.",
+    "Mundial de Hungría 2027: 1 plaza, para el campeón. Los que siguen, hasta el 7.º, van a los preolímpicos.",
+    "Preolímpicos, en febrero y marzo de 2028: tres torneos de 4 equipos y entran los 2 primeros de cada uno."
+   ],
+   "n": "Ese torneo lo ganó Brasil. Argentina ya tiene su lugar en el Mundial.",
+   "f": [
+    "Mundial femenino 2027",
+    "https://en.wikipedia.org/wiki/2027_World_Women%27s_Handball_Championship"
+   ],
+   "pu": "2.ª"
+  },
+  {
+   "d": "basquet",
+   "q": "Selección masculina de básquet",
+   "p": "Equipo masculino",
+   "e": 3,
+   "c": "Primera de su grupo en la eliminatoria. Ya está en el Mundial",
+   "pl": "Del país.",
+   "k": [
+    "Mundial de Qatar 2027: 2 plazas para los mejores de América.",
+    "Preolímpicos, en junio y julio de 2028: cuatro torneos de 6 equipos y entra el campeón de cada uno. Van los mejores del Mundial que no hayan clasificado."
+   ],
+   "n": "Ganó 8 de los 10 partidos que jugó en la eliminatoria.",
+   "f": [
+    "Eliminatoria de América",
+    "https://en.wikipedia.org/wiki/2027_FIBA_Basketball_World_Cup_qualification_(Americas)"
+   ],
+   "pu": "1.ª"
+  },
+  {
+   "d": "basquet",
+   "q": "Selección femenina de básquet",
+   "p": "Equipo femenino",
+   "e": 3,
+   "c": "Ganó el clasificatorio sudamericano 2026. Juega la AmeriCup",
+   "pl": "Del país.",
+   "k": [
+    "AmeriCup de El Salvador 2027: las 4 mejores van a los preolímpicos.",
+    "Preolímpicos, en febrero de 2028: cuatro torneos de 4 equipos y entran las 3 primeras de cada uno."
+   ],
+   "n": "Le ganó la final 53-44 a Venezuela, en Zárate.",
+   "f": [
+    "AmeriCup femenina 2027",
+    "https://en.wikipedia.org/wiki/2027_FIBA_Women%27s_AmeriCup"
+   ],
+   "pu": "1.ª"
+  }
+ ],
+ "caminos": {
+  "rifle": [
+   "Copas del Mundo 2027: 1 plaza en cada una (Nueva Delhi, Múnich, Bakú y Roma).",
+   "Panamericanos de Lima 2027: 1 plaza.",
+   "Mundial de Daegu 2027: 3 plazas.",
+   "Campeonato de las Américas 2028, en Guatemala: 1 plaza.",
+   "Ranking olímpico al 1 de mayo de 2028: 1 plaza."
+  ],
+  "esc": [
+   "Copas del Mundo 2027: 1 plaza en cada una (Acapulco, Nueva Delhi, Lonato y Hangzhou).",
+   "Panamericanos de Lima 2027: 2 plazas.",
+   "Mundial de El Cairo 2027: 3 plazas.",
+   "Campeonato de las Américas 2028, en Guatemala: 1 plaza.",
+   "Ranking olímpico al 1 de mayo de 2028: 1 plaza."
+  ],
+  "judo": [
+   "Ranking olímpico al 12 de junio de 2028: los 17 mejores de la categoría.",
+   "Lugar de América: uno por país, para su judoca con más puntos."
+  ]
+ },
+ "torneos": [
+  [
+   "handball",
+   "Mundial masculino, en Alemania",
+   "2027-01-13",
+   "2027-01-31",
+   "1 plaza. Argentina debuta el 14 contra Brasil",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "judo",
+   "Grand Slam de París",
+   "2027-02-05",
+   "2027-02-07",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "hockey",
+   "Pro League: Las Leonas en Rosario",
+   "2027-02-10",
+   "2027-02-14",
+   "Dos partidos con India y dos con Alemania",
+   "agenda",
+   "tabla"
+  ],
+  [
+   "hockey",
+   "Pro League: Los Leones en India",
+   "2027-02-14",
+   "2027-02-18",
+   "Dos partidos con Alemania y dos con India",
+   "agenda",
+   "tabla"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Panamá",
+   "2027-02-27",
+   "2027-02-28",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo de escopeta, Acapulco",
+   "2027-03-11",
+   "2027-03-20",
+   "1 plaza en fosa y 1 en skeet, por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Asunción",
+   "2027-03-20",
+   "2027-03-21",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "judo",
+   "Panamericano de mayores, sede a confirmar",
+   "2027-04-08",
+   "2027-04-09",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo, Nueva Delhi",
+   "2027-04-21",
+   "2027-04-30",
+   "1 plaza por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo de rifle y pistola, Múnich",
+   "2027-05-22",
+   "2027-05-29",
+   "1 plaza por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo de escopeta, Lonato",
+   "2027-06-03",
+   "2027-06-13",
+   "1 plaza en fosa y 1 en skeet, por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "futbol",
+   "Preolímpico Sub-23, en Ecuador",
+   "2027-06-05",
+   "2027-06-27",
+   "2 plazas",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "judo",
+   "Mundial de Astaná",
+   "2027-06-07",
+   "2027-06-13",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "hockey",
+   "Pro League: cierre en Europa",
+   "2027-06-15",
+   "2027-06-27",
+   "Se define la plaza de cada rama",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "basquet",
+   "AmeriCup femenina, en El Salvador",
+   "2027-07-03",
+   "2027-07-11",
+   "Las 4 mejores van a los preolímpicos",
+   "agenda",
+   "preolimpico"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo de rifle y pistola, Bakú",
+   "2027-07-15",
+   "2027-07-23",
+   "1 plaza por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro",
+   "Panamericanos de Lima: tiro",
+   "2027-07-23",
+   "2027-08-08",
+   "1 plaza por prueba; 2 en fosa, skeet y pistola 25 m. Fechas generales de los Juegos",
+   "",
+   "clasifica"
+  ],
+  [
+   "handball",
+   "Panamericanos de Lima: handball femenino",
+   "2027-07-24",
+   "2027-07-29",
+   "1 plaza",
+   "",
+   "clasifica"
+  ],
+  [
+   "hockey",
+   "Panamericanos de Lima: hockey",
+   "2027-07-27",
+   "2027-08-06",
+   "1 plaza por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "judo",
+   "Panamericanos de Lima: judo",
+   "2027-07-31",
+   "2027-08-03",
+   "No da plaza directa",
+   "",
+   "camino"
+  ],
+  [
+   "handball",
+   "Panamericanos de Lima: handball masculino",
+   "2027-08-02",
+   "2027-08-07",
+   "1 plaza",
+   "",
+   "clasifica"
+  ],
+  [
+   "voley",
+   "Mundial femenino, en Estados Unidos y Canadá",
+   "2027-08-20",
+   "2027-09-05",
+   "3 plazas",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "basquet",
+   "Mundial masculino, en Qatar",
+   "2027-08-27",
+   "2027-09-12",
+   "2 plazas para América",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo de escopeta, Hangzhou",
+   "2027-09-03",
+   "2027-09-12",
+   "1 plaza en fosa y 1 en skeet, por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "voley",
+   "Mundial masculino, en Polonia",
+   "2027-09-09",
+   "2027-09-26",
+   "3 plazas",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "judo",
+   "Grand Prix de Lima",
+   "2027-09-17",
+   "2027-09-19",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "tiro",
+   "Mundial de escopeta, El Cairo",
+   "2027-09-23",
+   "2027-10-02",
+   "3 plazas en fosa y 3 en skeet, por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "judo",
+   "Open Panamericano de Rosario",
+   "2027-09-25",
+   "2027-09-26",
+   "Suma puntos",
+   "",
+   "puntos"
+  ],
+  [
+   "tiro",
+   "Copa del Mundo de rifle y pistola, Roma",
+   "2027-10-05",
+   "2027-10-14",
+   "1 plaza por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro",
+   "Mundial de rifle y pistola, Daegu",
+   "2027-10-28",
+   "2027-11-09",
+   "3 plazas por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "handball",
+   "Mundial femenino, en Hungría",
+   "2027-11-30",
+   "2027-12-19",
+   "1 plaza",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "basquet",
+   "Preolímpicos femeninos de básquet",
+   "2028-02-10",
+   "2028-02-13",
+   "Entran 3 por torneo. Argentina tiene que clasificarse",
+   "",
+   "clasifica"
+  ],
+  [
+   "handball",
+   "Preolímpicos femeninos de handball",
+   "2028-02-28",
+   "2028-03-05",
+   "6 plazas. Argentina tiene que clasificarse",
+   "",
+   "clasifica"
+  ],
+  [
+   "handball",
+   "Preolímpicos masculinos de handball",
+   "2028-04-03",
+   "2028-04-09",
+   "6 plazas. Argentina tiene que clasificarse",
+   "",
+   "clasifica"
+  ],
+  [
+   "basquet",
+   "Preolímpicos masculinos de básquet",
+   "2028-06-26",
+   "2028-07-02",
+   "4 plazas. Argentina tiene que clasificarse",
+   "",
+   "clasifica"
+  ]
+ ]
+}

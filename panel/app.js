@@ -117,6 +117,7 @@ async function cargar() {
     // multideportivos que suma solo la tarea mensual (data/multideportivos-auto.json): aparecen como cargados a mano
     estado.igStats = await bajarJSON("ig-stats.json").catch(() => null);
     estado.multiAuto = (await bajarJSON("multideportivos-auto.json").catch(() => ({}))).pendientes || [];
+    estado.tracker = await bajarJSON("tracker-la28.json").catch(() => null); // "Camino a LA 2028": lo mismo que lee la web
     estado.medalleros = medalleros;
     estado.doc = doc; estado.corrida = corrida;
     estado.docEventos = unirPorRef(doc?.eventos || []);
@@ -195,7 +196,7 @@ const SINONIMO = { "flag football": "flag fútbol", "basquetbol": "básquet", "b
   // repetidos que aparecían dos veces (09/12): el general "Gimnasia" pasa a Gimnasia artística (la más común)
   "gimnasia": "gimnasia artística", "gimnasia aristica": "gimnasia artística", "gimnasia artistica": "gimnasia artística", "gimnasia ritmica": "gimnasia rítmica",
   "rugby 7's": "rugby 7s", "rugby7": "rugby 7s", "rugby 7 s": "rugby 7s", "seven de rugby": "rugby 7s",
-  "natacion adaptada": "para natación", "esqui alpino": "esquí alpino", "esqui cross country": "esquí cross country", "softbol": "sóftbol",
+  "hockey sobre cesped": "hockey", "natacion adaptada": "para natación", "esqui alpino": "esquí alpino", "esqui cross country": "esquí cross country", "softbol": "sóftbol",
   "flag futbol": "flag fútbol", "futbol de talla baja": "fútbol talla baja", "futbol talla baja": "fútbol talla baja", "ecuestre": "equitación", "para ecuestre": "para equitación",
   "beach volley": "beach vóley", "voley de playa": "beach vóley", "basquet 3 x 3": "básquet 3x3",
   // repetidos en la web (13/12)
@@ -268,6 +269,62 @@ function aEvento(f) {
     fechas: [f.fechas, f.lugar].filter(Boolean).join(" · "), bloques, version: huella(JSON.stringify(f)), esMulti: multi };
 }
 
+// ---------- torneos del tracker "Camino a LA 2028" en la Agenda ----------
+// data/tracker-la28.json → torneos: [deporte, nombre, desde, hasta, detalle, "agenda" si va Argentina, qué da]
+// Qué da: no todos clasifican. Cada uno lleva su cartel, en el panel y en la web.
+const DA_LA28 = {
+  clasifica: ["Clasifica a", "clasifican"], puntos: ["Suma puntos para", "suman"], ranking: ["Suma para el ranking de", "suman"],
+  tabla: ["Suma para clasificar a", "suman"], preolimpico: ["Da lugar en el preolímpico de", "suman"], camino: ["En el camino a", ""] };
+const MES_LARGO = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+function fechasLargas(a, b) { // "5 al 27 de junio de 2027"
+  const [ya, ma, da] = a.split("-").map(Number), [yb, mb, db] = b.split("-").map(Number), fin = `${db} de ${MES_LARGO[mb - 1]} de ${yb}`;
+  if (a === b) return fin;
+  return ya !== yb ? `${da} de ${MES_LARGO[ma - 1]} de ${ya} al ${fin}` : ma !== mb ? `${da} de ${MES_LARGO[ma - 1]} al ${fin}` : `${da} ${db - da === 1 ? "y" : "al"} ${fin}`;
+}
+function torneosLA28() {
+  const T = estado.tracker, dep = new Map((T?.deportes || []).map((d) => [d.id, d.nombre]));
+  return (T?.torneos || []).filter((t) => Array.isArray(t) && dep.has(t[0])).map(([d, nombre, desde, hasta, detalle, agenda, da]) => {
+    const tipo = DA_LA28[da] ? da : "camino";
+    // "Mundial masculino, en Alemania" → lugar "Alemania"
+    const lugar = (nombre.match(/^.*\sen\s+(.+)$/)?.[1] || nombre.match(/^(?:Copa|Mundial|Panamericano)[^,]*,\s+(?!sede)([^,]+)$/)?.[1] || "").trim();
+    const ya = sinTildes(detalle) === "suma puntos" || sinTildes(detalle).startsWith(sinTildes(DA_LA28[tipo][0]));
+    return { deporte: dep.get(d), nombre, desde, hasta, detalle: ya ? "" : detalle, agenda: agenda === "agenda", tipo, lugar,
+      id: "la28:" + d + "-" + sinTildes(nombre).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") };
+  });
+}
+const cartelLA28 = (t) => `${DA_LA28[t.tipo][0]} LA 2028`;
+// rama y categoría escritas en un título, para no juntar el Mundial femenino con el masculino ni el Sub 20 con la mayor
+function ramaDe(txt) {
+  const t = sinTildes(txt), f = /\b(femenin[oa]s?|mujeres|damas|leonas|panteras|garra)\b/.test(t), m = /\b(masculin[oa]s?|varones|caballeros|leones|gladiadores)\b/.test(t);
+  return { rama: f === m ? "" : f ? "f" : "m", cat: t.match(/\bsub[ -]?(\d\d)\b|\bu-?(\d\d)\b/)?.slice(1).find(Boolean) || (/\b(juvenil|junior|cadetes|infantil|master)\b/.test(t) ? "otra" : "") };
+}
+function mismoTorneo(t, e) {
+  if (sinTildes(nombreDeporte(e.deporte)) !== sinTildes(nombreDeporte(t.deporte))) return false;
+  const [ini, fin = ini] = window.Web?.fechasDoc?.(e.fechas || "") || []; if (!ini) return false;
+  const lejos = (a, b) => Math.abs(Date.parse(a) - Date.parse(b)) / 864e5;
+  if (lejos(ini, t.desde) > 2) return false;
+  const a = ramaDe(t.nombre), b = ramaDe(e.evento || e.titulo);
+  if ((a.rama && b.rama && a.rama !== b.rama) || a.cat !== b.cat) return false;
+  if (lejos(fin, t.hasta) <= 2) return true; // mismas fechas
+  const pal = (x) => new Set(sinTildes(x).split(/[^a-z0-9]+/).filter((w) => w.length > 3)), q = pal(e.evento || e.titulo); // termina otro día: que se llame parecido
+  return [...pal(t.nombre)].filter((w) => q.has(w)).length >= 2;
+}
+// el evento que ya está (Doc o cargado a mano) manda y solo suma el cartel; si no está y va Argentina, aparece solo en la Agenda
+function sumarCaminoLA28(eventos) {
+  const hoy = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10), out = eventos.slice();
+  for (const t of torneosLA28()) {
+    if (t.hasta < hoy) continue;
+    const la28 = { id: t.id, tipo: t.tipo, cartel: cartelLA28(t), detalle: t.detalle };
+    let esta = false;
+    out.forEach((e, i) => { if (!e.la28 && !e.multideportivo && !e.esMulti && mismoTorneo(t, e)) { out[i] = { ...e, la28 }; esta = true; } });
+    if (esta || !t.agenda) continue;
+    const titulo = t.nombre.replace(/,\s+en\s+/, " en ");
+    out.push({ id: t.id, delTracker: true, titulo, evento: titulo, deporte: t.deporte, seccion: "agenda", etiqueta: "agenda", lugar: t.lugar,
+      fechas: fechasLargas(t.desde, t.hasta), bloques: [], la28, version: huella(JSON.stringify(t)) });
+  }
+  return out;
+}
+
 function combinar() {
   const doc = estado.docEventos || [];
   // también los que ya estuvieron en el Doc y el agente sacó (publicados/eliminados/vencidos): si no, el de a mano reaparecía
@@ -298,7 +355,8 @@ function combinar() {
   const enDoc = new Set(doc.flatMap((e) => (e.partes || [e]).map((x) => x.id)));
   const archivados = (estado.archivo || []).filter((e) => !enDoc.has(e.id)).map((e) => ({ ...e, publicado_en_doc: true, archivado: true }));
   const esDe = (a, e) => (e.partes || [e]).some((x) => a.evento_id === x.id || sinTildes(a.evento_titulo) === sinTildes(x.titulo));
-  estado.eventos = [...manuales, ...doc, ...archivados].filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
+  const todosEv = sumarCaminoLA28([...manuales, ...doc, ...archivados]);
+  estado.eventos = todosEv.filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
     const baja = bajas.find((a) => esDe(a, e));
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
     const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e) && !refs.has(refDe(a)));
@@ -837,7 +895,10 @@ function tarjetaEvento(e, tpl) {
   const cabeza = t.querySelector(".cabeza"), detalle = t.querySelector(".detalle");
   cabeza.setAttribute("aria-expanded", abierto);
   t.classList.toggle("abierto", abierto);
-  if (abierto) { detalle.hidden = false; detalle.append(...renderBloques(e.bloques)); if (!e.id.startsWith("ba:")) detalle.append(cajaAgregarDato(e, t)); }
+  if (e.la28) { const c = document.createElement("span"); c.className = "chip rumbo " + e.la28.tipo; c.textContent = e.la28.cartel; t.querySelector(".chips").append(c); }
+  if (abierto) { detalle.hidden = false;
+    if (e.la28) { const p = document.createElement("p"); p.className = "la28-da"; p.innerHTML = `<b>${escapar(e.la28.cartel)}.</b> ${escapar(e.la28.detalle ? e.la28.detalle.replace(/\.?$/, ".") : "")}`; detalle.append(p); }
+    detalle.append(...renderBloques(e.bloques)); if (!e.id.startsWith("ba:")) detalle.append(cajaAgregarDato(e, t)); }
   cabeza.onclick = () => {
     estado.abiertos.has(e.id) ? estado.abiertos.delete(e.id) : estado.abiertos.add(e.id);
     t.replaceWith(tarjetaEvento(e, tpl));
@@ -872,7 +933,7 @@ function tarjetaEvento(e, tpl) {
     });
     t.querySelector(".pie").insertBefore(n, t.querySelector(".pie .publicado") || null);
   }
-  if (!e.manual && !e.archivado && !e.id.startsWith("ba:")) botonEliminar(e, t);
+  if (!e.manual && !e.archivado && !e.delTracker && !e.id.startsWith("ba:")) botonEliminar(e, t);
   if (!e.archivado && e.etiqueta !== "agenda") selectorEstado(e, t);
   if (e.seccion === "agenda" || e.etiqueta === "en_curso") botonTransmision(e, t);
   if (e.manual) {
@@ -2015,14 +2076,25 @@ function cabeceraLA28() {
         `<tr${f.arg ? ' class="con-arg"' : ""}><td>${escapar(f.deporte)}${f.nota ? `<small> · ${escapar(f.nota)}</small>` : ""}</td><td>${escapar(String(f.cupos ?? "—"))}</td><td>${f.arg || "—"}</td></tr>`).join("")}</tbody></table></div>`;
     caja.append(det);
   }
-  const prox = (d.clasificatorios || []).filter((c) => !c.hasta || new Date(c.hasta) >= hoy).sort((a, b) => String(a.desde).localeCompare(String(b.desde)));
+  // clasificatorios: los del tracker (los mismos que muestra la web) + los de la2028.json de deportes que el tracker todavía no tiene (vela, rugby 7s…)
+  const enTracker = new Set((estado.tracker?.deportes || []).map((x) => sinTildes(nombreDeporte(x.nombre)))), hoyISO = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
+  const otros = (d.clasificatorios || []).filter((c) => !enTracker.has(sinTildes(nombreDeporte(c.deporte)))).map((c) => ({ deporte: c.deporte, nombre: c.evento, sede: c.sede, desde: c.desde, hasta: c.hasta || c.desde,
+    fechas: c.fechas, detalle: c.reparte || "", tipo: /^suma/i.test(c.reparte || "") ? "tabla" : "clasifica" }));
+  const prox = [...torneosLA28(), ...otros].filter((c) => c.hasta >= hoyISO).sort((a, b) => a.desde.localeCompare(b.desde) || a.hasta.localeCompare(b.hasta));
   if (prox.length) {
+    const f = estado.la28Filtro || "", grupo = (c) => DA_LA28[c.tipo][1], ver = prox.filter((c) => !f || grupo(c) === f), todos = estado.la28Todos;
     const det = document.createElement("details"); det.className = "la28-bloque"; det.open = true;
-    det.innerHTML = `<summary>Clasificatorios que vienen <small>(${prox.length})</small></summary><ul class="la28-lista">${prox.slice(0, 12).map((c) =>
-      `<li><b>${escapar(c.fechas || c.desde)}</b> · ${escapar(c.deporte)} — ${escapar(c.evento)}${c.sede ? ` <small>(${escapar(c.sede)})</small>` : ""}${c.reparte ? `<br><small>${escapar(c.reparte)}</small>` : ""}</li>`).join("")}</ul>`;
+    det.innerHTML = `<summary>Clasificatorios que vienen <small>(${prox.length})</small></summary>
+      <div class="chips-filtro la28-filtro">${[["", "Todos"], ["clasifican", "Clasifican"], ["suman", "Suman"]].map(([k, n]) =>
+        `<button type="button" data-f="${k}" class="${k === f ? "activo" : ""}" aria-pressed="${k === f}">${n} ${k ? prox.filter((c) => grupo(c) === k).length : prox.length}</button>`).join("")}</div>
+      <ul class="la28-lista">${(todos ? ver : ver.slice(0, 12)).map((c) =>
+      `<li><b>${escapar(c.fechas || fechasLargas(c.desde, c.hasta))}</b> · ${escapar(nombreDeporte(c.deporte))} — ${escapar(c.nombre)}${c.sede ? ` <small>(${escapar(c.sede)})</small>` : ""}<br><span class="la28-tipo ${c.tipo}">${escapar(cartelLA28(c))}</span>${c.detalle ? ` <small>${escapar(c.detalle)}</small>` : ""}${c.agenda ? ` <small class="la28-va">En la Agenda</small>` : ""}</li>`).join("")}</ul>`;
+    det.querySelectorAll("[data-f]").forEach((b) => (b.onclick = () => { estado.la28Filtro = b.dataset.f; dibujar(); }));
+    if (ver.length > 12) det.append(boton(todos ? "Ver menos" : `Ver los ${ver.length}`, () => { estado.la28Todos = !todos; dibujar(); }));
     caja.append(det);
   }
-  if (d.actualizado) caja.insertAdjacentHTML("beforeend", `<p class="ayuda">Cupos y clasificatorios al ${escapar(d.actualizado.split("-").reverse().join("/"))} (se actualizan solos cada mes).</p>`);
+  const alDia = (x) => escapar(x.split("-").reverse().join("/"));
+  if (d.actualizado) caja.insertAdjacentHTML("beforeend", `<p class="ayuda">Cupos al ${alDia(d.actualizado)} (se revisan cada mes).${estado.tracker?.actualizado ? ` Clasificatorios al ${alDia(estado.tracker.actualizado)} (se revisan cada semana; son los mismos que muestra la web).` : ""}</p>`);
   return caja;
 }
 
