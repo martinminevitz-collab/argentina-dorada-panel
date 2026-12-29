@@ -1,0 +1,191 @@
+{
+ "_nota": "Argentinos en el ranking olímpico de tiro (ISSF). Lo escribe un bot los lunes; lo usa la tarea semanal del tracker. Los 3 primeros de cada prueba salen aparte en la web y no se leen.",
+ "fuente": "https://www.issf-sports.org/competitions/olympic-qualification-data/qualification-ranking",
+ "pruebas": {
+  "ARM": {
+   "prueba": "Rifle de aire 10 m, varones",
+   "leido": "2026-12-29",
+   "en_lista": 117,
+   "argentinos": [
+    {
+     "puesto": 24,
+     "puntos": 1000.0,
+     "nombre": "EBERHARDT Alexis Exequiel"
+    },
+    {
+     "puesto": 61,
+     "puntos": 348.0,
+     "nombre": "ZOCCALI ALBIZU Marcelo"
+    },
+    {
+     "puesto": 62,
+     "puntos": 332.0,
+     "nombre": "GUTIERREZ Marcelo Julian"
+    }
+   ]
+  },
+  "R3PM": {
+   "prueba": "Rifle 3 posiciones, varones",
+   "leido": "2026-12-29",
+   "en_lista": 117,
+   "argentinos": [
+    {
+     "puesto": 37,
+     "puntos": 760.0,
+     "nombre": "EBERHARDT Alexis Exequiel"
+    },
+    {
+     "puesto": 70,
+     "puntos": 284.0,
+     "nombre": "GUTIERREZ Marcelo Julian"
+    },
+    {
+     "puesto": 74,
+     "puntos": 252.0,
+     "nombre": "ZOCCALI ALBIZU Marcelo"
+    },
+    {
+     "puesto": 99,
+     "puntos": 76.0,
+     "nombre": "GOGORZA Nicolas Matias"
+    }
+   ]
+  },
+  "ARW": {
+   "prueba": "Rifle de aire 10 m, mujeres",
+   "leido": "2026-12-29",
+   "en_lista": 173,
+   "argentinos": [
+    {
+     "puesto": 15,
+     "puntos": 1500.0,
+     "nombre": "RUSSO Fernanda"
+    },
+    {
+     "puesto": 66,
+     "puntos": 524.0,
+     "nombre": "DE LA FUENTE Morena"
+    },
+    {
+     "puesto": 84,
+     "puntos": 396.0,
+     "nombre": "SANCHEZ Lola"
+    }
+   ]
+  },
+  "R3PW": {
+   "prueba": "Rifle 3 posiciones, mujeres",
+   "leido": "2026-12-29",
+   "en_lista": 122,
+   "argentinos": [
+    {
+     "puesto": 68,
+     "puntos": 284.0,
+     "nombre": "ANTORENA Salma Loana"
+    },
+    {
+     "puesto": 76,
+     "puntos": 236.0,
+     "nombre": "FOURNEL Amelia Rosa"
+    }
+   ]
+  },
+  "APM": {
+   "prueba": "Pistola de aire 10 m, varones",
+   "leido": "2026-12-29",
+   "en_lista": 168,
+   "argentinos": [
+    {
+     "puesto": 55,
+     "puntos": 620.0,
+     "nombre": "KOUKAS German"
+    },
+    {
+     "puesto": 123,
+     "puntos": 140.0,
+     "nombre": "QUINTEROS Luciano"
+    }
+   ]
+  },
+  "RFPM": {
+   "prueba": "Pistola tiro rápido 25 m, varones",
+   "leido": "2026-12-29",
+   "en_lista": 84,
+   "argentinos": []
+  },
+  "APW": {
+   "prueba": "Pistola de aire 10 m, mujeres",
+   "leido": "2026-12-29",
+   "en_lista": 158,
+   "argentinos": [
+    {
+     "puesto": 27,
+     "puntos": 1150.0,
+     "nombre": "MELLA Josefina"
+    },
+    {
+     "puesto": 111,
+     "puntos": 172.0,
+     "nombre": "LUNA AVELLANEDA Victoria"
+    }
+   ]
+  },
+  "SPW": {
+   "prueba": "Pistola 25 m, mujeres",
+   "leido": "2026-12-29",
+   "en_lista": 103,
+   "argentinos": []
+  },
+  "TRM": {
+   "prueba": "Fosa olímpica, varones",
+   "leido": "2026-12-29",
+   "en_lista": 140,
+   "argentinos": [
+    {
+     "puesto": 43,
+     "puntos": 604.0,
+     "nombre": "CISNEROS Joaquin"
+    },
+    {
+     "puesto": 55,
+     "puntos": 524.0,
+     "nombre": "MARTIN RUIZ Federico"
+    },
+    {
+     "puesto": 72,
+     "puntos": 364.0,
+     "nombre": "NUNEZ DE ARCO Pedro"
+    }
+   ]
+  },
+  "SKM": {
+   "prueba": "Skeet, varones",
+   "leido": "2026-12-29",
+   "en_lista": 122,
+   "argentinos": [
+    {
+     "puesto": 51,
+     "puntos": 332.0,
+     "nombre": "ROMERO Ariel Walter"
+    },
+    {
+     "puesto": 52,
+     "puntos": 316.0,
+     "nombre": "GIL Federico"
+    }
+   ]
+  },
+  "TRW": {
+   "prueba": "Fosa olímpica, mujeres",
+   "leido": "2026-12-29",
+   "en_lista": 94,
+   "argentinos": []
+  },
+  "SKW": {
+   "prueba": "Skeet, mujeres",
+   "leido": "2026-12-29",
+   "en_lista": 71,
+   "argentinos": []
+  }
+ }
+}
