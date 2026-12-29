@@ -84,6 +84,20 @@
   "noticia": false
  },
  {
+  "id": "c3ac8d3b76e8",
+  "titulo": "Rally Dakar 2027: cuándo empieza, dónde es y qué argentinos participan",
+  "resumen": "Rally Dakar 2027: cuándo empieza, dónde es y qué argentinos participan El Destape",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3BpSU0zWHN0b0RZSFFtRnlPLWM0WVhyU3VvejllZkdJQks2Tk55b0NMdVAyVm1xSVIyTl9Sc2ZCRFpiWndNSFFndjhBTjRBUW9yUW5fa1lMM3QzRUFYejdjMnM2ajlSQ1JBQzVRbFpWUWJ0TzMtNDlVR0IySG00SGpQU0h0Rk9taEpmVjFtTTVMYVJ5bl9JODdJMTVlQURkVlI3anNYUWlwMXEzczgwNHBlMjZUd2hxT2pUc2ZR0gHSAUFVX3lxTFBINkdJaVBPN0VobjBETnRBeXNSVm9ZVjVWSFF5VEF1dUNyb1BlbzktTW5VOVhXOHpGYWkxNXI2RkZVVWNnbmg3Z21aRlpVbGRUOUNVY29JbXViOHFTMkpoV2d5NElQN3kxMFc4NnBJRkRFVkhsWk9UT1pQa25uUDVSYVJQZWRVRXBKY19Gbi1lbkpaWnlXWng0UktHMC1ndXVCdGVCdnREdEctOFd5WF9JN01kLWdaY1dCRF8zU0VmMXJjdWh2T0xWNWdHOFRmcElZQQ?oc=5",
+  "fuente": "El Destape",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-28T18:35+00:00",
+  "encontrado": "2026-12-29T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "52794c94a25b",
   "titulo": "\"Tenía entusiasmo y energía\": Juan Cruz Mallía comentó sus sensaciones de volver a las canchas, luego de su lesión en Los Pumas",
   "resumen": "\"Tenía entusiasmo y energía\": Juan Cruz Mallía comentó sus sensaciones de volver a las canchas, luego de su lesión en Los Pumas ESPN Chile",
@@ -164,6 +178,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-28T10:10+00:00",
   "encontrado": "2026-12-29T00:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "e4a3df191a6c",
+  "titulo": "Fórmula 1: la prohibición de nueve días de la FIA que frena a Alpine y al auto de Colapinto",
+  "resumen": "Fórmula 1: la prohibición de nueve días de la FIA que frena a Alpine y al auto de Colapinto Cadena 3 Argentina",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYjJ2YjVGOFZyMk1ueTZNSk5qR1BnbmZDblVzTFB6SFhaV04tVXR5WWhIRXFMZC1Ud21QSzdNdk5OVVRjVmZxZTRSVGVfSTBQQTNfVVFfcWxyN21YZW5hUGJpY3hna1ZEbW5qa1JLdVRnQjJzS2V4NHNEMXVEbkdEY3FzakNXWjVWRmZLWDNuVlkyZlVyOW04TmxsNGpPMFY2azd0akNXZmhuaC1uTjJTWGpmbWV4RUUySHhsNjQ0N1hRSFBqRTB6b1NJR3JseURrQXA0ODZURjR3Nk3SAeABQVVfeXFMUGpNMHlLbDRvQnJIMTBYOHZ1OEFGdFdaM19RYXFYZDRmdDFxVF8ta2QxZ3BEZUgxZkdtMlZld2w4THgxM3FId0ZkZlF4WHF0NDZsY1JCWTMxVFNxRXRUcmNxRlJpZ244NHRUT2xETHZQMXJVR1NOQl8teXpoRDVOc1ZILUNvVEFWLUZLMkdhc1hTbTdhMU1mYUgwM0wwWG4wUzhySk45Q0t1Q0thakJrWE5QeVJudGRvcnZ5WXVUYWhERThIV3Y2NE1WWm5lNExBSzFYS2ZKTUNiaEpKcThJVjQ?oc=5",
+  "fuente": "Cadena 3 Argentina",
+  "deporte": "Formula 1",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-27T18:46+00:00",
+  "encontrado": "2026-12-29T03:18-03:00",
   "bot": "resultados",
   "noticia": false
  }
