@@ -1,0 +1,2144 @@
+{
+ "actualizado": "2026-12-29",
+ "deportes": [
+  {
+   "id": "atletismo",
+   "nombre": "Atletismo",
+   "regla": "La plaza es del deportista. La ganan el campeón de cada prueba en el Mundial 2027 y los cinco primeros del ranking que va del 1 de octubre de 2026 al 18 de junio de 2028, con hasta dos por país en cada prueba. Además hay que hacer la marca mínima en ese mismo período.",
+   "criterio": "En zona: terminó entre los cinco primeros de su prueba en el Mundial 2025, la misma cantidad que entra por ranking. Cerca: del sexto al octavo. En carrera: el resto. Es una referencia hasta tener el ranking nuevo.",
+   "fuente": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Men's_long_jump"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "T y F",
+     "T es pista y saltos. F es lanzamientos."
+    ],
+    [
+     "T12",
+     "Disminución visual. Puede competir con guía."
+    ],
+    [
+     "T35, T36, T37 y F35",
+     "Dificultades de coordinación, por ejemplo por una parálisis cerebral. Cuanto más alto el número, menos afecta el movimiento."
+    ],
+    [
+     "T54",
+     "Compite en silla de ruedas, con buena fuerza en brazos y tronco."
+    ]
+   ]
+  },
+  {
+   "id": "natacion",
+   "nombre": "Natación",
+   "regla": "El campeón de cada prueba en el Mundial 2027 gana la plaza para sí y el segundo la gana para el país. La mayoría entra por marca: cuentan los tiempos hechos entre el 1 de septiembre de 2026 y el 31 de enero de 2028, ordenados en un ranking mundial.",
+   "criterio": "En zona: en el Mundial 2025 nadó por debajo de la marca que se pide para 2028. En carrera: compite en una prueba que está en los Juegos y todavía no le encontramos un tiempo por debajo de esa marca. Hacerla no asegura la plaza.",
+   "fuente": [
+    "Serie Mundial de Lima, Paradeportes",
+    "https://paradeportes.com/natacion-ricci-y-pellitero-cerraron-el-medallero-argentino-en-peru/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "S, SB y SM",
+     "S es libre, espalda y mariposa. SB es pecho. SM es combinados."
+    ],
+    [
+     "Del 1 al 10",
+     "Discapacidad física. Cuanto más bajo el número, más limita el movimiento en el agua."
+    ],
+    [
+     "Del 11 al 13",
+     "Discapacidad visual. En la 11 nadan quienes no ven o casi no ven."
+    ],
+    [
+     "14",
+     "Discapacidad intelectual."
+    ]
+   ]
+  },
+  {
+   "id": "tenis-de-mesa",
+   "nombre": "Tenis de mesa",
+   "regla": "La plaza es del deportista o de la dupla. Entran el campeón de cada individual en el Para Panamericano de tenis de mesa de San Pablo 2027, los mejores del ranking mundial del 5 de abril de 2028 y el campeón de un último torneo clasificatorio.",
+   "criterio": "En zona: su puesto en el ranking alcanza para los lugares que se reparten en su clase. Cerca: entre los diez primeros. En carrera: más atrás. Los puestos son de abril de 2026, los últimos que pudimos confirmar.",
+   "fuente": [
+    "Ranking mundial de abril de 2026, Paradeportes",
+    "https://paradeportes.com/historico-tenis-de-mesa-adaptado-argentina-tiene-7-jugadores-en-el-top-10-del-ranking-mundial-y-3-parejas-en-dobles/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Del 1 al 5",
+     "Juegan en silla de ruedas. Cuanto más bajo el número, más limita el movimiento."
+    ],
+    [
+     "Del 6 al 10",
+     "Juegan de pie. También acá el número más bajo es el de mayor limitación."
+    ],
+    [
+     "MD y WD",
+     "Dobles de hombres y de mujeres. El número es lo máximo que pueden sumar las clases de los dos: Copola (3) y Romero (5) juegan MD8."
+    ]
+   ]
+  },
+  {
+   "id": "boccia",
+   "nombre": "Boccia",
+   "regla": "En equipos y parejas la plaza es del país: la ganan el mejor de América en los Parapanamericanos 2027, los cuatro mejores del ranking al cierre de 2027 y tres más en un clasificatorio. En individuales es del deportista: entran los tres primeros del ranking al cierre de 2027 que no estén ya por equipo o pareja, y tres más en otro clasificatorio.",
+   "criterio": "En zona: hoy entraría por ranking. Cerca: está entre los 16 primeros en individuales o entre los 12 primeros en equipos y parejas, que es la cantidad que juega en los Juegos. En carrera: más atrás.",
+   "fuente": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/1"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "BC1",
+     "Muy poca movilidad y coordinación. Lanza con la mano o el pie y puede tener un asistente."
+    ],
+    [
+     "BC2",
+     "Lanza con la mano, sin asistente."
+    ],
+    [
+     "BC3",
+     "No puede lanzar con la mano. Usa una rampa y lo ayuda un asistente que juega de espaldas a la cancha."
+    ],
+    [
+     "BC4",
+     "Una limitación física severa que no viene de una lesión cerebral. Lanza sin asistente."
+    ]
+   ]
+  },
+  {
+   "id": "futbol-para-ciegos",
+   "nombre": "Fútbol para ciegos",
+   "regla": "Juegan ocho equipos, solo en la rama masculina, y la plaza es del país. Quedan cuatro caminos para Argentina: el campeón de los Parapanamericanos 2027, el mejor de los Juegos Mundiales de IBSA y los dos mejores del Mundial de San Pablo, siempre sin contar a los que ya entraron.",
+   "criterio": "En zona: ganó el último torneo grande de América. Cerca: está entre los ocho primeros del ranking mundial. En carrera: más atrás. Nadie entra por ranking.",
+   "fuente": [
+    "Ranking mundial 2026 de IBSA",
+    "https://ibsasport.org/football/world-rankings"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Jugadores",
+     "No ven o casi no ven, y todos usan antifaz para competir en igualdad. La pelota suena."
+    ],
+    [
+     "Arquero",
+     "Puede ver. Junto con un guía y el entrenador, orienta al equipo con la voz."
+    ]
+   ]
+  },
+  {
+   "id": "arqueria",
+   "nombre": "Tiro con arco",
+   "regla": "La plaza es del país, con hasta dos arqueros por prueba. Se reparte en el Mundial de Gold Coast 2027, en los Parapanamericanos de Lima 2027 y en un último clasificatorio en Dubái, en marzo de 2028. Además hay que hacer un puntaje mínimo.",
+   "criterio": "En zona: ya hizo un resultado que en 2027 daría la plaza. Cerca: entre los tres primeros en un torneo de América de 2026. En carrera: el resto. Todavía no se repartió ninguna plaza.",
+   "fuente": [
+    "Primer día de tiro con arco en Valledupar, Paradeportes",
+    "https://paradeportes.com/dia-12-valledupar-2026-paratiro-con-arco-tuvo-buenos-resultados-en-el-primer-dia-de-competencia/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "W1",
+     "Tiene limitaciones en las piernas, el tronco y los brazos. Compite en silla de ruedas."
+    ],
+    [
+     "Abierta",
+     "Compite sentado o de pie, con más fuerza en los brazos. Se divide según el arco: compuesto (con poleas) o recurvo (el clásico olímpico)."
+    ]
+   ]
+  },
+  {
+   "id": "badminton",
+   "nombre": "Bádminton",
+   "regla": "La plaza sale del ranking a Los Ángeles: cuentan los puntos desde el 5 de abril de 2027 hasta el 4 de abril de 2028. Entran primero las mejores duplas y después los mejores de cada individual, uno por país. También hay invitaciones.",
+   "criterio": "Por ahora están todos en carrera, porque el ranking que cuenta recién arranca en abril de 2027.",
+   "fuente": [
+    "Selección argentina de bádminton, Paradeportes",
+    "https://paradeportes.com/parabadminton-argentina-contara-con-ocho-atletas-en-el-torneo-internacional-de-peru/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "WH1 y WH2",
+     "Juegan en silla de ruedas. En la 1 la limitación es mayor."
+    ],
+    [
+     "SL3 y SL4",
+     "Juegan de pie, con una limitación en las piernas."
+    ],
+    [
+     "SU5",
+     "Juegan de pie, con una limitación en un brazo."
+    ],
+    [
+     "SH6",
+     "Personas de talla baja."
+    ]
+   ]
+  },
+  {
+   "id": "basquet",
+   "nombre": "Básquet en silla de ruedas",
+   "juego": 1,
+   "regla": "Juegan ocho equipos por rama y la plaza es del país. Cuatro lugares se reparten por zona y los otros cuatro en un clasificatorio mundial en 2028. En mujeres, América tiene dos lugares directos, que se definen en los Parapanamericanos 2027. En hombres no tiene ninguno: el campeón de los Parapanamericanos va al clasificatorio mundial.",
+   "criterio": "En zona: fue uno de los dos primeros de América en el Mundial 2026. Cerca: jugó el Mundial 2026. En carrera: no llegó al Mundial.",
+   "fuente": [
+    "Camino a Los Ángeles de los hombres, IWBF",
+    "https://www.iwbf.org/news/ottawa-2026-final-standings-set-the-mens-road-to-la28"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Los puntos",
+     "Cada jugador vale entre 1 y 4,5 puntos. Cuanto menos vale, mayor es su limitación."
+    ],
+    [
+     "El equipo",
+     "Los cinco que están en cancha no pueden sumar más de 14 puntos. Por eso siempre hay jugadores con distintas limitaciones."
+    ]
+   ]
+  },
+  {
+   "id": "canotaje",
+   "nombre": "Canotaje",
+   "regla": "Entran los diez mejores de cada prueba en el ranking de clasificación, que suma resultados del 1 de mayo de 2026 al 31 de mayo de 2028. La plaza es del país, con un bote por prueba.",
+   "criterio": "En zona: el ranking oficial hoy le da una plaza provisoria. Cerca: está entre los 15 primeros, sin plaza provisoria. En carrera: más atrás.",
+   "fuente": [
+    "Ranking de clasificación de la Federación Internacional",
+    "https://rankings.canoeicf.com/paracanoe/mvl3"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "KL y VL",
+     "KL es kayak, con remo de dos palas. VL es va’a, una canoa con flotador al costado y remo de una pala."
+    ],
+    [
+     "1, 2 y 3",
+     "En la 1 reman casi solo con los brazos. En la 2, con brazos y tronco. En la 3 también se ayudan con las piernas."
+    ]
+   ]
+  },
+  {
+   "id": "ciclismo",
+   "nombre": "Ciclismo",
+   "regla": "La plaza es del país. El ranking de naciones que cierra el 31 de diciembre de 2026 reparte 10 lugares de hombres y 6 de mujeres en América, uno por país. El resto sale del ranking que cierra el 18 de junio de 2028.",
+   "criterio": "En zona: el ranking oficial publicado le da una plaza a la Argentina. Cerca: terminó entre los diez primeros de su prueba en un Mundial de 2026. En carrera: el resto. No encontramos publicado el ranking de naciones.",
+   "fuente": [
+    "Mundial de pista 2026, Paradeportes",
+    "https://paradeportes.com/paraciclismo-federico-ambrossi-top-5-en-el-mundial-de-pista/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "C",
+     "Bicicleta común, a veces adaptada. Va de la 1 a la 5, y el número más bajo es el de mayor limitación."
+    ],
+    [
+     "H",
+     "Bicicleta que se mueve con las manos."
+    ],
+    [
+     "T",
+     "Triciclo, para quienes tienen problemas de equilibrio."
+    ],
+    [
+     "B",
+     "Tándem: una persona con discapacidad visual va atrás y un piloto que ve va adelante."
+    ]
+   ]
+  },
+  {
+   "id": "ecuestre",
+   "nombre": "Ecuestre",
+   "regla": "Los equipos entran por el Mundial de Aquisgrán 2026 y por el ranking de 2027, que tiene un lugar para el mejor de América. Los tres mejores jinetes de América de países sin equipo entran por el ranking individual al 31 de diciembre de 2027. Hay que haber sacado al menos 64 % en dos torneos internacionales.",
+   "criterio": "En zona: entre los tres mejores de América en el ranking individual. En carrera: compite a nivel internacional y no le encontramos puesto en el ranking.",
+   "fuente": [
+    "FEI World Challenge de Montevideo, Paradeportes",
+    "https://paradeportes.com/para-ecuestre-argentina-obtuvo-siete-medallas-en-uruguay/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Grados I a V",
+     "En el Grado I están quienes tienen mayor limitación y hacen su rutina solo al paso. En el V está la limitación más leve, y se agregan trote y galope."
+    ],
+    [
+     "Mixto",
+     "Hombres y mujeres compiten juntos."
+    ]
+   ]
+  },
+  {
+   "id": "escalada",
+   "nombre": "Escalada",
+   "regla": "Debuta en los Juegos. La plaza es del deportista: la ganan los tres mejores de cada prueba en el Mundial de Brno, en agosto de 2027, y los seis mejores de un clasificatorio en 2028.",
+   "criterio": "En zona: entre los tres primeros de su prueba en una Copa del Mundo 2026. Cerca: entre los nueve primeros. En carrera: más atrás.",
+   "fuente": [
+    "Resultados de World Climbing",
+    "https://www.worldclimbing.com/athlete/18066/augusto-millan-collado"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "resto": "Guillermo Gouiric fue bronce en la Copa del Mundo de Laval 2026, pero su clase (AU3) no está en Los Ángeles.",
+   "clases": [
+    [
+     "B1 y B2",
+     "Discapacidad visual. En la 1 no ven y los guían con la voz desde abajo."
+    ],
+    [
+     "AL2",
+     "Una limitación o amputación en una pierna."
+    ],
+    [
+     "AU2",
+     "Una limitación o amputación en un brazo."
+    ],
+    [
+     "RP1",
+     "Limitaciones de fuerza, movilidad o coordinación."
+    ]
+   ]
+  },
+  {
+   "id": "esgrima",
+   "nombre": "Esgrima en silla de ruedas",
+   "regla": "La plaza es del deportista y sale del ranking que suma del 1 de octubre de 2026 al 31 de mayo de 2028. Primero entran los mejores equipos, con un lugar para el mejor de la zona que junta a América y África, y después los mejores de cada arma de países sin equipo.",
+   "criterio": "En zona: el ranking que cuenta hoy le da un lugar. Cerca: ganó el Panamericano 2026 en su prueba. En carrera: el resto. No encontramos publicado el ranking nuevo.",
+   "fuente": [
+    "Panamericano de San Pablo, Paradeportes",
+    "https://paradeportes.com/esgrima-paralimpica-carlos-freitas-campeon-de-america-en-sable/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Categoría A",
+     "Tiene buen equilibrio y mueve bien el tronco."
+    ],
+    [
+     "Categoría B",
+     "Tiene menos equilibrio o movilidad del tronco."
+    ],
+    [
+     "La silla",
+     "Va fija al piso. Los dos tiran sentados, sin poder retroceder."
+    ]
+   ]
+  },
+  {
+   "id": "goalball",
+   "nombre": "Goalball",
+   "juego": 1,
+   "regla": "Juegan ocho equipos por rama y la plaza es del país. Para Argentina quedan dos caminos: ser el mejor de los no clasificados en los Parapanamericanos 2027 o ganar el lugar que reparten los Juegos Mundiales de IBSA 2027.",
+   "criterio": "En zona: es el mejor de América en el ranking sin contar a Estados Unidos, que entra por ser sede. Cerca: es el segundo. En carrera: más atrás.",
+   "fuente": [
+    "Ranking mundial de IBSA",
+    "https://ibsasport.org/goalball/world-rankings"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Cómo es",
+     "Tres contra tres. Hay que meter la pelota en el arco rival haciéndola rodar, y los tres defienden tirándose al piso."
+    ],
+    [
+     "Jugadores",
+     "Tienen discapacidad visual y todos usan antifaz para competir en igualdad. La pelota lleva cascabeles y el público hace silencio."
+    ]
+   ]
+  },
+  {
+   "id": "judo",
+   "nombre": "Judo",
+   "regla": "La plaza es del deportista. Entran los mejores de cada categoría en el ranking mundial del 16 de junio de 2028, con uno por país. Según la categoría son entre 6 y 9 lugares, y además hay invitaciones.",
+   "criterio": "En zona: hoy entraría por ranking, contando uno por país. Cerca: a tres lugares o menos de entrar. En carrera: más atrás.",
+   "fuente": [
+    "Ranking de IBSA, 18 de diciembre de 2026",
+    "https://ibsasport.org/judo/world-rankings"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "J1",
+     "No ven o casi no ven."
+    ],
+    [
+     "J2",
+     "Tienen baja visión."
+    ],
+    [
+     "El combate",
+     "Empieza con los dos ya agarrados del judogi. En lo demás es casi igual al judo olímpico."
+    ]
+   ]
+  },
+  {
+   "id": "pesas",
+   "nombre": "Pesas",
+   "regla": "La plaza es del deportista. Entran los ocho mejores de cada categoría en el ranking del 6 de junio de 2028. Además hay que competir en los torneos obligatorios, entre ellos el Mundial 2027. También hay invitaciones.",
+   "criterio": "En zona: entre los ocho primeros del ranking de su categoría. En carrera: compite en una categoría que está en los Juegos y no le encontramos ese puesto.",
+   "fuente": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Una sola clase",
+     "Compiten personas con una limitación en las piernas o la cadera, o de talla baja. Se dividen solo por peso."
+    ],
+    [
+     "Cómo es",
+     "Acostados en un banco, bajan la barra hasta el pecho y la suben con los brazos."
+    ]
+   ]
+  },
+  {
+   "id": "remo",
+   "nombre": "Remo",
+   "regla": "Todavía no se publicó cómo se clasifica. Lo confirmado es que hay cinco pruebas y 104 lugares.",
+   "criterio": "En carrera: compite en un bote que está en los Juegos. Vamos a sumar las otras situaciones cuando salgan las reglas.",
+   "fuente": [
+    "Medallas en México, Paradeportes",
+    "https://paradeportes.com/remo-paralimpico-lucas-poggi-dos-medallas-doradas-en-mexico/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "PR1",
+     "Rema con los brazos y los hombros."
+    ],
+    [
+     "PR2",
+     "Rema con los brazos y el tronco."
+    ],
+    [
+     "PR3",
+     "Usa también las piernas. Incluye a personas con discapacidad visual."
+    ]
+   ]
+  },
+  {
+   "id": "rugby",
+   "nombre": "Rugby en silla de ruedas",
+   "juego": 1,
+   "regla": "Todavía no se publicó cómo se clasifica. Lo confirmado es que juegan ocho equipos, con hombres y mujeres juntos.",
+   "criterio": "En carrera: compite a nivel internacional. Vamos a sumar las otras situaciones cuando salgan las reglas.",
+   "fuente": [
+    "Repechaje de Medellín, Deporte Adaptado",
+    "https://deporteadaptado.com.ar/quinto-lugar-para-los-ocelotes-en-el-repechaje-mundial/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Los puntos",
+     "Cada jugador vale entre 0,5 y 3,5 puntos. Cuanto menos vale, mayor es su limitación."
+    ],
+    [
+     "El equipo",
+     "Son cuatro en cancha y no pueden sumar más de 8 puntos. Está permitido chocar las sillas."
+    ]
+   ]
+  },
+  {
+   "id": "taekwondo",
+   "nombre": "Taekwondo",
+   "regla": "La plaza es del país. Entran los seis mejores de cada categoría en el ranking paralímpico de enero de 2028, uno por país, y el mejor de cada categoría en el clasificatorio de América 2028. También hay invitaciones.",
+   "criterio": "En zona: entre los seis primeros del ranking paralímpico. Cerca: subió al podio en el Panamericano 2026. En carrera: el resto. No pudimos confirmar los puestos del ranking.",
+   "fuente": [
+    "Panamericano de taekwondo 2026, Argentina.gob.ar",
+    "https://www.argentina.gob.ar/noticias/argentina-obtuvo-20-medallas-en-el-campeonato-panamericano-de-taekwondo-en-brasil"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "K44",
+     "Es la única clase de los Juegos. Compiten sobre todo personas con una limitación o amputación en un brazo."
+    ],
+    [
+     "Cómo es",
+     "Se puntúa solo con patadas al tronco. No se puede pegar en la cabeza."
+    ]
+   ]
+  },
+  {
+   "id": "tenis",
+   "nombre": "Tenis en silla de ruedas",
+   "regla": "La plaza es del deportista. Entran los campeones de singles de los Parapanamericanos 2027 y los mejores del ranking del 12 de junio de 2028: 32 hombres, 20 mujeres y 12 en quad. También hay invitaciones.",
+   "criterio": "En zona: su puesto alcanza para entrar por ranking. En carrera: no le encontramos un puesto que alcance. Los puntos que cuentan empiezan a sumar el 14 de junio de 2027.",
+   "fuente": [
+    "Masters de Barcelona, Paradeportes",
+    "https://paradeportes.com/historico-gustavo-fernandez-campeon-del-master-de-tenis-en-silla-de-ruedas-por-primera-vez/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Abierta",
+     "Tienen una limitación en las piernas."
+    ],
+    [
+     "Quad",
+     "Tienen limitaciones también en los brazos. Pueden llevar la raqueta atada a la mano."
+    ],
+    [
+     "Dos piques",
+     "Se juega igual que el tenis de siempre, pero la pelota puede picar dos veces."
+    ]
+   ]
+  },
+  {
+   "id": "tiro-deportivo",
+   "nombre": "Tiro deportivo",
+   "regla": "La plaza es del país. Se gana en los Mundiales de 2026 y 2027, en tres Copas del Mundo y en los Parapanamericanos. Además hay que hacer el puntaje mínimo en dos torneos entre 2026 y el 2 de julio de 2028.",
+   "criterio": "En zona: ya hizo un resultado que en 2027 daría la plaza. En carrera: compite en una prueba que está en los Juegos.",
+   "fuente": [
+    "Grand Prix de Arequipa, Paradeportes",
+    "https://paradeportes.com/paratiro-deportivo-maria-laura-rodriguez-belvedere-medalla-dorada-en-peru/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "SH1",
+     "Sostiene el arma sin ayuda. Compite en pistola o en rifle."
+    ],
+    [
+     "SH2",
+     "Necesita un soporte para sostener el rifle."
+    ],
+    [
+     "R y P",
+     "R es rifle y P es pistola. El número indica la prueba."
+    ]
+   ]
+  },
+  {
+   "id": "triatlon",
+   "nombre": "Triatlón",
+   "regla": "La plaza es del deportista. Entran los nueve mejores de cada prueba en el ranking paralímpico, que suma del 15 de junio de 2027 al 14 de junio de 2028, con hasta dos por país. También hay invitaciones.",
+   "criterio": "En zona: entre los nueve primeros del ranking mundial, contando dos por país. Cerca: entre los 15 primeros. En carrera: más atrás. El ranking que cuenta empieza en junio de 2027.",
+   "fuente": [
+    "Ranking mundial de World Triathlon",
+    "https://triathlon.org/paratriathlon-rankings/ptwc/men"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "PTWC",
+     "Usa una bicicleta que se mueve con las manos y corre en silla de carrera."
+    ],
+    [
+     "PTS2 a PTS5",
+     "Compiten de pie. Cuanto más bajo el número, mayor es la limitación."
+    ],
+    [
+     "PTVI",
+     "Discapacidad visual. Compiten con guía y usan tándem."
+    ]
+   ]
+  },
+  {
+   "id": "voley",
+   "nombre": "Vóley sentado",
+   "juego": 1,
+   "regla": "Juegan ocho equipos por rama y la plaza es del país. Para Argentina quedan dos caminos: ser el mejor de los no clasificados en el Panamericano 2027 o ganar el clasificatorio final de 2028, al que solo van los ocho mejores del ranking que no estén clasificados.",
+   "criterio": "En zona: es el mejor de América en el ranking sin contar a los clasificados. Cerca: entre los ocho primeros del ranking mundial. En carrera: más atrás.",
+   "fuente": [
+    "Ranking mundial de World ParaVolley",
+    "https://worldparavolley.org/sitting-volleyball-rankings/"
+   ],
+   "reglas": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "clases": [
+    [
+     "Cómo es",
+     "Seis contra seis, sentados en el piso y con la red más baja. Al tocar la pelota no pueden despegar la cola del suelo."
+    ],
+    [
+     "VS1 y VS2",
+     "La VS1 es la de mayor limitación. Cada equipo puede tener un solo VS2 en cancha."
+    ]
+   ]
+  }
+ ],
+ "caminos": {
+  "atletismo": [
+   "Ganar su prueba en el Mundial de Taskent, del 19 al 27 de junio de 2027.",
+   "Terminar entre los cinco primeros del ranking el 18 de junio de 2028.",
+   "Los lugares que se reparten después por resultados, y las invitaciones."
+  ],
+  "natacion": [
+   "Ganar su prueba en el Mundial de México, del 25 de julio al 1 de agosto de 2027.",
+   "Entrar por marca en el ranking mundial del 31 de enero de 2028.",
+   "Una invitación."
+  ],
+  "tenis-de-mesa": [
+   "Ganar su clase en el torneo de América, del 12 al 15 de septiembre de 2027 en San Pablo.",
+   "Entrar por ranking mundial el 5 de abril de 2028.",
+   "Ganar el último torneo clasificatorio, en mayo de 2028.",
+   "Una invitación."
+  ],
+  "dobles": [
+   "Entrar por el ranking mundial de duplas del 5 de abril de 2028."
+  ],
+  "boccia": [
+   "Terminar 2027 entre los tres primeros del ranking que no estén ya por equipo o pareja.",
+   "Entrar con el equipo o la pareja del país.",
+   "El clasificatorio individual de Astaná, del 20 al 26 de junio de 2028."
+  ],
+  "parejas": [
+   "Ser el mejor de América en los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027.",
+   "Terminar 2027 entre los cuatro mejores del ranking que no estén clasificados.",
+   "Terminar entre los tres primeros del clasificatorio de Zagreb, del 23 al 29 de febrero de 2028."
+  ],
+  "futbol-para-ciegos": [
+   "Ganar los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027.",
+   "Ser el mejor de los no clasificados en los Juegos Mundiales de IBSA 2027, en Taskent.",
+   "Ser uno de los dos mejores no clasificados en el Mundial de San Pablo, en octubre de 2027."
+  ],
+  "arqueria": [
+   "Los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027.",
+   "El Mundial de Gold Coast, del 30 de agosto al 7 de septiembre de 2027.",
+   "El clasificatorio final de Dubái, del 20 al 26 de marzo de 2028.",
+   "Una invitación."
+  ],
+  "badminton": [
+   "Entrar por el ranking que cierra el 4 de abril de 2028.",
+   "Una invitación. Si nadie de América entró, se reservan una de hombres y una de mujeres."
+  ],
+  "basquet": [
+   "Ganar los Parapanamericanos de Lima 2027 y después entrar entre los cuatro mejores del clasificatorio mundial de 2028."
+  ],
+  "basquet-m": [
+   "Quedarse con uno de los dos lugares de América en los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027."
+  ],
+  "canotaje": [
+   "Seguir entre los diez que entran en el ranking del 31 de mayo de 2028."
+  ],
+  "ciclismo": [
+   "Que la Argentina entre por el ranking de naciones al cierre de 2026.",
+   "Los lugares que reparte el ranking del 18 de junio de 2028.",
+   "Una invitación."
+  ],
+  "ecuestre": [
+   "Estar entre los tres mejores de América sin equipo clasificado en el ranking del 31 de diciembre de 2027.",
+   "Una invitación."
+  ],
+  "escalada": [
+   "Terminar entre los tres primeros del Mundial de Brno, del 13 al 22 de agosto de 2027.",
+   "Terminar entre los seis primeros del clasificatorio mundial de 2028."
+  ],
+  "esgrima": [
+   "Entrar por el ranking individual del 31 de mayo de 2028.",
+   "Entrar con el equipo.",
+   "Una invitación."
+  ],
+  "esgrima-eq": [
+   "Ser el mejor equipo de América y África en el ranking del 31 de mayo de 2028."
+  ],
+  "goalball": [
+   "Ser el mejor de los no clasificados en los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027.",
+   "Ganar el lugar de los Juegos Mundiales de IBSA, del 26 de mayo al 6 de junio de 2027 en Taskent."
+  ],
+  "judo": [
+   "Entrar por el ranking mundial del 16 de junio de 2028.",
+   "Una invitación."
+  ],
+  "pesas": [
+   "Entrar entre los ocho primeros del ranking del 6 de junio de 2028.",
+   "Una invitación."
+  ],
+  "taekwondo": [
+   "Entrar entre los seis primeros del ranking paralímpico de enero de 2028.",
+   "Ser el mejor de su categoría en el clasificatorio de América de 2028.",
+   "Una invitación."
+  ],
+  "tenis": [
+   "Ganar los singles de los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027.",
+   "Entrar por el ranking del 12 de junio de 2028.",
+   "Una invitación."
+  ],
+  "quad": [
+   "Entrar entre los 12 del ranking del 12 de junio de 2028.",
+   "Una invitación."
+  ],
+  "tiro-deportivo": [
+   "Los Parapanamericanos de Lima, del 20 al 29 de agosto de 2027.",
+   "Las Copas del Mundo de Sídney y Al Ain, en 2027, y la de Hillsdale, en 2028.",
+   "El Mundial de Osijek, del 21 al 30 de septiembre de 2027.",
+   "Una invitación."
+  ],
+  "triatlon": [
+   "Entrar entre los nueve primeros del ranking del 14 de junio de 2028.",
+   "Una invitación."
+  ],
+  "voley": [
+   "Ser el mejor de los no clasificados en el Panamericano de 2027, que todavía no tiene fecha.",
+   "Llegar a los ocho primeros del ranking y ganar el clasificatorio final de 2028."
+  ]
+ },
+ "filas": [
+  {
+   "d": "atletismo",
+   "q": "Brian Impellizzeri",
+   "cl": "T37",
+   "p": "Salto en largo",
+   "e": 1,
+   "pu": "1.º",
+   "c": "Campeón del mundo en 2025 con 6,63 m",
+   "n": "También ganó los Juegos de París 2024. Este año fue dorada en el Grand Prix de Cali. La marca mínima es 5,20 m y hay que hacerla desde octubre de 2026."
+  },
+  {
+   "d": "atletismo",
+   "q": "Hernán Urra",
+   "cl": "F35",
+   "p": "Lanzamiento de bala",
+   "e": 1,
+   "pu": "2.º",
+   "c": "Subcampeón del mundo en 2025 con 16,77 m",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Men's_shot_put"
+   ],
+   "n": "Ese tiro es récord de América. La marca mínima es 9,50 m."
+  },
+  {
+   "d": "atletismo",
+   "q": "Alexis Chávez",
+   "cl": "T36",
+   "p": "100 metros",
+   "e": 1,
+   "pu": "4.º",
+   "c": "Cuarto en el Mundial 2025 con 12,05",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Men's_100_metres"
+   ],
+   "n": "Fue medalla dorada en el Grand Prix de Cali 2026. La marca mínima es 13,00. En el Mundial también corrió los 400 metros, pero esa prueba no está en Los Ángeles para su clase."
+  },
+  {
+   "d": "atletismo",
+   "q": "Maximiliano Villa",
+   "cl": "T35",
+   "p": "100 metros",
+   "e": 1,
+   "pu": "5.º",
+   "c": "Quinto en el Mundial 2025 con 12,22",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Men's_100_metres"
+   ],
+   "n": "En la serie corrió en 12,05, su mejor marca. Ganó los 100 y los 200 metros en el Grand Prix de Cali 2026. La mínima es 15,00."
+  },
+  {
+   "d": "atletismo",
+   "q": "Araceli Rotela",
+   "cl": "T36",
+   "p": "200 metros",
+   "e": 1,
+   "pu": "5.º",
+   "c": "Quinta en el Mundial 2025 con 31,45",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Women's_200_metres"
+   ],
+   "n": "Ganó los 100 y los 200 metros en los Parasuramericanos de Valledupar 2026. La marca mínima es 37,00."
+  },
+  {
+   "d": "atletismo",
+   "q": "Araceli Rotela",
+   "cl": "T36",
+   "p": "100 metros",
+   "e": 3,
+   "pu": "9.º",
+   "c": "Novena en el Mundial 2025 con 15,85",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Women's_100_metres"
+   ],
+   "n": "La marca mínima es 16,50."
+  },
+  {
+   "d": "atletismo",
+   "q": "Lucía Montenegro",
+   "cl": "T54",
+   "p": "100 metros",
+   "e": 2,
+   "pu": "6.º",
+   "c": "Sexta en el Mundial 2025 con 16,86",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Women's_100_metres"
+   ],
+   "n": "La marca mínima es 18,25."
+  },
+  {
+   "d": "atletismo",
+   "q": "Fernando Vázquez",
+   "cl": "T12",
+   "p": "400 metros",
+   "e": 3,
+   "pu": "–",
+   "c": "Campeón del mundo de salto en largo, una prueba que no está en 2028",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "n": "Ganó el Mundial 2025 con 7,01 m, pero el programa de Los Ángeles no tiene salto en largo para hombres de su clase. Sí tiene los 400 metros, donde fue medalla plateada en Valledupar 2026. La marca mínima es 54,00."
+  },
+  {
+   "d": "atletismo",
+   "q": "Gabriel Sosa",
+   "cl": "T54",
+   "p": "400 metros",
+   "e": 3,
+   "pu": "12.º",
+   "c": "Duodécimo en el Mundial 2025 con 47,42",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships_%E2%80%93_Men's_400_metres"
+   ],
+   "n": "Ganó los 400 y los 1500 metros en Valledupar 2026. La marca mínima es 49,00."
+  },
+  {
+   "d": "natacion",
+   "q": "Iñaki Basiloff",
+   "cl": "SM7",
+   "p": "200 metros combinados",
+   "e": 1,
+   "pu": "1.º",
+   "c": "Campeón del mundo en 2025 con 2:30,65",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Swimming_Championships_%E2%80%93_Men's_200_metre_individual_medley"
+   ],
+   "n": "La marca que se pide es 2:55,67. La de 2025 es anterior al período de clasificación, así que tiene que repetirla. Fue medalla plateada en Valledupar 2026."
+  },
+  {
+   "d": "natacion",
+   "q": "Iñaki Basiloff",
+   "cl": "S7",
+   "p": "400 metros libre",
+   "e": 1,
+   "pu": "2.º",
+   "c": "Subcampeón del mundo en 2025 con 4:43,76",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Swimming_Championships_%E2%80%93_Men's_400_metre_freestyle"
+   ],
+   "n": "La marca que se pide es 5:08,50. Tiene que hacerla dentro del período de clasificación."
+  },
+  {
+   "d": "natacion",
+   "q": "Nadia Báez",
+   "cl": "SB11",
+   "p": "100 metros pecho",
+   "e": 1,
+   "pu": "4.º",
+   "c": "Cuarta en el Mundial 2025 con 1:27,51",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Swimming_Championships_%E2%80%93_Women's_100_metre_breaststroke"
+   ],
+   "n": "La marca que se pide es 1:36,38. En la Serie Mundial de Lima, en noviembre de 2026, fue medalla de bronce en esta prueba."
+  },
+  {
+   "d": "natacion",
+   "q": "Elizabeth Noriega",
+   "cl": "S5",
+   "p": "200 metros libre",
+   "e": 1,
+   "pu": "5.º",
+   "c": "Quinta en el Mundial 2025 con 3:16,31",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Swimming_Championships_%E2%80%93_Women's_200_metre_freestyle"
+   ],
+   "n": "La marca que se pide es 3:19,23. Ganó esta prueba en Valledupar 2026."
+  },
+  {
+   "d": "natacion",
+   "q": "Elizabeth Noriega",
+   "cl": "S5",
+   "p": "100 metros libre",
+   "e": 1,
+   "pu": "6.º",
+   "c": "Sexta en el Mundial 2025, con 1:32,08 en la serie",
+   "f": [
+    "Resultados del Mundial 2025, Wikipedia",
+    "https://en.wikipedia.org/wiki/2025_World_Para_Swimming_Championships_%E2%80%93_Women's_100_metre_freestyle"
+   ],
+   "n": "La marca que se pide es 1:32,55."
+  },
+  {
+   "d": "natacion",
+   "q": "Analuz Pellitero",
+   "cl": "S11",
+   "p": "100 metros espalda",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla de bronce en la Serie Mundial de Lima 2026",
+   "n": "En la misma semana hizo récord de América en 50 metros, pero esa distancia no está en Los Ángeles para su clase. La marca que se pide es 1:24,34."
+  },
+  {
+   "d": "natacion",
+   "q": "Nicolás Ricci",
+   "cl": "SM4",
+   "p": "150 metros combinados",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla plateada en la Serie Mundial de Lima 2026",
+   "n": "También ganó esta prueba en Valledupar 2026. La marca que se pide es 3:04,69."
+  },
+  {
+   "d": "natacion",
+   "q": "Matías De Andrade",
+   "cl": "S6",
+   "p": "100 metros espalda",
+   "e": 3,
+   "pu": "–",
+   "c": "Cuarto en la Serie Mundial de Lima 2026",
+   "n": "Ganó esta prueba en Valledupar 2026. La marca que se pide es 1:19,87."
+  },
+  {
+   "d": "natacion",
+   "q": "Joaquín Leiva",
+   "cl": "S9",
+   "p": "100 metros mariposa",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla dorada en la Serie Mundial de Guadalajara 2026",
+   "f": [
+    "Serie Mundial de Guadalajara, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/news/world-series-2026-salinas-rojas-gutierrez-bermudez-lead-mexico-s-medal-rush"
+   ],
+   "n": "Fue el argentino con más medallas en Valledupar 2026, con seis. Lo de Guadalajara fue en agosto, antes de que empezaran a contar las marcas. Se pide 1:03,03."
+  },
+  {
+   "d": "natacion",
+   "q": "Nicolás Nieto",
+   "cl": "S10",
+   "p": "100 metros libre",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla dorada en los Parasuramericanos de Valledupar 2026",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "n": "En Valledupar ganó cuatro pruebas. La marca que se pide es 55,35."
+  },
+  {
+   "d": "natacion",
+   "q": "Fernando Carlomagno",
+   "cl": "S8",
+   "p": "100 metros espalda",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla dorada en los Parasuramericanos de Valledupar 2026",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "n": "La marca que se pide es 1:11,31."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Kaniuka y Khazandjian",
+   "cl": "MD14",
+   "p": "Dobles de hombres",
+   "e": 1,
+   "pu": "2.º",
+   "c": "Segundos del ranking. Entran las dos mejores duplas",
+   "k": "dobles",
+   "n": "Aleksy Kaniuka y Luciano Khazandjian ganaron el Challenger de Lignano 2026, en Italia."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Giselle Muñoz",
+   "cl": "Clase 7",
+   "p": "Individual",
+   "e": 1,
+   "pu": "6.º",
+   "c": "Sexta del ranking. Entran seis",
+   "n": "Llegó a los cuartos de final del Mundial de Tailandia, en noviembre de 2026, y ganó en Valledupar."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Copola y Romero",
+   "cl": "MD8",
+   "p": "Dobles de hombres",
+   "e": 2,
+   "pu": "3.º",
+   "c": "Terceros del ranking. Entran las dos mejores duplas",
+   "k": "dobles",
+   "n": "Gabriel Copola y Elías Romero ganaron el Challenger de San Pablo 2026 y fueron medalla plateada en Valledupar."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Constanza Garrone",
+   "cl": "Clase 2",
+   "p": "Individual",
+   "e": 2,
+   "pu": "5.º",
+   "c": "Quinta del ranking. Entran cuatro",
+   "n": "Llegó a los cuartos de final del Mundial de Tailandia, en noviembre de 2026."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Guillermo Bustamante",
+   "cl": "Clase 1",
+   "p": "Individual",
+   "e": 2,
+   "pu": "5.º",
+   "c": "Quinto del ranking. Entran dos"
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Gabriel Copola",
+   "cl": "Clase 3",
+   "p": "Individual",
+   "e": 2,
+   "pu": "10.º",
+   "c": "Décimo del ranking. Entran seis",
+   "n": "En el Mundial de Tailandia 2026 ganó un partido y quedó afuera en la ronda siguiente. Fue bronce en Valledupar."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Garrone y Kuell",
+   "cl": "WD10",
+   "p": "Dobles de mujeres",
+   "e": 3,
+   "pu": "14.º",
+   "c": "Decimocuartas del ranking. Entran las dos mejores duplas",
+   "k": "dobles",
+   "n": "Constanza Garrone y Nayla Kuell fueron medalla de bronce en Valledupar 2026."
+  },
+  {
+   "d": "tenis-de-mesa",
+   "q": "Eithan Skliarsky",
+   "cl": "Clase 9",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Segundo del ranking Sub 23 de su clase",
+   "n": "Jugó el Mundial de Tailandia 2026 y perdió en el debut. No encontramos su puesto en el ranking de mayores."
+  },
+  {
+   "d": "boccia",
+   "q": "Stefanía Ferrando",
+   "cl": "BC3",
+   "p": "Individual",
+   "e": 2,
+   "pu": "8.º",
+   "c": "Octava del ranking con 78 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/3/gender/2"
+   ],
+   "n": "Ganó la Copa del Mundo de San Pablo en noviembre de 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Ailén Flores",
+   "cl": "BC1",
+   "p": "Individual",
+   "e": 2,
+   "pu": "9.º",
+   "c": "Novena del ranking con 49,8 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/1/gender/2"
+   ],
+   "n": "Llegó a los cuartos de final del Mundial de Corea 2026 y fue bronce en la Copa del Mundo de San Pablo."
+  },
+  {
+   "d": "boccia",
+   "q": "Ferrando y Romero",
+   "cl": "BC3",
+   "p": "Pareja",
+   "e": 2,
+   "pu": "12.º",
+   "c": "Duodécima del ranking y segunda de América, detrás de Brasil",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/5"
+   ],
+   "k": "parejas",
+   "pl": "Del país.",
+   "n": "Stefanía Ferrando y Rodrigo Romero fueron bronce en París 2024. En octubre de 2026 ganaron el Challenger de Cerdeña."
+  },
+  {
+   "d": "boccia",
+   "q": "Luis Cristaldo",
+   "cl": "BC2",
+   "p": "Individual",
+   "e": 3,
+   "pu": "19.º",
+   "c": "Decimonoveno del ranking con 34,7 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/2/gender/1"
+   ],
+   "n": "Llegó a los octavos de final del Mundial de Corea 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Equipo argentino",
+   "cl": "BC1/BC2",
+   "p": "Equipos",
+   "e": 3,
+   "pu": "23.º",
+   "c": "23.º del ranking con 14,8 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/7"
+   ],
+   "k": "parejas",
+   "pl": "Del país.",
+   "n": "Mateo Kesting, Jonatan Aquino y Ailén Flores ganaron en Valledupar 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Jonatan Aquino",
+   "cl": "BC2",
+   "p": "Individual",
+   "e": 3,
+   "pu": "26.º",
+   "c": "26.º del ranking con 27,8 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/2/gender/1"
+   ],
+   "n": "Fue semifinalista de la Copa del Mundo de San Pablo 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Rodrigo Romero",
+   "cl": "BC3",
+   "p": "Individual",
+   "e": 3,
+   "pu": "28.º",
+   "c": "28.º del ranking con 21,7 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/3/gender/1"
+   ]
+  },
+  {
+   "d": "boccia",
+   "q": "Argentina",
+   "cl": "BC4",
+   "p": "Pareja",
+   "e": 3,
+   "pu": "29.º",
+   "c": "29.º del ranking con 2 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/6"
+   ],
+   "k": "parejas",
+   "pl": "Del país."
+  },
+  {
+   "d": "boccia",
+   "q": "Mateo Kesting",
+   "cl": "BC1",
+   "p": "Individual",
+   "e": 3,
+   "pu": "39.º",
+   "c": "39.º del ranking con 12,5 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/1/gender/1"
+   ],
+   "n": "Fue medalla plateada en Valledupar 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Fermín Díaz",
+   "cl": "BC4",
+   "p": "Individual",
+   "e": 3,
+   "pu": "51.º",
+   "c": "51.º del ranking con 6 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/4/gender/1"
+   ],
+   "n": "Fue medalla de bronce en Valledupar 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Solange Moreno",
+   "cl": "BC4",
+   "p": "Individual",
+   "e": 3,
+   "pu": "51.º",
+   "c": "51.ª del ranking con 1,8 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/4/gender/2"
+   ]
+  },
+  {
+   "d": "boccia",
+   "q": "Khalil Profiti",
+   "cl": "BC3",
+   "p": "Individual",
+   "e": 3,
+   "pu": "57.º",
+   "c": "57.º del ranking con 6 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/3/gender/1"
+   ],
+   "n": "Fue medalla de bronce en Valledupar 2026."
+  },
+  {
+   "d": "boccia",
+   "q": "Magali Rivas",
+   "cl": "BC3",
+   "p": "Individual",
+   "e": 3,
+   "pu": "65.º",
+   "c": "65.ª del ranking con 2,2 puntos",
+   "f": [
+    "Ranking de World Boccia",
+    "https://worldboccia.io/rankings/classification/3/gender/2"
+   ]
+  },
+  {
+   "d": "futbol-para-ciegos",
+   "q": "Los Murciélagos",
+   "p": "Equipo masculino",
+   "e": 2,
+   "pu": "1.º",
+   "c": "Primeros del ranking mundial. Bronce en la Copa América 2026",
+   "pl": "Del país.",
+   "n": "En la Copa América de San Pablo quedaron afuera de la final por penales, ante Colombia. En Valledupar fueron medalla plateada: perdieron 1-0 la final con Brasil."
+  },
+  {
+   "d": "arqueria",
+   "q": "Natalia Cormio",
+   "cl": "Abierta",
+   "p": "Recurvo",
+   "e": 3,
+   "pu": "–",
+   "c": "Primera de la ronda clasificatoria en Valledupar 2026"
+  },
+  {
+   "d": "arqueria",
+   "q": "Albina Torres",
+   "cl": "W1",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Primera de la ronda clasificatoria en Valledupar 2026"
+  },
+  {
+   "d": "arqueria",
+   "q": "Eduardo Torresi",
+   "cl": "Abierta",
+   "p": "Compuesto",
+   "e": 3,
+   "pu": "–",
+   "c": "Segundo de la ronda clasificatoria en Valledupar 2026"
+  },
+  {
+   "d": "arqueria",
+   "q": "Federico Paolorossi",
+   "cl": "Abierta",
+   "p": "Compuesto",
+   "e": 3,
+   "pu": "–",
+   "c": "Tercero de la ronda clasificatoria en Valledupar 2026"
+  },
+  {
+   "d": "arqueria",
+   "q": "Emanuel Vázquez",
+   "cl": "Abierta",
+   "p": "Recurvo",
+   "e": 3,
+   "pu": "–",
+   "c": "Cuarto de la ronda clasificatoria en Valledupar 2026"
+  },
+  {
+   "d": "arqueria",
+   "q": "Elio Rodríguez",
+   "cl": "Abierta",
+   "p": "Recurvo",
+   "e": 3,
+   "pu": "–",
+   "c": "Quinto de la ronda clasificatoria en Valledupar 2026"
+  },
+  {
+   "d": "badminton",
+   "q": "Mattos y Delgado",
+   "cl": "SH6",
+   "p": "Dobles mixto",
+   "e": 3,
+   "pu": "–",
+   "c": "Ganaron un partido en el French Open 2026",
+   "n": "Son Jonatan Mattos y Micaela Delgado. Vencieron a una pareja de Polonia por 21-19 y 21-4.",
+   "f": [
+    "French Open 2026, Paradeportes",
+    "https://paradeportes.com/parabadminton-jonatan-mattos-y-martin-casini-alcanzaron-los-cuartos-de-final-del-french-open/"
+   ]
+  },
+  {
+   "d": "badminton",
+   "q": "Jonatan Mattos",
+   "cl": "SH6",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección que compitió en Francia y Perú en 2026",
+   "n": "En el French Open llegó a los cuartos de final del dobles de hombres con Martín Casini. Esa prueba no está en Los Ángeles para su clase."
+  },
+  {
+   "d": "badminton",
+   "q": "Martín Casini",
+   "cl": "SH6",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección que compitió en Francia y Perú en 2026",
+   "n": "En el French Open llegó a los cuartos de final del dobles de hombres con Jonatan Mattos."
+  },
+  {
+   "d": "badminton",
+   "q": "Micaela Delgado",
+   "cl": "SH6",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección que compitió en Francia y Perú en 2026"
+  },
+  {
+   "d": "badminton",
+   "q": "Natalia Caro",
+   "cl": "WH1",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección argentina 2026"
+  },
+  {
+   "d": "badminton",
+   "q": "Diego Moliner",
+   "cl": "WH1",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección argentina 2026"
+  },
+  {
+   "d": "badminton",
+   "q": "Ruth Vicente",
+   "cl": "WH2",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección argentina 2026"
+  },
+  {
+   "d": "badminton",
+   "q": "Sebastián Robledo",
+   "cl": "WH2",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Integra la selección argentina 2026"
+  },
+  {
+   "d": "badminton",
+   "q": "Jonathan Torres",
+   "cl": "SL4",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Compitió en el French Open 2026",
+   "f": [
+    "French Open 2026, Paradeportes",
+    "https://paradeportes.com/parabadminton-jonatan-mattos-y-martin-casini-alcanzaron-los-cuartos-de-final-del-french-open/"
+   ]
+  },
+  {
+   "d": "badminton",
+   "q": "Analía Quevedo",
+   "p": "Individual",
+   "e": 3,
+   "pu": "–",
+   "c": "Ganó un partido de dobles en el French Open 2026",
+   "f": [
+    "French Open 2026, Paradeportes",
+    "https://paradeportes.com/parabadminton-jonatan-mattos-y-martin-casini-alcanzaron-los-cuartos-de-final-del-french-open/"
+   ],
+   "n": "También integró la selección que viajó a Perú en agosto de 2026."
+  },
+  {
+   "d": "basquet",
+   "q": "Argentina",
+   "p": "Equipo masculino",
+   "e": 2,
+   "pu": "11.º",
+   "c": "Undécimos en el Mundial de Ottawa 2026",
+   "pl": "Del país.",
+   "n": "Fueron subcampeones de la Copa América 2025 y medalla plateada en Valledupar 2026."
+  },
+  {
+   "d": "basquet",
+   "q": "Las Lobas",
+   "p": "Equipo femenino",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla plateada en Valledupar 2026",
+   "k": "basquet-m",
+   "f": [
+    "Camino a Los Ángeles de las mujeres, IWBF",
+    "https://www.iwbf.org/news/womens-final-rankings-in-ottawa-shape-the-road-to-la28"
+   ],
+   "pl": "Del país.",
+   "n": "Jugaron en Madrid el repechaje para el Mundial 2026 y no se clasificaron. Fueron cuartas en la Copa América 2025."
+  },
+  {
+   "d": "canotaje",
+   "q": "Emilio Ariel Atamañuk",
+   "cl": "VL3",
+   "p": "200 metros",
+   "e": 1,
+   "pu": "7.º",
+   "c": "Séptimo del ranking con 3.415 puntos. Tiene una plaza provisoria",
+   "pl": "Del país.",
+   "n": "El ranking es del 15 de diciembre de 2026 y se sigue moviendo hasta mayo de 2028, así que todavía no está clasificado."
+  },
+  {
+   "d": "canotaje",
+   "q": "Emilio Ariel Atamañuk",
+   "cl": "KL2",
+   "p": "200 metros",
+   "e": 2,
+   "pu": "9.º",
+   "c": "Noveno del ranking con 3.265 puntos, sin plaza provisoria",
+   "f": [
+    "Ranking de clasificación de la Federación Internacional",
+    "https://rankings.canoeicf.com/paracanoe/mkl2"
+   ],
+   "pl": "Del país.",
+   "n": "El ranking oficial le asigna la plaza provisoria por la otra prueba, VL3."
+  },
+  {
+   "d": "ciclismo",
+   "q": "Federico Ambrossi",
+   "cl": "C4",
+   "p": "Scratch, en pista",
+   "e": 2,
+   "pu": "5.º",
+   "c": "Quinto en el Mundial de pista 2026",
+   "pl": "Del país.",
+   "n": "En Los Ángeles esta prueba junta a las clases C4 y C5."
+  },
+  {
+   "d": "ciclismo",
+   "q": "Federico Ambrossi",
+   "cl": "C4",
+   "p": "Ruta",
+   "e": 2,
+   "pu": "8.º",
+   "c": "Octavo en el Mundial de ruta 2026",
+   "pl": "Del país.",
+   "f": [
+    "Mundial de ruta 2026, Unión Ciclista de la República Argentina",
+    "https://ucraargentina.com/ambrossi-top-10-en-el-mundial-de-paraciclismo/"
+   ],
+   "n": "Fue medalla plateada en Valledupar 2026. En Los Ángeles corren juntas las clases C4 y C5."
+  },
+  {
+   "d": "ciclismo",
+   "q": "Federico Ambrossi",
+   "cl": "C4",
+   "p": "Contrarreloj",
+   "e": 3,
+   "pu": "19.º",
+   "c": "Decimonoveno en el Mundial de ruta 2026",
+   "pl": "Del país.",
+   "f": [
+    "Mundial de ruta 2026, Unión Ciclista de la República Argentina",
+    "https://ucraargentina.com/ambrossi-top-10-en-el-mundial-de-paraciclismo/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Pablo Cingolani",
+   "cl": "C4",
+   "p": "Ruta",
+   "e": 3,
+   "pu": "23.º",
+   "c": "23.º en el Mundial de ruta 2026",
+   "pl": "Del país.",
+   "f": [
+    "Mundial de ruta 2026, Unión Ciclista de la República Argentina",
+    "https://ucraargentina.com/ambrossi-top-10-en-el-mundial-de-paraciclismo/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Andrés Biga",
+   "cl": "H3",
+   "p": "Contrarreloj",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla plateada en Valledupar 2026",
+   "pl": "Del país.",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Maximiliano Pérez",
+   "cl": "B",
+   "p": "Contrarreloj",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla plateada en Valledupar 2026",
+   "pl": "Del país.",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "n": "Compite en tándem. En Valledupar su piloto fue William Quintero."
+  },
+  {
+   "d": "ciclismo",
+   "q": "Magdalena Sergo",
+   "cl": "C3",
+   "p": "Contrarreloj",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla de bronce en Valledupar 2026",
+   "pl": "Del país.",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "n": "También fue bronce en ruta. En Los Ángeles las dos pruebas juntan a las clases C1, C2 y C3."
+  },
+  {
+   "d": "ecuestre",
+   "q": "Pilar Mugica",
+   "cl": "Grado I",
+   "p": "Adiestramiento",
+   "e": 3,
+   "pu": "–",
+   "c": "Primera en su prueba del FEI World Challenge 2025, en Montevideo"
+  },
+  {
+   "d": "ecuestre",
+   "q": "José Neitzke",
+   "cl": "Grado I",
+   "p": "Adiestramiento",
+   "e": 3,
+   "pu": "–",
+   "c": "Primero en su prueba del FEI World Challenge 2025, en Montevideo"
+  },
+  {
+   "d": "ecuestre",
+   "q": "Anush del Manzo",
+   "cl": "Grado III",
+   "p": "Adiestramiento",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla plateada en el FEI World Challenge 2025, en Montevideo"
+  },
+  {
+   "d": "escalada",
+   "q": "Augusto Millán Collado",
+   "cl": "AL2",
+   "p": "Dificultad",
+   "e": 3,
+   "pu": "19.º",
+   "c": "19.º en la fecha de Innsbruck 2026 del circuito mundial",
+   "n": "En 2025 ganó el Campeonato Brasileño en la clase AL2."
+  },
+  {
+   "d": "esgrima",
+   "q": "Carlos Freitas",
+   "cl": "Categoría A",
+   "p": "Sable",
+   "e": 2,
+   "pu": "–",
+   "c": "Campeón de América en 2026",
+   "n": "En la final de San Pablo le ganó 15-11 al canadiense Ryan Russell. En marzo de 2026 estaba décimo en el ranking mundial."
+  },
+  {
+   "d": "esgrima",
+   "q": "Equipo argentino",
+   "p": "Espada mixta por equipos",
+   "e": 2,
+   "pu": "–",
+   "c": "Campeones de América en 2026",
+   "k": "esgrima-eq",
+   "f": [
+    "Panamericano de San Pablo, World Para Fencing",
+    "https://parafencing.org/news/argentina-win-first-ever-team-gold-at-sao-paulo-2026/"
+   ],
+   "n": "Lo ganaron Carlos Freitas, Hugo Alderete, Karen Castillo y Dariana Ferreira."
+  },
+  {
+   "d": "esgrima",
+   "q": "Carlos Freitas",
+   "cl": "Categoría A",
+   "p": "Florete",
+   "e": 3,
+   "pu": "–",
+   "c": "Décimo del ranking mundial en marzo de 2026"
+  },
+  {
+   "d": "goalball",
+   "q": "Argentina",
+   "p": "Equipo masculino",
+   "e": 2,
+   "pu": "16.º",
+   "c": "Decimosextos del ranking mundial y terceros de América",
+   "pl": "Del país.",
+   "n": "Fueron medalla plateada en Valledupar 2026. Entre los que buscan el lugar de América tienen por delante a Brasil, que es el primero del ranking."
+  },
+  {
+   "d": "goalball",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 3,
+   "pu": "17.º",
+   "c": "Decimoséptimas del ranking mundial y cuartas de América",
+   "pl": "Del país.",
+   "n": "Tienen por delante a Brasil y a Canadá en la pelea por el lugar de América."
+  },
+  {
+   "d": "judo",
+   "q": "Paula Gómez",
+   "cl": "J1",
+   "p": "Hasta 60 kg",
+   "e": 1,
+   "pu": "5.º",
+   "c": "Quinta del ranking con 2.528 puntos. Entran ocho",
+   "n": "Fue medalla de bronce en el Mundial de Tiflis 2026 y también en el Panamericano."
+  },
+  {
+   "d": "judo",
+   "q": "Eduardo Gauto",
+   "cl": "J1",
+   "p": "Hasta 70 kg",
+   "e": 1,
+   "pu": "5.º",
+   "c": "Quinto del ranking con 2.336 puntos. Entran nueve",
+   "n": "Ganó el Panamericano 2026 y terminó quinto en el Mundial de Tiflis."
+  },
+  {
+   "d": "judo",
+   "q": "Laura González",
+   "cl": "J2",
+   "p": "Hasta 60 kg",
+   "e": 2,
+   "pu": "12.º",
+   "c": "Duodécima del ranking con 1.196 puntos. Entran siete",
+   "n": "Contando una por país está décima. Fue medalla plateada en el Panamericano 2026."
+  },
+  {
+   "d": "judo",
+   "q": "Cristian Alderete",
+   "cl": "J1",
+   "p": "Más de 95 kg",
+   "e": 3,
+   "pu": "12.º",
+   "c": "Duodécimo del ranking con 852 puntos. Entran seis",
+   "n": "Contando uno por país está décimo. Fue medalla de bronce en el Panamericano 2026."
+  },
+  {
+   "d": "judo",
+   "q": "Alejandro Kunkel",
+   "cl": "J1",
+   "p": "Hasta 81 kg",
+   "e": 3,
+   "pu": "17.º",
+   "c": "17.º del ranking con 646 puntos. Entran ocho"
+  },
+  {
+   "d": "judo",
+   "q": "Nadia Boggiano",
+   "cl": "J1",
+   "p": "Hasta 70 kg",
+   "e": 3,
+   "pu": "19.º",
+   "c": "19.ª del ranking con 256 puntos. Entran seis"
+  },
+  {
+   "d": "judo",
+   "q": "Jonathan Vera",
+   "cl": "J1",
+   "p": "Hasta 70 kg",
+   "e": 3,
+   "pu": "20.º",
+   "c": "20.º del ranking con 612 puntos. Entran nueve, uno por país",
+   "n": "En su misma categoría está Eduardo Gauto, quinto del ranking."
+  },
+  {
+   "d": "judo",
+   "q": "Rocío Ledesma",
+   "cl": "J1",
+   "p": "Hasta 52 kg",
+   "e": 3,
+   "pu": "21.º",
+   "c": "21.ª del ranking con 488 puntos. Entran nueve"
+  },
+  {
+   "d": "judo",
+   "q": "Rodolfo Ramírez",
+   "cl": "J1",
+   "p": "Hasta 81 kg",
+   "e": 3,
+   "pu": "35.º",
+   "c": "35.º del ranking con 166 puntos. Entran ocho, uno por país"
+  },
+  {
+   "d": "pesas",
+   "q": "Matías Fenoy",
+   "p": "Hasta 107 kg",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla de bronce en Valledupar 2026 con 175 kg"
+  },
+  {
+   "d": "pesas",
+   "q": "Estelia Ospina",
+   "p": "Hasta 67 kg",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla de bronce en Valledupar 2026 con 67 kg"
+  },
+  {
+   "d": "pesas",
+   "q": "Lourdes Maciel",
+   "p": "Hasta 45 kg",
+   "e": 3,
+   "pu": "–",
+   "c": "Cuarta en Valledupar 2026 con 82 kg"
+  },
+  {
+   "d": "pesas",
+   "q": "Rodrigo Villamarín",
+   "p": "Hasta 49 kg",
+   "e": 3,
+   "pu": "–",
+   "c": "Sexto en Valledupar 2026 con 133 kg"
+  },
+  {
+   "d": "remo",
+   "q": "Lucas Poggi",
+   "cl": "PR1",
+   "p": "Single",
+   "e": 3,
+   "pu": "–",
+   "c": "Dos medallas doradas en México, en noviembre de 2026",
+   "n": "También ganó el Campeonato Americano de remo bajo techo, en diciembre de 2026."
+  },
+  {
+   "d": "remo",
+   "q": "Salas y Pavia",
+   "cl": "PR3",
+   "p": "Doble mixto",
+   "e": 3,
+   "pu": "–",
+   "c": "Dos medallas de bronce en México, en noviembre de 2026",
+   "n": "Son Luis Salas y Sol Pavia. Los dos ganaron su prueba en el Campeonato Americano bajo techo de diciembre de 2026."
+  },
+  {
+   "d": "rugby",
+   "q": "Los Ocelotes",
+   "p": "Equipo mixto",
+   "e": 3,
+   "pu": "–",
+   "c": "Quintos en el repechaje para el Mundial 2026",
+   "pl": "Del país.",
+   "n": "En Medellín le ganaron a Chile y perdieron con Nueva Zelanda, Suiza, Colombia y Países Bajos. No llegaron al Mundial."
+  },
+  {
+   "d": "taekwondo",
+   "q": "Juan Samorano",
+   "cl": "K44",
+   "p": "Hasta 70 kg",
+   "e": 2,
+   "pu": "–",
+   "c": "Medalla plateada en el Panamericano 2026",
+   "pl": "Del país.",
+   "n": "Fue medalla de bronce en los Juegos de Tokio 2020 y de París 2024."
+  },
+  {
+   "d": "taekwondo",
+   "q": "Miguel Galeano",
+   "cl": "K44",
+   "p": "Hasta 58 kg",
+   "e": 2,
+   "pu": "–",
+   "c": "Medalla de bronce en el Panamericano 2026",
+   "pl": "Del país."
+  },
+  {
+   "d": "tenis",
+   "q": "Gustavo Fernández",
+   "cl": "Abierta",
+   "p": "Singles",
+   "e": 1,
+   "pu": "4.º",
+   "c": "Cuarto del ranking mundial. Entran 32",
+   "n": "En noviembre de 2026 ganó por primera vez el Masters, en Barcelona."
+  },
+  {
+   "d": "tenis",
+   "q": "Gonzalo Lazarte",
+   "cl": "Quad",
+   "p": "Singles",
+   "e": 1,
+   "pu": "7.º",
+   "c": "Séptimo del ranking mundial. Entran 12",
+   "k": "quad",
+   "f": [
+    "Cierre de temporada, La Gaceta",
+    "https://www.lagaceta.com.ar/nota/1162802/deportes/gonzalo-lazarte-fue-subcampeon-masters-tenis-adaptado-cerro-gran-2026.html"
+   ],
+   "n": "Ganó siete títulos en 2026 y fue finalista de dobles en el Masters."
+  },
+  {
+   "d": "tenis",
+   "q": "Ezequiel Casco",
+   "cl": "Abierta",
+   "p": "Singles",
+   "e": 3,
+   "pu": "–",
+   "c": "Campeón del ITF25 de Buenos Aires en noviembre de 2026",
+   "f": [
+    "ITF25 de Buenos Aires, Paradeportes",
+    "https://paradeportes.com/tenis-en-silla-de-ruedas-ezequiel-casco-campeon-en-buenos-aires/"
+   ]
+  },
+  {
+   "d": "tiro-deportivo",
+   "q": "María Laura Rodríguez Belvedere",
+   "cl": "SH2",
+   "p": "R5, rifle de aire tendido",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla dorada en Arequipa, en julio de 2026",
+   "pl": "Del país.",
+   "n": "Compitió en los Juegos de París 2024. El puntaje mínimo es 628."
+  },
+  {
+   "d": "tiro-deportivo",
+   "q": "María Laura Rodríguez Belvedere",
+   "cl": "SH2",
+   "p": "R4, rifle de aire de pie",
+   "e": 3,
+   "pu": "6.º",
+   "c": "Sexta en Arequipa, en julio de 2026",
+   "pl": "Del país.",
+   "n": "El puntaje mínimo es 620."
+  },
+  {
+   "d": "tiro-deportivo",
+   "q": "Leonardo Chaio",
+   "cl": "SH1",
+   "p": "P4, pistola 50 metros",
+   "e": 3,
+   "pu": "4.º",
+   "c": "Cuarto en Arequipa, en julio de 2026",
+   "pl": "Del país."
+  },
+  {
+   "d": "triatlon",
+   "q": "Facundo Palacio",
+   "cl": "PTWC",
+   "p": "Individual",
+   "e": 3,
+   "pu": "22.º",
+   "c": "22.º del ranking mundial con 698 puntos. Entran nueve",
+   "n": "Fue tercero en la Copa del Mundo de San Pedro de la Paz, en Chile, en octubre de 2026."
+  },
+  {
+   "d": "triatlon",
+   "q": "Jeremías Gallardo",
+   "cl": "PTS5",
+   "p": "Individual",
+   "e": 3,
+   "pu": "31.º",
+   "c": "31.º del ranking mundial con 428 puntos. Entran nueve",
+   "f": [
+    "Ranking mundial de World Triathlon",
+    "https://triathlon.org/paratriathlon-rankings/pts5/men"
+   ]
+  },
+  {
+   "d": "voley",
+   "q": "Argentina",
+   "p": "Equipo masculino",
+   "e": 3,
+   "pu": "20.º",
+   "c": "20.º del ranking mundial y cuartos de América",
+   "pl": "Del país.",
+   "n": "Fueron medalla de bronce en Valledupar 2026. En América tienen por delante a Brasil, Estados Unidos y Canadá."
+  },
+  {
+   "d": "voley",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 3,
+   "pu": "–",
+   "c": "Medalla de bronce en Valledupar 2026",
+   "pl": "Del país.",
+   "f": [
+    "Medallas de Valledupar 2026, Paradeportes",
+    "https://paradeportes.com/2-juegos-parasuramericanos-de-valledupar-argentina-tercera-en-el-medallero-general/"
+   ],
+   "n": "No figuran en el ranking mundial de agosto de 2026."
+  }
+ ],
+ "torneos": [
+  [
+   "atletismo",
+   "Mundial de Taskent",
+   "2027-06-19",
+   "2027-06-27",
+   "Clasifica el campeón de cada prueba.",
+   "",
+   "clasifica"
+  ],
+  [
+   "natacion",
+   "Mundial de México",
+   "2027-07-25",
+   "2027-08-01",
+   "Clasifican los dos primeros de cada prueba.",
+   "",
+   "clasifica"
+  ],
+  [
+   "boccia",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "Clasifica el mejor equipo y la mejor pareja de América.",
+   "",
+   "clasifica"
+  ],
+  [
+   "futbol-para-ciegos",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "Clasifica el campeón.",
+   "",
+   "clasifica"
+  ],
+  [
+   "tenis-de-mesa",
+   "Torneo de América, en San Pablo",
+   "2027-09-12",
+   "2027-09-15",
+   "Clasifica el campeón de cada individual.",
+   "",
+   "clasifica"
+  ],
+  [
+   "boccia",
+   "Clasificatorio de equipos y parejas, en Zagreb",
+   "2028-02-23",
+   "2028-02-29",
+   "Clasifican los tres primeros.",
+   "",
+   "clasifica"
+  ],
+  [
+   "boccia",
+   "Clasificatorio individual, en Astaná",
+   "2028-06-20",
+   "2028-06-26",
+   "Clasifican los tres primeros de cada clase.",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro-deportivo",
+   "Copa del Mundo de Sídney",
+   "2027-05-12",
+   "2027-05-22",
+   "Se reparten plazas en casi todas las pruebas.",
+   "",
+   "clasifica"
+  ],
+  [
+   "goalball",
+   "Juegos Mundiales de IBSA, en Taskent",
+   "2027-05-26",
+   "2027-06-06",
+   "Clasifica el mejor de los no clasificados de cada rama.",
+   "",
+   "clasifica"
+  ],
+  [
+   "escalada",
+   "Mundial de Brno",
+   "2027-08-13",
+   "2027-08-22",
+   "Clasifican los tres primeros de cada prueba.",
+   "",
+   "clasifica"
+  ],
+  [
+   "arqueria",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "Se reparten plazas para América en cada prueba.",
+   "",
+   "clasifica"
+  ],
+  [
+   "basquet",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "En mujeres hay dos plazas. En hombres, el campeón va al clasificatorio mundial.",
+   "",
+   "clasifica"
+  ],
+  [
+   "goalball",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "Clasifica el mejor de los no clasificados de cada rama.",
+   "",
+   "clasifica"
+  ],
+  [
+   "tenis",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "Clasifican el campeón y la campeona de singles.",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro-deportivo",
+   "Parapanamericanos de Lima",
+   "2027-08-20",
+   "2027-08-29",
+   "Se reparten cuatro plazas entre rifle y pistola.",
+   "",
+   "clasifica"
+  ],
+  [
+   "arqueria",
+   "Mundial de Gold Coast",
+   "2027-08-30",
+   "2027-09-07",
+   "Se reparten las primeras plazas de cada prueba.",
+   "",
+   "clasifica"
+  ],
+  [
+   "tiro-deportivo",
+   "Mundial de Osijek",
+   "2027-09-21",
+   "2027-09-30",
+   "Se reparten plazas en casi todas las pruebas.",
+   "",
+   "clasifica"
+  ],
+  [
+   "arqueria",
+   "Clasificatorio final, en Dubái",
+   "2028-03-20",
+   "2028-03-26",
+   "Se reparten las últimas plazas.",
+   "",
+   "clasifica"
+  ]
+ ]
+}

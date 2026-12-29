@@ -1,6 +1,8 @@
 """CONTROL DEL TRACKER "Camino a LA 2028" (data/tracker-la28.json): lo leen la web y el panel.
 Uso:  python3 -m bots.tracker.main                 -> revisa el que está
       python3 -m bots.tracker.main nuevo.json      -> revisa el nuevo y, SOLO si está bien, lo guarda en lugar del anterior
+Los Juegos Paralímpicos van en otro archivo, data/tracker-la28-paralimpicos.json. Se controla igual: el nombre del archivo tiene que decir "paralimpicos"
+(python3 -m bots.tracker.main data/tracker-la28-paralimpicos.json lo revisa; uno de otra carpeta lo guarda ahí). Suma "cl", "clases" y "juego".
 Si algo falla sale con error y no guarda nada. Los AVISOS no frenan: hay que contarlos en el resumen."""
 import json
 import re
@@ -13,6 +15,7 @@ from . import marcas
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 DESTINO = DATA / "tracker-la28.json"
+DESTINO_PARA = DATA / "tracker-la28-paralimpicos.json"
 # séptimo dato de cada torneo: qué da de cara a LA 2028 (el panel y la web muestran el cartel que corresponde)
 TIPOS = {"clasifica", "puntos", "ranking", "tabla", "preolimpico", "camino"}
 
@@ -33,7 +36,7 @@ def es_link(x):
     return isinstance(x, list) and len(x) == 2 and all(isinstance(i, str) and i.strip() for i in x) and x[1].startswith("https://")
 
 
-def revisar(d):
+def revisar(d, para=False):
     """Lista de errores (vacía = se puede guardar)."""
     mal = []
     if not isinstance(d, dict):
@@ -55,6 +58,12 @@ def revisar(d):
         mal += [f"{n}: '{k}' tiene que ser [texto, link https]" for k in ("fuente", "reglas") if not es_link(x.get(k))]
         if "resto" in x and not isinstance(x["resto"], str):
             mal.append(f"{n}: 'resto' tiene que ser texto")
+        if not para and ("clases" in x or "juego" in x):
+            mal.append(f"{n}: 'clases' y 'juego' son solo del archivo paralímpico")
+        if "clases" in x and not (isinstance(x["clases"], list) and x["clases"] and all(isinstance(c, list) and len(c) == 2 and all(isinstance(t, str) and t.strip() for t in c) for c in x["clases"])):
+            mal.append(f"{n}: 'clases' tiene que ser una lista de [título, explicación]")
+        if "juego" in x and (type(x["juego"]) is not int or x["juego"] != 1):
+            mal.append(f"{n}: 'juego' va solo en deportes de equipo y vale 1")
         ids.append(x.get("id"))
     if len(set(ids)) != len(ids):
         mal.append("hay deportes con el mismo 'id'")
@@ -85,10 +94,22 @@ def revisar(d):
             mal += [f"{n}: {x}" for x in marcas.revisar(f, es_fecha)]
             if "pts" in f or "corte" in f:
                 mal.append(f"{n}: con 'm' no van 'pts' ni 'corte'")
-        clave = (f.get("d"), llano(f.get("q")), llano(f.get("p")))
+        if "cl" in f and not para:
+            mal.append(f"{n}: 'cl' es solo del archivo paralímpico")
+        elif "cl" in f and not (isinstance(f["cl"], str) and f["cl"].strip()):
+            mal.append(f"{n}: 'cl' tiene que ser texto; si la clase no está confirmada, no se pone")
+        clave = (f.get("d"), llano(f.get("q")), llano(f.get("p")), llano(f.get("cl", "")))  # misma prueba en otra clase: no es repetida
         if clave in vistas:
             mal.append(f"{n}: está repetida")
         vistas.add(clave)
+        if para and f.get("e") == 0 and not (es_fecha(f.get("fe")) and es_link(f.get("f"))):
+            mal.append(f"{n}: para 'e': 0 van 'fe' y 'f' con la fuente oficial")
+    if para:
+        veces = {}
+        for f in d["filas"]:
+            if isinstance(f, dict):
+                veces[(f.get("d"), f.get("q"))] = veces.get((f.get("d"), f.get("q")), 0) + 1
+        mal += [f"fila '{q}' ({dep}): tiene {v} pruebas y el máximo es 3 por persona" for (dep, q), v in veces.items() if v > 3 and q != "Argentina"]
     vistos = set()
     for i, t in enumerate(d["torneos"]):
         n = f"torneo '{t[1] if isinstance(t, list) and len(t) > 1 else i}'"
@@ -121,12 +142,12 @@ def una_letra(a, b):
     return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
 
 
-def avisos(d, viejo, clasif):
+def avisos(d, viejo, clasif, para=False):
     out = []
     nombres = {x["id"]: x["nombre"] for x in d["deportes"]}
     antes = {(f["d"], llano(f["q"])) for f in (viejo or {}).get("filas", []) if f["e"] == 0}
     quitados = set(clasif.get("quitados", []))
-    lista = [c for c in clasif.get("del_doc", []) + clasif.get("a_mano", []) if c.get("id") not in quitados and "paral" not in llano(c.get("juegos"))]
+    lista = [c for c in clasif.get("del_doc", []) + clasif.get("a_mano", []) if c.get("id") not in quitados and ("paral" in llano(c.get("juegos"))) == para]
     en_lista = {llano(c.get("quien")) for c in lista}
     en_tracker = {llano(f["q"]) for f in d["filas"] if f["e"] == 0}
     for f in d["filas"]:
@@ -165,21 +186,23 @@ def leer(ruta):
 
 def main():
     origen = Path(sys.argv[1]) if len(sys.argv) > 1 else DESTINO
+    para = "paralimpic" in llano(origen.name)
+    destino = DESTINO_PARA if para else DESTINO
     try:
         d = leer(origen)
     except ValueError as e:
         d, mal = None, [f"no es JSON válido: {e}"]
     else:
-        mal = revisar(d) if d is not None else ["no existe el archivo"]
+        mal = revisar(d, para) if d is not None else ["no existe el archivo"]
     if mal:
         print("❌ NO SE GUARDA. Queda el anterior.\n- " + "\n- ".join(mal))
         sys.exit(1)
-    viejo = leer(DESTINO) if origen.resolve() != DESTINO.resolve() else None
-    for a in avisos(d, viejo, leer(DATA / "clasificados.json") or {}):
+    viejo = leer(destino) if origen.resolve() != destino.resolve() else None
+    for a in avisos(d, viejo, leer(DATA / "clasificados.json") or {}, para):
         print("AVISO:", a)
-    if origen.resolve() != DESTINO.resolve():
-        DESTINO.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"✅ Tracker bien: {len(d['deportes'])} deportes, {len(d['filas'])} filas, {len(d['torneos'])} torneos" + (" (guardado)" if origen.resolve() != DESTINO.resolve() else ""))
+    if origen.resolve() != destino.resolve():
+        destino.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"✅ Tracker{" paralímpico" if para else ""} bien: {len(d['deportes'])} deportes, {len(d['filas'])} filas, {len(d['torneos'])} torneos" + (" (guardado)" if origen.resolve() != destino.resolve() else ""))
 
 
 if __name__ == "__main__":
