@@ -286,7 +286,7 @@ function torneosLA28() {
   return (T?.torneos || []).filter((t) => Array.isArray(t) && dep.has(t[0])).map(([d, nombre, desde, hasta, detalle, agenda, da]) => {
     const tipo = DA_LA28[da] ? da : "camino";
     // "Mundial masculino, en Alemania" → lugar "Alemania"
-    const lugar = (nombre.match(/^.*\sen\s+(.+)$/)?.[1] || nombre.match(/^(?:Copa|Mundial|Panamericano)[^,]*,\s+(?!sede)([^,]+)$/)?.[1] || "").trim();
+    const lugar = (nombre.match(/^.*\sen\s+(.+)$/)?.[1] || nombre.match(/^(?:Copa|Mundial|Panamericano)[^,]*,\s+(?!sede)([^,]+)$/)?.[1] || nombre.match(/^Campeonato Mundial[^:]*:\s+(.+)$/)?.[1] || "").trim();
     const ya = sinTildes(detalle) === "suma puntos" || sinTildes(detalle).startsWith(sinTildes(DA_LA28[tipo][0]));
     return { deporte: dep.get(d), nombre, desde, hasta, detalle: ya ? "" : detalle, agenda: agenda === "agenda", tipo, lugar,
       id: "la28:" + d + "-" + sinTildes(nombre).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") };
@@ -295,7 +295,7 @@ function torneosLA28() {
 const cartelLA28 = (t) => `${DA_LA28[t.tipo][0]} LA 2028`;
 // rama y categoría escritas en un título, para no juntar el Mundial femenino con el masculino ni el Sub 20 con la mayor
 function ramaDe(txt) {
-  const t = sinTildes(txt), f = /\b(femenin[oa]s?|mujeres|damas|leonas|panteras|garra)\b/.test(t), m = /\b(masculin[oa]s?|varones|caballeros|leones|gladiadores)\b/.test(t);
+  const t = sinTildes(txt), f = /\b(femenin[oa]s?|mujeres|damas|leonas|panteras|garra|yaguaretes)\b/.test(t), m = /\b(masculin[oa]s?|varones|caballeros|leones|gladiadores|pumas)\b/.test(t);
   return { rama: f === m ? "" : f ? "f" : "m", cat: t.match(/\bsub[ -]?(\d\d)\b|\bu-?(\d\d)\b/)?.slice(1).find(Boolean) || (/\b(juvenil|junior|cadetes|infantil|master)\b/.test(t) ? "otra" : "") };
 }
 function mismoTorneo(t, e) {
@@ -305,9 +305,11 @@ function mismoTorneo(t, e) {
   if (lejos(ini, t.desde) > 2) return false;
   const a = ramaDe(t.nombre), b = ramaDe(e.evento || e.titulo);
   if ((a.rama && b.rama && a.rama !== b.rama) || a.cat !== b.cat) return false;
-  if (lejos(fin, t.hasta) <= 2) return true; // mismas fechas
-  const pal = (x) => new Set(sinTildes(x).split(/[^a-z0-9]+/).filter((w) => w.length > 3)), q = pal(e.evento || e.titulo); // termina otro día: que se llame parecido
-  return [...pal(t.nombre)].filter((w) => q.has(w)).length >= 2;
+  // en la misma fecha puede haber dos torneos del mismo deporte (SVNS en Perth y SVNS 2 en Montevideo): si la sede no coincide o termina otro día, se tienen que llamar parecido
+  const pal = (x) => new Set(sinTildes(x).replace(/sao paulo/g, "san pablo").replace(/\bcatar\b/g, "qatar").split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !/^\d+$/.test(w) && !["del", "las", "los", "san"].includes(w)));
+  const q = pal(e.evento || e.titulo), comunes = [...pal(t.nombre)].filter((w) => q.has(w)).length, sede = [...pal(t.lugar || "")];
+  if (lejos(fin, t.hasta) <= 2 && (!sede.length || sede.some((w) => q.has(w)))) return true;
+  return comunes >= 2;
 }
 // el evento que ya está (Doc o cargado a mano) manda y solo suma el cartel; si no está y va Argentina, aparece solo en la Agenda
 function sumarCaminoLA28(eventos) {

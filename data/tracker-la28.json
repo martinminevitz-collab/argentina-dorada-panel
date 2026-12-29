@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "deportes": [
   {
    "id": "tiro",
@@ -98,6 +98,65 @@
    "reglas": [
     "Reglamento oficial de básquet",
     "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BKB-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "vela",
+   "nombre": "Vela",
+   "regla": "Cada país puede llevar un barco por prueba. Las primeras plazas salen de los Mundiales de 2027 y después hay un clasificatorio continental y una última regata en 2028.",
+   "criterio": "Cerca: con su puesto en el Mundial 2026 de la clase, Argentina estaría entre los países que entran.",
+   "fuente": [
+    "Vela en Los Ángeles 2028",
+    "https://en.wikipedia.org/wiki/Sailing_at_the_2028_Summer_Olympics"
+   ],
+   "resto": "También tienen plaza para los Panamericanos de Lima: Federico Aguilar (kite), Julia Pantin y Anastasia Bok (49er FX) y Martín Cloos y Sofía Videla (470). En windsurf, Chiara Ferretti y Joaquín Reutemann fueron bronce en los Juegos Suramericanos 2026.",
+   "reglas": [
+    "Reglamento oficial de vela",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SAL-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "rugby7",
+   "nombre": "Rugby 7s",
+   "regla": "Van 12 equipos por rama. Entran los 4 mejores del Campeonato Mundial de Seven 2027 y uno por continente. La última plaza sale de un repechaje.",
+   "criterio": "Cerca: entre los cuatro primeros del circuito mundial.",
+   "fuente": [
+    "Circuito mundial de seven",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_SVNS"
+   ],
+   "reglas": [
+    "Reglamento oficial de rugby 7s",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/RU7-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "triatlon",
+   "nombre": "Triatlón",
+   "regla": "Van 55 por rama. Entran países por la posta mixta, 21 atletas por ranking olímpico y uno por continente en los Panamericanos y en el ranking mundial.",
+   "criterio": "Cerca: entre los 50 primeros del ranking olímpico.",
+   "fuente": [
+    "Ranking olímpico de World Triathlon",
+    "https://triathlon.org/world-rankings/olympic"
+   ],
+   "resto": "También suman puntos en el ranking olímpico: Tadeo Baruffato (246.º), Valentino Agnelli (265.º), Thomas Castañeda Maldonado (291.º) y Gerónimo Dherete (309.º).",
+   "reglas": [
+    "Reglamento oficial de triatlón",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TRI-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "arco",
+   "nombre": "Tiro con arco",
+   "regla": "Van 64 arqueros por rama en recurvo y 12 equipos mixtos en compuesto, que debuta en los Juegos. Las plazas se ganan en torneos y son del país.",
+   "criterio": "Cerca: entre los 64 primeros del ranking mundial.",
+   "fuente": [
+    "Ranking mundial de World Archery",
+    "https://www.worldarchery.sport/world-ranking"
+   ],
+   "resto": "También en recurvo: Esteban Silva (205.º del ranking mundial).",
+   "reglas": [
+    "Reglamento oficial de tiro con arco",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ARC-LA28-Qualification-System.pdf"
    ]
   }
  ],
@@ -594,6 +653,218 @@
     "https://en.wikipedia.org/wiki/2027_FIBA_Women%27s_AmeriCup"
    ],
    "pu": "1.ª"
+  },
+  {
+   "d": "vela",
+   "q": "Mateo Majdalani y Eugenia Bosco",
+   "p": "Nacra 17 mixto",
+   "e": 2,
+   "c": "Octavos en el Mundial 2026",
+   "pl": "Del país. Entra un solo barco argentino por prueba.",
+   "k": [
+    "Mundial de Gdynia, desde el 22 de julio de 2027: 8 plazas.",
+    "Clasificatorio de Centro y Sudamérica: 1 plaza.",
+    "Última regata clasificatoria, en 2028: 3 plazas."
+   ],
+   "n": "En 2026 también fueron segundos en el Princesa Sofía y en Hyères, y séptimos en Los Ángeles.",
+   "f": [
+    "Mundial de Nacra 17 2026",
+    "https://nacra17.org/event/2026-world-championship"
+   ],
+   "pu": "8.º"
+  },
+  {
+   "d": "vela",
+   "q": "Luciana Cardozo",
+   "p": "ILCA 6 femenino",
+   "e": 2,
+   "c": "12.ª en el Mundial 2026",
+   "pl": "Del país. Entra un solo barco argentino por prueba.",
+   "k": "ilca",
+   "n": "Fue la mejor argentina de ese Mundial, seis puestos arriba de Lucía Falasca. Pelean por el mismo lugar.",
+   "f": [
+    "Mundial de ILCA 6 2026",
+    "https://www.sailwave.com/results/2026ilca6women.htm"
+   ],
+   "pu": "12.ª"
+  },
+  {
+   "d": "vela",
+   "q": "Lucía Falasca",
+   "p": "ILCA 6 femenino",
+   "e": 2,
+   "c": "18.ª en el Mundial 2026",
+   "pl": "Del país. Entra un solo barco argentino por prueba.",
+   "k": "ilca",
+   "n": "En 2026 ganó la medalla dorada en los Juegos Suramericanos.",
+   "f": [
+    "Mundial de ILCA 6 2026",
+    "https://www.sailwave.com/results/2026ilca6women.htm"
+   ],
+   "pu": "18.ª"
+  },
+  {
+   "d": "vela",
+   "q": "Catalina Turienzo",
+   "p": "Fórmula Kite femenino",
+   "e": 2,
+   "c": "13.ª en el Mundial 2026",
+   "pl": "Del país. Entra un solo barco argentino por prueba.",
+   "k": [
+    "Mundial de Fortaleza, del 15 al 23 de enero de 2027: 8 plazas.",
+    "Clasificatorio de Centro y Sudamérica: 1 plaza.",
+    "Última regata clasificatoria, en 2028: 5 plazas."
+   ],
+   "n": "Con ese puesto, Argentina habría ocupado el último de los 8 lugares, sin contar a Estados Unidos, que ya está por ser local. En 2026 también ganó su tercer Mundial juvenil.",
+   "f": [
+    "Mundial de Fórmula Kite 2026",
+    "https://fir.com.pl/results/IKA/women.html"
+   ],
+   "pu": "13.ª"
+  },
+  {
+   "d": "vela",
+   "q": "Francisco Guaragna",
+   "p": "ILCA 7 masculino",
+   "e": 2,
+   "c": "27.º en el Mundial 2026",
+   "pl": "Del país. Entra un solo barco argentino por prueba.",
+   "k": "ilca",
+   "n": "Con ese puesto, Argentina habría ocupado el último de los 16 lugares. En 2026 ganó el Sudamericano y fue bronce en los Juegos Suramericanos.",
+   "f": [
+    "Mundial de ILCA 7 2026",
+    "https://2026ilca7men.ilca-worlds.org/wp-content/uploads/sites/39/2026/08/FINAL-Results-Men.html"
+   ],
+   "pu": "27.º"
+  },
+  {
+   "d": "vela",
+   "q": "Máximo Videla y Tadeo Funes de Rioja",
+   "p": "49er masculino",
+   "e": 3,
+   "c": "41.º en el Mundial 2026",
+   "pl": "Del país. Entra un solo barco argentino por prueba.",
+   "k": [
+    "Mundial de Gdynia, desde el 22 de julio de 2027: 8 plazas.",
+    "Clasificatorio de Centro y Sudamérica: 1 plaza.",
+    "Última regata clasificatoria, en 2028: 5 plazas."
+   ],
+   "n": "Ya tienen plaza para los Panamericanos de Lima.",
+   "f": [
+    "Mundial de 49er 2026",
+    "https://49er.org/event/2026-world-championship/"
+   ],
+   "pu": "41.º"
+  },
+  {
+   "d": "rugby7",
+   "q": "Los Pumas 7s",
+   "p": "Equipo masculino",
+   "e": 2,
+   "c": "Lideran el circuito mundial después de dos etapas",
+   "pl": "Del país.",
+   "k": "rugby7",
+   "n": "Fueron segundos en Dubái y ganaron en Ciudad del Cabo. Ya tienen lugar en el Campeonato Mundial, donde se reparten las plazas.",
+   "f": [
+    "Circuito mundial 2026/27",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_SVNS"
+   ],
+   "pu": "1.º"
+  },
+  {
+   "d": "rugby7",
+   "q": "Las Yaguaretés",
+   "p": "Equipo femenino",
+   "e": 3,
+   "c": "Campeonas sudamericanas 2026. Juegan la segunda división",
+   "pl": "Del país.",
+   "k": [
+    "SVNS 2, en enero y febrero de 2027: las 4 mejores de 6 pasan al Campeonato Mundial.",
+    "Campeonato Mundial 2027, en Hong Kong, Valladolid y Burdeos: 4 plazas.",
+    "Clasificatorio sudamericano, en la segunda mitad de 2027: 1 plaza.",
+    "Repechaje final: 1 plaza entre 8 equipos."
+   ],
+   "n": "Le ganaron la final del Sudamericano 19-10 a Brasil.",
+   "f": [
+    "SVNS 2 2027",
+    "https://en.wikipedia.org/wiki/2027_SVNS_2"
+   ],
+   "pu": "–"
+  },
+  {
+   "d": "triatlon",
+   "q": "Tiago Muñoz",
+   "p": "Individual masculino",
+   "e": 3,
+   "c": "198.º del ranking olímpico",
+   "pl": "Del país.",
+   "n": "Es el mejor argentino del ranking. Fue bronce en los Juegos Suramericanos 2026.",
+   "pu": "198.º"
+  },
+  {
+   "d": "triatlon",
+   "q": "Sofía de Rosas",
+   "p": "Individual femenino",
+   "e": 3,
+   "c": "213.ª del ranking olímpico",
+   "pl": "Del país.",
+   "n": "Es la mejor argentina del ranking, tres puestos arriba de Moira Miranda.",
+   "pu": "213.ª"
+  },
+  {
+   "d": "triatlon",
+   "q": "Moira Miranda",
+   "p": "Individual femenino",
+   "e": 3,
+   "c": "216.ª del ranking olímpico",
+   "pl": "Del país.",
+   "n": "Fue séptima en los Juegos Suramericanos 2026.",
+   "pu": "216.ª"
+  },
+  {
+   "d": "triatlon",
+   "q": "Iván Anzaldo",
+   "p": "Individual masculino",
+   "e": 3,
+   "c": "220.º del ranking olímpico",
+   "pl": "Del país.",
+   "pu": "220.º"
+  },
+  {
+   "d": "arco",
+   "q": "Alma Pueyo",
+   "p": "Recurvo femenino",
+   "e": 2,
+   "c": "63.ª del ranking mundial",
+   "pl": "Del país.",
+   "n": "Fue bronce en los Juegos Suramericanos 2026. Argentina ya tiene un lugar en esta prueba de los Panamericanos de Lima.",
+   "pu": "63.ª"
+  },
+  {
+   "d": "arco",
+   "q": "Damián Jajarabilla",
+   "p": "Recurvo masculino",
+   "e": 3,
+   "c": "90.º del ranking mundial",
+   "pl": "Del país.",
+   "n": "Es el mejor argentino del ranking. Argentina ya tiene un lugar en esta prueba de los Panamericanos de Lima.",
+   "pu": "90.º"
+  },
+  {
+   "d": "arco",
+   "q": "Equipo mixto de compuesto",
+   "p": "Compuesto mixto",
+   "e": 3,
+   "c": "36.º del ranking mundial por países",
+   "pl": "Del país.",
+   "k": [
+    "Panamericanos de Lima: 1 plaza. Argentina todavía tiene que clasificarse.",
+    "Mundial de Medellín, en septiembre de 2027: 3 plazas.",
+    "Ranking mundial por países: 2 plazas.",
+    "Torneo final de clasificación: 1 plaza."
+   ],
+   "n": "Iván Nikolajuk y María Eugenia González fueron bronce en los Juegos Suramericanos 2026.",
+   "pu": "36.º"
   }
  ],
  "caminos": {
@@ -614,6 +885,27 @@
   "judo": [
    "Ranking olímpico al 12 de junio de 2028: los 17 mejores de la categoría.",
    "Lugar de América: uno por país, para su judoca con más puntos."
+  ],
+  "ilca": [
+   "Mundial de Fortaleza, del 15 al 23 de enero de 2027: 16 plazas.",
+   "Clasificatorio de Centro y Sudamérica: 3 plazas.",
+   "Última regata clasificatoria, en 2028: 5 plazas."
+  ],
+  "rugby7": [
+   "Campeonato Mundial 2027, en Hong Kong, Valladolid y Burdeos: 4 plazas.",
+   "Clasificatorio sudamericano, en la segunda mitad de 2027: 1 plaza.",
+   "Repechaje final: 1 plaza entre 8 equipos."
+  ],
+  "triatlon": [
+   "Panamericanos de Lima: 1 plaza por rama, para el mejor país que no esté clasificado.",
+   "Ranking olímpico al 18 de mayo de 2028: 21 plazas por rama.",
+   "Ranking mundial a esa misma fecha: 1 plaza por rama para América."
+  ],
+  "arco": [
+   "Panamericanos de Lima: 2 plazas individuales por rama y 1 para el mejor equipo mixto.",
+   "Mundial de Medellín, en septiembre de 2027: 3 plazas individuales por rama y 3 por equipos.",
+   "Clasificatorio de América: 2 plazas por rama.",
+   "Torneo final de clasificación: 2 plazas por rama."
   ]
  },
  "torneos": [
@@ -625,6 +917,24 @@
    "1 plaza. Argentina debuta el 14 contra Brasil",
    "agenda",
    "clasifica"
+  ],
+  [
+   "vela",
+   "Mundial de clases individuales, en Fortaleza",
+   "2027-01-15",
+   "2027-01-23",
+   "16 plazas en ILCA, 10 en windsurf y 8 en kite, por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "rugby7",
+   "SVNS 2: Las Yaguaretés en Nairobi",
+   "2027-01-23",
+   "2027-01-24",
+   "Las 4 mejores de tres etapas van al Campeonato Mundial, que da las plazas",
+   "agenda",
+   "camino"
   ],
   [
    "judo",
@@ -654,6 +964,15 @@
    "tabla"
   ],
   [
+   "rugby7",
+   "SVNS 2: Las Yaguaretés en Montevideo",
+   "2027-02-20",
+   "2027-02-21",
+   "Segunda etapa. Las 4 mejores van al Campeonato Mundial",
+   "agenda",
+   "camino"
+  ],
+  [
    "judo",
    "Open Panamericano de Panamá",
    "2027-02-27",
@@ -661,6 +980,15 @@
    "Suma puntos",
    "",
    "puntos"
+  ],
+  [
+   "rugby7",
+   "SVNS 2: Las Yaguaretés en San Pablo",
+   "2027-02-27",
+   "2027-02-28",
+   "Última etapa. Las 4 mejores van al Campeonato Mundial",
+   "agenda",
+   "camino"
   ],
   [
    "tiro",
@@ -690,6 +1018,15 @@
    "puntos"
   ],
   [
+   "rugby7",
+   "Campeonato Mundial de Seven: Hong Kong",
+   "2027-04-09",
+   "2027-04-11",
+   "Primera de tres etapas",
+   "agenda",
+   "tabla"
+  ],
+  [
    "tiro",
    "Copa del Mundo, Nueva Delhi",
    "2027-04-21",
@@ -699,12 +1036,30 @@
    "clasifica"
   ],
   [
+   "rugby7",
+   "Campeonato Mundial de Seven: Valladolid",
+   "2027-05-21",
+   "2027-05-23",
+   "Segunda de tres etapas",
+   "agenda",
+   "tabla"
+  ],
+  [
    "tiro",
    "Copa del Mundo de rifle y pistola, Múnich",
    "2027-05-22",
    "2027-05-29",
    "1 plaza por prueba",
    "",
+   "clasifica"
+  ],
+  [
+   "rugby7",
+   "Campeonato Mundial de Seven: Burdeos",
+   "2027-05-28",
+   "2027-05-30",
+   "Se definen las 4 plazas por rama",
+   "agenda",
    "clasifica"
   ],
   [
@@ -762,6 +1117,15 @@
    "clasifica"
   ],
   [
+   "vela",
+   "Mundial de clases dobles, en Gdynia",
+   "2027-07-22",
+   "2027-08-01",
+   "8 plazas por prueba",
+   "",
+   "clasifica"
+  ],
+  [
    "tiro",
    "Panamericanos de Lima: tiro",
    "2027-07-23",
@@ -803,6 +1167,24 @@
    "2027-08-02",
    "2027-08-07",
    "1 plaza",
+   "",
+   "clasifica"
+  ],
+  [
+   "arco",
+   "Panamericanos de Lima: tiro con arco",
+   "2027-08-04",
+   "2027-08-08",
+   "2 plazas individuales por rama y 1 por equipo mixto",
+   "",
+   "clasifica"
+  ],
+  [
+   "triatlon",
+   "Panamericanos de Lima: triatlón",
+   "2027-08-05",
+   "2027-08-07",
+   "1 plaza por rama",
    "",
    "clasifica"
   ],
@@ -850,6 +1232,15 @@
    "Suma puntos",
    "",
    "puntos"
+  ],
+  [
+   "arco",
+   "Mundial de tiro con arco, en Medellín",
+   "2027-09-20",
+   "2027-09-27",
+   "3 plazas individuales por rama y 3 por equipos",
+   "",
+   "clasifica"
   ],
   [
    "tiro",
