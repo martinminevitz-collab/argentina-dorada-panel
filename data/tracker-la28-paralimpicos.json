@@ -1504,6 +1504,34 @@
   },
   {
    "d": "ciclismo",
+   "q": "Argentina",
+   "p": "Ranking de naciones, hombres",
+   "e": 3,
+   "pu": "–",
+   "c": "Compite por una de las 10 plazas para América, una por país",
+   "pl": "Del país.",
+   "f": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "n": "El ranking cierra el 31 de diciembre de 2026 y suma los resultados de los ciclistas argentinos. Todavía no encontramos publicado el puesto."
+  },
+  {
+   "d": "ciclismo",
+   "q": "Argentina",
+   "p": "Ranking de naciones, mujeres",
+   "e": 3,
+   "pu": "–",
+   "c": "Compite por una de las 6 plazas para América, una por país",
+   "pl": "Del país.",
+   "f": [
+    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
+    "https://www.paralympic.org/la-2028/qualification-regulations"
+   ],
+   "n": "El ranking cierra el 31 de diciembre de 2026 y suma los resultados de los ciclistas argentinos. Todavía no encontramos publicado el puesto."
+  },
+  {
+   "d": "ciclismo",
    "q": "Federico Ambrossi",
    "cl": "C4",
    "p": "Scratch, en pista",
