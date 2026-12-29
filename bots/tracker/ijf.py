@@ -1,5 +1,5 @@
 """RANKING OLÍMPICO DE JUDO (IJF), sin IA: lee los datos que usa la propia página de la federación y guarda solo a los argentinos
-y el corte de cada categoría en data/ijf-ranking.json. Si algo falla, queda lo anterior de esa rama."""
+y el corte de cada categoría en data/ijf-ranking.json. Si algo falla, queda lo anterior de esa categoría."""
 import json
 import time
 from datetime import datetime, timezone
@@ -7,21 +7,27 @@ from datetime import datetime, timezone
 from ..comun import guardar, red
 from .cambios import comparar, juntar
 
-URL = "https://ijf.org/api/v2/Rankings?PerPage=1000&Type=olympic&Gender={g}&Page={p}"
+URL = "https://ijf.org/api/v2/Rankings?PerPage=250&Type=olympic&Gender={g}&IdWeight={w}&Page={p}"
 DIRECTOS = 17  # entran los 17 mejores de cada categoría, uno por país
 MAS = {"+100": "Más de 100 kg", "+78": "Más de 78 kg"}
 
 
-def bajar(genero):
+# de a una categoría: pedir las 7 juntas (miles de filas) a veces les da error 502. El número es el "IdWeight" de la IJF
+PESOS = {"m": ["-60", "-66", "-73", "-81", "-90", "-100", "+100"], "f": ["-48", "-52", "-57", "-63", "-70", "-78", "+78"]}
+
+
+def bajar(genero, w, peso):
     filas = []
     for p in range(1, 9):
-        r = json.loads(red.bajar(URL.format(g=genero, p=p)) or "{}").get("ranking") or {}
+        r = json.loads(red.bajar(URL.format(g=genero, w=w, p=p), espera=5) or "{}").get("ranking") or {}
         if not r.get("list"):
             raise ValueError(f"página {p} vacía: no respondió o cambió el formato")
         filas += r["list"]
+        if any(f["weightCategory"]["name"] != peso for f in r["list"]):
+            raise ValueError("vinieron datos de otra categoría")
         if not r.get("hasMore"):
             return filas
-        time.sleep(3)
+        time.sleep(1.5)
     raise ValueError("demasiadas páginas")
 
 
@@ -45,24 +51,19 @@ def main():
     hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     cats, nuevos, fallas = dict(viejo.get("categorias", {})), [], []
     for g, rama in (("m", "varones"), ("f", "mujeres")):
-        try:
-            filas = bajar(g)
-            por = {}
-            for f in filas:
-                por.setdefault(f["weightCategory"]["name"], []).append(f)
-            if len(por) != 7:
-                raise ValueError(f"{len(por)} categorías en vez de 7")
-            for peso, lista in por.items():
+        for i, peso in enumerate(PESOS[g]):
+            try:
+                lista = bajar(g, i + (1 if g == "m" else 8), peso)
                 nombre = MAS.get(peso, f"Hasta {peso[1:]} kg")
                 arg = sorted(({"nombre": f"{f['judoka']['givenName']} {f['judoka']['familyName'].title()}", "puesto": f["place"], "puntos": f["totalPoints"],
                                "lugar": ((f.get("ogq") or {}).get("status") or {}).get("short") or ""}
                               for f in lista if f["federation"]["country"]["short"] == "ARG"), key=lambda a: a["puesto"])
                 nuevos += comparar(f"judo, {nombre.lower()}", cats.get(peso, {}).get("argentinos", []), arg, hoy)
                 cats[peso] = {"categoria": nombre, "rama": rama, "leido": hoy, "corte": corte(lista), "argentinos": arg}
-        except Exception as e:  # queda lo anterior, con su fecha vieja
-            fallas.append(f"{rama}: {e}")
-        time.sleep(3)
-    if len(fallas) == 2:
+            except Exception as e:  # queda lo anterior, con su fecha vieja
+                fallas.append(f"{peso}: {e}")
+            time.sleep(1.5)
+    if len(fallas) == 14:
         print("⚠️ No se pudo leer el ranking de judo:", fallas)
         raise SystemExit(1)
     # el lugar por América es uno solo para todo el país: si cambia de manos, es noticia
