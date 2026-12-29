@@ -1,6 +1,7 @@
-# RANKING OLÍMPICO DE TIRO: los martes baja el ranking de la ISSF (sin IA) y guarda los argentinos en data/issf-ranking.json.
+# RANKINGS OLÍMPICOS DE TIRO Y JUDO: los martes baja los rankings de la ISSF y la IJF (sin IA) y guarda los argentinos
+# en data/issf-ranking.json y data/ijf-ranking.json, con quién pasó a quién.
 # Lo usa la tarea semanal que mantiene "Camino a LA 2028".
-name: Ranking de tiro
+name: Rankings de tiro y judo
 
 on:
   schedule:
@@ -26,13 +27,17 @@ jobs:
           cache: pip
           cache-dependency-path: bots/requirements.txt
       - run: pip install -r bots/requirements.txt
-      - run: python -m bots.tracker.issf
+      - name: Tiro
+        run: python -m bots.tracker.issf
+        continue-on-error: true
+      - name: Judo
+        run: python -m bots.tracker.ijf
+        continue-on-error: true
       - name: Guardar si cambió
         run: |
           git config user.name "bot-argentina-dorada"
           git config user.email "bot@users.noreply.github.com"
-          [ -f data/issf-ranking.json ] || exit 0
-          git add data/issf-ranking.json
+          for f in issf ijf; do [ -f "data/$f-ranking.json" ] && git add "data/$f-ranking.json"; done
           git diff --cached --quiet && exit 0
-          git commit -m "Ranking de tiro (ISSF)"
+          git commit -m "Rankings de tiro y judo"
           git pull --rebase && git push
