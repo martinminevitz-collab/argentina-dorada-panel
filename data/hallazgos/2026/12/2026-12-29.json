@@ -546,6 +546,20 @@
   "noticia": false
  },
  {
+  "id": "0c77d171374e",
+  "titulo": "Georgia XV venció a Argentina XV en la primera fecha de la Summer Cup",
+  "resumen": "Georgia XV venció a Argentina XV en la primera fecha de la Summer Cup ESPN Deportes",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zSXU0TDhENlVCbG5rUHNJVTZxMGJEN0hVLUFLSVNZVHZKbFFJcnpVcUowTjdxUl9NY2NVT2RWZWtBTHItMmZRZ3pOUjUwem5UUlpGeXdtOUg5aWp6Ujc1cA?oc=5",
+  "fuente": "ESPN Deportes",
+  "deporte": "Rugby",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-28T18:27+00:00",
+  "encontrado": "2026-12-29T15:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "52794c94a25b",
   "titulo": "\"Tenía entusiasmo y energía\": Juan Cruz Mallía comentó sus sensaciones de volver a las canchas, luego de su lesión en Los Pumas",
   "resumen": "\"Tenía entusiasmo y energía\": Juan Cruz Mallía comentó sus sensaciones de volver a las canchas, luego de su lesión en Los Pumas ESPN Chile",
@@ -642,6 +656,20 @@
   "encontrado": "2026-12-29T00:19-03:00",
   "bot": "resultados",
   "noticia": false
+ },
+ {
+  "id": "d12c4d82987a",
+  "titulo": "Los Gladiadores comenzaron la concentración para el Mundial de handball 2027: los convocados",
+  "resumen": "Los Gladiadores comenzaron la concentración para el Mundial de handball 2027: los convocados La Voz del Interior",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUW5sYXVTMXU2TlVuV0dDMWszS3JfWVNwdVJSTUxDZkR5RW9hMGRQUDNFMjh2bEFuaDhpYkQxb3cycGswVmxlSXFZTncwVWlDbXpNN1NTWW9BTUNFMHQ0cWlmSG1zdi1GOVVXdVV0UHk4RDNHMHNtUmFaeXRFZmpsM0V5cTVHN2FxNl9JWVhNbjhpZXo3YVl2d1BZZmlHU3NEcU9FY3dHVmQ4aXFhd0lOWlJ6VHA0Ul9SVHBZSG1oYVJrZ1U?oc=5",
+  "fuente": "La Voz del Interior",
+  "deporte": "Handball",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-28T08:00+00:00",
+  "encontrado": "2026-12-29T15:18-03:00",
+  "bot": "resultados",
+  "noticia": true
  },
  {
   "id": "e4a3df191a6c",
