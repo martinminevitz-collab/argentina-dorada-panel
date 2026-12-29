@@ -9,6 +9,8 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+from . import marcas
+
 DATA = Path(__file__).resolve().parents[2] / "data"
 DESTINO = DATA / "tracker-la28.json"
 # séptimo dato de cada torneo: qué da de cara a LA 2028 (el panel y la web muestran el cartel que corresponde)
@@ -79,6 +81,10 @@ def revisar(d):
             mal.append(f"{n}: 'f' tiene que ser [texto, link https]")
         if "fe" in f and not es_fecha(f["fe"]):
             mal.append(f"{n}: 'fe' tiene que ser AAAA-MM-DD")
+        if "m" in f:
+            mal += [f"{n}: {x}" for x in marcas.revisar(f, es_fecha)]
+            if "pts" in f or "corte" in f:
+                mal.append(f"{n}: con 'm' no van 'pts' ni 'corte'")
         clave = (f.get("d"), llano(f.get("q")), llano(f.get("p")))
         if clave in vistas:
             mal.append(f"{n}: está repetida")
@@ -129,6 +135,8 @@ def avisos(d, viejo, clasif):
                 out.append(f"CLASIFICADO NUEVO: {f['q']} ({nombres[f['d']]}, {f['p']})")
             if llano(f["q"]) not in en_lista:
                 out.append(f"{f['q']} está clasificado en el tracker y no en data/clasificados.json")
+            if "m" in f and f["m"]["falta"]:
+                out.append(f"{f['q']} ({f['p']}) figura clasificado y todavía le falta para la marca mínima: revisar")
             if "fe" not in f:
                 out.append(f"{f['q']}: falta 'fe' (fecha en que clasificó)")
     for q in sorted({c.get("quien", "") for c in lista}):

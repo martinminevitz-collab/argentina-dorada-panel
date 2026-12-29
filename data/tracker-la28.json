@@ -158,6 +158,36 @@
     "Reglamento oficial de tiro con arco",
     "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ARC-LA28-Qualification-System.pdf"
    ]
+  },
+  {
+   "id": "atletismo",
+   "nombre": "Atletismo",
+   "regla": "Van 1.810 atletas, hasta 3 por país en cada prueba. Cerca del 40 % entra por marca mínima y el resto por ranking mundial. Hacer la mínima no asegura el lugar: si la logran más de los que entran, van las mejores marcas.",
+   "criterio": "En zona: hoy entraría por ranking mundial, contando hasta 3 por país, o ya hizo la marca mínima. Cerca: hasta una vez y media los lugares de su prueba.",
+   "fuente": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings"
+   ],
+   "reglas": [
+    "Reglamento oficial de atletismo",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ATH-LA28-Qualification-System.pdf"
+   ],
+   "resto": "También suman para el ranking: Lucas y Tomás Villegas (100 m), Matias Reynaga (10.000 m), Diego Lacamoire (1500 m), Nelida Peñaflor (10.000 m), Florencia Lamboglia (400 m) y Helen Bernard Stilling (100 m con vallas)."
+  },
+  {
+   "id": "natacion",
+   "nombre": "Natación",
+   "regla": "Van 830 nadadores, hasta 2 por país en cada prueba. Hay dos marcas mínimas: la A clasifica directo y la B solo permite recibir una invitación, si sobran lugares. Valen los tiempos en pileta de 50 m.",
+   "criterio": "En zona: en los últimos dos años nadó por debajo de la marca A, aunque haya sido antes del período. Cerca: nadó por debajo de la marca B.",
+   "fuente": [
+    "Ranking de World Aquatics",
+    "https://www.worldaquatics.com/swimming/rankings"
+   ],
+   "reglas": [
+    "Reglamento oficial de natación",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWM-LA28-Qualification-System.pdf"
+   ],
+   "resto": "También nadaron para la Selección en 2026: Laila Chain, Santiago Grassi, Ulises Cazau, Andrea Berrino, Martina Barbeito, Lucas Alba y Matías Chaillou. La posta combinada femenina y la mixta buscan un lugar entre las 12 mejores del Mundial."
   }
  ],
  "filas": [
@@ -865,6 +895,380 @@
    ],
    "n": "Iván Nikolajuk y María Eugenia González fueron bronce en los Juegos Suramericanos 2026.",
    "pu": "36.º"
+  },
+  {
+   "d": "atletismo",
+   "q": "Joaquin Gomez",
+   "p": "Lanzamiento de martillo",
+   "e": 1,
+   "c": "20.º del ranking mundial. Entran 32",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "78,50 m",
+    "falta": ""
+   },
+   "n": "En 2026 llegó a 77,21 m en Buenos Aires, el 14 de noviembre. Su récord es 77,69 m, de abril de 2025. Son marcas anteriores al período.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=hammer-throw&gender=men"
+   ],
+   "pu": "20.º"
+  },
+  {
+   "d": "atletismo",
+   "q": "Florencia Borelli",
+   "p": "Maratón femenino",
+   "e": 1,
+   "c": "40.ª contando hasta 3 por país. Entran 70",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "maraton",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "2:22:20",
+    "falta": ""
+   },
+   "n": "En 2026 su mejor maratón fue de 2:29:45, en Santiago de Chile el 26 de abril. Es anterior al período.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=marathon&gender=women"
+   ],
+   "pu": "40.ª"
+  },
+  {
+   "d": "atletismo",
+   "q": "Micaela Levaggi",
+   "p": "3000 m con obstáculos",
+   "e": 2,
+   "c": "31.ª contando hasta 3 por país. Entran 30",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "9:06,00",
+    "falta": ""
+   },
+   "n": "Su mejor marca es 9:42,09, de abril de 2025. En 2026 hizo 9:46,90 en la altura de Medellín.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=3000msc&gender=women"
+   ],
+   "pu": "31.ª"
+  },
+  {
+   "d": "atletismo",
+   "q": "Micaela Levaggi",
+   "p": "1500 m",
+   "e": 2,
+   "c": "55.ª contando hasta 3 por país. Entran 45",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "3:57,50",
+    "falta": ""
+   },
+   "n": "Su mejor marca es 4:05,50, del 4 de julio de 2026 en Ordizia, España. Es anterior al período.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=1500m&gender=women"
+   ],
+   "pu": "55.ª"
+  },
+  {
+   "d": "atletismo",
+   "q": "Belen Casetta",
+   "p": "3000 m con obstáculos",
+   "e": 2,
+   "c": "35.ª contando hasta 3 por país. Entran 30",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "9:06,00",
+    "falta": ""
+   },
+   "n": "En 2026 hizo 9:35,44 en Santa Fe. Su mejor marca es 9:25,99, de 2017.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=3000msc&gender=women"
+   ],
+   "pu": "35.ª"
+  },
+  {
+   "d": "atletismo",
+   "q": "Ignacio Erario",
+   "p": "Maratón masculino",
+   "e": 2,
+   "c": "81.º contando hasta 3 por país. Entran 70",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "maraton",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "2:05:00",
+    "falta": ""
+   },
+   "n": "Su mejor marca es 2:09:49, del 12 de abril de 2026 en Enschede, Países Bajos. Es anterior al período.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=marathon&gender=men"
+   ],
+   "pu": "81.º"
+  },
+  {
+   "d": "atletismo",
+   "q": "Juan Ignacio Ciampitti",
+   "p": "200 m",
+   "e": 2,
+   "c": "51.º contando hasta 3 por país. Entran 40",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "19,95",
+    "falta": ""
+   },
+   "n": "Su mejor marca es 20,42, del 27 de junio de 2026 en la altura de Medellín. Es anterior al período.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=200m&gender=men"
+   ],
+   "pu": "51.º"
+  },
+  {
+   "d": "atletismo",
+   "q": "Elian Larregina",
+   "p": "400 m",
+   "e": 2,
+   "c": "61.º contando hasta 3 por país. Entran 48",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "44,40",
+    "falta": ""
+   },
+   "n": "Su mejor marca es 44,53, de julio de 2025 en Madrid. En 2026 hizo 45,03 en Asunción.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=400m&gender=men"
+   ],
+   "pu": "61.º"
+  },
+  {
+   "d": "atletismo",
+   "q": "Bruno Agustin De Genaro",
+   "p": "400 m con vallas",
+   "e": 3,
+   "c": "67.º contando hasta 3 por país. Entran 40",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "atletismo",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "48,00",
+    "falta": ""
+   },
+   "n": "Su mejor marca es 49,76, del 24 de septiembre de 2026 en Santa Fe. Es anterior al período.",
+   "f": [
+    "Ranking de World Athletics",
+    "https://www.worldathletics.org/en/stats/world-rankings?eventGroup=400mh&gender=men"
+   ],
+   "pu": "67.º"
+  },
+  {
+   "d": "atletismo",
+   "q": "Joaquín Arbe",
+   "p": "Maratón masculino",
+   "e": 3,
+   "c": "No está entre los 105 primeros, contando hasta 3 por país",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "maraton",
+   "m": {
+    "mejor": "2:10:26",
+    "fecha": "2026-12-06",
+    "lugar": "Valencia",
+    "minima": "2:05:00",
+    "falta": "5 min 26 s"
+   },
+   "n": "Si Argentina consigue un lugar, puede ir en reemplazo: para eso se piden 2:11:00 y él ya corrió más rápido.",
+   "f": [
+    "Ranking argentino de calle 2026",
+    "https://cada-atletismo.com/estadisticas/"
+   ],
+   "pu": "Marca"
+  },
+  {
+   "d": "natacion",
+   "q": "Agostina Hein",
+   "p": "400 m libre femenino",
+   "e": 1,
+   "c": "8.ª del mundo en 2026, con mejor tiempo que la marca A",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "4:06,27",
+    "falta": ""
+   },
+   "n": "Su mejor tiempo es 4:02,99, del 30 de mayo de 2026 en Barcelona. Es anterior al período. En 200 m combinados tiene 2:10,62, entre la marca A y la B.",
+   "f": [
+    "Ranking de World Aquatics",
+    "https://www.worldaquatics.com/swimming/rankings?gender=F&distance=400&stroke=FREESTYLE&poolConfiguration=LCM&year=2026&timesMode=BEST_TIMES"
+   ],
+   "pu": "8.ª"
+  },
+  {
+   "d": "natacion",
+   "q": "Agostina Hein",
+   "p": "400 m combinados femenino",
+   "e": 1,
+   "c": "5.ª del mundo en 2026, con mejor tiempo que la marca A",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "4:37,33",
+    "falta": ""
+   },
+   "n": "Su mejor tiempo es 4:32,54, del 13 de agosto de 2026 en Estados Unidos, donde ganó la medalla de Bronce del Pan Pacífico. Es anterior al período.",
+   "f": [
+    "Ranking de World Aquatics",
+    "https://www.worldaquatics.com/swimming/rankings?gender=F&distance=400&stroke=MEDLEY&poolConfiguration=LCM&year=2026&timesMode=BEST_TIMES"
+   ],
+   "pu": "5.ª"
+  },
+  {
+   "d": "natacion",
+   "q": "Agostina Hein",
+   "p": "800 m libre femenino",
+   "e": 1,
+   "c": "10.ª del mundo en 2026, con mejor tiempo que la marca A",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "8:26,71",
+    "falta": ""
+   },
+   "n": "Su mejor tiempo es 8:22,01, del 16 de abril de 2026 en Panamá. Es anterior al período.",
+   "f": [
+    "Ranking de World Aquatics",
+    "https://www.worldaquatics.com/swimming/rankings?gender=F&distance=800&stroke=FREESTYLE&poolConfiguration=LCM&year=2026&timesMode=BEST_TIMES"
+   ],
+   "pu": "10.ª"
+  },
+  {
+   "d": "natacion",
+   "q": "Cecilia Dieleke",
+   "p": "200 m espalda femenino",
+   "e": 2,
+   "c": "Tiene mejor tiempo que la marca B",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "2:08,95",
+    "falta": ""
+   },
+   "n": "Su mejor tiempo es 2:10,05, del 1 de noviembre de 2026, cuando ganó la medalla Dorada en los Juegos Olímpicos de la Juventud. Es anterior al período. En 100 m espalda tiene 1:00,42 y la marca B es 1:00,08.",
+   "f": [
+    "Comité Olímpico Argentino",
+    "https://www.coarg.org.ar/noticias/item/16830-historico-y-primer-oro-olimpico-en-dakar-2026-cecilia-dieleke-se-corono-en-los-200m-espalda-con-record-sudamericano-absoluto"
+   ],
+   "pu": "Marca"
+  },
+  {
+   "d": "natacion",
+   "q": "Ulises Saravia",
+   "p": "100 m espalda masculino",
+   "e": 2,
+   "c": "Tiene mejor tiempo que la marca B",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "53,00",
+    "falta": ""
+   },
+   "n": "Su mejor tiempo es 53,26, de junio de 2025 en España. En 2026 hizo 53,58 en Mónaco. Son tiempos anteriores al período. También puede entrar por los 50 m de su estilo: clasifican los 6 primeros de la final en la Copa del Mundo 2027.",
+   "f": [
+    "Récords argentinos",
+    "https://swimrecords.com.ar/recordistas/saravia-ulises"
+   ],
+   "pu": "Marca"
+  },
+  {
+   "d": "natacion",
+   "q": "Macarena Ceballos",
+   "p": "100 m pecho femenino",
+   "e": 3,
+   "c": "A 4 centésimas de la marca B",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "1:06,10",
+    "falta": ""
+   },
+   "n": "En septiembre de 2026 hizo 1:06,80 en Santa Fe. Su récord es 1:06,69, de julio de 2023. Son tiempos anteriores al período. También puede entrar por los 50 m de su estilo: clasifican los 6 primeros de la final en la Copa del Mundo 2027.",
+   "f": [
+    "Marca Personal",
+    "https://marcapersonalweb.com.ar/2026/09/13/juegos-suramericanos-oros-en-esgrima-natacion-y-un-rosarino-de-bronce/"
+   ],
+   "pu": "Marca"
+  },
+  {
+   "d": "natacion",
+   "q": "Malena Santillan",
+   "p": "200 m espalda femenino",
+   "e": 3,
+   "c": "A 12 centésimas de la marca B",
+   "pl": "Del atleta. La plaza va con su nombre.",
+   "k": "natacion",
+   "m": {
+    "mejor": "",
+    "fecha": "",
+    "lugar": "",
+    "minima": "2:08,95",
+    "falta": ""
+   },
+   "n": "Su mejor tiempo es 2:10,36, del 11 de agosto de 2025. En 2026 hizo 2:10,98. Son tiempos anteriores al período.",
+   "f": [
+    "Récords argentinos",
+    "https://swimargentina.com.ar/records-argentinos-pileta-larga/"
+   ],
+   "pu": "Marca"
   }
  ],
  "caminos": {
@@ -906,6 +1310,19 @@
    "Mundial de Medellín, en septiembre de 2027: 3 plazas individuales por rama y 3 por equipos.",
    "Clasificatorio de América: 2 plazas por rama.",
    "Torneo final de clasificación: 2 plazas por rama."
+  ],
+  "atletismo": [
+   "Entrar por ranking mundial. El que vale empieza de cero el 19 de junio de 2027.",
+   "Hacer la marca mínima entre el 19 de junio de 2027 y el 18 de junio de 2028."
+  ],
+  "maraton": [
+   "Quedar entre los 55 primeros de la lista oficial el 19 de marzo de 2028.",
+   "Después de esa fecha se reparten los últimos 15 lugares.",
+   "Hacer la marca mínima hasta el 30 de abril de 2028."
+  ],
+  "natacion": [
+   "Hacer la marca A entre el 1 de marzo de 2027 y el 18 de junio de 2028, en un torneo aprobado. Clasifica directo si el Comité Olímpico lo inscribe.",
+   "Hacer la marca B en esas mismas fechas y recibir una invitación, si sobran lugares."
   ]
  },
  "torneos": [
@@ -1129,8 +1546,8 @@
    "tiro",
    "Panamericanos de Lima: tiro",
    "2027-07-23",
-   "2027-08-08",
-   "1 plaza por prueba; 2 en fosa, skeet y pistola 25 m. Fechas generales de los Juegos",
+   "2027-07-30",
+   "1 plaza por prueba; 2 en fosa, skeet y pistola 25 m",
    "",
    "clasifica"
   ],
@@ -1322,6 +1739,123 @@
    "4 plazas. Argentina tiene que clasificarse",
    "",
    "clasifica"
+  ],
+  [
+   "atletismo",
+   "Nacional de Mayores, en Santa Fe",
+   "2027-04-09",
+   "2027-04-11",
+   "Solo cuenta para 10.000 m y pruebas combinadas",
+   "agenda",
+   "ranking"
+  ],
+  [
+   "atletismo",
+   "Sudamericano de Mayores, en San Pablo",
+   "2027-05-07",
+   "2027-05-09",
+   "Solo cuenta para 10.000 m y pruebas combinadas",
+   "",
+   "ranking"
+  ],
+  [
+   "atletismo",
+   "Juegos Panamericanos de Lima",
+   "2027-08-02",
+   "2027-08-07",
+   "Suma para el ranking y sirve para hacer la marca mínima",
+   "",
+   "ranking"
+  ],
+  [
+   "atletismo",
+   "Mundial de atletismo, en Beijing",
+   "2027-09-10",
+   "2027-09-19",
+   "Suma para el ranking y sirve para hacer la marca mínima",
+   "",
+   "ranking"
+  ],
+  [
+   "atletismo",
+   "Mundial de postas, en Nassau",
+   "2028-04-22",
+   "2028-04-23",
+   "14 plazas por posta",
+   "",
+   "clasifica"
+  ],
+  [
+   "natacion",
+   "Nacional Open de Primera Categoría",
+   "2027-04-27",
+   "2027-04-30",
+   "Sirve para hacer la marca mínima, si World Aquatics lo aprueba",
+   "agenda",
+   "camino"
+  ],
+  [
+   "natacion",
+   "Campeonato Panam Aquatics, en Barranquilla",
+   "2027-05-11",
+   "2027-05-16",
+   "Sirve para hacer la marca mínima, si World Aquatics lo aprueba",
+   "",
+   "camino"
+  ],
+  [
+   "natacion",
+   "Mundial de natación, en Budapest",
+   "2027-07-10",
+   "2027-07-18",
+   "12 plazas por posta. También sirve para hacer la marca mínima",
+   "",
+   "clasifica"
+  ],
+  [
+   "natacion",
+   "Panamericanos de Lima: natación",
+   "2027-07-24",
+   "2027-07-29",
+   "Sirve para hacer la marca mínima, si World Aquatics lo aprueba",
+   "",
+   "camino"
+  ],
+  [
+   "natacion",
+   "Copa del Mundo, en Berlín",
+   "2027-10-15",
+   "2027-10-17",
+   "6 plazas por prueba en dos de las nuevas de 50 m",
+   "",
+   "clasifica"
+  ],
+  [
+   "natacion",
+   "Copa del Mundo, en París",
+   "2027-10-22",
+   "2027-10-24",
+   "6 plazas por prueba en dos de las nuevas de 50 m",
+   "",
+   "clasifica"
+  ],
+  [
+   "natacion",
+   "Copa del Mundo, en Londres",
+   "2027-10-29",
+   "2027-10-31",
+   "6 plazas por prueba en dos de las nuevas de 50 m",
+   "",
+   "clasifica"
+  ],
+  [
+   "natacion",
+   "Argentino de Mayores",
+   "2027-12-15",
+   "2027-12-18",
+   "Sirve para hacer la marca mínima, si World Aquatics lo aprueba",
+   "agenda",
+   "camino"
   ]
  ]
 }
