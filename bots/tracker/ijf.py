@@ -19,7 +19,7 @@ PESOS = {"m": ["-60", "-66", "-73", "-81", "-90", "-100", "+100"], "f": ["-48", 
 def bajar(genero, w, peso):
     filas = []
     for p in range(1, 9):
-        r = json.loads(red.bajar(URL.format(g=genero, w=w, p=p), espera=5) or "{}").get("ranking") or {}
+        r = json.loads(red.bajar(URL.format(g=genero, w=w, p=p), intentos=2, espera=5) or "{}").get("ranking") or {}
         if not r.get("list"):
             raise ValueError(f"página {p} vacía: no respondió o cambió el formato")
         filas += r["list"]
@@ -40,11 +40,19 @@ def main():
     ruta = guardar.DATA / "ijf-ranking.json"
     viejo = guardar.leer(ruta, {})
     hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    cats, nuevos, fallas = dict(viejo.get("categorias", {})), [], []
-    for g, rama in (("m", "varones"), ("f", "mujeres")):
-        for i, peso in enumerate(PESOS[g]):
+    cats, nuevos = dict(viejo.get("categorias", {})), []
+    # la página a veces se satura (error 502): lo que falla se vuelve a pedir más tarde, y lo ya leído hoy no se repite
+    faltan = [(g, rama, i + (1 if g == "m" else 8), peso) for g, rama in (("m", "varones"), ("f", "mujeres")) for i, peso in enumerate(PESOS[g])
+              if cats.get(peso, {}).get("leido") != hoy]
+    if not faltan:
+        print("✅ Judo: ya estaba todo leído hoy")
+        return
+    pedidas, fallas = len(faltan), []
+    for vuelta in range(3):
+        fallas, quedan = [], []
+        for g, rama, w, peso in faltan:
             try:
-                lista = bajar(g, i + (1 if g == "m" else 8), peso)
+                lista = bajar(g, w, peso)
                 nombre = MAS.get(peso, f"Hasta {peso[1:]} kg")
                 arg = sorted(({"nombre": f"{f['judoka']['givenName']} {f['judoka']['familyName'].title()}", "puesto": f["place"], "puntos": f["totalPoints"],
                                "lugar": ((f.get("ogq") or {}).get("status") or {}).get("short") or ""}
@@ -53,8 +61,14 @@ def main():
                 cats[peso] = {"categoria": nombre, "rama": rama, "leido": hoy, "corte": corte(lista), "argentinos": arg}
             except Exception as e:  # queda lo anterior, con su fecha vieja
                 fallas.append(f"{peso}: {e}")
-            time.sleep(1.5)
-    if len(fallas) == 14:
+                quedan.append((g, rama, w, peso))
+            time.sleep(3)
+        faltan = quedan
+        if not faltan:
+            break
+        if vuelta < 2:
+            time.sleep(90)
+    if len(fallas) == pedidas:
         print("⚠️ No se pudo leer el ranking de judo:", fallas)
         raise SystemExit(1)
     # el lugar por América es uno solo para todo el país: si cambia de manos, es noticia

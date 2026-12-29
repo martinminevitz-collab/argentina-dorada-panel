@@ -6,6 +6,7 @@ name: Rankings de tiro y judo
 on:
   schedule:
     - cron: "23 9 * * 2"
+    - cron: "23 15 * * 2"   # segunda pasada: judo pide solo lo que faltó a la mañana
   workflow_dispatch:
 
 permissions:
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   leer:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
