@@ -1,0 +1,96 @@
+{
+ "_nota": "Argentinos en el ranking mundial de tiro con arco (World Archery). Lo escribe un bot los martes; lo usa la tarea semanal del tracker.",
+ "fuente": "https://www.worldarchery.sport/world-ranking",
+ "cambios": [],
+ "pruebas": {
+  "RM": {
+   "prueba": "Recurvo masculino",
+   "leido": "2026-12-29",
+   "en_lista": 500,
+   "argentinos": [
+    {
+     "puesto": 90,
+     "puntos": 58.0,
+     "nombre": "Mario Damian Jajarabilla"
+    },
+    {
+     "puesto": 205,
+     "puntos": 26.0,
+     "nombre": "Esteban Jesus Adriàn Silva"
+    },
+    {
+     "puesto": 313,
+     "puntos": 14.0,
+     "nombre": "Antonio Cañon"
+    },
+    {
+     "puesto": 399,
+     "puntos": 10.5,
+     "nombre": "Daniel Gustavo Álvarez"
+    },
+    {
+     "puesto": 399,
+     "puntos": 10.5,
+     "nombre": "Ariel Horacio Rivas"
+    },
+    {
+     "puesto": 465,
+     "puntos": 8.0,
+     "nombre": "Matías Daniel Noriega"
+    },
+    {
+     "puesto": 465,
+     "puntos": 8.0,
+     "nombre": "Valentín Dario Storani"
+    }
+   ]
+  },
+  "RW": {
+   "prueba": "Recurvo femenino",
+   "leido": "2026-12-29",
+   "en_lista": 500,
+   "argentinos": [
+    {
+     "puesto": 63,
+     "puntos": 71.0,
+     "nombre": "Alma Fiorella Pueyo Lopez"
+    },
+    {
+     "puesto": 245,
+     "puntos": 20.0,
+     "nombre": "Wanda Hilen Arca"
+    },
+    {
+     "puesto": 286,
+     "puntos": 16.0,
+     "nombre": "Oriana Gabriel Gonzalez Vargas"
+    },
+    {
+     "puesto": 305,
+     "puntos": 15.0,
+     "nombre": "Lidia Ester Ferro"
+    },
+    {
+     "puesto": 312,
+     "puntos": 14.0,
+     "nombre": "Jacqueline Campos"
+    },
+    {
+     "puesto": 312,
+     "puntos": 14.0,
+     "nombre": "Maria Luisina Giudice"
+    },
+    {
+     "puesto": 312,
+     "puntos": 14.0,
+     "nombre": "María Belén Moyano"
+    },
+    {
+     "puesto": 472,
+     "puntos": 7.0,
+     "nombre": "Irene Zapata"
+    }
+   ]
+  }
+ }
+}

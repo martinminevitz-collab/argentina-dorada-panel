@@ -1,0 +1,73 @@
+{
+ "_nota": "Argentinos en el ranking olímpico de triatlón (World Triathlon). Lo escribe un bot los martes; lo usa la tarea semanal del tracker.",
+ "fuente": "https://triathlon.org/world-rankings/olympic",
+ "cambios": [],
+ "pruebas": {
+  "11": {
+   "prueba": "Individual masculino",
+   "leido": "2026-12-29",
+   "en_lista": 315,
+   "argentinos": [
+    {
+     "puesto": 198,
+     "puntos": 167.86,
+     "nombre": "Tiago Muñoz"
+    },
+    {
+     "puesto": 220,
+     "puntos": 121.95,
+     "nombre": "Ivan Anzaldo"
+    },
+    {
+     "puesto": 246,
+     "puntos": 76.97999999999999,
+     "nombre": "Tadeo Baruffato"
+    },
+    {
+     "puesto": 265,
+     "puntos": 42.83,
+     "nombre": "Valentino Agnelli"
+    },
+    {
+     "puesto": 291,
+     "puntos": 22.38,
+     "nombre": "Thomas Castañeda Maldonado"
+    },
+    {
+     "puesto": 309,
+     "puntos": 12.96,
+     "nombre": "Gerónimo Dherete"
+    }
+   ]
+  },
+  "12": {
+   "prueba": "Individual femenino",
+   "leido": "2026-12-29",
+   "en_lista": 243,
+   "argentinos": [
+    {
+     "puesto": 213,
+     "puntos": 66.65,
+     "nombre": "Sofia De Rosas"
+    },
+    {
+     "puesto": 216,
+     "puntos": 62.84999999999999,
+     "nombre": "Moira Miranda"
+    }
+   ]
+  },
+  "64": {
+   "prueba": "Posta mixta",
+   "leido": "2026-12-29",
+   "en_lista": 45,
+   "argentinos": [
+    {
+     "puesto": 31,
+     "puntos": 396.15,
+     "nombre": "Team I Argentina"
+    }
+   ]
+  }
+ }
+}
