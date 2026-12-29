@@ -258,7 +258,7 @@
    "id": "ciclismo",
    "nombre": "Ciclismo",
    "regla": "La plaza es del país. El ranking de naciones que cierra el 31 de diciembre de 2026 reparte 10 lugares de hombres y 6 de mujeres en América, uno por país. El resto sale del ranking que cierra el 18 de junio de 2028.",
-   "criterio": "En zona: el ranking oficial publicado le da una plaza a la Argentina. Cerca: terminó entre los diez primeros de su prueba en un Mundial de 2026. En carrera: el resto. No encontramos publicado el ranking de naciones.",
+   "criterio": "En zona: el ranking oficial publicado le da una plaza a la Argentina. Cerca: terminó entre los diez primeros de su prueba en un Mundial de 2026. En carrera: el resto.",
    "fuente": [
     "Mundial de pista 2026, Paradeportes",
     "https://paradeportes.com/paraciclismo-federico-ambrossi-top-5-en-el-mundial-de-pista/"
@@ -1506,29 +1506,29 @@
    "d": "ciclismo",
    "q": "Argentina",
    "p": "Ranking de naciones, hombres",
-   "e": 3,
-   "pu": "–",
-   "c": "Compite por una de las 10 plazas para América, una por país",
+   "e": 1,
+   "pu": "4.º",
+   "c": "4.ª de América. Entran 10, uno por país",
    "pl": "Del país.",
    "f": [
-    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
-    "https://www.paralympic.org/la-2028/qualification-regulations"
+    "Ranking de la Unión Ciclista Internacional",
+    "https://dataride.uci.ch/iframe/RankingDetails/348?disciplineId=8&groupId=196&momentId=208769&disciplineSeasonId=469&rankingTypeId=3&categoryId=22&raceTypeId=0"
    ],
-   "n": "El ranking cierra el 31 de diciembre de 2026 y suma los resultados de los ciclistas argentinos. Todavía no encontramos publicado el puesto."
+   "n": "Dato del 29 de diciembre. El ranking cierra el 31 y suma los resultados de los ciclistas argentinos. En el mundo, Argentina está 21.ª. Para conservar la plaza tiene que competir en un Mundial de 2027 o 2028, o en una Copa del Mundo de ruta. La confirmación oficial llega en junio de 2028."
   },
   {
    "d": "ciclismo",
    "q": "Argentina",
    "p": "Ranking de naciones, mujeres",
-   "e": 3,
-   "pu": "–",
-   "c": "Compite por una de las 6 plazas para América, una por país",
+   "e": 1,
+   "pu": "6.ª",
+   "c": "6.ª de América. Entran 6, uno por país",
    "pl": "Del país.",
    "f": [
-    "Reglamento de Los Ángeles 2028, Comité Paralímpico Internacional",
-    "https://www.paralympic.org/la-2028/qualification-regulations"
+    "Ranking de la Unión Ciclista Internacional",
+    "https://dataride.uci.ch/iframe/RankingDetails/349?disciplineId=8&groupId=197&momentId=208770&disciplineSeasonId=469&rankingTypeId=3&categoryId=23&raceTypeId=0"
    ],
-   "n": "El ranking cierra el 31 de diciembre de 2026 y suma los resultados de los ciclistas argentinos. Todavía no encontramos publicado el puesto."
+   "n": "Dato del 29 de diciembre. El ranking cierra el 31 y suma los resultados de las ciclistas argentinas. En el mundo, Argentina está 32.ª. Para conservar la plaza tiene que competir en un Mundial de 2027 o 2028, o en una Copa del Mundo de ruta. La confirmación oficial llega en junio de 2028."
   },
   {
    "d": "ciclismo",
