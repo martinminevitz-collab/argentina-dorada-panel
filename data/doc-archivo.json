@@ -248,11 +248,11 @@
    "visto": "2026-12-24"
   },
   "4b971e25b462": {
-   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA (28 al 29 de diciembre)",
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA",
    "deporte": "ESQUÍ ALPINO",
    "evento": "COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA",
-   "fechas": "28 al 29 de diciembre",
-   "etiqueta": "en_curso",
+   "fechas": null,
+   "etiqueta": "publicable",
    "seccion": "resultados",
    "ya_publicado": false,
    "bloques": [
@@ -269,6 +269,38 @@
      ]
     },
     {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.nevasport.com/noticias/art/71950/shiffrin-gana-el-slalom-de-gosau-y-argentina-sigue-haciendo-historia/",
+       "href": "https://www.nevasport.com/noticias/art/71950/shiffrin-gana-el-slalom-de-gosau-y-argentina-sigue-haciendo-historia/"
+      },
+      {
+       "t": " (Resultado slalom)"
+      }
+     ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Francesca Baruzzi fue 14ª, el mejor resultado de su carrera en la Copa del Mundo y su primer top 15. Había terminado 30ª en la 1ra manga (a 3.36) y en la 2da hizo 56.97, el segundo mejor tiempo de la manga, para escalar 16 puestos. Sumó 18 puntos, sus primeros en slalom, y cerró Gosau con 25 puntos"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
      "tipo": "sub",
      "partes": [
       {
@@ -281,28 +313,7 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Francesca Baruzzi fue 24ª con 2:16.82 (1:08.31 y 1:08.51). Es el mejor resultado de su carrera y la mejor marca en gigante femenino de la historia argentina"
-      }
-     ]
-    },
-    {
-     "tipo": "espacio"
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Slalom",
-       "b": true
-      }
-     ]
-    },
-    {
-     "tipo": "sub",
-     "partes": [
-      {
-       "t": "Compite en Slalom el martes 29/12: 1ra manga a las 6hs y 2da a las 9hs",
-       "b": true
+       "t": "Francesca Baruzzi fue 24ª con 2:16.82 (1:08.31 y 1:08.51). Fue la mejor marca en gigante femenino de la historia argentina"
       }
      ]
     }
@@ -311,8 +322,9 @@
     "489dee95"
    ],
    "id": "4b971e25b462",
-   "version": "2a80c89359",
+   "version": "5dd531a751",
    "publicado_en_doc": false,
+   "terminado_desde": "2026-12-29",
    "visto": "2026-12-29"
   }
  }
