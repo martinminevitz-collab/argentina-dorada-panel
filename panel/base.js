@@ -79,6 +79,17 @@
       if (error) throw error;
       await traerAgregados();
     },
+    // gráficas a medio hacer, compartidas por el equipo hasta tocar "Publicado" (tabla graficas_equipo)
+    async graficas() { const { data, error } = await cliente.from("graficas_equipo").select("evento_id, version, guardado_por, actualizado_en"); if (error) { console.warn(error); return null; } return data; },
+    async traerGrafica(id) { const { data, error } = await cliente.from("graficas_equipo").select("*").eq("evento_id", id).maybeSingle(); if (error) throw error; return data; },
+    // antes = versión que tenía quien guarda (null: es nueva). Devuelve false si mientras tanto la cambió otro o ya no está.
+    async guardarGrafica(id, fila, antes) {
+      const d = { ...fila, guardado_por: Base.mail(), actualizado_en: new Date().toISOString() };
+      if (!antes) { const { error } = await cliente.from("graficas_equipo").insert({ evento_id: id, ...d }); if (error?.code === "23505") return false; if (error) throw error; return true; }
+      const { data, error } = await cliente.from("graficas_equipo").update(d).eq("evento_id", id).eq("version", antes).select("evento_id"); if (error) throw error; return data.length > 0;
+    },
+    async borrarGraficas(ids) { const { error } = await cliente.from("graficas_equipo").delete().in("evento_id", ids); if (error) throw error; },
+    nombreDe: (mail) => (window.__miembros || []).find((x) => (x.email || "").toLowerCase() === (mail || "").toLowerCase())?.nombre || (mail || "").split("@")[0],
     // ideas de investigaciones (Web → Investigaciones → 💡 Ideas; tabla ideas_investigacion, solo el equipo)
     async ideas() { const { data, error } = await cliente.from("ideas_investigacion").select("*").order("actualizado_en", { ascending: false }); if (error) throw error; return data; },
     async crearIdea(d) { const { error } = await cliente.from("ideas_investigacion").insert(d); if (error) throw error; },
@@ -154,7 +165,7 @@
     const { data, error } = await cliente.from("miembros").select("email").limit(1);
     miembro = !error && data.length > 0;
     if (!miembro) { mostrar("sin-permiso"); window.alCambiarPublicados?.(null); window.alCambiarManuales?.(null); window.alCambiarAgregados?.(null); window.alCambiarAcred?.(null); return; }
-    mostrar("dentro");
+    mostrar("dentro"); window.alEntrar?.();
     const m = await cliente.from("miembros").select("email, nombre");
     window.__miembros = m.data || [];
     await Promise.all([traerPublicados(), traerManuales(), traerAgregados(), traerAcreditaciones(), traerContactos()]);

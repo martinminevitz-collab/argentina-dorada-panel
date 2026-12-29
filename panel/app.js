@@ -910,7 +910,12 @@ function tarjetaEvento(e, tpl) {
   else configurarPublicado(t.querySelector(".publicado"), t, e);
   t.querySelector(".copiar").onclick = () => copiarEvento(e);
   if (e.seccion === "resultados" && window.Graficas) {
-    const g = boton("Gráfica", () => { Graficas.desdeEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
+    const hecha = estado.graficasEq?.get(e.id);
+    const g = boton(hecha ? "Seguir gráfica" : "Gráfica", async () => {
+      g.disabled = true; await Graficas.abrirEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e), compartida: !!estado.graficasEq });
+      estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
+    });
+    if (hecha) g.title = `La guardó ${Base.nombreDe(hecha.guardado_por)}`;
     g.classList.add("b-grafica");
     t.querySelector(".pie").insertBefore(g, t.querySelector(".pie .publicado"));
     if (window.Reel) t.querySelector(".pie").insertBefore(boton("Reel", () => { estado.tab = "reel"; dibujar(); Reel.desdeEvento(e.id); window.scrollTo({ top: 0 }); }), t.querySelector(".pie .publicado"));
@@ -1288,22 +1293,27 @@ const A_PASADO = [
 ];
 function aPasado(t) { for (const [re, a] of A_PASADO) t = t.replace(re, a); return t.replace(/\s+([.,;])/g, "$1").replace(/[,;]\s*$/, ""); }
 function sinPrevias(e) {
-  if (e.etiqueta !== "publicable" && e.estado !== "publicable") return e.bloques || [];
-  const texto = (b) => (b.partes || []).map((p) => p.t).join("").trim();
-  const bl = (e.bloques || []).filter((b) => !(b.tipo === "texto" && !b.agregado && (RE_PREVIA.test(texto(b)) || RE_PROXIMO.test(texto(b)))))
-    .map((b) => b.tipo !== "texto" ? b : { ...b, partes: (b.partes || []).map((p) => p.href ? p : { ...p, t: aPasado(p.t) }).filter((p) => p.href || p.t.trim()) })
-    .filter((b) => b.tipo !== "texto" || texto(b));
-  return bl.filter((b, i) => { // subtítulo sin texto debajo (hasta el próximo subtítulo) → afuera
+  if (e.sinViejo) return e.bloques || []; // ya pasó por acá
+  // lo nuevo pisa a lo viejo: "X compite el sábado en slalom gigante" se va si más abajo está cómo le fue (previas.js)
+  const { bloques: frescos, sacadas } = window.Previas?.sacar(e.bloques || []) || { bloques: e.bloques || [], sacadas: [] };
+  estado.sacadasIG = sacadas;
+  const subsVacios = (bl) => bl.filter((b, i) => { // subtítulo sin texto debajo (hasta el próximo subtítulo) → afuera
     if (b.tipo !== "sub") return true;
     for (let j = i + 1; j < bl.length && bl[j].tipo !== "sub"; j++) if (bl[j].tipo === "texto") return true;
     return false;
   });
+  if (e.etiqueta !== "publicable" && e.estado !== "publicable") return sacadas.length ? subsVacios(frescos) : frescos;
+  const texto = (b) => (b.partes || []).map((p) => p.t).join("").trim();
+  const bl = frescos.filter((b) => !(b.tipo === "texto" && !b.agregado && (RE_PREVIA.test(texto(b)) || RE_PROXIMO.test(texto(b)))))
+    .map((b) => b.tipo !== "texto" ? b : { ...b, partes: (b.partes || []).map((p) => p.href ? p : { ...p, t: aPasado(p.t) }).filter((p) => p.href || p.t.trim()) })
+    .filter((b) => b.tipo !== "texto" || texto(b));
+  return subsVacios(bl);
 }
 // copy para una gráfica hecha de cero (Gráficas → "Armar copy"): mismas reglas que el de los eventos (@, emojis, hashtags, tope 2200)
 window.copyLibre = ({ deporte = "", torneo = "", lineas = [] }) => textoIG({ deporte: nombreDeporte(deporte), evento: torneo || deporte || "Argentina Dorada", titulo: torneo,
   bloques: lineas.map((t) => ({ tipo: "texto", partes: [{ t, b: /DORAD|PLATEAD|BRONCE|CAMPE[OÓ]N|R[EÉ]CORD/i.test(t) }] })) });
 function textoIG(e, { cabecera, hashtags, incluirGris = true } = {}) {
-  e = { ...e, bloques: sinPrevias(e) };
+  e = { ...e, bloques: sinPrevias(e), sinViejo: true };
   const lineas = [];
   lineas.push(cabecera || `🇦🇷 ${e.deporte ? e.deporte.toUpperCase() + " | " : ""}${(e.evento || e.titulo).toUpperCase()}`);
   if (e.fechas) lineas.push(`🗓️ ${e.fechas}`);
@@ -1342,7 +1352,11 @@ window.eventoParaReel = (id) => {
   const evento = tituloLindo(e.evento || e.titulo), deporte = e.deporte ? nombreDeporte(e.deporte) : "";
   return { nombre: (deporte ? deporte + ": " : "") + evento, deporte, evento, texto: textoIG(e) };
 };
-function copiarEvento(e, opciones) { return copiarTexto(textoIG(e, opciones)); }
+function copiarEvento(e, opciones) {
+  const t = textoIG(e, opciones), n = (estado.sacadasIG || []).length; // avisa si dejó afuera algo que ya quedó viejo
+  if (n) console.info("Fuera del copy:", estado.sacadasIG);
+  return copiarTexto(t, "Copiado para Instagram" + (n ? ` (sin ${n === 1 ? "1 línea que quedó vieja" : n + " líneas que quedaron viejas"})` : ""));
+}
 
 // ---------- multideportivos (Dakar 2026, Lima 2027…) ----------
 function dibujarMulti(lista) {
@@ -1747,6 +1761,10 @@ function configurarPublicado(bPub, t, e) {
     try {
       if (window.Base?.activa()) for (const x of lista) await (desmarcar ? Base.desmarcar(x) : Base.marcar(x));
       avisar(desmarcar ? "Desmarcado" : "Marcado como publicado");
+      if (!desmarcar) { // ya salió: la gráfica compartida no hace más falta
+        const ids = [...new Set([e.id, ...lista.map((x) => x.id)])]; window.Graficas?.alPublicar(ids);
+        if (window.Base?.activa() && ids.some((x) => estado.graficasEq?.has(x))) Base.borrarGraficas(ids).then(traerGraficasEq).catch((err) => console.warn("gráfica del equipo", err));
+      }
       if (e.seccion === "resultados" && !e.multideportivo) publicadoALaWeb(e, desmarcar); // aparte: si la web falla, la marca queda igual
     } catch (err) {
       lista.forEach((x, i) => { if (antes[i]) estado.publicados[x.id] = antes[i]; else delete estado.publicados[x.id]; });
@@ -2422,6 +2440,15 @@ if ("serviceWorker" in navigator) {
 const llegoBase = new Set(); let baseOk; const baseLista = new Promise((r) => (baseOk = r));
 const base1 = (k) => { llegoBase.add(k); if (llegoBase.size >= 3) baseOk(); return estado.listo; };
 window.alCambiarPublicados = (mapa) => { estado.publicados = mapa ?? leerPublicados(); if (base1("p")) enFondo(dibujar); programarPasada(); };
+// gráficas a medio hacer del equipo: se miran al entrar, al guardar una y cada minuto
+async function traerGraficasEq() {
+  if (!window.Base?.activa()) return;
+  const filas = await Base.graficas(); if (!filas) return; // null: falta la tabla
+  const antes = [...(estado.graficasEq?.keys() || [])].sort().join(); estado.graficasEq = new Map(filas.map((f) => [f.evento_id, f]));
+  if (antes !== [...estado.graficasEq.keys()].sort().join() && estado.tab === "resultados") enFondo(dibujar);
+}
+window.alEntrar = window.alGuardarGrafica = traerGraficasEq;
+setInterval(() => { if (!document.hidden) traerGraficasEq(); }, 60e3);
 window.alCambiarAgregados = (filas) => { estado.agregadosBase = filas; combinar(); if (base1("a")) enFondo(dibujar); programarPasada(); };
 window.alCambiarContactos = (mapa) => { estado.contactos = mapa; if (estado.tab === "ba" && !document.querySelector(".acred-form")) dibujar(); };
 window.alCambiarAcred = (filas) => {

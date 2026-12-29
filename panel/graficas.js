@@ -209,10 +209,86 @@
     firmaFotos = fotos.map((f) => f.length + f.slice(-24)).join("|");
     if (cambio && document.querySelector(".g-vista")) armar();
   }).catch(() => {});
-  function guardar() {
-    guardarFotos();
+  function guardar({ equipo = true } = {}) {
+    guardarFotos(); if (equipo) alEquipo();
     try { localStorage.setItem("ad-grafica", JSON.stringify({ ...G, paginas: G.paginas.map((p) => ({ ...p, foto: { ...p.foto, src: "", video: "" } })) })); } catch {}
   }
+  // ---------- gráfica compartida: mientras no se toque "Publicado", la puede seguir cualquiera del equipo ----------
+  // G.origen.ev = { id, titulo, version (del resultado), ver (de la gráfica guardada; null si todavía no se guardó), tocada }
+  let espera = 0, guardando = false, otraVez = false, ultimasFotos = "", nota = "", notaMal = false, choque = null;
+  const ev = () => G.origen?.ev;
+  const hora = (iso) => new Date(iso || Date.now()).toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  function decir(t, mal = false) { nota = t; notaMal = mal; pintarNota(); }
+  function pintarNota() {
+    const c = raiz?.querySelector(".g-equipo"); if (!c) return;
+    c.hidden = !nota; c.classList.toggle("mal", notaMal);
+    c.innerHTML = `<span>${esc(nota)}</span>${choque ? `<button type="button" data-eq="suya">Ver la suya</button><button type="button" data-eq="mia">Dejar la mía</button>` : ""}`;
+    c.querySelector('[data-eq="suya"]')?.addEventListener("click", () => { const f = choque; choque = null; cargarFila(f); armar(); });
+    c.querySelector('[data-eq="mia"]')?.addEventListener("click", () => { ev().ver = choque.version; choque = null; ultimasFotos = ""; subirAlEquipo(); });
+  }
+  function alEquipo(ya = false) {
+    if (!ev()) return;
+    ev().tocada = true; clearTimeout(espera);
+    if (window.Base?.activa?.() && !choque) espera = setTimeout(subirAlEquipo, ya ? 0 : 3000);
+  }
+  // las fotos viajan más livianas (1600 px): alcanza para la gráfica, que mide 1080
+  const livianas = new Map();
+  async function liviana(src) {
+    if (!src?.startsWith("data:")) return ""; if (livianas.has(src)) return livianas.get(src);
+    let out = src;
+    try { const im = new Image(); im.src = src; await im.decode(); const k = Math.min(1, 1600 / Math.max(im.width, im.height)), c = document.createElement("canvas"); c.width = im.width * k; c.height = im.height * k;
+      c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); const x = c.toDataURL("image/jpeg", 0.82); if (x.length < src.length && !src.startsWith("data:image/png")) out = x; } catch {}
+    livianas.set(src, out); livianas.set(out, out); return out;
+  }
+  async function subirAlEquipo() {
+    clearTimeout(espera); espera = 0; const e = ev(); if (!e || !window.Base?.activa?.()) return;
+    if (guardando) { otraVez = true; return; }
+    guardando = true; decir("Guardando para el equipo…");
+    try {
+      const paginas = G.paginas.map((p) => ({ ...p, foto: { ...p.foto, src: "", video: "", eraVideo: !!(p.foto?.video || p.foto?.eraVideo) } })), srcs = G.paginas.map((p) => p.foto?.src || "");
+      const datos = JSON.parse(JSON.stringify({ ...G, paginas })), fotos = await Promise.all(srcs.map(liviana));
+      const firma = fotos.map((f) => f.length + f.slice(-24)).join("|"), version = crypto.randomUUID(); datos.origen.ev = { ...datos.origen.ev, ver: version };
+      const fila = { evento_titulo: e.titulo.slice(0, 200), datos, version, ...(firma !== ultimasFotos || !e.ver ? { fotos } : {}) }; // las fotos solo viajan si cambiaron
+      const ok = await Base.guardarGrafica(e.id, fila, e.ver);
+      if (ev() !== e) return; // mientras tanto pasó a otra gráfica
+      if (ok) { e.ver = version; ultimasFotos = firma; guardar({ equipo: false }); decir(`Guardada para todo el equipo a las ${hora()}. Queda hasta que toquen "Publicado".`); window.alGuardarGrafica?.(); return; }
+      const suya = await Base.traerGrafica(e.id);
+      if (!suya) { delete G.origen.ev; guardar({ equipo: false }); decir("Este resultado ya se marcó como publicado: la gráfica queda solo en este dispositivo."); window.alGuardarGrafica?.(); return; }
+      choque = suya; decir(`${Base.nombreDe(suya.guardado_por)} la cambió a las ${hora(suya.actualizado_en)}, mientras vos la editabas.`, true);
+    } catch (err) {
+      console.warn("gráfica del equipo", err);
+      decir(/graficas_equipo|relation|schema cache/i.test(err.message || "") ? "Queda guardada solo en este dispositivo (falta activar el guardado del equipo en la base)." : "No se pudo guardar para el equipo: queda en este dispositivo y se reintenta con el próximo cambio.", true);
+    } finally { guardando = false; if (otraVez) { otraVez = false; alEquipo(true); } }
+  }
+  document.addEventListener("visibilitychange", () => { if (document.hidden && espera) subirAlEquipo(); });
+  function cargarFila(f) {
+    const fotos = Array.isArray(f.fotos) ? f.fotos : [];
+    G = f.datos; G.sel = 0; G.paginas.forEach((p, i) => (p.foto = { z: 1, x: 50, y: 50, ...(p.foto || {}), src: fotos[i] || "", video: "" }));
+    G.origen.ev = { ...G.origen.ev, id: f.evento_id, ver: f.version, tocada: true };
+    ultimasFotos = fotos.map((x) => x.length + x.slice(-24)).join("|"); fotos.forEach((x) => x && livianas.set(x, x)); choque = null;
+    const conVideo = G.paginas.map((p, i) => (p.foto.eraVideo ? i + 1 : 0)).filter(Boolean);
+    guardar({ equipo: false });
+    decir(`La guardó ${Base.nombreDe(f.guardado_por)} el ${new Date(f.actualizado_en).toLocaleDateString("es-AR", { day: "numeric", month: "numeric" })} a las ${hora(f.actualizado_en)}.${conVideo.length ? ` El video de la página ${conVideo.join(" y ")} hay que volver a subirlo: se guarda solo un cuadro.` : ""}`);
+  }
+  // el resultado pudo cambiar desde que se armó: se actualizan los datos de referencia y, si nadie lo editó, el texto del posteo
+  function ponerAlDia(e, textoIG) {
+    const o = G.origen, v = o.ev; if (v.version === e.version) return;
+    const sinEditar = o.textoIG === v.textoAuto;
+    o.bloques = conNovedades(e.bloques); if (sinEditar) o.textoIG = textoIG; v.version = e.version; v.textoAuto = textoIG; guardar({ equipo: false });
+    decir(`${nota ? nota + " " : ""}Ojo: el resultado cambió desde que se armó. Revisá los textos de la gráfica${sinEditar ? "" : " y el del posteo"}.`, true);
+  }
+  // abre la del evento: sigue la que está en este dispositivo o en el equipo; si no hay, arma una nueva
+  async function abrirEvento(e, opciones = {}) {
+    if (espera) await subirAlEquipo(); // lo que quedó sin guardar de la gráfica anterior
+    let fila = null, miro = false; if (opciones.compartida && window.Base?.activa?.()) { try { fila = await Base.traerGrafica(e.id); miro = true; } catch (err) { console.warn(err); } }
+    const mia = ev()?.id === e.id && ev().tocada ? ev() : null;
+    nota = "";
+    if (fila && !(mia && mia.ver === fila.version) && PLANTILLAS[fila.datos?.plantilla]) cargarFila(fila);
+    else if (!mia || (mia.ver && miro && !fila)) { desdeEvento(e, { ...opciones, ev: true }); return; }
+    ponerAlDia(e, opciones.textoIG || "");
+  }
+  function alPublicar(ids) { if (!ev() || !ids.includes(ev().id)) return; clearTimeout(espera); espera = 0; choque = null; delete G.origen.ev; nota = ""; guardar({ equipo: false }); }
+
   // texto del posteo: el que vino del evento o el armado desde la gráfica (cuando se empieza de cero)
   const txtIG = () => G.origen?.textoIG || G.copyLibre || "";
   const setTxtIG = (v) => { if (G.origen?.textoIG) G.origen.textoIG = v; else G.copyLibre = v; };
@@ -550,6 +626,7 @@
         <div class="g-ref-cajas">${G.copyLibre ? `<label>Texto del posteo (armado con lo que escribiste en la gráfica; lo podés editar)<textarea class="g-ref-ig" rows="8" maxlength="2200">${esc(G.copyLibre.slice(0, 2200))}</textarea><span class="g-ig-cuenta"></span></label>` : ""}
         <div><button class="g-armar-copy">${G.copyLibre ? "Volver a armar con la gráfica" : "Armar copy con la gráfica"}</button>
         <p class="ayuda">Usa el deporte, el torneo y los textos de todas las páginas, con los @ de la planilla de etiquetas y los hashtags.</p></div></div></details>` : ""}
+      <p class="g-equipo" role="status" hidden></p>
       <div class="g-trabajo"><div class="g-vista"></div><div class="g-campos"></div></div>
       <div class="g-acciones">${navigator.canShare ? `<button class="g-compartir principal">Publicar (Instagram, X, WhatsApp…)</button>` : ""}
         <span class="g-bajar-grupo"><button class="g-bajar ${navigator.canShare ? "" : "principal"}">Descargar ▾</button>
@@ -564,7 +641,7 @@
       <p class="ayuda">Video animado: al terminar de grabar aparece abajo para verlo, descargarlo o publicarlo (en "Descargar" podés bajar todas o una sola página; las páginas con video se bajan como video). Los textos entran de a uno sobre la foto (o sobre el video, si subiste uno). Al terminar la animación queda 5 segundos quieta para que se pueda leer. Con video dura lo que dure el video (hasta 20 s). Se arma en el momento: no cierres la pantalla mientras graba.</p>
       ${navigator.canShare ? `<p class="ayuda">Publicar abre la lista de apps del celu: elegí Instagram → Publicación y ya va con las ${G.paginas.length} imágenes en orden, sin guardarlas.
         Si Instagram las muestra cuadradas, tocá el ícono de las flechitas (abajo a la izquierda de la foto) para que queden 4:5.</p>` : ""}
-      <p class="ayuda">Las fotos quedan solo en este dispositivo. Los textos se guardan como borrador acá mismo.</p>`;
+      <p class="ayuda">${G.origen?.ev && window.Base?.activa?.() ? 'Los textos y las fotos se guardan para todo el equipo hasta que alguien toque "Publicado". Los videos quedan solo en este dispositivo.' : "Los textos y las fotos se guardan solo en este dispositivo."}</p>`;
     // celu: Feed / Historia; el elegido despliega sus plantillas
     raiz.querySelectorAll(".g-formatos button").forEach((b) => (b.onclick = () => {
       const abrir = b.getAttribute("aria-expanded") !== "true";
@@ -578,7 +655,7 @@
       G.paginas.forEach((p, i) => { if (fotos[i]?.src) p.foto = fotos[i]; });
       guardar(); armar();
     }));
-    raiz.querySelector(".g-soltar")?.addEventListener("click", () => { G = nuevo(G.plantilla); guardar(); armar(); });
+    raiz.querySelector(".g-soltar")?.addEventListener("click", () => { if (espera) subirAlEquipo(); nota = ""; choque = null; G = nuevo(G.plantilla); guardar(); armar(); });
     raiz.querySelectorAll(".g-mini").forEach((b) => (b.onclick = () => { G.sel = Number(b.dataset.i); armar(); }));
     raiz.querySelector(".g-mas").onclick = () => {
       const tipo = raiz.querySelector(".g-agregar select").value;
@@ -611,7 +688,7 @@
     });
     raiz.querySelector(".g-reset").onclick = () => { G = G.origen ? armarDesde(G.origen, G.plantilla) : nuevo(G.plantilla); guardar(); armar(); };
     raiz.querySelectorAll(".g-mini").forEach((m) => ajustar(m.querySelector(".g-pagina"), G.paginas[Number(m.dataset.i)]));
-    vista(); campos();
+    pintarNota(); vista(); campos();
   }
 
   function vista() {
@@ -647,7 +724,7 @@
         ${G.paginas.length > 1 ? `<button class="g-quitar">Quitar página</button>` : ""}</div>`;
     caja.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { p.datos[el.dataset.k] = el.value; vista(); guardar(); }));
     caja.querySelectorAll("button[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
-    caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); }));
+    caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); guardar(); }));
     const subirLogo = caja.querySelector("input[data-logo]");
     if (subirLogo) subirLogo.onchange = (ev) => {
       const archivo = ev.target.files[0]; if (!archivo) return;
@@ -668,7 +745,7 @@
       if (archivo.type.startsWith("video/")) {
         // video: se guarda solo en memoria (no se sube a ningún lado); para la vista se usa un cuadro del principio
         const url = URL.createObjectURL(archivo);
-        cuadroDeVideo(url).then((src) => { p.foto = { src, video: url, z: 1, x: 50, y: 50 }; vista(); campos(); armar(); })
+        cuadroDeVideo(url).then((src) => { p.foto = { src, video: url, z: 1, x: 50, y: 50 }; guardar(); vista(); campos(); armar(); })
           .catch(() => alertar("No se pudo abrir ese video"));
         return;
       }
@@ -733,6 +810,7 @@
 
   // { soloArmar: true } = devuelve los archivos sin bajarlos (para "Programar en IG")
   async function descargar(compartir, cuales = null, { soloArmar = false, boton = null } = {}) {
+    if (ev() && !ev().ver) alEquipo(true); // aunque no la hayan tocado: ya la generaron
     const b = boton || raiz.querySelector(compartir ? ".g-compartir" : ".g-bajar"); const txt = b.textContent;
     b.disabled = true; b.textContent = "Armando las imágenes…";
     const taller = document.createElement("div"); taller.className = "g-taller";
@@ -1053,7 +1131,17 @@
     // se guarda de dónde salió, así se puede pasar a otra plantilla (carrusel, medalla, historias) con los mismos datos
     // lo que cargó el equipo con "+ Agregar dato" (todavía no pasado al Doc) iba al final y quedaba debajo del último
     // subtítulo (ej. la lista de jugadores del masculino), que la gráfica descarta: va con su propio subtítulo
-    const bl = (e.bloques || []).filter((b) => b.partes || b.tipo === "espacio");
+    const bloques = conNovedades(e.bloques);
+    const origen = { deporte: e.deporte || "", evento: e.evento || e.titulo || "", bloques,
+      titulo: opciones.titulo || "", medallaAuto: !!opciones.medalla, textoIG: opciones.textoIG || "" };
+    if (opciones.ev) origen.ev = { id: e.id, titulo: e.titulo || e.evento || "", version: e.version, ver: null, textoAuto: origen.textoIG };
+    if (espera) subirAlEquipo();
+    ultimasFotos = ""; choque = null; nota = "";
+    G = armarDesde(origen, opciones.plantilla);
+    guardar({ equipo: false });
+  }
+  function conNovedades(lista) {
+    const bl = (lista || []).filter((b) => b.partes || b.tipo === "espacio");
     const nuevos = bl.filter((b) => b.agregado && !/^Corrección:/i.test((b.partes || []).map((p) => p.t).join("")));
     const bloques = nuevos.length ? [...bl.filter((b) => !b.agregado), { tipo: "espacio" }, { tipo: "sub", partes: [{ t: "Últimas novedades" }] },
       ...nuevos.flatMap((b) => { // un dato con varios renglones = varios renglones (manteniendo negritas y links)
@@ -1061,10 +1149,7 @@
         for (const p of b.partes || []) String(p.t || "").split("\n").forEach((tr, k) => { if (k) lineas.push([]); if (tr) lineas.at(-1).push({ ...p, t: tr }); });
         return lineas.filter((ps) => ps.map((p) => p.t).join("").trim()).map((ps) => ({ tipo: "texto", partes: ps }));
       })] : bl;
-    const origen = { deporte: e.deporte || "", evento: e.evento || e.titulo || "", bloques,
-      titulo: opciones.titulo || "", medallaAuto: !!opciones.medalla, textoIG: opciones.textoIG || "" };
-    G = armarDesde(origen, opciones.plantilla);
-    guardar();
+    return bloques;
   }
 
   // en los textos de las placas solo va lo argentino: de un podio o listado de países se queda con lo de ARG
@@ -1299,5 +1384,5 @@
 
   // abre una plantilla con datos ya cargados (ej. desde la pestaña 🎯 Clasificados)
   function conDatos(plantilla, datos) { G = nuevo(plantilla); Object.assign(G.paginas[0].datos, datos); guardar(); }
-  window.Graficas = { dibujar, desdeEvento, conDatos };
+  window.Graficas = { dibujar, desdeEvento, conDatos, abrirEvento, alPublicar };
 })();
