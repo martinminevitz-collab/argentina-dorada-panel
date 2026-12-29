@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA",
+   "evento_id": "4b971e25b462",
+   "marcado_en": "2026-12-29T17:11:10.214+00:00"
+  },
+  {
    "titulo": "Quiénes son los tres argentinos finalistas del premio “Rey de América”",
    "evento_id": "n:617000426211",
    "marcado_en": "2026-12-29T04:59:45.662+00:00"
