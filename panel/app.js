@@ -913,6 +913,7 @@ function tarjetaEvento(e, tpl) {
     const g = boton("Gráfica", () => { Graficas.desdeEvento({ ...e, bloques: sinPrevias(e) }, { medalla: tipoMedalla, textoIG: textoIG(e) }); estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 }); });
     g.classList.add("b-grafica");
     t.querySelector(".pie").insertBefore(g, t.querySelector(".pie .publicado"));
+    if (window.Reel) t.querySelector(".pie").insertBefore(boton("Reel", () => { estado.tab = "reel"; dibujar(); Reel.desdeEvento(e.id); window.scrollTo({ top: 0 }); }), t.querySelector(".pie .publicado"));
   }
   // Web (v169): la agenda sube sola y los resultados suben al tocar "Publicado". Acá queda el botón para sacarlo o volver a ponerlo.
   if (window.Web?.conectado() && !e.eliminado && (e.seccion === "agenda" || estaPublicado(e) || Web.enWeb(e))) {
@@ -1330,6 +1331,17 @@ async function copiarTexto(texto, aviso = "Copiado para Instagram") {
   if (/instagram|IG/i.test(aviso) && texto.length > TOPE_IG) { texto = limiteIG(texto); aviso += " (recortado a 2200 caracteres, el máximo de IG)"; }
   try { await navigator.clipboard.writeText(texto); avisar(aviso); } catch { avisar("No se pudo copiar"); }
 }
+// Crear Reel: eventos para elegir y el texto del posteo de cada uno (el mismo que da "Copiar para IG")
+window.eventosParaReel = () => {
+  const f = (e) => ({ id: e.id, nombre: `${e.deporte ? nombreDeporte(e.deporte) + ": " : ""}${tituloLindo(e.evento || e.titulo)}` });
+  const res = estado.eventos.filter((e) => e.seccion === "resultados" && !e.eliminado && !e.vencido && !e.multideportivo), porNombre = (a, b) => a.nombre.localeCompare(b.nombre, "es");
+  return { "Resultados sin publicar": res.filter((e) => !estaPublicado(e)).map(f).sort(porNombre), "Resultados publicados": res.filter(estaPublicado).map(f).sort(porNombre), "Agenda": eventosDe("agenda", false).filter((e) => !e.eliminado && !e.multideportivo).map(f).sort(porNombre) };
+};
+window.eventoParaReel = (id) => {
+  const e = estado.eventos.find((x) => x.id === id); if (!e) return null;
+  const evento = tituloLindo(e.evento || e.titulo), deporte = e.deporte ? nombreDeporte(e.deporte) : "";
+  return { nombre: (deporte ? deporte + ": " : "") + evento, deporte, evento, texto: textoIG(e) };
+};
 function copiarEvento(e, opciones) { return copiarTexto(textoIG(e, opciones)); }
 
 // ---------- multideportivos (Dakar 2026, Lima 2027…) ----------

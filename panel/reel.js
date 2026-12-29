@@ -17,12 +17,43 @@
     bajada: { label: "Bajada (opcional)", ej: "Seven de Ciudad del Cabo, Sudáfrica", en: ["vertical"] },
   };
   const est = { formato: "placa", archivo: null, url: "", dur: 0, vw: 0, vh: 0, ini: 0, fin: 0, titulo: "", descripcion: "", etiqueta: "", bajada: "", foto: null, imagen: { zoom: 1, x: 50, y: 50 },
+    cortes: [], marca: null, hasta: 0, evento: "", texto: "", textoDe: "", archivoSalida: null,
     subs: [], conSubs: false, subsDe: null, oyendo: null,
     video: { zoom: 1, x: 50, y: 50 }, guia: false, generando: null, salida: null };
   let raiz = null, video = null, lienzo = null, logo = null;
   const $ = (s) => raiz.querySelector(s);
   const limitar = (n, a, b) => Math.min(b, Math.max(a, n));
-  const reloj = (t) => `${Math.floor(t / 60)}:${(Math.floor((t % 60) * 10) / 10).toFixed(1).padStart(4, "0")}`;
+  const reloj = (t) => (t += 0.02, `${Math.floor(t / 60)}:${(Math.floor((t % 60) * 10) / 10).toFixed(1).padStart(4, "0")}`);
+
+  // ---------- tiempos: "cortes" son los pedazos que se sacan del medio, en segundos del video original ----------
+  function tramos() { // lo que queda, en orden
+    const out = []; let t = est.ini;
+    for (const c of est.cortes) { if (c.b <= t || c.a >= est.fin) continue; if (c.a > t) out.push({ a: t, b: c.a }); t = c.b; }
+    if (t < est.fin) out.push({ a: t, b: est.fin });
+    return out;
+  }
+  const neto = () => tramos().reduce((n, x) => n + x.b - x.a, 0);
+  const aSalida = (t) => tramos().reduce((n, x) => n + limitar(t - x.a, 0, x.b - x.a), 0); // segundo del original -> segundo del reel
+  function aFuente(s) { const T = tramos(); for (const x of T) { if (s < x.b - x.a) return x.a + s; s -= x.b - x.a; } return T.length ? T[T.length - 1].b : est.ini; }
+  function avanzar(t, n) { for (const c of est.cortes) { if (c.b <= t) continue; if (c.a > t) { if (c.a - t >= n) return t + n; n -= c.a - t; } t = c.b; } return Math.min(est.dur, t + n); }
+  function retroceder(t, n) { for (const c of [...est.cortes].reverse()) { if (c.a >= t) continue; if (c.b < t) { if (t - c.b >= n) return t - n; n -= t - c.b; } t = c.a; } return Math.max(0, t - n); }
+  // aplica un cambio de tiempos; si queda menos de medio segundo, lo deshace
+  function retocar(que, fn) {
+    const antes = { ini: est.ini, fin: est.fin, cortes: est.cortes }; fn();
+    for (const c of est.cortes) { if (est.ini >= c.a - 0.05 && est.ini < c.b) est.ini = c.b; if (est.fin > c.a && est.fin <= c.b + 0.05) est.fin = c.a; }
+    if (neto() > M.maxSegundos + 0.001) { if (que === "fin") est.ini = retroceder(est.fin, M.maxSegundos); else est.fin = avanzar(est.ini, M.maxSegundos); }
+    if (est.fin - est.ini > 0 && neto() >= 0.5) return true;
+    Object.assign(est, antes); return false;
+  }
+  function sacar(a, b) {
+    if (a > b) [a, b] = [b, a];
+    if (b - a < 0.1) return false;
+    return retocar("corte", () => {
+      if (b > est.fin + 0.05 && a < est.fin) est.fin = est.dur; // el corte pasa el final elegido: el reel sigue después
+      const juntos = []; for (const c of [...est.cortes, { a, b }].sort((x, y) => x.a - y.a)) { const u = juntos[juntos.length - 1]; if (u && c.a <= u.b + 0.05) u.b = Math.max(u.b, c.b); else juntos.push({ ...c }); }
+      est.cortes = juntos;
+    });
+  }
 
   // ---------- dibujo ----------
   // parte el título en renglones que entren; respeta los Enter
@@ -137,6 +168,7 @@
   }
 
   // ---------- avisos de texto ----------
+  const seVe = (q) => tramos().some((x) => q.b > x.a && q.a < x.b);
   const medidor = document.createElement("canvas").getContext("2d");
   function problemas() {
     const x = medidor, out = {}, F = est.formato, sobra = (txt, ancho) => { let n = 0; while (x.measureText(txt.slice(0, txt.length - n)).width > ancho) n++; return `No entra en un renglón: ${n === 1 ? "sobra 1 letra" : `sobran ${n} letras`}.`; };
@@ -153,7 +185,7 @@
       x.font = FT(E.tam); const max = V.bajada.hasta - E.x - E.margen * 2, e = est.etiqueta.trim().toUpperCase(); if (x.measureText(e).width > max) out.etiqueta = sobra(e, max);
     }
     x.font = FS(M.subtitulos.tam);
-    out.subs = new Set(est.conSubs ? est.subs.filter((s) => s.b > est.ini && s.a < est.fin && x.measureText(s.texto.trim()).width > M.subtitulos.ancho) : []);
+    out.subs = new Set(est.conSubs ? est.subs.filter((s) => seVe(s) && x.measureText(s.texto.trim()).width > M.subtitulos.ancho) : []);
     return out;
   }
 
@@ -175,8 +207,12 @@
           <label class="r-subir"><input type="file" accept="video/*,.mov,.mp4,.webm"><span>Elegir video</span></label>
           <p class="r-dato" data-e="archivo">No se sube a ningún lado: se arma en tu compu.</p>
           <div class="r-corte" hidden>
-            <div class="r-pista"><i></i><b></b><input type="range" data-r="ini" min="0" step="0.05" aria-label="Inicio"><input type="range" data-r="fin" min="0" step="0.05" aria-label="Fin"></div>
-            <div class="r-fila"><button type="button" data-a="ini">Empieza acá</button><button type="button" data-a="fin">Termina acá</button><span class="r-tiempos"></span></div>
+            <div class="r-pista"><div></div><i></i><input type="range" data-r="ini" min="0" step="0.05" aria-label="Inicio"><input type="range" data-r="fin" min="0" step="0.05" aria-label="Fin"></div>
+            <div class="r-fila"><button type="button" data-a="ini">Empieza acá</button><button type="button" data-a="fin">Termina acá</button><button type="button" data-a="final">Ver el final</button></div>
+            <p class="r-tiempos"></p>
+            <div class="r-fila"><button type="button" data-a="marcar">Sacar desde acá</button><button type="button" data-a="desmarcar" hidden>Cancelar</button></div>
+            <p class="r-dato" data-e="corte" aria-live="polite"></p>
+            <ul class="r-cortes"></ul>
           </div>
         </section>
         <section class="r-bloque r-textos"><h2>Textos</h2>
@@ -186,11 +222,15 @@
           <label class="r-subir"><input type="file" data-foto accept="image/jpeg,image/png,image/webp"><span>Elegir foto</span></label>
           <p class="r-dato" data-e="foto">JPG, PNG o WebP.</p>
           <label class="r-desliza" hidden>Zoom<input type="range" data-z="imagen" min="1" max="3" step="0.01" value="1"><output>1.0x</output></label>
+          <label class="r-desliza" hidden>Costados<input type="range" data-m="imagen.x" min="0" max="100" step="0.5"></label>
+          <label class="r-desliza" hidden>Altura<input type="range" data-m="imagen.y" min="0" max="100" step="0.5"></label>
           <button type="button" data-a="centrar-imagen" hidden>Volver al centro</button>
         </section>
         <section class="r-bloque r-enc" hidden><h2>Encuadre del video</h2>
-          <p class="r-dato">Arrastrá el video en la vista previa para moverlo.</p>
+          <p class="r-dato">Movelo con las barras o arrastrándolo en la vista previa. En el celu, con dos dedos hacés zoom.</p>
           <label class="r-desliza">Zoom<input type="range" data-z="video" min="1" max="3" step="0.01" value="1"><output>1.0x</output></label>
+          <label class="r-desliza" hidden>Costados<input type="range" data-m="video.x" min="0" max="100" step="0.5"></label>
+          <label class="r-desliza" hidden>Altura<input type="range" data-m="video.y" min="0" max="100" step="0.5"></label>
           <button type="button" data-a="centrar">Volver al centro</button>
         </section>
         <section class="r-bloque r-subs" hidden><h2>Subtítulos</h2>
@@ -203,18 +243,24 @@
             <div class="r-fila r-corre" hidden><span>Correr todos</span><button type="button" data-a="antes">0,1 s antes</button><button type="button" data-a="despues">0,1 s después</button></div>
           </div>
         </section>
+        <section class="r-bloque r-posteo"><h2>Texto del posteo</h2>
+          <label class="r-campo">Evento<select data-evento></select></label>
+          <label class="r-campo">Texto para Instagram<textarea data-posteo rows="7" maxlength="2200" placeholder="Elegí un evento y se arma solo, o escribilo acá."></textarea></label>
+          <div class="r-fila"><button type="button" data-a="copiar">Copiar texto</button><span class="r-dato" data-e="posteo"></span></div>
+        </section>
         <section class="r-bloque r-fin">
           <button type="button" class="r-generar" disabled>Generar reel</button>
           <div class="r-progreso" hidden><progress max="1" value="0"></progress><span></span><button type="button" data-a="cancelar">Cancelar</button></div>
           <p class="r-dato" data-e="falta" aria-live="polite"></p>
-          <div class="r-listo" hidden><a class="r-bajar">Descargar MP4</a><span></span></div>
+          <div class="r-listo" hidden><a class="r-bajar">Descargar MP4</a><button type="button" data-a="compartir" hidden>Compartir</button><button type="button" data-a="programar" hidden>Programar en IG</button><span></span></div>
         </section>
       </div>
       <div class="r-vista">
         <div class="r-marco"><canvas width="${M.ancho}" height="${M.alto}"></canvas>
           <svg class="r-guia" viewBox="0 0 ${M.ancho} ${M.alto}" hidden aria-hidden="true">${["tapa", "riesgo"].map((t) => M.instagram[t].map((z) => `<rect class="${t}" x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}"/>`).join("")).join("")}</svg>
         </div>
-        <div class="r-fila r-mandos"><button type="button" data-a="play" disabled>Reproducir</button><label><input type="checkbox" data-guia> Guía de Instagram</label></div>
+        <div class="r-reproductor" hidden><button type="button" data-a="play">Reproducir</button><input type="range" data-pos min="0" step="0.01" value="0" aria-label="Momento del reel"><output></output></div>
+        <div class="r-fila r-mandos"><label><input type="checkbox" data-guia> Guía de Instagram</label></div>
         <p class="r-dato r-guia-txt" hidden>Rojo: lo tapa Instagram. Amarillo: se tapa si el texto del posteo es largo. No sale en el video.</p>
       </div>`;
     lienzo = $("canvas"); video = document.createElement("video"); video.playsInline = true; video.preload = "auto";
@@ -224,7 +270,10 @@
   }
   function previa() {
     pintar(lienzo.getContext("2d"), est.vw, est.vh, video.currentTime, (c, r, b) => c.drawImage(video, r.x, r.y, r.w, r.h, b.x, b.y, b.w, b.h));
-    const m = $(".r-pista i"); if (m && est.dur) m.style.left = (video.currentTime / est.dur * 100) + "%";
+    if (!est.dur) return;
+    $(".r-pista i").style.left = (video.currentTime / est.dur * 100) + "%";
+    const n = neto(), s = Math.min(n, aSalida(video.currentTime)), p = $("[data-pos]"); p.max = n; p.value = s;
+    $(".r-reproductor output").textContent = `${reloj(s)} / ${reloj(n)}`;
   }
   function refrescar() {
     const p = problemas(), hay = !!est.archivo;
@@ -233,10 +282,10 @@
     for (const [k, c] of Object.entries(CAMPOS)) { $(`[data-campo="${k}"]`).hidden = !c.en.includes(F); $(`[data-p="${k}"]`).textContent = p[k] || ""; $(`[data-t="${k}"]`).classList.toggle("mal", !!p[k]); }
     $(".r-textos").hidden = F === "imagen"; $(".r-foto").hidden = F !== "imagen";
     $(".r-foto .r-desliza").hidden = $('[data-a="centrar-imagen"]').hidden = !est.foto;
-    $(".r-corte").hidden = $(".r-enc").hidden = $(".r-subs").hidden = !hay; $('[data-a="play"]').disabled = !hay;
+    $(".r-corte").hidden = $(".r-enc").hidden = $(".r-subs").hidden = $(".r-reproductor").hidden = !hay;
     $('[data-e="archivo"]').textContent = hay ? datoVideo() : est.avisoVideo || "No se sube a ningún lado: se arma en tu compu.";
     $(".r-subs-caja").hidden = $(".r-corre").hidden = !est.conSubs; if (!est.subs.length) $(".r-corre").hidden = true;
-    raiz.querySelectorAll(".r-lineas li").forEach((li) => { const q = est.subs[+li.dataset.i]; if (!q) return; const m = p.subs.has(q); li.classList.toggle("mal", m); li.classList.toggle("fuera", q.b <= est.ini || q.a >= est.fin); li.querySelector("em").textContent = m ? "No entra en un renglón. Acortalo." : ""; });
+    raiz.querySelectorAll(".r-lineas li").forEach((li) => { const q = est.subs[+li.dataset.i]; if (!q) return; const m = p.subs.has(q); li.classList.toggle("mal", m); li.classList.toggle("fuera", !seVe(q)); li.querySelector("em").textContent = m ? "No entra en un renglón. Acortalo." : ""; });
     if (!est.oyendo) $('[data-e="subs"]').textContent = est.avisoSubs || (est.subs.length ? est.subsDe && (est.ini < est.subsDe[0] - 0.3 || est.fin > est.subsDe[1] + 0.3) ? "Agrandaste el corte: hay partes sin subtítulos. Tocá \"Escribirlos solos\" de nuevo." : "Revisá los nombres propios: es donde más se equivoca." : "Escucha el video y los escribe. La primera vez baja unos 300 MB; después queda guardado.");
     const falta = !hay ? "Falta elegir el video." : F === "imagen" && !est.foto ? "Falta elegir la foto." : F !== "imagen" && !est.titulo.trim() ? "Falta el título."
       : Object.keys(CAMPOS).some((k) => p[k]) ? "Hay un texto que no entra." : p.subs.size ? "Hay un subtítulo que no entra." : est.oyendo ? "Esperá a que terminen los subtítulos." : "";
@@ -244,11 +293,50 @@
     $(".r-generar").disabled = !!falta || !!est.generando;
     if (hay) {
       const a = $('[data-r="ini"]'), b = $('[data-r="fin"]'); a.max = b.max = est.dur; a.value = est.ini; b.value = est.fin;
-      const t = $(".r-pista b"); t.style.left = est.ini / est.dur * 100 + "%"; t.style.right = 100 - est.fin / est.dur * 100 + "%";
-      $(".r-tiempos").textContent = `${reloj(est.ini)} a ${reloj(est.fin)} · ${(est.fin - est.ini).toFixed(1)} s`;
+      const pc = (t) => t / est.dur * 100, T = tramos();
+      $(".r-pista div").innerHTML = T.map((x) => `<b style="left:${pc(x.a)}%;width:${pc(x.b - x.a)}%"></b>`).join("") + (est.marca !== null ? `<s style="left:${pc(est.marca)}%"></s>` : "");
+      $(".r-tiempos").textContent = `Del ${reloj(est.ini)} al ${reloj(est.fin)} · el reel dura ${neto().toFixed(1).replace(".", ",")} s`;
+      const marcando = est.marca !== null; $('[data-a="marcar"]').textContent = marcando ? "Sacar hasta acá" : "Sacar desde acá"; $('[data-a="desmarcar"]').hidden = !marcando;
+      $('[data-e="corte"]').textContent = est.avisoCorte || (marcando ? `Desde ${reloj(est.marca)}. Movete hasta donde termina la parte que sobra y tocá "Sacar hasta acá".` : "Para borrar una parte del medio, parate donde empieza.");
+      $(".r-cortes").innerHTML = est.cortes.map((c, i) => c.b <= est.ini || c.a >= est.fin ? "" : `<li><span>Sacado: ${reloj(c.a)} a ${reloj(c.b)}</span><button type="button" data-a="union" data-i="${i}">Ver la unión</button><button type="button" data-a="devolver" data-i="${i}">Devolver</button></li>`).join("");
     }
+    // barras para acomodar: solo aparecen si sobra imagen para ese lado
+    for (const el of raiz.querySelectorAll("[data-m]")) {
+      const [q, eje] = el.dataset.m.split("."), w = medida(q), sobra = w && w[eje === "x" ? "sx" : "sy"] > 0.5;
+      el.parentElement.hidden = !sobra; el.value = 100 - est[q][eje];
+    }
+    lienzo.style.touchAction = hay || est.foto ? "none" : "";
     for (const q of ["video", "imagen"]) { const z = $(`[data-z="${q}"]`); z.value = est[q].zoom; z.nextElementSibling.textContent = est[q].zoom.toFixed(1) + "x"; }
     previa();
+  }
+  // cuánto sobra a los costados (sx) y arriba/abajo (sy), en píxeles del original
+  function medida(q) {
+    const f = q === "imagen", w = f ? est.foto?.naturalWidth : est.vw, h = f ? est.foto?.naturalHeight : est.vh; if (!w || !h) return null;
+    const b = f ? M.imagen.foto : M[est.formato].video, r = recorte(w, h, b, est[q]);
+    return { sx: w - r.w, sy: h - r.h, k: r.w / b.w }; // k = píxeles del original por píxel del lienzo
+  }
+  function llenarEventos() {
+    const sel = $("[data-evento]"), g = window.eventosParaReel?.() || {}; sel.innerHTML = "";
+    sel.append(new Option("Sin evento", ""));
+    for (const [nombre, lista] of Object.entries(g)) { if (!lista.length) continue; const o = document.createElement("optgroup"); o.label = nombre; lista.forEach((e) => o.append(new Option(e.nombre, e.id))); sel.append(o); }
+    if (est.evento && ![...sel.options].some((o) => o.value === est.evento)) sel.append(new Option(est.eventoNombre, est.evento)); // ya no está en la lista: no se pierde
+    sel.value = est.evento;
+  }
+  function ponerTexto(t) { est.texto = t; $("[data-posteo]").value = t; $('[data-e="posteo"]').textContent = t ? `${t.length} / 2200` : ""; }
+  function elegirEvento(id) {
+    const e = id ? window.eventoParaReel?.(id) : null;
+    if (id && !e) return llenarEventos();
+    if (e && est.texto.trim() && est.texto !== est.textoDe && !confirm("Se va a reemplazar el texto que escribiste. ¿Seguimos?")) { $("[data-evento]").value = est.evento; return; }
+    est.evento = id; est.eventoNombre = e?.nombre || "";
+    if (e) {
+      est.textoDe = e.texto; ponerTexto(e.texto);
+      // completa lo que esté vacío (o lo que puso el evento anterior), si entra en un renglón
+      const poner = (k, v, fuente, ancho) => { medidor.font = fuente; if ((est[k].trim() && est[k] !== est.auto?.[k]) || medidor.measureText(v).width > ancho) return; est[k] = v; (est.auto ||= {})[k] = v; $(`[data-t="${k}"]`).value = v; };
+      const V = M.vertical, P = M.placa;
+      poner("etiqueta", e.deporte, FT(V.etiqueta.tam), V.bajada.hasta - V.etiqueta.x - V.etiqueta.margen * 2);
+      poner("bajada", e.evento, FD(V.bajada.tam), V.bajada.hasta - V.bajada.x); poner("descripcion", e.evento, FD(P.descripcion.tam), P.titulo.hasta - P.titulo.x);
+    }
+    cambio();
   }
   function datoVideo() {
     const r = recorte(est.vw, est.vh, M[est.formato].video, { zoom: 1, x: 50, y: 50 }), vert = est.vh > est.vw, F = est.formato, n = est.archivo.name;
@@ -258,8 +346,9 @@
     return `${n.length > 40 ? n.slice(0, 37) + "…" : n} · ${est.vw}x${est.vh} · ${reloj(est.dur)}. ${nota}`;
   }
   // si se toca algo después de generar, el archivo viejo ya no sirve
-  function cambio() { if (est.salida) { URL.revokeObjectURL(est.salida); est.salida = null; $(".r-listo").hidden = true; } refrescar(); }
+  function cambio() { if (est.salida) { URL.revokeObjectURL(est.salida); est.salida = est.archivoSalida = null; $(".r-listo").hidden = true; } refrescar(); }
   function pausar() { video.pause(); $('[data-a="play"]').textContent = "Reproducir"; }
+  function tocar(desde, hasta = est.fin) { est.hasta = hasta; if (Math.abs(video.currentTime - desde) > 0.01) video.currentTime = desde; video.play().catch(pausar); }
   function ir(t) { pausar(); video.currentTime = limitar(t, 0, Math.max(0, est.dur - 0.03)); }
 
   async function subir(f) {
@@ -273,7 +362,7 @@
       est.avisoVideo = "Este navegador no puede abrir ese video. Si es de iPhone, pasalo a MP4 (H.264) o probá con otro."; cambio(); return;
     }
     if (est.url) URL.revokeObjectURL(est.url);
-    Object.assign(est, { archivo: f, url, dur: video.duration, vw: video.videoWidth, vh: video.videoHeight, ini: 0, fin: Math.min(video.duration, M.maxSegundos), video: { zoom: 1, x: 50, y: 50 } });
+    Object.assign(est, { archivo: f, url, dur: video.duration, vw: video.videoWidth, vh: video.videoHeight, ini: 0, fin: Math.min(video.duration, M.maxSegundos), cortes: [], marca: null, avisoCorte: "", video: { zoom: 1, x: 50, y: 50 } });
     est.subs = []; est.subsDe = null; est.avisoSubs = ""; dibujarLineas();
     // según cómo está filmado, propone el formato (se puede cambiar)
     if (est.vh > est.vw) est.formato = "vertical"; else if (est.formato === "vertical") est.formato = "placa";
@@ -282,9 +371,13 @@
 
   function escuchar() {
     video.onseeked = previa;
-    const paso = () => { if (video.paused) return; if (video.currentTime >= est.fin) { video.currentTime = est.ini; } previa(); requestAnimationFrame(paso); };
+    const paso = () => { if (video.paused) return; 
+      const t = video.currentTime, c = est.cortes.find((q) => t >= q.a - 0.01 && t < q.b - 0.02);
+      if (t >= est.hasta - 0.02) { pausar(); video.currentTime = Math.max(est.ini, est.hasta - 0.04); return; } // se queda en el último cuadro: así se ve cómo termina
+      if (c && !video.seeking) video.currentTime = c.b;
+      previa(); requestAnimationFrame(paso); };
     video.onplay = () => { $('[data-a="play"]').textContent = "Pausar"; requestAnimationFrame(paso); };
-    video.onended = () => { video.currentTime = est.ini; video.play().catch(pausar); };
+    video.onended = pausar;
     raiz.querySelectorAll("[data-formato]").forEach((b) => (b.onclick = () => { est.formato = b.dataset.formato; est.video = { ...est.video, x: 50, y: 50 }; cambio(); }));
     $("[data-foto]").onchange = async (e) => {
       const f = e.target.files[0]; e.target.value = ""; if (!f) return;
@@ -298,18 +391,35 @@
     $("[data-subs]").onchange = (e) => { est.conSubs = e.target.checked; cambio(); };
     $('.r-subir input:not([data-foto])').onchange = (e) => { const f = e.target.files[0]; e.target.value = ""; subir(f); };
     raiz.querySelectorAll("[data-t]").forEach((el) => (el.oninput = () => { est[el.dataset.t] = el.value; cambio(); }));
-    const mover = (que, t) => {
-      if (que === "ini") { est.ini = limitar(t, 0, est.fin - 0.5); est.fin = Math.min(est.fin, est.ini + M.maxSegundos); }
-      else { est.fin = limitar(t, est.ini + 0.5, est.dur); est.ini = Math.max(est.ini, est.fin - M.maxSegundos); }
-      est.ini = Math.max(0, est.ini);
-    };
+    const mover = (que, t) => retocar(que, () => { if (que === "ini") est.ini = limitar(t, 0, est.fin - 0.5); else est.fin = limitar(t, est.ini + 0.5, est.dur); });
     raiz.querySelectorAll("[data-r]").forEach((el) => (el.oninput = () => { mover(el.dataset.r, +el.value); ir(el.dataset.r === "ini" ? est.ini : est.fin); cambio(); }));
     raiz.querySelectorAll("[data-z]").forEach((z) => (z.oninput = () => { est[z.dataset.z].zoom = +z.value; cambio(); }));
+    raiz.querySelectorAll("[data-m]").forEach((el) => (el.oninput = () => { const [q, eje] = el.dataset.m.split("."); est[q][eje] = 100 - el.value; cambio(); }));
+    $("[data-pos]").oninput = (e) => ir(Math.min(aFuente(+e.target.value), est.fin - 0.03));
+    // tocar o arrastrar la barra de tiempo lleva a ese momento
+    const pista = $(".r-pista"), aMomento = (e) => { const c = pista.getBoundingClientRect(); ir((e.clientX - c.left) / c.width * est.dur); };
+    pista.onpointerdown = (e) => { if (e.target.matches("input") || est.generando) return; pista.setPointerCapture(e.pointerId); aMomento(e); };
+    pista.onpointermove = (e) => { if (pista.hasPointerCapture(e.pointerId)) aMomento(e); };
+    $("[data-evento]").onchange = (e) => elegirEvento(e.target.value);
+    $("[data-posteo]").oninput = (e) => ponerTexto(e.target.value);
     $("[data-guia]").onchange = (e) => { est.guia = e.target.checked; $(".r-guia").toggleAttribute("hidden", !est.guia); $(".r-guia-txt").hidden = !est.guia; };
     raiz.addEventListener("click", (e) => {
-      const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
-      if (a === "play") { if (!video.paused) return pausar(); if (video.currentTime < est.ini || video.currentTime >= est.fin - 0.05) video.currentTime = est.ini; video.play().catch(pausar); }
-      if (a === "ini" || a === "fin") { mover(a, video.currentTime); cambio(); }
+      const b = e.target.closest("[data-a]"), a = b?.dataset.a, t = video.currentTime; if (!a) return;
+      if (a === "play") { if (!video.paused) return pausar(); tocar(t < est.ini || t >= est.fin - 0.06 ? est.ini : t); }
+      if (a === "final") tocar(retroceder(est.fin, Math.min(3, neto())));
+      if (a === "union") { const c = est.cortes[+b.dataset.i]; tocar(Math.max(est.ini, retroceder(c.a, 1.5)), Math.min(est.fin, avanzar(c.b, 1.5))); }
+      if (a === "ini" || a === "fin") { mover(a, t); cambio(); }
+      if (a === "marcar") {
+        pausar(); est.avisoCorte = "";
+        if (est.marca === null) est.marca = t;
+        else { const desde = Math.min(est.marca, t); if (sacar(est.marca, t)) { est.marca = null; ir(Math.max(est.ini, desde - 0.04)); } else est.avisoCorte = Math.abs(est.marca - t) < 0.1 ? "Estás en el mismo lugar donde empieza. Avanzá un poco y tocá de nuevo." : "Así no queda casi nada del video. Elegí una parte más corta."; }
+        cambio();
+      }
+      if (a === "desmarcar") { est.marca = null; est.avisoCorte = ""; cambio(); }
+      if (a === "devolver") { retocar("corte", () => { est.cortes = est.cortes.filter((_, i) => i !== +b.dataset.i); }); cambio(); }
+      if (a === "copiar") navigator.clipboard.writeText(est.texto).then(() => ($('[data-e="posteo"]').textContent = est.texto ? "Copiado" : "Todavía no hay texto"), () => ($('[data-e="posteo"]').textContent = "No se pudo copiar"));
+      if (a === "compartir") navigator.share({ files: [est.archivoSalida] }).catch(() => {});
+      if (a === "programar") window.Programar.abrir({ archivos: [est.archivoSalida], formato: "reel", texto: est.texto });
       if (a === "centrar") { est.video = { zoom: 1, x: 50, y: 50 }; cambio(); }
       if (a === "centrar-imagen") { est.imagen = { zoom: 1, x: 50, y: 50 }; cambio(); }
       if (a === "cancelar") est.generando?.cancelar();
@@ -320,24 +430,29 @@
         est.subs.push({ a: t, b: Math.min(sig ? sig.a : est.dur, t + 2), texto: "" }); est.subs.sort((x, y) => x.a - y.a); dibujarLineas(); cambio(); raiz.querySelector(`.r-lineas li[data-i="${est.subs.findIndex((q) => q.a === t)}"] input`)?.focus(); }
     });
     $(".r-generar").onclick = generar;
-    // arrastrar el video en la vista previa
-    let desde = null;
+    // vista previa: un dedo (o el mouse) mueve, dos dedos hacen zoom
+    const dedos = new Map(); let desde = null;
+    const empezar = () => { // vuelve a tomar la referencia cada vez que se apoya o se levanta un dedo
+      const P = [...dedos.values()]; if (!P.length || !desde) return (desde = null);
+      const e = est[desde.que]; Object.assign(desde, { px: P.reduce((n, d) => n + d.x, 0) / P.length, py: P.reduce((n, d) => n + d.y, 0) / P.length, sep: P[1] ? Math.hypot(P[0].x - P[1].x, P[0].y - P[1].y) : 0, ex: e.x, ey: e.y, zoom: e.zoom });
+    };
     lienzo.onpointerdown = (e) => {
-      if (est.generando) return;
+      if (est.generando || dedos.size > 1) return;
       const esc = M.ancho / lienzo.clientWidth, c = lienzo.getBoundingClientRect(), y = (e.clientY - c.top) * esc, en = (b) => y >= b.y && y <= b.y + b.h;
-      const que = est.formato === "imagen" && est.foto && en(M.imagen.foto) ? "imagen" : est.archivo && en(M[est.formato].video) ? "video" : ""; if (!que) return;
-      desde = { que, x: e.clientX, y: e.clientY, ex: est[que].x, ey: est[que].y, esc }; lienzo.setPointerCapture(e.pointerId); e.preventDefault();
+      const que = desde?.que || (est.formato === "imagen" && est.foto && en(M.imagen.foto) ? "imagen" : est.archivo && en(M[est.formato].video) ? "video" : ""); if (!que) return;
+      dedos.set(e.pointerId, { x: e.clientX, y: e.clientY }); desde = { que, esc }; empezar(); lienzo.setPointerCapture(e.pointerId); e.preventDefault();
     };
     lienzo.onpointermove = (e) => {
-      if (!desde) return;
-      const f = desde.que === "imagen", w = f ? est.foto.naturalWidth : est.vw, h = f ? est.foto.naturalHeight : est.vh, enc = est[desde.que];
-      const b = f ? M.imagen.foto : M[est.formato].video, r = recorte(w, h, b, enc), k = r.w / b.w; // píxeles del original por píxel del lienzo
-      const sx = w - r.w, sy = h - r.h;
-      if (sx > 0.5) enc.x = limitar(desde.ex - (e.clientX - desde.x) * desde.esc * k / sx * 100, 0, 100);
-      if (sy > 0.5) enc.y = limitar(desde.ey - (e.clientY - desde.y) * desde.esc * k / sy * 100, 0, 100);
+      if (!desde || !dedos.has(e.pointerId)) return;
+      dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const P = [...dedos.values()], enc = est[desde.que], x = P.reduce((n, d) => n + d.x, 0) / P.length, y = P.reduce((n, d) => n + d.y, 0) / P.length;
+      if (P[1] && desde.sep > 10) enc.zoom = limitar(desde.zoom * Math.hypot(P[0].x - P[1].x, P[0].y - P[1].y) / desde.sep, 1, 3);
+      const m = medida(desde.que);
+      if (m.sx > 0.5) enc.x = limitar(desde.ex - (x - desde.px) * desde.esc * m.k / m.sx * 100, 0, 100);
+      if (m.sy > 0.5) enc.y = limitar(desde.ey - (y - desde.py) * desde.esc * m.k / m.sy * 100, 0, 100);
       cambio();
     };
-    lienzo.onpointerup = lienzo.onpointercancel = () => (desde = null);
+    lienzo.onpointerup = lienzo.onpointercancel = (e) => { dedos.delete(e.pointerId); empezar(); };
   }
 
   // ---------- subtítulos ----------
@@ -428,12 +543,21 @@
   // va como módulo: el .cjs el servidor lo manda con un tipo que Chrome no acepta como script
   const cargarBunny = async () => { if (!window.Mediabunny) window.Mediabunny = await import(BUNNY).catch(() => { throw new Error("red"); }); };
 
+  // un pedazo de sonido [f0, f1) con entrada y salida suaves (5 ms) donde hay una unión, para que no haga "clic"
+  function pedazo(B, s, f0, f1, t, entra, sale) {
+    const p = s.trim(f0, f1); p.setTimestamp(t); if (!entra && !sale) return p;
+    const n = p.numberOfFrames, c = p.numberOfChannels, d = new Float32Array(n * c), r = Math.min(n, Math.round(p.sampleRate * 0.005));
+    for (let k = 0; k < c; k++) p.copyTo(d.subarray(k * n, (k + 1) * n), { planeIndex: k, format: "f32-planar" });
+    for (let k = 0; k < c; k++) for (let i = 0; i < r; i++) { if (entra) d[k * n + i] *= i / r; if (sale) d[k * n + n - 1 - i] *= i / r; }
+    const q = new B.AudioSample({ data: d, format: "f32-planar", numberOfChannels: c, sampleRate: p.sampleRate, timestamp: t }); p.close(); return q;
+  }
+
   async function generar() {
     if (est.generando) return;
     pausar();
     let conv = null, cancelado = false, seguro = null, vigia = 0;
     est.generando = { cancelar: () => { cancelado = true; conv?.cancel(); } };
-    raiz.classList.add("generando"); raiz.querySelectorAll(".r-controles section:not(.r-fin) :is(input, textarea, button)").forEach((x) => { if (!x.disabled) { x.disabled = true; x.dataset.trabado = "1"; } });
+    raiz.classList.add("generando"); raiz.querySelectorAll(".r-controles section:not(.r-fin) :is(input, textarea, select, button)").forEach((x) => { if (!x.disabled) { x.disabled = true; x.dataset.trabado = "1"; } });
     const caja = $(".r-fin .r-progreso"), barra = caja.querySelector("progress"), txt = caja.querySelector("span"); caja.hidden = false; barra.value = 0; txt.textContent = "Preparando…";
     $(".r-listo").hidden = true; refrescar();
     const arranque = performance.now();
@@ -444,25 +568,38 @@
       const B = window.Mediabunny;
       const input = new B.Input({ source: new B.BlobSource(est.archivo), formats: B.ALL_FORMATS });
       const pistaA = await input.getPrimaryAudioTrack();
-      if (pistaA && (await pistaA.getCodec()) !== "aac" && !(await B.canEncodeAudio("aac"))) { await cargar(AAC); window.MediabunnyAacEncoder.registerAacEncoder(); }
+      const T = tramos(), total = neto(), ini = T[0].a, hasta = T[T.length - 1].b, partido = T.length > 1; let u = 0;
+      const S = T.map((x) => { const q = { a: x.a - ini, b: x.b - ini, menos: x.a - ini - u }; u += x.b - x.a; return q; }); // en tiempos del recorte; "menos" = lo que se sacó antes
+      if (pistaA && (partido || (await pistaA.getCodec()) !== "aac") && !(await B.canEncodeAudio("aac"))) { await cargar(AAC); window.MediabunnyAacEncoder.registerAacEncoder(); }
       const output = new B.Output({ format: new B.Mp4OutputFormat({ fastStart: "in-memory" }), target: new B.BufferTarget() });
       const c = new OffscreenCanvas(M.ancho, M.alto), ctx = c.getContext("2d", { alpha: false });
-      conv = await B.Conversion.init({ input, output, tracks: "primary", trim: { start: est.ini, end: est.fin }, showWarnings: false,
+      conv = await B.Conversion.init({ input, output, tracks: "primary", trim: { start: ini, end: hasta }, showWarnings: false,
         video: { codec: "avc", bitrate: M.bitrate, forceTranscode: true, keyFrameInterval: 2, processedWidth: M.ancho, processedHeight: M.alto, allowTransformationMetadata: false,
-          process: (s) => { pintar(ctx, s.displayWidth, s.displayHeight, est.ini + s.timestamp + 0.001, (x, r, b) => s.draw(x, r.x, r.y, r.w, r.h, b.x, b.y, b.w, b.h)); return c; } },
-        audio: { codec: "aac" } }); // si ya es AAC y se puede, se copia tal cual
+          process: (s) => {
+            const q = partido ? S.find((x) => s.timestamp >= x.a - 0.001 && s.timestamp < x.b - 0.001) : null; if (partido && !q) return null; // cuadro de una parte sacada
+            pintar(ctx, s.displayWidth, s.displayHeight, ini + s.timestamp + 0.001, (x, r, b) => s.draw(x, r.x, r.y, r.w, r.h, b.x, b.y, b.w, b.h));
+            return q ? new B.VideoSample(c, { timestamp: Math.max(0, s.timestamp - q.menos), duration: Math.min(s.duration, q.b - s.timestamp) }) : c;
+          } },
+        audio: partido ? { codec: "aac", forceTranscode: true, process: (s) => {
+          const R = s.sampleRate, i0 = Math.round(s.timestamp * R), i1 = i0 + s.numberOfFrames, out = [];
+          S.forEach((x, k) => { const a = Math.round(x.a * R), b = Math.round(x.b * R), d = Math.max(a, i0), h = Math.min(b, i1); if (h > d) out.push(pedazo(B, s, d - i0, h - i0, (d - Math.round(x.menos * R)) / R, k > 0 && d === a, k < S.length - 1 && h === b)); });
+          return out.length ? out : null;
+        } } : { codec: "aac" } }); // si ya es AAC y se puede, se copia tal cual
       if (cancelado) throw new Error("cancelado");
       if (!conv.isValid || !conv.utilizedTracks.some((t) => t.type === "video")) throw new Error("formato");
       const mudo = !!pistaA && !conv.utilizedTracks.some((t) => t.type === "audio");
       let ultimo = performance.now(); // si pasa un minuto sin avanzar, se corta en vez de quedar colgado
       vigia = setInterval(() => { if (performance.now() - ultimo > 60000) conv.cancel(); }, 5000);
-      conv.onProgress = (p) => { if (p > barra.value) ultimo = performance.now(); barra.value = p; const pasó = (performance.now() - arranque) / 1000, q = p > 0.08 ? Math.ceil(pasó / p - pasó) : 0; txt.textContent = `${Math.round(p * 100)}%${q > 2 ? ` · faltan ${q} s` : ""}`; };
+      conv.onProgress = (v) => { const p = Math.min(1, v * (hasta - ini) / total); if (p > barra.value) ultimo = performance.now(); barra.value = p; const pasó = (performance.now() - arranque) / 1000, q = p > 0.08 ? Math.ceil(pasó / p - pasó) : 0; txt.textContent = `${Math.round(p * 100)}%${q > 2 ? ` · faltan ${q} s` : ""}`; };
       await conv.execute();
       const blob = new Blob([output.target.buffer], { type: "video/mp4" });
-      est.salida = URL.createObjectURL(blob);
+      est.salida = URL.createObjectURL(blob); // el archivo queda listo para compartir o programar
       const a = $(".r-bajar"); a.href = est.salida;
       a.download = "reel-" + ((est.formato === "imagen" ? est.foto.name || "imagen" : est.titulo).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 41).replace(/-[^-]*$/, (m, i, t) => (t.length > 40 ? "" : m)) || "ad") + ".mp4";
-      $(".r-listo span").textContent = `${(blob.size / 1048576).toFixed(1).replace(".", ",")} MB · tardó ${Math.round((performance.now() - arranque) / 1000)} s${mudo ? " · salió sin sonido: el navegador no pudo leer el audio" : ""}`;
+      est.archivoSalida = new File([blob], a.download, { type: "video/mp4" });
+      $('[data-a="compartir"]').hidden = !navigator.canShare?.({ files: [est.archivoSalida] });
+      $('[data-a="programar"]').hidden = !(window.Base?.activa?.() && window.Programar);
+      $(".r-listo span").textContent = `${(blob.size / 1048576).toFixed(1).replace(".", ",")} MB · tardó ${Math.round((performance.now() - arranque) / 1000)} s${blob.size > 50e6 ? " · pesa más de 50 MB: puede no entrar en Programar" : ""}${mudo ? " · salió sin sonido: el navegador no pudo leer el audio" : ""}`;
       $(".r-listo").hidden = false;
       fin("");
     } catch (e) {
@@ -480,7 +617,8 @@
 
   // la pantalla se arma una vez y se vuelve a mostrar igual: al cambiar de pestaña no se pierde nada
   window.Reel = {
-    dibujar(lista) { if (!raiz) armar(); lista.classList.add("modo-reel"); lista.append(raiz); refrescar(); },
+    dibujar(lista) { if (!raiz) armar(); llenarEventos(); lista.classList.add("modo-reel"); lista.append(raiz); refrescar(); },
+    desdeEvento(id) { if (!raiz) armar(); llenarEventos(); elegirEvento(id); $("[data-evento]").value = est.evento; },
     pausar() { if (raiz && !video.paused) pausar(); },
   };
 })();

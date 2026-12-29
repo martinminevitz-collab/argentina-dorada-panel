@@ -1530,8 +1530,9 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .r-subir { display: inline-flex; align-items: center; justify-self: start; }
 .r-subir input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .r-corte { display: grid; gap: 12px; }
-.r-pista { position: relative; height: 32px; }
+.r-pista { position: relative; height: 32px; cursor: pointer; touch-action: none; }
 .r-pista::before, .r-pista b { content: ""; position: absolute; top: 13px; height: 6px; border-radius: 3px; }
+.r-pista s { position: absolute; top: 2px; width: 3px; height: 28px; background: var(--rojo); }
 .r-pista::before { left: 0; right: 0; background: var(--borde); }
 .r-pista b { background: var(--oro); }
 .r-pista i { position: absolute; top: 4px; width: 2px; height: 24px; background: var(--texto); }
@@ -1539,9 +1540,9 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .r-pista input::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 16px; height: 28px; border-radius: 5px; background: var(--oro); border: 2px solid var(--tarjeta); cursor: ew-resize; }
 .r-pista input::-moz-range-thumb { pointer-events: auto; width: 14px; height: 26px; border-radius: 5px; background: var(--oro); border: 2px solid var(--tarjeta); cursor: ew-resize; }
 .r-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-.r-tiempos { font: 600 14px var(--f-texto); font-variant-numeric: tabular-nums; color: var(--texto-2); }
+.r-tiempos { margin: 0; font: 600 14px var(--f-texto); font-variant-numeric: tabular-nums; color: var(--texto-2); }
 .r-campo { display: grid; gap: 6px; font: 600 14px var(--f-texto); color: var(--texto); }
-.r-campo :is(input, textarea) { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); color: var(--texto); font: 400 16px/1.4 var(--f-texto); resize: vertical; }
+.r-campo :is(input, textarea, select) { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); color: var(--texto); font: 400 16px/1.4 var(--f-texto); resize: vertical; }
 .r-campo .mal { border-color: var(--rojo); }
 .r-campo em { font: 600 13px var(--f-texto); color: var(--rojo); }
 .r-campo em:empty { display: none; }
@@ -1564,7 +1565,7 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .r-mandos label { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font: 400 14px var(--f-texto); }
 .r-guia-txt { max-width: 340px; }
 @media (max-width: 899px) { .r-vista { order: -1; } .r-marco { width: min(100%, 250px); } }
-@media (min-width: 900px) { .reel { grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); align-items: start; } .r-vista { position: sticky; top: 16px; } .r-marco { width: min(100%, calc((100vh - 130px) * .5625)); } }
+@media (min-width: 900px) { .reel { grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); align-items: start; } .r-vista { position: sticky; top: 16px; } .r-marco { width: min(100%, calc((100vh - 200px) * .5625)); } }
 .r-tilde { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font: 600 14px var(--f-texto); }
 .r-subs-caja { display: grid; gap: 12px; }
 .r-lineas { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; max-height: 380px; overflow: auto; }
@@ -1588,3 +1589,13 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .la28-lista small { color: var(--texto-2); }
 .la28-lista .la28-va { font-weight: 600; }
 .la28-bloque > button { margin-top: 14px; min-height: 40px; padding: 0 14px; border: 1px solid var(--borde); border-radius: 8px; background: none; color: var(--texto); font: 600 14px var(--f-texto); cursor: pointer; }
+.r-cortes { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.r-cortes:empty { display: none; }
+.r-cortes li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.r-cortes span { flex: 1 1 150px; font: 400 14px var(--f-texto); font-variant-numeric: tabular-nums; color: var(--texto); }
+.r-reproductor { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 4px 12px; align-items: center; width: min(100%, 340px); }
+.reel .r-reproductor button { padding: 0; }
+.r-reproductor input { width: 100%; min-width: 0; margin: 0; accent-color: var(--oro); }
+.r-reproductor output { grid-column: 2; font: 600 13px var(--f-texto); font-variant-numeric: tabular-nums; color: var(--texto-2); }
+.r-campo select { height: 46px; padding-block: 0; }
+@media (max-width: 899px) { .r-cortes span { flex-basis: 100%; } }
