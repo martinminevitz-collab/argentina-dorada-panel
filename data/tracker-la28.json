@@ -188,6 +188,479 @@
     "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWM-LA28-Qualification-System.pdf"
    ],
    "resto": "También nadaron para la Selección en 2026: Laila Chain, Santiago Grassi, Ulises Cazau, Andrea Berrino, Martina Barbeito, Lucas Alba y Matías Chaillou. La posta combinada femenina y la mixta buscan un lugar entre las 12 mejores del Mundial."
+  },
+  {
+   "id": "aguas",
+   "nombre": "Aguas abiertas",
+   "regla": "Van 22 nadadores por rama a los 10 km, hasta 2 por país.",
+   "criterio": "Cerca: entre los 20 primeros en una prueba de 10 km de la Copa del Mundo 2026.",
+   "fuente": [
+    "Juegos Suramericanos Santa Fe 2026",
+    "https://442.perfil.com/noticias/polideportivo/romina-imwinkelried-hizo-podio-y-abrio-el-medallero-argentino-en-los-juegos-suramericanos-santa-fe-2026.phtml"
+   ],
+   "reglas": [
+    "Reglamento oficial de aguas abiertas",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/OWS-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "clavados",
+   "nombre": "Saltos Ornamentales",
+   "regla": "Van 136 clavadistas, 68 por rama, hasta 2 por país en cada prueba.",
+   "criterio": "Cerca: entre los 20 primeros del último Mundial.",
+   "fuente": [
+    "Resultados de Santa Fe 2026",
+    "https://www.lacapitalmdp.com/los-marplatenses-sumaron-otras-cuatro-medallas-en-los-odesur/"
+   ],
+   "reglas": [
+    "Reglamento oficial de saltos ornamentales",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/DIV-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "artistica",
+   "nombre": "Nado Sincronizado",
+   "regla": "Van 96 personas: 10 equipos y 18 duplas. América ya usó su plaza directa de equipos, porque es de Estados Unidos.",
+   "criterio": "Cerca: entre los 15 primeros del último Mundial.",
+   "fuente": [
+    "Natación artística en Santa Fe 2026",
+    "https://deporteargentinoplus.com.ar/js-santa-fe-2026-natacion-artistica-finalizo-la-participacion-albiceleste-en-duetos-y-en-equipos/"
+   ],
+   "reglas": [
+    "Reglamento oficial de natación artística",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWA-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "waterpolo",
+   "nombre": "Waterpolo",
+   "regla": "Van 12 equipos por rama. Estados Unidos ya está adentro.",
+   "criterio": "Cerca: clasificado al Mundial 2027. La clasificación argentina a Budapest no está confirmada.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Reglamento oficial de waterpolo",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WPO-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "boxeo",
+   "nombre": "Boxeo",
+   "regla": "Van 248 boxeadores en 14 categorías, uno por país en cada peso.",
+   "criterio": "Cerca: medalla en una Copa del Mundo de 2026, en su peso olímpico o en el más cercano.",
+   "fuente": [
+    "Boxeo en Santa Fe 2026",
+    "https://coarg.org.ar/noticias/item/16579-argentina-acumulo-cuatro-medallas-de-plata-en-la-jornada-de-cierre-del-boxeo"
+   ],
+   "reglas": [
+    "Reglamento oficial de boxeo",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BOX-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "lucha",
+   "nombre": "Lucha",
+   "regla": "Van 288 luchadores en 18 categorías, uno por país en cada una.",
+   "criterio": "Cerca: entre los 15 primeros de su peso en el Mundial 2026.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Reglamento oficial de lucha",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WRE-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "taekwondo",
+   "nombre": "Taekwondo",
+   "regla": "Van 128 personas en 8 categorías. El ranking olímpico de enero de 2028 da 5 plazas por peso.",
+   "criterio": "Por ahora están todos en carrera, según lo que hicieron en los Juegos Suramericanos de Santa Fe 2026. El último ranking olímpico publicado es de junio de 2026.",
+   "fuente": [
+    "Taekwondo en Santa Fe 2026",
+    "https://coarg.org.ar/noticias/item/16674-el-taekwondo-le-aporto-hoy-un-oro-y-dos-platas-al-medallero-argentino"
+   ],
+   "reglas": [
+    "Reglamento oficial de taekwondo",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TKW-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "pesas",
+   "nombre": "Pesas",
+   "regla": "Van 120 personas en 12 categorías. Entran los 8 primeros del ranking olímpico y el mejor de cada continente sin lugar.",
+   "criterio": "Por ahora están todos en carrera, según lo que hicieron en los Juegos Suramericanos de Santa Fe 2026. El ranking olímpico cuenta desde julio de 2026.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Reglamento oficial de pesas",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WLF-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "esgrima",
+   "nombre": "Esgrima",
+   "regla": "Van 212 esgrimistas. El ranking que decide se arma con los torneos entre abril de 2027 y abril de 2028: el de hoy es una referencia.",
+   "criterio": "En zona: hoy es la mejor persona de América en el ranking de su arma. Cerca: está entre las 3 mejores, contando una por país.",
+   "fuente": [
+    "Ranking de la federación internacional",
+    "https://fie.org/athletes?country=ARG"
+   ],
+   "reglas": [
+    "Reglamento oficial de esgrima",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/FEN-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "remo",
+   "nombre": "Remo",
+   "regla": "Van 438 personas. El Mundial 2027 reparte la mayoría de las plazas.",
+   "criterio": "Cerca: entre los 12 primeros de una prueba olímpica en el Mundial 2026.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Reglamento oficial de remo",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ROW-LA28-Qualification-System.pdf"
+   ],
+   "resto": "En el Mundial 2026, Santino Menin terminó 7.º en single ligero, que no es prueba olímpica."
+  },
+  {
+   "id": "costero",
+   "nombre": "Remo Coastal",
+   "regla": "Debuta en los Juegos, con 64 personas: single femenino, single masculino y doble mixto.",
+   "criterio": "Cerca: entre los 12 primeros del Mundial 2026. Argentina no participó.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Reglamento oficial de remo coastal",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/RCB-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "canotaje",
+   "nombre": "Canotaje",
+   "regla": "Hay pruebas de velocidad y de slalom. La mayoría de las plazas sale del ranking olímpico por países, que se cierra en 2027.",
+   "criterio": "En zona: dentro de los lugares que da el ranking. Cerca: entre los 15 primeros.",
+   "fuente": [
+    "Ranking olímpico de Argentina",
+    "https://rankings.canoeicf.com/noc/arg"
+   ],
+   "reglas": [
+    "Reglamento oficial de canotaje de velocidad",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/PSP-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "ciclismo",
+   "nombre": "Ciclismo",
+   "regla": "Son cinco disciplinas: ruta, pista, mountain bike, BMX racing y BMX freestyle. Cada una tiene su ranking olímpico.",
+   "criterio": "Cerca: finalista en una Copa del Mundo de 2026, entre los 20 primeros del Mundial 2026 o a menos de 10 lugares del cupo en el ranking por países.",
+   "fuente": [
+    "Mundial de pista 2026",
+    "https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships"
+   ],
+   "reglas": [
+    "Cómo se clasifica en cada disciplina",
+    "https://olympic.ca/how-team-canada-can-qualify-for-la-2028-part-1-sports-a-to-c/"
+   ]
+  },
+  {
+   "id": "tenis",
+   "nombre": "Tenis",
+   "regla": "Juegan 64 por rama en singles y 56 entran por el ranking del 12 de junio de 2028, hasta 4 por país.",
+   "criterio": "En zona: hoy entra por ranking, entre los 56 primeros y los 4 mejores argentinos. Cerca: entre los 100 primeros.",
+   "fuente": [
+    "Ranking ATP en vivo",
+    "https://live-tennis.eu/en/atp-live-ranking"
+   ],
+   "reglas": [
+    "Reglamento oficial de tenis",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TEN-LA28-Qualification-System.pdf"
+   ],
+   "resto": "También siguen en carrera Francisco Comesaña (138.º), Juan Manuel La Serna (193.º), Lautaro Midón (208.º), Jazmín Ortenzi (189.ª), María Carlé (233.ª) y Luisina Giovannini (240.ª)."
+  },
+  {
+   "id": "mesa",
+   "nombre": "Tenis de Mesa",
+   "regla": "Van 172 personas. Hay singles, dobles y equipo mixto.",
+   "criterio": "Cerca: entre los 100 primeros del ranking mundial o medalla en el Panamericano 2026.",
+   "fuente": [
+    "Panamericano de Lima 2026",
+    "https://aadeporte.com.ar/2026/10/25/cifuentes-y-lorenzo-medalla-de-bronce-en-el-panamericano/"
+   ],
+   "reglas": [
+    "Reglamento oficial de tenis de mesa",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TTE-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "badminton",
+   "nombre": "Badminton",
+   "regla": "Van 172 personas. Entran por el ranking olímpico, que cuenta los torneos entre mayo de 2027 y abril de 2028.",
+   "criterio": "Cerca: entre los 100 primeros del ranking mundial.",
+   "fuente": [
+    "Ranking mundial",
+    "https://bwfbadminton.com/rankings/"
+   ],
+   "reglas": [
+    "Reglamento oficial de bádminton",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BDM-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "squash",
+   "nombre": "Squash",
+   "regla": "Debuta en los Juegos, con 32 personas: 16 por rama.",
+   "criterio": "En zona: hoy entraría por el ranking mundial. Cerca: está entre los 50 primeros.",
+   "fuente": [
+    "Ranking mundial de squash",
+    "https://www.psasquashtour.com/rankings/"
+   ],
+   "reglas": [
+    "Reglamento oficial de squash",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SQU-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "golf",
+   "nombre": "Golf",
+   "regla": "Van 60 por rama, según el ranking olímpico, hasta 2 por país (4 si están entre los 15 mejores).",
+   "criterio": "En zona: hoy está en la lista de 60 del ranking olímpico.",
+   "fuente": [
+    "Ranking olímpico de golf",
+    "https://www.igfgolf.org/olympic-golf-ranking/mens-olympic-golf-ranking"
+   ],
+   "reglas": [
+    "Reglamento oficial de golf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GLF-LA28-Qualification-System.pdf"
+   ],
+   "resto": "En la lista femenina de 60 hoy no hay argentinas."
+  },
+  {
+   "id": "gimnasia",
+   "nombre": "Gimnasia Artística",
+   "regla": "Van 192 personas. El Mundial 2027 reparte la mayoría de las plazas, por equipos e individuales.",
+   "criterio": "Cerca: entre los 15 primeros equipos o las 30 primeras personas del Mundial 2026.",
+   "fuente": [
+    "Argentina en el Mundial 2026",
+    "https://aadeporte.com.ar/2026/10/20/las-fenix-en-el-mundial-de-gimnasia-artistica/"
+   ],
+   "reglas": [
+    "Reglamento oficial de gimnasia artística",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GAR-LA28-Qualification-System.pdf"
+   ],
+   "resto": "En el Mundial 2026 también compitieron Isabella Ajalla, Sira Macías, Meline Mesropian y Nahuel Pardo."
+  },
+  {
+   "id": "ritmica",
+   "nombre": "Gimnasia Rítmica",
+   "regla": "Van 94 gimnastas, entre individuales y conjuntos.",
+   "criterio": "Cerca: entre las 30 primeras o los 15 primeros conjuntos del Mundial 2026.",
+   "fuente": [
+    "Mundial de rítmica 2026",
+    "https://en.wikipedia.org/wiki/2026_Rhythmic_Gymnastics_World_Championships"
+   ],
+   "reglas": [
+    "Reglamento oficial de gimnasia rítmica",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GRY-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "trampolin",
+   "nombre": "Gimnasia de Trampolín",
+   "regla": "Van 32 gimnastas. El Mundial 2027 da la mitad de las plazas.",
+   "criterio": "Cerca: finalista en el Mundial 2026.",
+   "fuente": [
+    "Mundial de trampolín 2026",
+    "https://aadeporte.com.ar/2026/11/23/resultados-mundial-de-trampolin/"
+   ],
+   "reglas": [
+    "Reglamento oficial de trampolín",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GTR-LA28-Qualification-System.pdf"
+   ],
+   "resto": "En el Mundial 2026 también compitieron Matías Pacheco y Agustín Messuti. El equipo masculino terminó 15.º, pero no es prueba olímpica."
+  },
+  {
+   "id": "pentatlon",
+   "nombre": "Pentatlón Moderno",
+   "regla": "Van 64 personas, 32 por rama. Los Panamericanos de Lima dan 5 plazas por rama.",
+   "criterio": "Cerca: entre los 5 mejores de Sudamérica en el ranking mundial.",
+   "fuente": [
+    "Ranking mundial femenino",
+    "https://www.uipmworld.org/world-ranking/modern-pentathlon/women-senior-pentathlon-world-ranking-11"
+   ],
+   "reglas": [
+    "Reglamento oficial de pentatlón moderno",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/MPN-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "ecuestre",
+   "nombre": "Equitación",
+   "regla": "Van 200 jinetes en salto, prueba completa y adiestramiento.",
+   "criterio": "Cerca: entre los 10 primeros equipos del Mundial 2026.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Cómo se clasifica en cada disciplina",
+    "https://olympic.ca/how-team-canada-can-qualify-for-la-2028-part-1-sports-a-to-c/"
+   ],
+   "resto": "Argentina tuvo 11 jinetes en el Mundial de Aquisgrán 2026."
+  },
+  {
+   "id": "escalada",
+   "nombre": "Escalada Deportiva",
+   "regla": "Hay tres pruebas por rama: boulder, dificultad y velocidad.",
+   "criterio": "Cerca: entre los 20 primeros en una Copa del Mundo de 2026.",
+   "fuente": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ],
+   "reglas": [
+    "Reglamento oficial de boulder",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CLB-Boulder-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "skate",
+   "nombre": "Skateboarding",
+   "regla": "Van 88 personas en street y park. Entran 20 por prueba según el ranking del 11 de junio de 2028, hasta 3 por país.",
+   "criterio": "Cerca: entre los 20 primeros del Mundial 2026. El ranking actual no se pudo consultar.",
+   "fuente": [
+    "Skate en los World Skate Games 2026",
+    "https://aadeporte.com.ar/2026/10/20/skateboarding-en-asuncion-2026-con-matias-dell-olio-entre-los-diez-mejores-del-mundo/"
+   ],
+   "reglas": [
+    "Reglamento oficial de skate",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SKB-LA28-Qualification-System.pdf"
+   ],
+   "resto": "En el Mundial 2026 también compitieron Juan Pablo Mateos, Joel de Castro, Ailín Arzúa y Serafín Zurueta."
+  },
+  {
+   "id": "surf",
+   "nombre": "Surf",
+   "regla": "Van 48 surfistas, 24 por rama.",
+   "criterio": "Cerca: entre los 10 primeros del Mundial 2026.",
+   "fuente": [
+    "Resultados del Mundial 2026",
+    "https://isasurf.org/pdfs/WSG_2026-final-results.pdf"
+   ],
+   "reglas": [
+    "Reglamento oficial de surf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SRF-LA28-Qualification-System.pdf"
+   ],
+   "resto": "En el Mundial 2026 Argentina terminó 10.ª por equipos."
+  },
+  {
+   "id": "beach",
+   "nombre": "Beach vóley",
+   "regla": "Van 24 duplas por rama, hasta 2 por país. Brasil ya usó la plaza de Sudamérica.",
+   "criterio": "En zona: entre las 14 primeras del ranking mundial. Cerca: entre las 30 primeras.",
+   "fuente": [
+    "Ranking mundial masculino",
+    "https://www.volleyballworld.com/beachvolleyball/world-ranking/men"
+   ],
+   "reglas": [
+    "Reglamento oficial de beach vóley",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/VBV-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "basquet3",
+   "nombre": "Básquet 3x3",
+   "regla": "Van 12 equipos por rama. El ranking de países del 1 de diciembre de 2027 da 5 plazas.",
+   "criterio": "Cerca: entre los 3 primeros de América en el ranking de países.",
+   "fuente": [
+    "Ranking de países",
+    "https://fiba3x3.com/en/rankings/federation.html"
+   ],
+   "reglas": [
+    "Reglamento oficial de básquet 3x3",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BK3-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "lacrosse",
+   "nombre": "Lacrosse",
+   "regla": "Vuelve a los Juegos con 6 equipos por rama. El Mundial 2027 da 4 plazas.",
+   "criterio": "Cerca: clasificado al Mundial 2027.",
+   "fuente": [
+    "Panamericano de lacrosse 2026",
+    "https://worldlacrosse.sport/paslc-26-wraps-after-six-days/"
+   ],
+   "reglas": [
+    "Reglamento oficial de lacrosse",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/LAC-LA28-Qualification-System.pdf"
+   ],
+   "resto": "El equipo masculino no se clasificó al Mundial 2027."
+  },
+  {
+   "id": "softbol",
+   "nombre": "Sóftbol",
+   "regla": "Van 6 equipos femeninos. No hay torneo masculino.",
+   "criterio": "Cerca: medalla en el último Panamericano.",
+   "fuente": [
+    "Panamericano de sóftbol 2026",
+    "https://www.elimparcial.com/deporte/2026/03/01/mexico-conquista-el-campeonato-panamericano-de-softbol-2026-tras-blanquear-1-0-a-argentina-el-sonorense-carlos-parra-fue-nombrado-mvp/"
+   ],
+   "reglas": [
+    "Reglamento oficial de béisbol y sóftbol",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BSB-LA28-Qualification-System.pdf"
+   ]
+  },
+  {
+   "id": "flag",
+   "nombre": "Flag football",
+   "regla": "Debuta en los Juegos con 6 equipos por rama. Ya clasificaron 3 de cada una.",
+   "criterio": "Quedan 3 plazas por rama, en las series de clasificación olímpica de Montreal y Orlando, en junio de 2028.",
+   "fuente": [
+    "Mundial 2026",
+    "https://en.wikipedia.org/wiki/2026_IFAF_Men%27s_Flag_Football_World_Championship"
+   ],
+   "reglas": [
+    "Reglamento oficial de flag football",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/FFB-LA28-Qualification-System.pdf"
+   ],
+   "resto": "Argentina no jugó el Mundial 2026. No está confirmado si puede llegar a las series de 2028."
+  },
+  {
+   "id": "beisbol",
+   "nombre": "Béisbol",
+   "regla": "Van 6 equipos. Las plazas de América ya son de Estados Unidos, República Dominicana y Venezuela.",
+   "criterio": "Las plazas que quedan son para otros continentes.",
+   "fuente": [
+    "Camino a Los Ángeles 2028",
+    "https://www.wbsc.org/en/news/road-to-la28-three-spots-for-baseball-five-in-softball-remain-up-for-grabs"
+   ],
+   "reglas": [
+    "Reglamento oficial de béisbol y sóftbol",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BSB-LA28-Qualification-System.pdf"
+   ],
+   "resto": "Argentina ya no tiene forma de clasificar."
+  },
+  {
+   "id": "cricket",
+   "nombre": "Cricket",
+   "regla": "Vuelve a los Juegos con 6 equipos por rama. La mayoría entra por el ranking mundial, según el continente.",
+   "criterio": "No hay argentinos en la lista: en este deporte se clasifica por equipos y Argentina no está en los lugares que dan plaza.",
+   "fuente": [
+    "Clasificación olímpica de cricket",
+    "https://en.wikipedia.org/wiki/Cricket_at_the_2028_Summer_Olympics"
+   ],
+   "reglas": [
+    "Reglamento oficial de cricket",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CRT-LA28-Qualification-System.pdf"
+   ]
   }
  ],
  "filas": [
@@ -1270,6 +1743,1515 @@
     "https://swimargentina.com.ar/records-argentinos-pileta-larga/"
    ],
    "pu": "Marca"
+  },
+  {
+   "d": "aguas",
+   "q": "Romina Imwinkelried",
+   "p": "10 km femenino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "aguas",
+   "n": "En Santa Fe hizo 1:57:04,5.",
+   "pu": "3.ª"
+  },
+  {
+   "d": "aguas",
+   "q": "Candela Giordanino",
+   "p": "10 km femenino",
+   "e": 3,
+   "c": "4.ª en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "aguas",
+   "n": "En la Copa del Mundo de Ibiza 2026 terminó 33.ª.",
+   "pu": "4.ª"
+  },
+  {
+   "d": "aguas",
+   "q": "Ivo Cassini",
+   "p": "10 km masculino",
+   "e": 3,
+   "c": "4.º en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "aguas",
+   "n": "En la Copa del Mundo de Setúbal 2026 terminó 33.º.",
+   "pu": "4.º"
+  },
+  {
+   "d": "aguas",
+   "q": "Joaquín Moreno",
+   "p": "10 km masculino",
+   "e": 3,
+   "c": "5.º en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "aguas",
+   "n": "En la Copa del Mundo de Setúbal 2026 terminó 37.º.",
+   "pu": "5.º"
+  },
+  {
+   "d": "clavados",
+   "q": "Auka Sosa y Azul Chiorazzo",
+   "p": "Sincronizado 3 m femenino",
+   "e": 3,
+   "c": "4.ª en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": "clavados",
+   "n": "También se puede clasificar en pruebas individuales: el Mundial de Budapest da 8 plazas por prueba y el clasificatorio panamericano, una para quien gane.",
+   "pu": "4.ª"
+  },
+  {
+   "d": "artistica",
+   "q": "María Carasatorre y Tiziana Bonucci",
+   "p": "Dúo",
+   "e": 3,
+   "c": "4.ª en rutina libre en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": "artistica",
+   "n": "En la rutina técnica terminaron 6.ª.",
+   "pu": "4.ª"
+  },
+  {
+   "d": "artistica",
+   "q": "Equipo argentino",
+   "p": "Equipos",
+   "e": 3,
+   "c": "5.º en rutina libre en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": "artistica",
+   "n": "En la rutina técnica terminó 4.º y en la acrobática, 5.º.",
+   "pu": "5.º"
+  },
+  {
+   "d": "waterpolo",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": "waterpolo",
+   "pu": "2.ª"
+  },
+  {
+   "d": "waterpolo",
+   "q": "Argentina",
+   "p": "Equipo masculino",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": "waterpolo",
+   "pu": "2.º"
+  },
+  {
+   "d": "boxeo",
+   "q": "Tatiana Flores",
+   "p": "Hasta 51 kg",
+   "e": 2,
+   "c": "Bronce en la Copa del Mundo de Foz de Iguazú 2026, en 48 kg",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "n": "El peso olímpico es 51 kg. En esa categoría ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "3.ª",
+   "f": [
+    "Medallero de la Copa del Mundo 2026",
+    "https://worldboxing.org/home-nation-tops-medal-table-at-world-boxing-cup-brazil-2026-foz-do-iguaca-with-four-golds-and-five-silver-medals/"
+   ]
+  },
+  {
+   "d": "boxeo",
+   "q": "Melanie Martínez",
+   "p": "Hasta 54 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "2.ª"
+  },
+  {
+   "d": "boxeo",
+   "q": "Delfina Arancibia",
+   "p": "Hasta 57 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "3.ª"
+  },
+  {
+   "d": "boxeo",
+   "q": "Lucía Muello",
+   "p": "Hasta 65 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "2.ª"
+  },
+  {
+   "d": "boxeo",
+   "q": "Lorena Balbuena",
+   "p": "Hasta 75 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "2.ª"
+  },
+  {
+   "d": "boxeo",
+   "q": "Santiago Tulián",
+   "p": "Hasta 55 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "3.º"
+  },
+  {
+   "d": "boxeo",
+   "q": "Santiago Celes",
+   "p": "Hasta 60 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "2.º"
+  },
+  {
+   "d": "boxeo",
+   "q": "Mateo Tavone",
+   "p": "Hasta 70 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "3.º"
+  },
+  {
+   "d": "boxeo",
+   "q": "Enzo Gallardo",
+   "p": "Más de 90 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "boxeo",
+   "pu": "3.º"
+  },
+  {
+   "d": "lucha",
+   "q": "Agustín Destribats",
+   "p": "Libre, hasta 65 kg",
+   "e": 2,
+   "c": "13.º en el Mundial 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "lucha",
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "13.º",
+   "f": [
+    "Mundial 2026, 65 kg",
+    "https://en.wikipedia.org/wiki/2026_World_Wrestling_Championships_%E2%80%93_Men%27s_freestyle_65_kg"
+   ]
+  },
+  {
+   "d": "lucha",
+   "q": "Arsen Julfalakyan",
+   "p": "Grecorromana, hasta 77 kg",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "lucha",
+   "pu": "1.º"
+  },
+  {
+   "d": "lucha",
+   "q": "Ricardo Gómez",
+   "p": "Grecorromana, hasta 97 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "lucha",
+   "pu": "2.º"
+  },
+  {
+   "d": "lucha",
+   "q": "Camila Amarilla",
+   "p": "Libre, hasta 57 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "lucha",
+   "pu": "3.ª"
+  },
+  {
+   "d": "lucha",
+   "q": "Jorge Llano",
+   "p": "Libre, hasta 86 kg",
+   "e": 3,
+   "c": "32.º en el Mundial 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "lucha",
+   "n": "Ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "32.º",
+   "f": [
+    "Mundial 2026, 86 kg",
+    "https://en.wikipedia.org/wiki/2026_World_Wrestling_Championships_%E2%80%93_Men%27s_freestyle_86_kg"
+   ]
+  },
+  {
+   "d": "lucha",
+   "q": "Ricardo Báez",
+   "p": "Libre, hasta 97 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "lucha",
+   "pu": "3.º"
+  },
+  {
+   "d": "taekwondo",
+   "q": "José Acuña",
+   "p": "Hasta 68 kg",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "n": "También ganó la medalla de Bronce en el Open Panamericano de Río, en mayo de 2026.",
+   "pu": "1.º"
+  },
+  {
+   "d": "taekwondo",
+   "q": "Ignacio Espínola",
+   "p": "Hasta 58 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "pu": "2.º"
+  },
+  {
+   "d": "taekwondo",
+   "q": "Mateo Di Leo",
+   "p": "Más de 80 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "pu": "2.º"
+  },
+  {
+   "d": "taekwondo",
+   "q": "María Sepúlveda",
+   "p": "Hasta 57 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "pu": "2.ª"
+  },
+  {
+   "d": "taekwondo",
+   "q": "Brenda Ruiz Díaz",
+   "p": "Hasta 57 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "n": "También ganó la medalla de Bronce en el Open Panamericano de Río, en mayo de 2026.",
+   "pu": "3.ª"
+  },
+  {
+   "d": "taekwondo",
+   "q": "Victoria Rivas",
+   "p": "Más de 67 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "pu": "3.ª"
+  },
+  {
+   "d": "taekwondo",
+   "q": "Santino Policelli",
+   "p": "Hasta 80 kg",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "taekwondo",
+   "n": "También ganó la medalla de Bronce en el Open Panamericano de Río, en mayo de 2026.",
+   "pu": "3.º"
+  },
+  {
+   "d": "pesas",
+   "q": "María Luz Casadevall",
+   "p": "Hasta 61 kg",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "pesas",
+   "pu": "2.ª"
+  },
+  {
+   "d": "esgrima",
+   "q": "Jesús Lugones Ruggeri",
+   "p": "Espada masculina",
+   "e": 1,
+   "c": "15.º del ranking mundial, el mejor de América",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "En el Mundial 2026 ganó dos cruces y perdió 15-11 con el japonés Matsumoto. Alec Brooke está 43.º, pero sin equipo entra uno solo por país.",
+   "pu": "15.º"
+  },
+  {
+   "d": "esgrima",
+   "q": "Isabel Di Tella",
+   "p": "Espada femenina",
+   "e": 2,
+   "c": "48.ª del ranking mundial. Argentina es 3.ª de América",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "Estados Unidos y Canadá están adelante. Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "48.ª"
+  },
+  {
+   "d": "esgrima",
+   "q": "Juan Bacha",
+   "p": "Sable masculino",
+   "e": 2,
+   "c": "65.º del ranking mundial. Argentina es 3.ª de América",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "Estados Unidos y Venezuela están adelante. Ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "65.º"
+  },
+  {
+   "d": "esgrima",
+   "q": "Pascual Di Tella",
+   "p": "Sable masculino",
+   "e": 3,
+   "c": "68.º del ranking mundial, detrás de Bacha",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "Ganó la medalla Dorada en Santa Fe 2026. Sin equipo, entra uno solo por país.",
+   "pu": "68.º"
+  },
+  {
+   "d": "esgrima",
+   "q": "María Perroni",
+   "p": "Sable femenino",
+   "e": 3,
+   "c": "47.ª del ranking mundial. Argentina es 5.ª de América",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "Ganó la medalla Plateada en Santa Fe 2026.",
+   "pu": "47.ª"
+  },
+  {
+   "d": "esgrima",
+   "q": "Andrea Nigosanti",
+   "p": "Florete masculino",
+   "e": 3,
+   "c": "128.º del ranking mundial. Argentina es 7.ª de América",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "Ganó la medalla Plateada en Santa Fe 2026.",
+   "pu": "128.º"
+  },
+  {
+   "d": "esgrima",
+   "q": "Augusto Servello",
+   "p": "Florete masculino",
+   "e": 3,
+   "c": "180.º del ranking mundial, detrás de Nigosanti",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "n": "Ganó la medalla Dorada en Santa Fe 2026. Sin equipo, entra uno solo por país.",
+   "pu": "180.º"
+  },
+  {
+   "d": "esgrima",
+   "q": "Daniela Espinoza Roquez",
+   "p": "Florete femenino",
+   "e": 3,
+   "c": "174.ª del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "esgrima",
+   "pu": "174.ª"
+  },
+  {
+   "d": "remo",
+   "q": "Agustín Scenna",
+   "p": "Single masculino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "single",
+   "pu": "3.º"
+  },
+  {
+   "d": "remo",
+   "q": "Cuatro sin timonel",
+   "p": "Bote femenino",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "remo",
+   "n": "En Santa Fe remaron Cerrudo, Deandrea, Baluzzo y Simonitti.",
+   "pu": "2.ª"
+  },
+  {
+   "d": "remo",
+   "q": "Cuatro sin timonel",
+   "p": "Bote masculino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "remo",
+   "pu": "3.º"
+  },
+  {
+   "d": "remo",
+   "q": "Cuádruple par",
+   "p": "Bote masculino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "remo",
+   "pu": "3.º"
+  },
+  {
+   "d": "remo",
+   "q": "Dos sin timonel",
+   "p": "Bote masculino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "remo",
+   "pu": "3.º"
+  },
+  {
+   "d": "costero",
+   "q": "Clara Galfre",
+   "p": "Single femenino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "costero",
+   "pu": "3.ª"
+  },
+  {
+   "d": "costero",
+   "q": "Katia Baluzzo y Santiago Ferrer",
+   "p": "Doble mixto",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "costero",
+   "pu": "3.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "Agustín Vernice",
+   "p": "K1 1000 m",
+   "e": 2,
+   "c": "Argentina es 12.ª del ranking. Entran 6",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 6 botes.",
+    "Clasificatorio panamericano 2028: 2 botes."
+   ],
+   "n": "En el Mundial 2026 terminó 12.º. Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "12.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "Brenda Rojas y Magdalena Garro",
+   "p": "K2 500 m",
+   "e": 2,
+   "c": "Argentina es 10.ª del ranking. Entran 4",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 4 botes.",
+    "Clasificatorio panamericano 2028: 1 bote."
+   ],
+   "n": "En el Mundial 2026 llegaron a la final B. Ganaron la medalla Dorada en Santa Fe 2026.",
+   "pu": "10.ª"
+  },
+  {
+   "d": "canotaje",
+   "q": "Aramis Sánchez",
+   "p": "C1 1000 m",
+   "e": 2,
+   "c": "Argentina es 12.ª del ranking. Entran 5",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 5 botes.",
+    "Clasificatorio panamericano 2028: 2 botes."
+   ],
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "12.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "K4 femenino",
+   "p": "K4 500 m",
+   "e": 2,
+   "c": "Argentina es 14.ª del ranking. Entran 11",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 11 botes.",
+    "En los botes de cuatro no hay clasificatorio panamericano."
+   ],
+   "n": "En el Mundial 2026 corrieron Brenda Rojas, Magdalena Garro, Paulina Barreiro y Lucía Dalto.",
+   "pu": "14.ª"
+  },
+  {
+   "d": "canotaje",
+   "q": "Brenda Rojas",
+   "p": "K1 500 m",
+   "e": 3,
+   "c": "Argentina es 24.ª del ranking. Entran 6",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 6 botes.",
+    "Clasificatorio panamericano 2028: 2 botes."
+   ],
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "24.ª"
+  },
+  {
+   "d": "canotaje",
+   "q": "K4 masculino",
+   "p": "K4 500 m",
+   "e": 3,
+   "c": "Argentina es 20.ª del ranking. Entran 11",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 11 botes.",
+    "En los botes de cuatro no hay clasificatorio panamericano."
+   ],
+   "n": "Llegó a la semifinal del Mundial 2026.",
+   "pu": "20.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "K2 masculino",
+   "p": "K2 500 m",
+   "e": 3,
+   "c": "Argentina es 30.ª del ranking. Entran 4",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 31 de diciembre de 2027: 4 botes.",
+    "Clasificatorio panamericano 2028: 1 bote."
+   ],
+   "n": "Agustín Vernice y Gonzalo Carreras ganaron la medalla Dorada en Santa Fe 2026.",
+   "pu": "30.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "Manuel Trípano",
+   "p": "Slalom, C1",
+   "e": 3,
+   "c": "Argentina es 18.ª del ranking. Entran 10",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 3 de octubre de 2027: 10 plazas.",
+    "Clasificatorio panamericano 2028: entran los mejores que falten.",
+    "Clasificatorio mundial 2028: 2 plazas."
+   ],
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "18.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "Argentina",
+   "p": "Slalom, kayak cross masculino",
+   "e": 3,
+   "c": "31.ª del ranking. Entran 3",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 3 de octubre de 2027: 3 plazas.",
+    "Clasificatorio panamericano 2028: entran los mejores que falten.",
+    "Clasificatorio mundial 2028: 2 plazas."
+   ],
+   "pu": "31.º"
+  },
+  {
+   "d": "canotaje",
+   "q": "Argentina",
+   "p": "Slalom, K1 masculino",
+   "e": 3,
+   "c": "57.ª del ranking. Entran 6",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": [
+    "Ranking olímpico del 3 de octubre de 2027: 6 plazas.",
+    "Clasificatorio panamericano 2028: entran los mejores que falten.",
+    "Clasificatorio mundial 2028: 2 plazas."
+   ],
+   "pu": "57.º"
+  },
+  {
+   "d": "ciclismo",
+   "q": "José “Maligno” Torres",
+   "p": "BMX freestyle",
+   "e": 2,
+   "c": "4.º en la Copa del Mundo de Montpellier 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "freestyle",
+   "n": "Es el campeón olímpico de París 2024.",
+   "pu": "4.º",
+   "f": [
+    "Copa del Mundo de Montpellier 2026",
+    "https://deportv.gob.ar/polideportivo/maligno-torres-rozo-podio-copa-mundo-bmx-montpellier-nid:13480"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Lucas Vilar",
+   "p": "Pista, velocidad y keirin",
+   "e": 2,
+   "c": "17.º en la clasificación de velocidad del Mundial 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "pista",
+   "n": "Pasó a octavos de final. En Santa Fe 2026 ganó la medalla Plateada en keirin y la de Bronce en velocidad.",
+   "pu": "17.º",
+   "f": [
+    "Velocidad en el Mundial 2026",
+    "https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_sprint"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Argentina",
+   "p": "Ruta masculina",
+   "e": 2,
+   "c": "49.ª del ranking por países. Entran 45",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "ruta",
+   "n": "El período olímpico empezó el 20 de octubre de 2026. Tomás Contte ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "49.º",
+   "f": [
+    "Ranking de la federación internacional",
+    "https://dataride.uci.ch/iframe/RankingDetails/9?disciplineId=10&groupId=1&momentId=208803&disciplineSeasonId=477&rankingTypeId=3&categoryId=22&raceTypeId=0"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Julieta Benedetti",
+   "p": "Ruta femenina",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "ruta",
+   "n": "También ganó la medalla de Bronce en ómnium.",
+   "pu": "1.ª",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Mateo Kalejman",
+   "p": "Contrarreloj masculina",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "crono",
+   "pu": "1.º",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Delfina Dibella",
+   "p": "Contrarreloj femenina",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "crono",
+   "pu": "3.ª",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Joel Contreras",
+   "p": "Mountain bike",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "mtb",
+   "pu": "1.º",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Rubén Ramos y Marcos Méndez",
+   "p": "Pista, madison",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "pista",
+   "pu": "1.º",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Natalia Vera",
+   "p": "Pista, velocidad y keirin",
+   "e": 3,
+   "c": "Medalla Plateada en keirin en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "pista",
+   "n": "También ganó la medalla de Bronce en velocidad.",
+   "pu": "2.ª",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Tomás Moyano",
+   "p": "Pista, ómnium",
+   "e": 3,
+   "c": "Corrió el ómnium del Mundial 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "pista",
+   "n": "En la primera prueba, el scratch, terminó 21.º.",
+   "pu": "–",
+   "f": [
+    "Ómnium en el Mundial 2026",
+    "https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_omnium"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Gonzalo Molina",
+   "p": "BMX racing",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "bmx",
+   "pu": "2.º",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "ciclismo",
+   "q": "Manuel Turone",
+   "p": "BMX freestyle",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "freestyle",
+   "pu": "3.º",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "tenis",
+   "q": "Francisco Cerundolo",
+   "p": "Singles masculino",
+   "e": 1,
+   "c": "20.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Es uno de los 4 mejores argentinos, que son los que pueden entrar.",
+   "pu": "20.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Tomás Etcheverry",
+   "p": "Singles masculino",
+   "e": 1,
+   "c": "29.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Es uno de los 4 mejores argentinos, que son los que pueden entrar.",
+   "pu": "29.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Thiago Tirante",
+   "p": "Singles masculino",
+   "e": 1,
+   "c": "47.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Es uno de los 4 mejores argentinos, que son los que pueden entrar.",
+   "pu": "47.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Mariano Navone",
+   "p": "Singles masculino",
+   "e": 1,
+   "c": "49.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Es uno de los 4 mejores argentinos, que son los que pueden entrar.",
+   "pu": "49.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Sebastián Báez",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "53.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Entran hasta 4 por país y hoy tiene cuatro argentinos adelante, por lo menos.",
+   "pu": "53.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Juan Manuel Cerundolo",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "54.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Entran hasta 4 por país y hoy tiene cuatro argentinos adelante, por lo menos.",
+   "pu": "54.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Camilo Ugo Carabelli",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "65.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Entran hasta 4 por país y hoy tiene cuatro argentinos adelante, por lo menos.",
+   "pu": "65.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Facundo Díaz Acosta",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "69.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Entran hasta 4 por país y hoy tiene cuatro argentinos adelante, por lo menos.",
+   "pu": "69.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Román Burruchaga",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "79.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Entran hasta 4 por país y hoy tiene cuatro argentinos adelante, por lo menos.",
+   "pu": "79.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Marco Trungelliti",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "92.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "n": "Entran hasta 4 por país y hoy tiene cuatro argentinos adelante, por lo menos.",
+   "pu": "92.º"
+  },
+  {
+   "d": "tenis",
+   "q": "Solana Sierra",
+   "p": "Singles femenino",
+   "e": 3,
+   "c": "104.ª del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "pu": "104.ª",
+   "f": [
+    "Ranking WTA en vivo",
+    "https://live-tennis.eu/en/wta-live-ranking"
+   ]
+  },
+  {
+   "d": "tenis",
+   "q": "Julia Riera",
+   "p": "Singles femenino",
+   "e": 3,
+   "c": "131.ª del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "pu": "131.ª",
+   "f": [
+    "Ranking WTA en vivo",
+    "https://live-tennis.eu/en/wta-live-ranking"
+   ]
+  },
+  {
+   "d": "tenis",
+   "q": "Nadia Podoroska",
+   "p": "Singles femenino",
+   "e": 3,
+   "c": "174.ª del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "tenis",
+   "pu": "174.ª",
+   "f": [
+    "Ranking WTA en vivo",
+    "https://live-tennis.eu/en/wta-live-ranking"
+   ]
+  },
+  {
+   "d": "mesa",
+   "q": "Horacio Cifuentes",
+   "p": "Singles masculino",
+   "e": 2,
+   "c": "92.º del ranking mundial de noviembre de 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "mesa",
+   "n": "Llegó a cuartos de final en el Panamericano 2026 y ganó la medalla Dorada en Santa Fe.",
+   "pu": "92.º",
+   "f": [
+    "Horacio Cifuentes",
+    "https://en.wikipedia.org/wiki/Horacio_Cifuentes"
+   ]
+  },
+  {
+   "d": "mesa",
+   "q": "Horacio Cifuentes y Santiago Lorenzo",
+   "p": "Dobles masculino",
+   "e": 2,
+   "c": "Medalla de Bronce en el Panamericano 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "mesadobles",
+   "n": "Ganaron la medalla Dorada en Santa Fe 2026.",
+   "pu": "3.º"
+  },
+  {
+   "d": "mesa",
+   "q": "Santiago Lorenzo",
+   "p": "Singles masculino",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "mesa",
+   "n": "Llegó a octavos de final en el Panamericano 2026.",
+   "pu": "2.º"
+  },
+  {
+   "d": "badminton",
+   "q": "Nicolás Oliva",
+   "p": "Singles masculino",
+   "e": 3,
+   "c": "300.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "badminton",
+   "n": "Ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "300.º"
+  },
+  {
+   "d": "badminton",
+   "q": "Santiago Otero",
+   "p": "Singles masculino",
+   "e": 3,
+   "c": "305.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "badminton",
+   "pu": "305.º"
+  },
+  {
+   "d": "badminton",
+   "q": "Nicolás Oliva y Santiago Otero",
+   "p": "Dobles masculino",
+   "e": 3,
+   "c": "Ganaron el Internacional de El Salvador 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "badmintondobles",
+   "n": "En agosto también ganaron el Internacional Dominicano.",
+   "pu": "1.º",
+   "f": [
+    "Título en El Salvador",
+    "https://www.noticiasdelacalle.com.ar/noticias/2026/12/01/210942-santiago-otero-y-nicolas-oliva-se-consagraron-campeones-en-el-salvador"
+   ]
+  },
+  {
+   "d": "squash",
+   "q": "Jeremías Azaña",
+   "p": "Singles masculino",
+   "e": 3,
+   "c": "73.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "squash",
+   "n": "Ganó la medalla de Bronce en Santa Fe 2026. Su mejor puesto es 68.º, de febrero de 2025.",
+   "pu": "73.º",
+   "f": [
+    "Ficha de Jeremías Azaña",
+    "https://www.squashinfo.com/player/12574-jeremias-azana"
+   ]
+  },
+  {
+   "d": "squash",
+   "q": "Leandro Ezequiel Romiglio",
+   "p": "Singles masculino",
+   "e": 3,
+   "c": "77.º del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "squash",
+   "n": "Ganó la medalla de Bronce por equipos en Santa Fe 2026. Su mejor puesto es 30.º, de septiembre de 2024.",
+   "pu": "77.º",
+   "f": [
+    "Ficha de Leandro Romiglio",
+    "https://www.squashinfo.com/player/5255"
+   ]
+  },
+  {
+   "d": "golf",
+   "q": "Emiliano Grillo",
+   "p": "Individual masculino",
+   "e": 1,
+   "c": "41.º del ranking olímpico. Entran 60",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "golf",
+   "n": "Está 122.º en el ranking mundial.",
+   "pu": "41.º"
+  },
+  {
+   "d": "golf",
+   "q": "Ana Giuliano",
+   "p": "Individual femenino",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "golf",
+   "pu": "3.ª",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "gimnasia",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 3,
+   "c": "23.ª en el Mundial 2026",
+   "pl": "Del país.",
+   "k": "gimequipo",
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "23.ª"
+  },
+  {
+   "d": "gimnasia",
+   "q": "Santiago Mayol",
+   "p": "All around masculino",
+   "e": 3,
+   "c": "72.º en el Mundial 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "gimnasia",
+   "pu": "72.º",
+   "f": [
+    "Los varones en el Mundial 2026",
+    "https://aadeporte.com.ar/2026/10/20/las-aguilas-mundial-rotterdam-paises-bajos/"
+   ]
+  },
+  {
+   "d": "gimnasia",
+   "q": "Daniel Villafañe",
+   "p": "Anillas",
+   "e": 3,
+   "c": "67.º en el Mundial 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "gimnasia",
+   "n": "Ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "67.º",
+   "f": [
+    "Los varones en el Mundial 2026",
+    "https://aadeporte.com.ar/2026/10/20/las-aguilas-mundial-rotterdam-paises-bajos/"
+   ]
+  },
+  {
+   "d": "gimnasia",
+   "q": "Emilia Acosta",
+   "p": "All around femenino",
+   "e": 3,
+   "c": "38.ª en el Mundial 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "gimnasia",
+   "n": "Ganó la medalla Dorada en salto en Santa Fe 2026.",
+   "pu": "38.ª"
+  },
+  {
+   "d": "gimnasia",
+   "q": "Julieta Lucas",
+   "p": "All around femenino",
+   "e": 3,
+   "c": "55.ª en el Mundial 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "gimnasia",
+   "n": "En Santa Fe 2026 ganó tres medallas Doradas: all around, paralelas asimétricas y suelo.",
+   "pu": "55.ª"
+  },
+  {
+   "d": "ritmica",
+   "q": "Celeste Abril D'Arcangelo",
+   "p": "Individual",
+   "e": 3,
+   "c": "56.ª en el Mundial 2026",
+   "pl": "Depende del camino: puede ser del país o del deportista.",
+   "k": "ritmica",
+   "n": "Ganó una medalla de Bronce en Santa Fe 2026.",
+   "pu": "56.ª"
+  },
+  {
+   "d": "ritmica",
+   "q": "Argentina",
+   "p": "Conjuntos",
+   "e": 3,
+   "c": "40.º en el Mundial 2026",
+   "pl": "Del país.",
+   "k": [
+    "Mundial de Bakú 2027: 4 plazas.",
+    "Copas del Mundo hasta junio de 2027: 1 plaza.",
+    "Panamericano 2028: 1 plaza."
+   ],
+   "pu": "40.º"
+  },
+  {
+   "d": "trampolin",
+   "q": "Santiago Ferrari",
+   "p": "Individual masculino",
+   "e": 3,
+   "c": "Sumó 57,570 puntos en el Mundial 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "trampolin",
+   "n": "Fue el mejor argentino. Con Tobías Weise ganó la medalla Plateada en sincronizado en Santa Fe 2026.",
+   "pu": "–"
+  },
+  {
+   "d": "trampolin",
+   "q": "Valentina Podestá",
+   "p": "Individual femenino",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país. La federación y el Comité Olímpico deciden quién va.",
+   "k": "trampolin",
+   "pu": "2.ª",
+   "f": [
+    "Medallero de Argentina Dorada",
+    "https://argentinadorada.com.ar/medallero/"
+   ]
+  },
+  {
+   "d": "pentatlon",
+   "q": "Martina Armanazqui Tur",
+   "p": "Individual femenino",
+   "e": 2,
+   "c": "67.ª del ranking mundial, 3.ª de Sudamérica",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "pentatlon",
+   "pu": "67.ª"
+  },
+  {
+   "d": "pentatlon",
+   "q": "Catalina Serio",
+   "p": "Individual femenino",
+   "e": 2,
+   "c": "72.ª del ranking mundial, 5.ª de Sudamérica",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "pentatlon",
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "72.ª"
+  },
+  {
+   "d": "pentatlon",
+   "q": "Franco Serrano",
+   "p": "Individual masculino",
+   "e": 2,
+   "c": "96.º del ranking mundial, 5.º de Sudamérica",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "pentatlon",
+   "pu": "96.º",
+   "f": [
+    "Ranking mundial masculino",
+    "https://www.uipmworld.org/world-ranking/modern-pentathlon/men-senior-pentathlon-world-ranking-7"
+   ]
+  },
+  {
+   "d": "pentatlon",
+   "q": "Nerea Luna",
+   "p": "Individual femenino",
+   "e": 3,
+   "c": "81.ª del ranking mundial",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "pentatlon",
+   "pu": "81.ª"
+  },
+  {
+   "d": "ecuestre",
+   "q": "Argentina",
+   "p": "Salto por equipos",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": [
+    "Panamericanos de Lima: 3 plazas para equipos y 3 individuales.",
+    "Ranking olímpico del 31 de diciembre de 2027: 2 plazas individuales, una de ellas para América."
+   ],
+   "n": "En Santa Fe montaron Damián Ancic, Manuel Chechic, Tomás Galilea y Lucas Mesa.",
+   "pu": "2.ª"
+  },
+  {
+   "d": "ecuestre",
+   "q": "Argentina",
+   "p": "Prueba completa por equipos",
+   "e": 3,
+   "c": "Medalla Plateada en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": [
+    "Panamericanos de Lima: 2 plazas para equipos.",
+    "Copa de Naciones 2027: 1 plaza para equipos.",
+    "Ranking olímpico del 31 de diciembre de 2027: 4 plazas individuales para América y 3 para el resto."
+   ],
+   "n": "Alberto Benítez Gallardo también ganó la medalla Plateada individual.",
+   "pu": "2.ª"
+  },
+  {
+   "d": "ecuestre",
+   "q": "Argentina",
+   "p": "Adiestramiento por equipos",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del país.",
+   "k": [
+    "Panamericanos de Lima: 2 plazas para equipos y 2 individuales.",
+    "Ranking olímpico del 31 de diciembre de 2027: 2 plazas individuales para América y 1 para el resto."
+   ],
+   "pu": "3.ª"
+  },
+  {
+   "d": "escalada",
+   "q": "María Valentina Aguado",
+   "p": "Dificultad femenina",
+   "e": 3,
+   "c": "37.ª en la Copa del Mundo de Innsbruck 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "escalada",
+   "n": "Ganó una medalla de Bronce en Santa Fe 2026.",
+   "pu": "37.ª",
+   "f": [
+    "Copa del Mundo de Innsbruck 2026",
+    "https://rutadeportiva.com/argentinos-compitieron-en-la-copa-del-mundo-de-escalada-en-innsbruck/deportes-internacionales/"
+   ]
+  },
+  {
+   "d": "escalada",
+   "q": "Alejo Suter",
+   "p": "Boulder masculino",
+   "e": 3,
+   "c": "Medalla Dorada en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "escalada",
+   "pu": "1.º"
+  },
+  {
+   "d": "escalada",
+   "q": "Valentín Sternik",
+   "p": "Velocidad masculina",
+   "e": 3,
+   "c": "Medalla de Bronce en Santa Fe 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "escalada",
+   "pu": "3.º"
+  },
+  {
+   "d": "skate",
+   "q": "Matías Dell Olio",
+   "p": "Street masculino",
+   "e": 2,
+   "c": "9.º en el Mundial 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "skate",
+   "pu": "9.º"
+  },
+  {
+   "d": "skate",
+   "q": "Mauro Iglesias",
+   "p": "Street masculino",
+   "e": 3,
+   "c": "24.º en el Mundial 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "skate",
+   "n": "Ganó la medalla de Bronce en Santa Fe 2026.",
+   "pu": "24.º"
+  },
+  {
+   "d": "skate",
+   "q": "Morena Domínguez",
+   "p": "Street femenino",
+   "e": 3,
+   "c": "43.ª en el Mundial 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "skate",
+   "pu": "43.ª"
+  },
+  {
+   "d": "skate",
+   "q": "Felicitas Al Zein",
+   "p": "Park femenino",
+   "e": 3,
+   "c": "30.ª en el Mundial 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "skate",
+   "pu": "30.ª"
+  },
+  {
+   "d": "skate",
+   "q": "Valentino Damico",
+   "p": "Park masculino",
+   "e": 3,
+   "c": "37.º en el Mundial 2026",
+   "pl": "Del deportista. La plaza va con su nombre.",
+   "k": "skate",
+   "pu": "37.º"
+  },
+  {
+   "d": "surf",
+   "q": "Franco Radziunas",
+   "p": "Shortboard masculino",
+   "e": 2,
+   "c": "6.º en el Mundial 2026",
+   "pl": "Del deportista, salvo la que gana el mejor país de un Mundial, que es del país.",
+   "k": "surf",
+   "pu": "6.º"
+  },
+  {
+   "d": "surf",
+   "q": "Thiago Passeri",
+   "p": "Shortboard masculino",
+   "e": 3,
+   "c": "22.º en el Mundial 2026",
+   "pl": "Del deportista, salvo la que gana el mejor país de un Mundial, que es del país.",
+   "k": "surf",
+   "n": "Ganó la medalla Plateada en Santa Fe 2026.",
+   "pu": "22.º"
+  },
+  {
+   "d": "surf",
+   "q": "Joaquín Muñoz Larreta",
+   "p": "Shortboard masculino",
+   "e": 3,
+   "c": "49.º en el Mundial 2026",
+   "pl": "Del deportista, salvo la que gana el mejor país de un Mundial, que es del país.",
+   "k": "surf",
+   "n": "Ganó la medalla Dorada en Santa Fe 2026.",
+   "pu": "49.º"
+  },
+  {
+   "d": "surf",
+   "q": "Vera Jarisz",
+   "p": "Shortboard femenino",
+   "e": 3,
+   "c": "31.ª en el Mundial 2026",
+   "pl": "Del deportista, salvo la que gana el mejor país de un Mundial, que es del país.",
+   "k": "surf",
+   "pu": "31.ª"
+  },
+  {
+   "d": "surf",
+   "q": "Lucía Indurain",
+   "p": "Shortboard femenino",
+   "e": 3,
+   "c": "43.ª en el Mundial 2026",
+   "pl": "Del deportista, salvo la que gana el mejor país de un Mundial, que es del país.",
+   "k": "surf",
+   "pu": "43.ª"
+  },
+  {
+   "d": "surf",
+   "q": "Victoria Muñoz Larreta",
+   "p": "Shortboard femenino",
+   "e": 3,
+   "c": "49.ª en el Mundial 2026",
+   "pl": "Del deportista, salvo la que gana el mejor país de un Mundial, que es del país.",
+   "k": "surf",
+   "n": "Ganó la medalla Plateada en Santa Fe 2026.",
+   "pu": "49.ª"
+  },
+  {
+   "d": "beach",
+   "q": "Nicolás y Tomás Capogrosso",
+   "p": "Dupla masculina",
+   "e": 1,
+   "c": "7.º del ranking mundial",
+   "pl": "Del país.",
+   "k": "beach",
+   "n": "Los puntos olímpicos se cuentan desde el 1 de noviembre de 2026.",
+   "pu": "7.º"
+  },
+  {
+   "d": "beach",
+   "q": "Juan Bautista Amieva Tarditti y Maciel Bueno",
+   "p": "Dupla masculina",
+   "e": 2,
+   "c": "25.º del ranking mundial",
+   "pl": "Del país.",
+   "k": "beach",
+   "pu": "25.º"
+  },
+  {
+   "d": "basquet3",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 3,
+   "c": "31.ª del ranking mundial, 4.ª de América",
+   "pl": "Del país.",
+   "k": "basquet3",
+   "pu": "31.ª"
+  },
+  {
+   "d": "basquet3",
+   "q": "Argentina",
+   "p": "Equipo masculino",
+   "e": 3,
+   "c": "28.º del ranking mundial, 5.º de América",
+   "pl": "Del país.",
+   "k": "basquet3",
+   "pu": "28.º"
+  },
+  {
+   "d": "lacrosse",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 2,
+   "c": "Ya está clasificada al Mundial 2027",
+   "pl": "Del país.",
+   "k": "lacrosse",
+   "n": "Terminó 5.ª en el Panamericano 2026.",
+   "pu": "5.ª"
+  },
+  {
+   "d": "softbol",
+   "q": "Argentina",
+   "p": "Equipo femenino",
+   "e": 2,
+   "c": "Medalla Plateada en el Panamericano 2026",
+   "pl": "Del país.",
+   "k": "softbol",
+   "n": "Perdió la final 1-0 con México. En Santa Fe 2026 ganó la medalla de Bronce.",
+   "pu": "2.ª"
   }
  ],
  "caminos": {
@@ -1324,6 +3306,173 @@
   "natacion": [
    "Hacer la marca A entre el 1 de marzo de 2027 y el 18 de junio de 2028, en un torneo aprobado. Clasifica directo si el Comité Olímpico lo inscribe.",
    "Hacer la marca B en esas mismas fechas y recibir una invitación, si sobran lugares."
+  ],
+  "aguas": [
+   "Mundial de Budapest 2027: 3 plazas por rama.",
+   "Ranking mundial del 1 de febrero de 2028: 1 plaza por rama.",
+   "Torneo preolímpico de 2028, con fecha a confirmar: 18 plazas por rama. Una es para el mejor de América que todavía no haya clasificado."
+  ],
+  "clavados": [
+   "Copa del Mundo 2028, etapas 1 y 2: entran 3 duplas en cada una y la mejor de las que queden."
+  ],
+  "artistica": [
+   "Mundial de Budapest 2027: 3 plazas para equipos y 5 para duplas.",
+   "Súper Final de la Copa del Mundo 2028: 3 plazas para duplas y las que queden para equipos."
+  ],
+  "waterpolo": [
+   "Copa del Mundo 2027: 1 plaza por rama.",
+   "Mundial de Budapest 2027: 2 plazas por rama.",
+   "Clasificación panamericana: entra el mejor que todavía no tenga plaza.",
+   "Preolímpico mundial, en abril de 2028: 3 plazas por rama."
+  ],
+  "boxeo": [
+   "Mundial de Astaná, en abril de 2027: entre 2 y 4 plazas por peso.",
+   "Clasificatorio panamericano, con fecha a confirmar: 2 plazas por peso.",
+   "Dos clasificatorios mundiales en 2028."
+  ],
+  "lucha": [
+   "Mundial de Las Vegas 2027: 4 plazas por peso.",
+   "Ranking mundial del 19 de marzo de 2028: 3 plazas por peso.",
+   "Preolímpico panamericano 2028: 2 plazas por peso.",
+   "Preolímpico mundial 2028: 1 plaza por peso."
+  ],
+  "taekwondo": [
+   "Ranking olímpico de enero de 2028: 5 plazas por peso.",
+   "Grand Slam, en diciembre de 2027: 1 plaza por peso.",
+   "Clasificatorio panamericano, con fecha a confirmar: 2 plazas por peso."
+  ],
+  "pesas": [
+   "Ranking olímpico del 7 de mayo de 2028: 8 plazas por categoría.",
+   "Si América no tiene a nadie entre los 8, entra el mejor del continente."
+  ],
+  "esgrima": [
+   "Por equipos: los 4 primeros del ranking y el mejor de América, si está entre el 5.º y el 24.º. Clasifica a 3 personas.",
+   "Ranking individual: 2 plazas para los mejores del mundo que falten y 1 para América. Cuenta uno por país.",
+   "Clasificatorio de América, en abril de 2028: 1 plaza por arma."
+  ],
+  "remo": [
+   "Mundial de Lucerna 2027: entre 5 y 10 botes por prueba.",
+   "Regata final, con fecha a confirmar: 2 botes por prueba."
+  ],
+  "single": [
+   "Mundial de Lucerna 2027: 10 botes.",
+   "Clasificatorio de América, con fecha a confirmar: 5 botes.",
+   "Regata final, con fecha a confirmar: 2 botes."
+  ],
+  "costero": [
+   "Mundial de Oeiras 2027: 6 plazas por prueba.",
+   "Clasificatorio panamericano, con fecha a confirmar: 2 plazas por prueba."
+  ],
+  "ruta": [
+   "Ranking por países del 19 de octubre de 2027: entran los 45 primeros, con entre 1 y 4 ciclistas.",
+   "Mundial de Alta Saboya 2027: 2 plazas por rama.",
+   "Panamericano 2027, con fecha a confirmar: 2 plazas por rama."
+  ],
+  "crono": [
+   "Ranking por países del 19 de octubre de 2027: 25 plazas por rama.",
+   "Mundial de Alta Saboya 2027: 10 plazas por rama."
+  ],
+  "pista": [
+   "Ranking olímpico de abril de 2028. No hay torneos que den plaza directa: todo suma puntos."
+  ],
+  "mtb": [
+   "Ranking olímpico del 30 de mayo de 2028: entran 19 países por rama.",
+   "Panamericano 2027, con fecha a confirmar: 1 plaza por rama.",
+   "Mundial de Alta Saboya 2027: 4 plazas por rama, 2 de mayores y 2 de sub-23."
+  ],
+  "bmx": [
+   "Ranking olímpico del 30 de mayo de 2028: entran 10 países por rama.",
+   "Panamericano 2027, con fecha a confirmar: 1 plaza por rama.",
+   "Mundial de Alta Saboya 2027: 1 plaza por rama.",
+   "Mundial de Houston 2028: 1 plaza por rama."
+  ],
+  "freestyle": [
+   "Mundial de Alta Saboya 2027: 3 plazas por rama.",
+   "Series de clasificación olímpica, en Tokio, Shanghái y Montreal, en mayo y junio de 2028: 6 plazas por rama."
+  ],
+  "tenis": [
+   "Ranking del 12 de junio de 2028: 56 plazas por rama en singles.",
+   "Panamericanos de Lima: 1 plaza por rama en singles.",
+   "Dobles: por ranking, hasta 2 parejas por país."
+  ],
+  "mesa": [
+   "Clasificatorio panamericano, entre el 4 de enero y el 28 de febrero de 2028: 4 plazas por rama.",
+   "Ranking mundial del 5 de junio de 2028: hasta 10 plazas por rama."
+  ],
+  "mesadobles": [
+   "Clasificatorio panamericano, antes de marzo de 2028: 1 plaza.",
+   "Ranking mundial del 13 de marzo de 2028: 2 plazas.",
+   "Clasificatorio mundial, entre marzo y mayo de 2028: 4 plazas."
+  ],
+  "badminton": [
+   "Ranking olímpico del 2 de mayo de 2028. En singles entran 38 por rama y América tiene al menos 2 lugares."
+  ],
+  "badmintondobles": [
+   "Ranking olímpico del 2 de mayo de 2028. Entran 16 parejas y América tiene al menos un lugar."
+  ],
+  "squash": [
+   "Panamericanos de Lima: 1 plaza por rama para quien gane, si está entre los 50 primeros del ranking el 22 de mayo de 2028.",
+   "Ranking mundial del 22 de mayo de 2028: 8 plazas por rama.",
+   "Clasificatorio mundial, en junio de 2028: 1 plaza por rama."
+  ],
+  "golf": [
+   "Ranking olímpico: cierra el 5 de junio de 2028 en mujeres y el 19 de junio en varones."
+  ],
+  "gimequipo": [
+   "Mundial de Chengdu 2027: 9 plazas para equipos. Los 3 países que siguen reciben 1 plaza individual."
+  ],
+  "gimnasia": [
+   "Mundial de Chengdu 2027: 14 plazas por el all around femenino y 8 por el masculino, una por país. También entra el mejor de cada aparato.",
+   "Copas del Mundo 2028: 2 plazas por aparato.",
+   "Panamericano 2028: 1 plaza por rama en el all around."
+  ],
+  "ritmica": [
+   "Mundial de Bakú 2027: 12 plazas.",
+   "Copas del Mundo hasta junio de 2027: 2 plazas.",
+   "Panamericano 2028: 1 plaza."
+  ],
+  "trampolin": [
+   "Mundial de Sofía 2027: 8 plazas por rama.",
+   "Copas del Mundo, de mayo de 2027 a abril de 2028: plazas por ranking.",
+   "Panamericano 2028: 1 plaza por rama, si América todavía no tiene."
+  ],
+  "pentatlon": [
+   "Panamericanos de Lima: 5 plazas por rama, una por país. Dos son para Sudamérica y otra para quien gane.",
+   "Final de la Copa del Mundo y Mundial 2027, los dos en Budapest: 1 plaza por rama en cada uno.",
+   "Mundial de El Cairo 2028: 3 plazas por rama.",
+   "Ranking mundial de junio de 2028: 4 plazas por rama."
+  ],
+  "escalada": [
+   "Panamericanos de Lima: 1 plaza por rama.",
+   "Mundial de Brno, en agosto de 2027: 1 plaza por rama.",
+   "Series de clasificación olímpica, en Tokio, Shanghái y Orlando, en mayo y junio de 2028: 4 plazas por rama; en velocidad, 6."
+  ],
+  "skate": [
+   "Ranking mundial del 11 de junio de 2028: 20 plazas por prueba. Suman los Mundiales y las Copas del Mundo desde junio de 2026."
+  ],
+  "surf": [
+   "Mundial de El Salvador 2027: 1 plaza por rama para el mejor país.",
+   "Panamericanos de Lima: 1 plaza por rama.",
+   "Mundial 2028: 7 plazas por rama.",
+   "Circuito profesional, entre agosto de 2027 y junio de 2028: 8 plazas por rama."
+  ],
+  "beach": [
+   "Ranking olímpico de marzo de 2028: 14 plazas por rama.",
+   "Mundial de Países Bajos 2027: 1 plaza por rama.",
+   "Series de clasificación olímpica, en Shanghái, Montreal y Orlando, en mayo y junio de 2028: 1 plaza por rama en cada una."
+  ],
+  "basquet3": [
+   "Ranking de países del 1 de diciembre de 2027: 5 plazas por rama.",
+   "Preolímpico 2028, con fecha a confirmar: 2 plazas por rama.",
+   "Series de clasificación olímpica, en Tokio y Shanghái, en mayo de 2028: 1 plaza por rama en cada una."
+  ],
+  "lacrosse": [
+   "Mundial de Colorado Springs 2027: 4 plazas. Estados Unidos no cuenta y hay lugares reservados para otros continentes.",
+   "Torneo final, en marzo o abril de 2028: 1 plaza."
+  ],
+  "softbol": [
+   "Clasificatorio de América 2027: 1 plaza. Falta confirmar qué equipos lo juegan.",
+   "Torneo final, antes de abril de 2028: 1 plaza. Lo juegan el 2.º y el 3.º de cada clasificatorio."
   ]
  },
  "torneos": [
@@ -1893,6 +4042,330 @@
    "Suma puntos",
    "",
    "puntos"
+  ],
+  [
+   "aguas",
+   "Mundial de aguas abiertas, en Budapest",
+   "2027-06-26",
+   "2027-07-18",
+   "3 plazas por rama. Fechas generales del Mundial",
+   "",
+   "clasifica"
+  ],
+  [
+   "clavados",
+   "Mundial de saltos ornamentales, en Budapest",
+   "2027-06-26",
+   "2027-07-04",
+   "8 plazas por prueba individual",
+   "",
+   "clasifica"
+  ],
+  [
+   "artistica",
+   "Mundial de natación artística, en Budapest",
+   "2027-07-10",
+   "2027-07-17",
+   "3 plazas para equipos y 5 para duplas",
+   "",
+   "clasifica"
+  ],
+  [
+   "waterpolo",
+   "Copa del Mundo de waterpolo, sede a confirmar",
+   "2027-02-24",
+   "2027-02-28",
+   "1 plaza por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "waterpolo",
+   "Mundial de waterpolo, en Budapest",
+   "2027-06-26",
+   "2027-07-09",
+   "2 plazas por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "waterpolo",
+   "Panamericanos de Lima: waterpolo",
+   "2027-07-30",
+   "2027-08-04",
+   "La vía panamericana da 1 plaza por rama. Falta confirmar que sea este torneo",
+   "",
+   "camino"
+  ],
+  [
+   "waterpolo",
+   "Preolímpico mundial de waterpolo, primer torneo",
+   "2028-04-03",
+   "2028-04-09",
+   "3 plazas por rama entre los dos torneos",
+   "",
+   "clasifica"
+  ],
+  [
+   "waterpolo",
+   "Preolímpico mundial de waterpolo, segundo torneo",
+   "2028-04-17",
+   "2028-04-23",
+   "3 plazas por rama entre los dos torneos",
+   "",
+   "clasifica"
+  ],
+  [
+   "lucha",
+   "Mundial de lucha, en Las Vegas",
+   "2027-09-11",
+   "2027-09-19",
+   "4 plazas por peso",
+   "",
+   "clasifica"
+  ],
+  [
+   "lucha",
+   "Preolímpico panamericano de lucha, sede a confirmar",
+   "2028-03-31",
+   "2028-04-02",
+   "2 plazas por peso",
+   "",
+   "clasifica"
+  ],
+  [
+   "lucha",
+   "Preolímpico mundial de lucha, sede a confirmar",
+   "2028-05-18",
+   "2028-05-21",
+   "1 plaza por peso",
+   "",
+   "clasifica"
+  ],
+  [
+   "remo",
+   "Mundial de remo, en Lucerna",
+   "2027-08-23",
+   "2027-08-29",
+   "Entre 5 y 10 botes por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "costero",
+   "Mundial de remo coastal, en Oeiras",
+   "2027-10-06",
+   "2027-10-09",
+   "6 plazas por prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "canotaje",
+   "Copa del Mundo de slalom, en Praga",
+   "2027-06-04",
+   "2027-06-06",
+   "Suma para el ranking olímpico de slalom",
+   "",
+   "ranking"
+  ],
+  [
+   "canotaje",
+   "Copa del Mundo de slalom, en Augsburgo",
+   "2027-06-11",
+   "2027-06-13",
+   "Suma para el ranking olímpico de slalom",
+   "",
+   "ranking"
+  ],
+  [
+   "canotaje",
+   "Copa del Mundo de slalom, en Lee Valley",
+   "2027-08-13",
+   "2027-08-15",
+   "Suma para el ranking olímpico de slalom",
+   "",
+   "ranking"
+  ],
+  [
+   "canotaje",
+   "Copa del Mundo de slalom, en Pau",
+   "2027-08-20",
+   "2027-08-22",
+   "Suma para el ranking olímpico de slalom",
+   "",
+   "ranking"
+  ],
+  [
+   "canotaje",
+   "Copa del Mundo de slalom, en Montgomery",
+   "2027-09-30",
+   "2027-10-03",
+   "Suma para el ranking olímpico de slalom",
+   "",
+   "ranking"
+  ],
+  [
+   "canotaje",
+   "Mundial de slalom, en La Seu d’Urgell",
+   "2027-09-07",
+   "2027-09-12",
+   "Suma para el ranking olímpico de slalom",
+   "",
+   "ranking"
+  ],
+  [
+   "ciclismo",
+   "Mundial de ciclismo, en Alta Saboya",
+   "2027-08-24",
+   "2027-09-05",
+   "Plazas en ruta, mountain bike y las dos de BMX",
+   "",
+   "clasifica"
+  ],
+  [
+   "ciclismo",
+   "Mundial de BMX racing, en Houston",
+   "2028-05-21",
+   "2028-05-27",
+   "1 plaza por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "tenis",
+   "Panamericanos de Lima: tenis",
+   "2027-07-26",
+   "2027-08-01",
+   "1 plaza por rama en singles",
+   "",
+   "clasifica"
+  ],
+  [
+   "squash",
+   "Panamericanos de Lima: squash",
+   "2027-07-25",
+   "2027-08-01",
+   "1 plaza por rama, con condición de ranking",
+   "",
+   "clasifica"
+  ],
+  [
+   "squash",
+   "Clasificatorio mundial de squash, sede a confirmar",
+   "2028-06-06",
+   "2028-06-10",
+   "1 plaza por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "gimnasia",
+   "Mundial de gimnasia artística, en Chengdu",
+   "2027-09-28",
+   "2027-10-06",
+   "9 equipos y plazas individuales",
+   "",
+   "clasifica"
+  ],
+  [
+   "ritmica",
+   "Mundial de gimnasia rítmica, en Bakú",
+   "2027-09-15",
+   "2027-09-19",
+   "12 plazas individuales y 4 para conjuntos",
+   "",
+   "clasifica"
+  ],
+  [
+   "trampolin",
+   "Mundial de trampolín, en Sofía",
+   "2027-11-10",
+   "2027-11-13",
+   "8 plazas por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "pentatlon",
+   "Panamericanos de Lima: pentatlón moderno",
+   "2027-07-22",
+   "2027-07-27",
+   "5 plazas por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "ecuestre",
+   "Panamericanos de Lima: adiestramiento",
+   "2027-07-24",
+   "2027-07-27",
+   "2 equipos y 2 plazas individuales",
+   "",
+   "clasifica"
+  ],
+  [
+   "ecuestre",
+   "Panamericanos de Lima: prueba completa",
+   "2027-07-29",
+   "2027-07-31",
+   "2 equipos",
+   "",
+   "clasifica"
+  ],
+  [
+   "ecuestre",
+   "Panamericanos de Lima: salto ecuestre",
+   "2027-08-02",
+   "2027-08-04",
+   "3 equipos y 3 plazas individuales",
+   "",
+   "clasifica"
+  ],
+  [
+   "escalada",
+   "Panamericanos de Lima: escalada",
+   "2027-07-24",
+   "2027-07-27",
+   "1 plaza por rama en cada prueba",
+   "",
+   "clasifica"
+  ],
+  [
+   "surf",
+   "Panamericanos de Lima: surf",
+   "2027-08-01",
+   "2027-08-07",
+   "1 plaza por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "beach",
+   "Mundial de beach vóley, en Países Bajos",
+   "2027-08-13",
+   "2027-08-22",
+   "1 plaza por rama",
+   "",
+   "clasifica"
+  ],
+  [
+   "lacrosse",
+   "Mundial de lacrosse, en Colorado Springs",
+   "2027-10-04",
+   "2027-10-10",
+   "4 plazas por rama",
+   "agenda",
+   "clasifica"
+  ],
+  [
+   "softbol",
+   "Clasificatorio de América de sóftbol, en México",
+   "2027-08-31",
+   "2027-09-04",
+   "1 plaza. Falta confirmar si va Argentina",
+   "",
+   "clasifica"
   ]
  ]
 }
