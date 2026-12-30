@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-29T11:07-03:00",
+ "leido": "2026-12-29T21:28-03:00",
  "actualizado_doc": "29/12/2026 10:55",
  "eventos": [
   {
@@ -525,6 +525,52 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "ESQUÍ ALPINO - MUNDIAL EN CRANS-MONTANA, SUIZA (1 al 14 de febrero de 2027)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "MUNDIAL EN CRANS-MONTANA, SUIZA",
+   "fechas": "1 al 14 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariouno.com.ar/nieve/esqui-tres-sedes-europeas-se-preparan-los-mundiales-2027-n1614125",
+       "href": "https://www.diariouno.com.ar/nieve/esqui-tres-sedes-europeas-se-preparan-los-mundiales-2027-n1614125"
+      },
+      {
+       "t": " (Fecha y sede)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente",
+       "href": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente"
+      },
+      {
+       "t": " (Actualidad)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar la delegación argentina. Compiten esta temporada Francesca Baruzzi, Tiziano Gravier, Nicolás Quintero y Felipe Eiras"
+      }
+     ]
+    }
+   ],
+   "id": "14c0e20fb61f",
+   "version": "8315d7f01e",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "POLO - MUNDIAL FIP EN PUNTA DEL ESTE, URUGUAY (4 al 14 de febrero de 2027)",
    "deporte": "POLO",
    "evento": "MUNDIAL FIP EN PUNTA DEL ESTE, URUGUAY",
@@ -720,6 +766,40 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "BIATLÓN - MUNDIAL EN OTEPÄÄ, ESTONIA (10 al 21 de febrero de 2027)",
+   "deporte": "BIATLÓN",
+   "evento": "MUNDIAL EN OTEPÄÄ, ESTONIA",
+   "fechas": "10 al 21 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente",
+       "href": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente"
+      },
+      {
+       "t": " (Actualidad)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar la delegación argentina. Argentina tiene equipo en la IBU Cup: Javier Giménez, Sofía Kydasiouk y Axel Ciuffo"
+      }
+     ]
+    }
+   ],
+   "id": "6a014bc2789e",
+   "version": "ab65c20a01",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "BEACH VÓLEY - 4TA ETAPA DEL CIRCUITO SUDAMERICANO 2026-27 EN MATURÍN, VENEZUELA (12 al 14 de febrero de 2027)",
    "deporte": "BEACH VÓLEY",
    "evento": "4TA ETAPA DEL CIRCUITO SUDAMERICANO 2026-27 EN MATURÍN, VENEZUELA",
@@ -854,6 +934,52 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "ESQUÍ DE FONDO - MUNDIAL EN FALUN, SUECIA (24 de febrero al 7 de marzo de 2027)",
+   "deporte": "ESQUÍ DE FONDO",
+   "evento": "MUNDIAL EN FALUN, SUECIA",
+   "fechas": "24 de febrero al 7 de marzo de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariouno.com.ar/nieve/esqui-tres-sedes-europeas-se-preparan-los-mundiales-2027-n1614125",
+       "href": "https://www.diariouno.com.ar/nieve/esqui-tres-sedes-europeas-se-preparan-los-mundiales-2027-n1614125"
+      },
+      {
+       "t": " (Fecha y sede)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente",
+       "href": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente"
+      },
+      {
+       "t": " (Actualidad)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar la delegación argentina. Compiten esta temporada Franco Dal Farra, Nahiara Díaz y Agustina Groetzner"
+      }
+     ]
+    }
+   ],
+   "id": "02ba4a618f53",
+   "version": "155c667254",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS PUERTO RICO EN PUERTO RICO (25 de febrero de 2027)",
    "deporte": "BÁSQUET",
    "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS PUERTO RICO EN PUERTO RICO",
@@ -935,6 +1061,52 @@
    ],
    "id": "17fbbe02fbe2",
    "version": "51fac43ea5",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ ACROBÁTICO Y SNOWBOARD - MUNDIAL EN MONTAFON, AUSTRIA (6 al 21 de marzo de 2027)",
+   "deporte": "ESQUÍ ACROBÁTICO Y SNOWBOARD",
+   "evento": "MUNDIAL EN MONTAFON, AUSTRIA",
+   "fechas": "6 al 21 de marzo de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.diariouno.com.ar/nieve/esqui-tres-sedes-europeas-se-preparan-los-mundiales-2027-n1614125",
+       "href": "https://www.diariouno.com.ar/nieve/esqui-tres-sedes-europeas-se-preparan-los-mundiales-2027-n1614125"
+      },
+      {
+       "t": " (Fecha y sede)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente",
+       "href": "https://deportebajocero.substack.com/p/argentina-cada-vez-mas-presente"
+      },
+      {
+       "t": " (Actualidad)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Falta confirmar la delegación argentina. Cristóbal Colombo compite esta temporada en la Copa del Mundo de freeski"
+      }
+     ]
+    }
+   ],
+   "id": "b4ceb5a5ab6e",
+   "version": "4cea9e8495",
    "publicado_en_doc": false
   },
   {
@@ -1240,6 +1412,28 @@
    ],
    "id": "eae7a419cdfd",
    "version": "97d170e155",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "SÓFTBOL - MUNDIAL SUB 18 MASCULINO EN HAVLÍČKŮV BROD Y LEDENICE, CHEQUIA (18 al 26 de junio de 2027)",
+   "deporte": "SÓFTBOL",
+   "evento": "MUNDIAL SUB 18 MASCULINO EN HAVLÍČKŮV BROD Y LEDENICE, CHEQUIA",
+   "fechas": "18 al 26 de junio de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina ya está clasificada como campeona panamericana"
+      }
+     ]
+    }
+   ],
+   "id": "f1ce5696accd",
+   "version": "5cb17202a3",
    "publicado_en_doc": false
   },
   {
