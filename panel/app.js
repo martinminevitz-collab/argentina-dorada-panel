@@ -2179,6 +2179,8 @@ function dibujarClasif(lista) {
 
 // ---------- 📈 marcas cercanas (récords al alcance de argentinos) ----------
 // 'auto' = tarea semanal (data/marcas-cercanas.json) · a mano = [MARCA] en la base (y copia para siempre en el archivo) - quitadas
+// marca con "puesto" (ej. 2): subir a ese lugar de la tabla histórica; se logra al superar al que está ahí, no al igualarlo
+const faltaMarca = (m) => m.record - m.actual + (m.puesto ? 1 : 0);
 function listaMarcas() {
   const base = estado.agregadosBase ?? [];
   const mb = estado.marcasBot || {};
@@ -2197,7 +2199,7 @@ function listaMarcas() {
     const [nueva, vieja] = String(m.al_dia || "") > String(ya.al_dia || "") ? [m, ya] : [ya, m];
     unidas.set(k, { ...vieja, ...nueva, otros: [...(ya.otros || []), vieja] });
   }
-  const falta = (m) => (m.record && m.actual ? m.record - m.actual : 1e9);
+  const falta = (m) => (m.record && m.actual ? faltaMarca(m) : 1e9);
   // logradas: se quedan 10 días y van primero
   return [...unidas.values()].filter((m) => !m.logrado || (Date.now() - new Date(m.logrado)) / 864e5 <= 10)
     .sort((a, b) => !!b.logrado - !!a.logrado || falta(a) / (a.record || 1) - falta(b) / (b.record || 1));
@@ -2248,9 +2250,9 @@ function dibujarMarcas(lista) {
   const ms = listaMarcas();
   if (!ms.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay marcas cercanas. Cargá la primera con «+ Agregar marca»."; lista.append(p); }
   for (const m of ms) {
-    const falta = m.record - m.actual, pct = m.record ? Math.max(0, Math.min(100, (m.actual / m.record) * 100)) : 0;
+    const falta = faltaMarca(m), pct = m.record ? Math.max(0, Math.min(100, (m.actual / m.record) * 100)) : 0;
     const t = document.createElement("article"); t.className = "noticia marca-cercana";
-    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">A mano</span>` : ""}</div>
+    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.puesto ? `<span class="chip puesto"></span>` : ""}${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">A mano</span>` : ""}</div>
       <h2></h2><p class="mc-que"></p>
       <div class="mc-numeros"><b class="mc-falta"></b><span class="mc-de"></span></div>
       <div class="mc-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct.toFixed(1)}%"></i></div>
@@ -2258,8 +2260,10 @@ function dibujarMarcas(lista) {
     t.querySelector(".deporte").textContent = m.deporte || "—";
     t.querySelector("h2").textContent = m.deportista;
     t.querySelector(".mc-que").textContent = m.que;
-    t.querySelector(".mc-falta").textContent = m.logrado ? "Récord" : falta > 0 ? `Le ${falta === 1 ? "falta" : "faltan"} ${fmtNum(falta)}${m.unidad ? " " + m.unidad : ""}` : "Lo igualó";
-    t.querySelector(".mc-de").textContent = `${fmtNum(m.actual)} de ${fmtNum(m.record)}${m.poseedor ? ` · récord de ${m.poseedor}` : ""}`;
+    if (m.puesto) t.querySelector(".puesto").textContent = `Va por el puesto ${m.puesto}`;
+    t.querySelector(".mc-falta").textContent = m.logrado ? (m.puesto ? `Ya es ${m.puesto}.º` : "Récord") : falta > 0 ? `Le ${falta === 1 ? "falta" : "faltan"} ${fmtNum(falta)}${m.unidad ? " " + m.unidad : ""}` : "Lo igualó";
+    t.querySelector(".mc-de").textContent = m.puesto ? `Tiene ${fmtNum(m.actual)} y ${m.poseedor} ${fmtNum(m.record)}${m.primero ? ` · primero, ${m.primero}` : ""}`
+      : `${fmtNum(m.actual)} de ${fmtNum(m.record)}${m.poseedor ? ` · récord de ${m.poseedor}` : ""}`;
     t.querySelector(".meta").textContent = [m.proxima ? "Próxima chance: " + m.proxima : "", m.al_dia ? "al " + m.al_dia.split("-").reverse().join("/") : ""].filter(Boolean).join(" · ");
     const pie = document.createElement("div"); pie.className = "pie";
     if (window.Graficas) pie.append(boton("Gráfica", () => {
@@ -2267,7 +2271,10 @@ function dibujarMarcas(lista) {
       const titulo = m.logrado || falta <= 0 ? "¡Récord histórico!" : `A ${fmtNum(falta)} ${u} de la historia`.replace(/\s+/g, " ");
       const texto = m.logrado || falta <= 0 ? `${m.deportista} ya es ${m.que.charAt(0).toLowerCase() + m.que.slice(1)}${m.poseedor ? `: superó a ${m.poseedor}` : ""}.`
         : `${m.deportista} tiene ${fmtNum(m.actual)} ${u}. El récord (${m.que.charAt(0).toLowerCase() + m.que.slice(1)}) es de ${m.poseedor || "—"}, con ${fmtNum(m.record)}.`;
-      Graficas.conDatos("marca", { titulo, texto: texto.replace(/\s+/g, " "), credito: "" });
+      if (m.puesto) { const listo = m.logrado || falta <= 0;
+        Graficas.conDatos("marca", { titulo: listo ? `Pasó a ${m.poseedor}` : `A ${fmtNum(falta)} ${u} de pasar a ${m.poseedor}`.replace(/\s+/g, " "),
+          texto: listo ? `${m.deportista} ya es el ${m.que.charAt(0).toLowerCase() + m.que.slice(1)}.${m.primero ? ` Primero sigue ${m.primero}.` : ""}` : `${m.deportista} tiene ${fmtNum(m.actual)} ${u} y ${m.poseedor}, ${fmtNum(m.record)}. Si lo supera, será el ${m.que.charAt(0).toLowerCase() + m.que.slice(1)}.${m.primero ? ` Primero está ${m.primero}.` : ""}`, credito: "" });
+      } else Graficas.conDatos("marca", { titulo, texto: texto.replace(/\s+/g, " "), credito: "" });
       estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
     }));
     if (m.fuente) { const a = document.createElement("a"); a.href = m.fuente; a.target = "_blank"; a.rel = "noopener"; a.className = "btn-link"; a.textContent = "Fuente"; pie.append(a); }
