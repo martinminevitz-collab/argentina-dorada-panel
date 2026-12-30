@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "El nuevejuliense Mariano Navone fue convocado para integrar el equipo argentino de Copa Davis - Diario Tiempo Digital",
+   "evento_id": "n:2a590bb85722",
+   "marcado_en": "2026-12-30T18:04:55.052+00:00"
+  },
+  {
    "titulo": "Los Gladiadores comenzaron la concentración para el Mundial de handball 2027: los convocados",
    "evento_id": "n:d12c4d82987a",
    "marcado_en": "2026-12-30T02:50:33.822+00:00"
