@@ -30,7 +30,7 @@
     medallas: [["ad_metal", "Metal", "metal"], ["edicion", "Edición", "edicion"], ["deporte", "Deporte", "deporte"], ["ad_prueba", "Prueba", "texto"],
       ["ad_equipo", "Nombre del equipo (si es de equipo)", "texto"], ["ad_atleta", "Atletas", "atletas"], ["ad_deportistas_txt", "Deportistas (texto original)", "area"]],
     agenda: [["titulo", "Evento", "titulo"], ["ad_inicio", "Empieza", "fecha"], ["ad_fin", "Termina", "fecha"], ["ad_lugar", "Lugar", "texto"],
-      ["ad_link", "Link oficial", "url"], ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas que participan", "atletas"], ["cuerpo", "Detalle", "cuerpo"]],
+      ["ad_transmision", "Dónde verlo", "area"], ["ad_link", "Link oficial", "url"], ["deporte", "Deporte", "deporte"], ["ad_atleta", "Atletas que participan", "atletas"], ["cuerpo", "Detalle", "cuerpo"]],
     resultados: [["titulo", "Título interno", "titulo"], ["ad_fecha", "Fecha", "fecha"], ["ad_competencia", "Torneo / competencia", "texto"],
       ["ad_resultado", "Lo principal (una frase)", "texto"],
       ["cuerpo", "Detalle (un renglón por resultado, con barras: puesto | prueba o deportista | marca. Ej.: Bronce | 400 m combinado | 4:22.66. Medallas: Dorada, Plateada o Bronce. «Grupo» arma los subtítulos. Sin barras sale como texto)", "detalle"],
@@ -114,6 +114,61 @@
     return caja;
   }
 
+  // ---------- Ciclismo: en la web es UN solo deporte (v182) ----------
+  // BMX, pista, ruta y mountain bike van como "Ciclismo"; la disciplina va en la especialidad del perfil, en la prueba de la medalla
+  // y en el título de eventos y resultados. Paraciclismo y motociclismo son otros deportes. En el panel (Redes) no cambia nada.
+  function disciplinaCiclismo(nombre) {
+    const n = sinT(nombre).replace(/\s+/g, " ").trim();
+    if (!/^(ciclismo\b|bmx\b|mountain ?bike\b|mtb\b|ciclocross\b)/.test(n) || /adaptado|para ?ciclismo|paralimpic/.test(n)) return null;
+    const d = n.replace(/^ciclismo\s*/, "").replace(/^(de|en)\s+/, "").replace(/^(mtb|mountainbike)\b/, "mountain bike").trim();
+    return d ? (d[0].toUpperCase() + d.slice(1)).replace(/^Bmx/, "BMX") : ""; // "" = Ciclismo a secas
+  }
+  const deporteEnWeb = (nombre) => disciplinaCiclismo(nombre) !== null ? "Ciclismo" : typeof nombreDeporte === "function" ? nombreDeporte(nombre) : String(nombre ?? "").trim();
+  // agrega la disciplina adelante si el texto todavía no la nombra
+  function conDisciplina(texto, deporte, union = ": ") {
+    const d = disciplinaCiclismo(deporte), t = String(texto ?? "").trim(); if (!d) return t;
+    return !t ? d : sinT(t).includes(sinT(d)) ? t : d + union + t;
+  }
+
+  // ---------- Dónde verlo (v182) ---------- un canal por renglón: "TyC Sports | https://..."
+  // La web borra los "%20" y parecidos de los textos: el link va sin esos códigos; si no se puede, va solo el canal.
+  // links a notas de diarios o blogs no son donde se ve: queda el canal sin link
+  const NO_ES_CANAL = /^https?:\/\/(?:www\.)?(?:blog\.|(?:[\w-]+\.)*(?:infobae|lanacion|clarin|ole|pagina12|ambito|perfil|cronica|minutouno|google|bing)\.|[\w.-]*(?:diario|noticias)[\w-]*\.)/i;
+  function linkLimpio(u) { let l = String(u || "").trim().replace(/[).,;]+$/, ""); try { l = decodeURI(l); } catch { return ""; } if (NO_ES_CANAL.test(l)) return ""; return /^https?:\/\/[^\s|<>"]+$/i.test(l) && !/%[0-9a-f]{2}/i.test(l) ? l : ""; }
+  const SITIO_TV = [[/youtu\.?be/i, "YouTube"], [/twitch\./i, "Twitch"], [/olympics\.com/i, "Olympics.com"], [/tycsports/i, "TyC Sports"], [/disneyplus|espn/i, "ESPN"], [/instagram\./i, "Instagram"], [/facebook\./i, "Facebook"]];
+  const nombreTV = (link) => SITIO_TV.find(([re]) => re.test(link))?.[1] || (link.match(/^https?:\/\/(?:www\.)?([^/?#]+)/i)?.[1] ?? "");
+  function juntarTV(canales) { // sin repetidos: si uno tiene link, queda ese
+    const m = new Map();
+    for (const [n, l] of canales) { const nom = (n || nombreTV(l)).replace(/\|/g, "/").trim(); if (!nom) continue; const k = sinT(nom); if (!m.has(k) || (l && !m.get(k)[1])) m.set(k, [nom, l]); }
+    return [...m.values()].map(([n, l]) => l ? `${n} | ${l}` : n).join("\n");
+  }
+  // lo que escriben a mano: acomoda la barra si pegaron "Canal https://..."
+  const ordenarTV = (t) => juntarTV(String(t || "").split(/\n/).map((r) => { const u = r.match(/https?:\/\/\S+/i)?.[0] || ""; return [r.replace(u, "").replace(/[\s|:–-]+$/, "").trim(), linkLimpio(u)]; }));
+  const CANAL = "(?:tyc|directv|dsports|dgo|espn|tnt|fox|disney|youtube|deportv|tv p|star|flow|claro|olympics|twitch|telefe|canal|hbo|max\\b|prime|paramount|red bull|[\\w.]+ ?tv\\b)";
+  // la línea "Transmisión: ..." del bloque. Sin dato confirmado → ""
+  const ES_LINEA_TV = /^\W*transmisi[oó]n(?:es)?\s*:\s*(.+)$/i;
+  function canalesTV(e) {
+    const sal = [];
+    for (const b of e.bloques || []) {
+      const txt = (b.partes || []).map((p) => p.href && !String(p.t).includes(p.href) ? `${p.t} ${p.href}` : p.t).join("").replace(/\s+/g, " ").trim();
+      const t = txt.match(ES_LINEA_TV)?.[1]; if (!t) continue;
+      if (/\(creo\b|\bconfirmar\b|\bsin (transmision|confirm|dato)|^no\b|\bno (se|hay|tiene|encontr|esta)/.test(sinT(t))) continue;
+      let i = 0;
+      const tramo = (hasta, link) => {
+        const ns = t.slice(i, hasta).split(/[,;·](?![^(]*\))/).flatMap((x) => x.split(new RegExp(`\\s*(?:\\/|\\s[ye]\\s)\\s*(?=${CANAL})`, "i")))
+          .map((x) => x.replace(/\(\s*\)?\s*$/, "").replace(/^[\s).:|–-]+|[\s.:|–-]+$/g, "").replace(/^(y|e)\s+/i, "").replace(/^en (vivo|directo)( (por|en))?\b\s*/i, "").trim()).filter(Boolean);
+        if (!ns.length && link) ns.push("");
+        ns.forEach((n, j) => sal.push([n, j === ns.length - 1 ? link : ""])); // el link es del último que nombra
+      };
+      for (const m of t.matchAll(/https?:\/\/\S+/gi)) { tramo(m.index, linkLimpio(m[0])); i = m.index + m[0].length; }
+      if (i < t.length) tramo(t.length, "");
+    }
+    return juntarTV(sal);
+  }
+  // ¿la web ya tiene el campo? Si no, guardaría en silencio nada: la transmisión sigue yendo en el Detalle como antes.
+  const mirarTV = (eventos) => { if (eventos.length) est.conTV = eventos.some((x) => x.meta && "ad_transmision" in x.meta); return Boolean(est.conTV); };
+  const webConTV = async () => est.conTV ?? mirarTV((await api("eventos?status=publish,draft&context=edit&per_page=1&_fields=id,meta")).datos);
+
   // ---------- listas de apoyo ----------
   async function apoyo() {
     if (est.ediciones) return;
@@ -182,11 +237,11 @@
   function selectorDeporte(actual) {
     const caja = document.createElement("span"); caja.className = "w-edicion";
     const s = document.createElement("select"); s.name = "deporte";
-    const llenar = (v) => (s.innerHTML = `<option value="">— Elegir —</option>` + est.deportes.map((d) => `<option value="${d.id}"${String(d.id) === String(v ?? "") ? " selected" : ""}>${esc(d.name)}</option>`).join(""));
+    const llenar = (v) => (s.innerHTML = `<option value="">— Elegir —</option>` + est.deportes.filter((d) => !disciplinaCiclismo(d.name) || String(d.id) === String(v ?? "")).map((d) => `<option value="${d.id}"${String(d.id) === String(v ?? "") ? " selected" : ""}>${esc(d.name)}</option>`).join(""));
     llenar(actual);
     const mas = Object.assign(document.createElement("button"), { type: "button", textContent: "+ Nuevo deporte" });
     const form = document.createElement("span"); form.className = "w-nueva-edicion"; form.hidden = true;
-    form.innerHTML = `<input placeholder="Deporte (ej. Pelota vasca)" list="w-deps-base"><datalist id="w-deps-base">${(typeof listaDeportes === "function" ? listaDeportes() : []).map((d) => `<option value="${esc(d)}">`).join("")}</datalist>
+    form.innerHTML = `<input placeholder="Deporte (ej. Pelota vasca)" list="w-deps-base"><datalist id="w-deps-base">${[...new Set((typeof listaDeportes === "function" ? listaDeportes() : []).map(deporteEnWeb))].map((d) => `<option value="${esc(d)}">`).join("")}</datalist>
       <button type="button" class="principal">Crear</button><button type="button" class="cancelar">Cancelar</button>`;
     const inp = form.querySelector("input");
     mas.onclick = () => { form.hidden = false; mas.hidden = true; inp.focus(); };
@@ -195,7 +250,10 @@
     form.querySelector(".principal").onclick = async (ev) => {
       const b = ev.currentTarget;
       let nom = inp.value.trim(); if (!nom) return inp.focus();
-      if (typeof nombreDeporte === "function") nom = nombreDeporte(nom);
+      const disc = disciplinaCiclismo(nom); nom = deporteEnWeb(nom);
+      if (disc) { // "BMX freestyle" → Ciclismo, y la disciplina va sola a la especialidad o a la prueba
+        const campo = caja.closest("form")?.querySelector('[name="ad_especialidad"], [name="ad_prueba"]'); if (campo) campo.value = campo.name === "ad_prueba" ? conDisciplina(campo.value, disc === "Ruta" || disc === "Pista" ? "Ciclismo de " + disc : disc, ", ") : campo.value || disc;
+      }
       if (typeof noCubrimos === "function" && noCubrimos(nom)) return alert("Ese deporte no lo cubrimos");
       const ya = est.deportes.find((d) => sinT(d.name) === sinT(nom));
       if (ya) { llenar(ya.id); form.hidden = true; mas.hidden = false; return; } // ya estaba (con o sin tilde): lo elige
@@ -214,14 +272,14 @@
 
   // ---------- deportes repetidos en la web (Rugby 7 / Rugby 7s, Gimnasia / Gimnasia artística…) ----------
   // Agrupa los deportes de WordPress con el mismo nombre normalizado del panel (nombreDeporte + SINONIMO de app.js)
-  const claveDep = (n) => (typeof nombreDeporte === "function" ? nombreDeporte(n) : n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const claveDep = (n) => deporteEnWeb(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   function deportesRepetidos() {
     const grupos = new Map();
     for (const d of est.deportes || []) { const k = claveDep(d.name); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(d); }
     const sal = [];
     for (const [k, ds] of grupos) {
       if (ds.length < 2) continue;
-      const canon = typeof nombreDeporte === "function" ? nombreDeporte(ds[0].name) : ds[0].name;
+      const canon = deporteEnWeb(ds[0].name);
       const queda = ds.find((d) => d.name === canon) || [...ds].sort((a, b) => (b.count || 0) - (a.count || 0))[0];
       for (const d of ds) if (d !== queda) sal.push({ sale: d, queda });
     }
@@ -247,10 +305,15 @@
         for (const r of elegidos) {
           let movidos = 0;
           for (const ruta of rutas) {
-            const items = await todo(`${ruta}?deportes=${r.sale.id}&status=publish,draft,pending,private,future&context=edit&_fields=id,deportes`).catch(() => []);
+            const items = await todo(`${ruta}?deportes=${r.sale.id}&status=publish,draft,pending,private,future&context=edit&_fields=id,deportes,meta`).catch(() => []);
             for (const it of items) {
               const nuevos = [...new Set((it.deportes || []).map((x) => (x === r.sale.id ? r.a : x)))];
-              await api(`${ruta}/${it.id}`, { metodo: "POST", cuerpo: { deportes: nuevos } });
+              const cuerpo = { deportes: nuevos };
+              if (disciplinaCiclismo(r.sale.name) && nom(r.a) === "Ciclismo") { // que no se pierda si era BMX, pista…
+                if (ruta === "atletas" && !it.meta?.ad_especialidad) cuerpo.meta = { ad_especialidad: disciplinaCiclismo(r.sale.name) };
+                if (ruta === "medallas") cuerpo.meta = { ad_prueba: conDisciplina(it.meta?.ad_prueba, r.sale.name, ", ") };
+              }
+              await api(`${ruta}/${it.id}`, { metodo: "POST", cuerpo });
               estado.textContent = `${r.sale.name}: ${++movidos} pasados…`;
             }
           }
@@ -511,11 +574,11 @@
           if (existentes.has(sinT(quien))) { repetidos.push(quien); continue; }
           existentes.add(sinT(quien));
           const { nombre, apellido } = partirNombre(quien);
-          let dep = String(col(f, "deporte")).trim(); if (typeof nombreDeporte === "function" && dep) dep = nombreDeporte(dep);
+          let dep = String(col(f, "deporte")).trim(); const disc = disciplinaCiclismo(dep) || ""; if (dep) dep = deporteEnWeb(dep);
           if (typeof noCubrimos === "function" && noCubrimos(dep)) continue;
           const ig = String(col(f, "instagram")).trim();
           const titulos = String(col(f, "titulos", "medallas")).trim(), nota = String(col(f, "nota")).trim(), fuente = String(col(f, "fuente")).trim();
-          nuevos.push({ quien, nombre, apellido, dep, nac: fechaISO(col(f, "fecha de nac", "nacimiento")), ciudad: String(col(f, "lugar", "ciudad")).trim(),
+          nuevos.push({ quien, nombre, apellido, dep, disc, nac: fechaISO(col(f, "fecha de nac", "nacimiento")), ciudad: String(col(f, "lugar", "ciudad")).trim(),
             ig: ig && !/^https?:/i.test(ig) ? "https://instagram.com/" + ig.replace(/^@/, "") : ig, titulos, nota, fuente });
         }
         const depsFaltan = [...new Set(nuevos.map((n) => n.dep).filter((d) => d && !est.deportes.some((x) => sinT(x.name) === sinT(d))))];
@@ -536,7 +599,7 @@
             const dep = est.deportes.find((x) => sinT(x.name) === sinT(n.dep));
             const bio = [n.titulos && `Títulos / medallas: ${n.titulos}`, n.nota && `Nota: ${n.nota}`, n.fuente && `Fuente: ${n.fuente}`].filter(Boolean);
             const cuerpo = { title: n.quien, status: "draft", content: bio.map((l) => `<p>${esc(l)}</p>`).join(""),
-              meta: { ad_nombre: n.nombre, ad_apellido: n.apellido, ad_nacimiento: n.nac, ad_ciudad: n.ciudad, ad_instagram: n.ig }, deportes: dep ? [dep.id] : [] };
+              meta: { ad_nombre: n.nombre, ad_apellido: n.apellido, ad_nacimiento: n.nac, ad_ciudad: n.ciudad, ad_instagram: n.ig, ...(n.disc ? { ad_especialidad: n.disc } : {}) }, deportes: dep ? [dep.id] : [] };
             try { await api("atletas", { metodo: "POST", cuerpo }); ok++; } catch (e) { fallas.push(`${n.quien} (${e.message})`); }
             if (ok % 5 === 0) b.textContent = `Creando… ${ok} de ${nuevos.length}`;
           }
@@ -784,10 +847,10 @@
           const ed = est.ediciones.filter((e) => limpio(e.nombre) === limpio(edi) && (!comp || limpio(e.grupo).includes(limpio(comp)) || limpio(comp).includes(limpio(e.grupo))));
           if (ed.length !== 1) { problemas.push(`Fila ${i + 2}: no encontré la edición "${comp} › ${edi}"${ed.length > 1 ? " (hay más de una: poné la competencia)" : ""}`); continue; }
           if (!metal) { problemas.push(`Fila ${i + 2}: el metal "${col(f, "metal", "medalla")}" no es Dorada, Plateada o Bronce`); continue; }
-          let depNom = depTxt; if (typeof nombreDeporte === "function" && depNom) depNom = nombreDeporte(depNom);
+          const depNom = depTxt && deporteEnWeb(depTxt);
           const dep = est.deportes.find((d) => limpio(d.name) === limpio(depNom));
           if (!dep) { problemas.push(`Fila ${i + 2}: el deporte "${depTxt}" no está en la web (crealo primero o corregí el nombre)`); continue; }
-          items.push({ fila: i + 2, ed: ed[0], metal, dep, prueba, equipo, gente: gente.split(/[,;]/).map((g) => g.trim()).filter(Boolean) });
+          items.push({ fila: i + 2, ed: ed[0], metal, dep, prueba: conDisciplina(prueba, depTxt, ", "), equipo, gente: gente.split(/[,;]/).map((g) => g.trim()).filter(Boolean) });
         }
         // perfiles (para conectar) y medallas que ya están en esas ediciones (para no repetir)
         vista.innerHTML = `<p class="vacio">Buscando perfiles y medallas que ya están…</p>`;
@@ -1904,7 +1967,7 @@
       if (tipo === "credito") control = Object.assign(document.createElement("input"), { name: "credito", value: credito });
       else if (tipo === "titulo") control = Object.assign(document.createElement("input"), { name: "titulo", value: it.title?.raw ?? "", required: true });
       else if (tipo === "bajada") control = Object.assign(document.createElement("textarea"), { name: "bajada", rows: 2, value: it.excerpt?.raw ?? "" });
-      else if (tipo === "area") control = Object.assign(document.createElement("textarea"), { name: k, rows: k === "ad_destacados" ? 4 : 3, value: it.meta?.[k] ?? "", placeholder: k === "ad_destacados" ? "5 Juegos Olímpicos\n39 medallas en Sudamericanos de natación (récord)" : "" });
+      else if (tipo === "area") control = Object.assign(document.createElement("textarea"), { name: k, rows: k === "ad_destacados" ? 4 : 3, value: it.meta?.[k] ?? "", placeholder: k === "ad_destacados" ? "5 Juegos Olímpicos\n39 medallas en Sudamericanos de natación (récord)" : k === "ad_transmision" ? "TyC Sports | https://...\nDSports" : "" });
       else if (tipo === "cuerpo" || tipo === "detalle") { control = editorTexto(it.content?.raw ?? "", tipo === "detalle"); extras.cuerpo = control; }
       else if (tipo === "atletas") { control = selector(k, "atletas", (it.meta?.[k] || []).map(Number).filter(Boolean), true); extras[k] = control; }
       else if (tipo === "otras") { control = otrasMedallas(it.meta?.[k], it.content?.raw ?? ""); extras[k] = control; }
@@ -1919,6 +1982,8 @@
         const falta = it.id && it.meta && !("ad_apodo" in it.meta);
         label.append(Object.assign(document.createElement("small"), { className: "ayuda", textContent: falta ? "La web todavía no tiene este campo: lo que pongas no se va a guardar. Falta subir el cambio de Code." : "Si tiene más de uno, separalos con comas. Sin comillas: la web las pone sola." }));
       }
+      if (k === "ad_transmision") label.append(Object.assign(document.createElement("small"), { className: "ayuda", textContent: it.id && it.meta && !(k in it.meta)
+        ? "La web todavía no tiene este campo: lo que pongas no se va a guardar. Falta subir el cambio de Code." : "Un canal por renglón. Si tiene link, va después de una barra. Si no está confirmado, dejalo vacío." }));
       form.append(label);
     }
     // fecha de publicación: se manda siempre la que tiene la nota, así WordPress no le pone la de hoy al editarla
@@ -2004,6 +2069,7 @@
         else if (tipo === "otras" || tipo === "otrosres") cuerpo.meta[k] = extras[k].valor();
         else if (tipo === "nota") cuerpo.meta[k] = extras[k].valor()[0] || 0;
         else if (k === "ad_apodo") cuerpo.meta[k] = String(f.get(k) ?? "").replace(/["“”«»]/g, "").split(",").map((x) => x.trim()).filter(Boolean).join(", ");
+        else if (k === "ad_transmision") cuerpo.meta[k] = ordenarTV(f.get(k));
         else if (tipo !== "foto" && tipo !== "credito") cuerpo.meta[k] = f.get(k) ?? "";
       }
       if (est.seccion === "atletas") cuerpo.title = `${cuerpo.meta.ad_nombre} ${cuerpo.meta.ad_apellido}`.trim();
@@ -2054,6 +2120,8 @@
         } else if (!datos.featured_media && escrito) {
           aviso = "El crédito se guarda cuando la nota tenga foto.";
         }
+        if (cuerpo.meta.ad_transmision && !datos.meta?.ad_transmision) aviso = "Ojo: «Dónde verlo» NO se guardó. La web todavía no tiene ese campo: falta subir el cambio de Code. El resto sí se guardó.";
+        else if (form.elements.ad_transmision) form.elements.ad_transmision.value = cuerpo.meta.ad_transmision;
         // apodo: si la web no tiene el campo lo ignora sin decir nada → se avisa (si no había apodo para guardar, no molesta)
         if (est.seccion === "atletas") {
           const ap = cuerpo.meta.ad_apodo, quedo = datos.meta?.ad_apodo;
@@ -2119,6 +2187,7 @@
     hockey: "hockey sobre cesped", ecuestre: "equitacion", "rugby 7": "rugby 7s", "tenis adaptado": "tenis", "natacion adaptada": "natacion",
     "tenis de mesa adaptado": "tenis de mesa" };
   async function deporteWeb(nombre) {
+    if (nombre) nombre = disciplinaCiclismo(nombre) !== null ? "Ciclismo" : nombre;
     const n = norm(nombre);
     if (!n) return null;
     // 1° igual; 2° la misma variante según la lista del panel ("Beach volley" = "Beach vóley"); 3° los alias de la web
@@ -2182,14 +2251,14 @@
   }
   // ¿Ya está en la web? Aunque le hayan cambiado el título: también mira el torneo y la dirección (slug) con la que se creó.
   // Con más de 20 días de diferencia es otra edición del mismo torneo.
-  async function resultadoRepetido(ruta, evento, slug, fecha, deporteId) {
+  async function resultadoRepetido(ruta, evento, slug, fecha, deporteId, competencia) {
     const base = `${ruta}?status=publish,draft,pending,future&context=edit&_fields=id,title,slug,status,meta,deportes,content`;
     const listas = await Promise.all([api(`${base}&slug=${slug}`), api(`${base}&per_page=20&search=${encodeURIComponent(evento)}`), api(`${base}&per_page=100&orderby=date&order=desc`)]);
     const ev = norm(evento);
     return listas.flatMap((l) => l.datos).find((x) => {
       const f = x.meta?.ad_fecha;
       if (f && fecha && Math.abs(Date.parse(f) - Date.parse(fecha)) > 20 * 864e5) return false;
-      return String(x.slug || "").replace(/-\d$/, "") === slug || norm(x.title?.raw) === ev || norm(x.meta?.ad_competencia) === ev || (norm(x.meta?.ad_competencia) === norm(DetalleWeb.corto(evento)) && (!deporteId || (x.deportes || []).includes(deporteId)));
+      return String(x.slug || "").replace(/-\d$/, "") === slug || norm(x.title?.raw) === ev || norm(x.meta?.ad_competencia) === ev || (norm(x.meta?.ad_competencia) === norm(competencia) && (!deporteId || (x.deportes || []).includes(deporteId)));
     });
   }
 
@@ -2203,7 +2272,8 @@
   const dias = (x, y) => Math.abs(Date.parse(x) - Date.parse(y)) / 864e5;
   const METAS_AUTO = ["ad_inicio", "ad_fin", "ad_lugar", "ad_link", "ad_fecha", "ad_competencia", "ad_resultado"];
   const llano = (t) => { const d = document.createElement("textarea"); d.innerHTML = String(t ?? "").replace(MARCA, "").replace(SACADO, "").replace(/<[^>]*>/g, " "); return d.value.replace(/\s+/g, " ").trim(); };
-  const firma = (titulo, html, meta) => huella([llano(titulo), llano(html), ...METAS_AUTO.map((k) => llano(meta?.[k]))].join("¦"));
+  const firma = (titulo, html, meta) => huella([llano(titulo), llano(html), ...METAS_AUTO.map((k) => llano(meta?.[k])),
+    ...(meta?.ad_transmision ? [llano(meta.ad_transmision)] : [])].join("¦")); // solo si hay: así lo que ya estaba en la web conserva su firma
   const marcaDe = (x) => { const m = String(x.content?.raw || "").match(MARCA); return m ? { id: m[1], firma: m[2], intacta: firma(x.title?.raw, x.content.raw, x.meta) === m[2] } : null; };
   const conMarca = (cuerpo, id) => ({ ...cuerpo, content: `${cuerpo.content || ""}\n<!-- ad-auto ${id} ${firma(cuerpo.title, cuerpo.content, cuerpo.meta)} -->` });
   // estado de cada evento en la web, para dibujar los botones sin preguntar cada vez
@@ -2216,7 +2286,8 @@
 
   async function cuerpoAgenda(e) {
     const evento = (e.evento || e.titulo || "").trim(), [ini, fin] = fechasDoc(e.fechas || "");
-    const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => DetalleWeb.limpiar(DetalleWeb.crudo(b)))
+    const conTV = await webConTV(), tv = conTV ? canalesTV(e) : "";
+    const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => DetalleWeb.limpiar(DetalleWeb.crudo(b))).filter((l) => !conTV || !/^transmisi[oó]n(es)?\s*:/i.test(l))
       .filter((l) => /\p{L}{2}/u.test(l) && !/^[^:]{3,30}:$/.test(l) && !/\(creo\b/i.test(l) && !/^(ref panel|faltan?\b|etiquetar|hay fotos|fuente\b|ojo\b|confirmar|revisar|pedir|no encontramos)/.test(norm(l)));
     const lindo = tituloLindo(evento), deporte = await deporteWeb(e.deporte);
     const lugar = e.lugar ?? (lindo.match(/^.*\sen\s+([^()]+?)\s*(\(|$)/i)?.[1] || "").replace(/^(el|la|los|las)\s+/i, "");
@@ -2224,9 +2295,9 @@
     const da = e.la28 ? `<p><strong>${esc(e.la28.cartel.replace("LA 2028", "Los Ángeles 2028"))}.</strong>${e.la28.detalle ? " " + esc(e.la28.detalle.replace(/\.?$/, ".")) : ""}</p>` : "";
     // "Sitio oficial" en la web: solo si el Doc dice que es la web oficial (los demás links suelen ser notas de otros medios)
     const oficial = (e.bloques || []).find((b) => /\b(web|sitio|p[aá]gina) oficial\b/i.test((b.partes || []).map((p) => p.t).join(" ")))?.partes.find((p) => p.href)?.href || "";
-    return { title: lindo, slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`,
+    return { title: conDisciplina(lindo, e.deporte), slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`,
       content: (da ? da + "\n" : "") + lineas.map((l) => `<p>${esc(/^\p{Ll}\p{Lu}/u.test(l) || /^vs\b/i.test(l) ? l.replace(/^vs\b\.?/i, "Vs.") : l[0].toUpperCase() + l.slice(1))}</p>`).join("\n"), deportes: deporte ? [deporte.id] : [],
-      meta: { ad_atleta: atletasEn([evento, ...lineas].join(" | "), await todosLosAtletas()), ad_inicio: ini, ad_fin: fin && fin !== ini ? fin : "", ad_lugar: lugar, ad_link: oficial } };
+      meta: { ad_atleta: atletasEn([evento, ...lineas].join(" | "), await todosLosAtletas()), ad_inicio: ini, ad_fin: fin && fin !== ini ? fin : "", ad_lugar: lugar, ad_link: oficial, ...(conTV ? { ad_transmision: tv } : {}) } };
   }
   async function cuerpoResultado(e, preguntar) {
     const evento = (e.evento || e.titulo || "").trim();
@@ -2235,9 +2306,9 @@
     const detalle = DetalleWeb.armar(e), deporte = await deporteWeb(e.deporte);
     // Premios (Olimpia…): decenas de nombres de todos los deportes; se conecta solo a quien aparece en el Resultado.
     const nombran = /\bpremios\b/i.test(evento) ? detalle.principal : [evento, ...lineas].join(" | ");
-    return { title: tituloLindo(evento), slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4)}`,
+    return { title: conDisciplina(tituloLindo(evento), e.deporte), slug: `${norm(evento).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 150)}-${fecha.slice(0, 4)}`,
       content: detalle.html, deportes: deporte ? [deporte.id] : [],
-      meta: { ad_atleta: atletasEn(nombran, await todosLosAtletas()), ad_fecha: fecha, ad_competencia: DetalleWeb.corto(evento), ad_resultado: detalle.principal } };
+      meta: { ad_atleta: atletasEn(nombran, await todosLosAtletas()), ad_fecha: fecha, ad_competencia: conDisciplina(DetalleWeb.corto(evento), e.deporte), ad_resultado: detalle.principal } };
   }
   async function crear(ruta, e, cuerpo, status) {
     const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo: { ...conMarca(cuerpo, e.id), status } });
@@ -2261,6 +2332,7 @@
   async function pasarAgenda(eventos) {
     const ruta = SECCIONES.agenda.ruta, campos = "context=edit&_fields=id,title,slug,status,meta,deportes,content", hoy = hoyAR();
     const vivos = await todo(`${ruta}?status=publish,draft,pending,future&${campos}`);
+    mirarTV(vivos);
     const papelera = await todo(`${ruta}?status=trash&${campos}`).catch(() => []);
     const lista = eventos.filter((e) => { const [ini, fin] = fechasDoc(e.fechas || ""); return ini && (fin || ini) >= hoy; });
     const usados = new Set(), mapa = {}, cuenta = { nuevos: 0, cambiados: 0, sacados: 0, borradores: 0 }, fallas = [];
@@ -2269,7 +2341,7 @@
       const ev = norm(e.evento || e.titulo), libre = donde.filter((x) => !usados.has(x.id));
       const cerca = (x) => !x.meta?.ad_inicio || dias(x.meta.ad_inicio, ini) <= 20;
       const esEl = (x) => (e.la28 && marcaDe(x)?.id === e.la28.id) || String(x.slug || "").replace(/__trashed.*$/, "").replace(/-\d$/, "") === `${ev.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`
-        || (cerca(x) && (norm(llano(x.title?.raw)) === ev || marcaDe(x)?.id === e.id)) || (marcaDe(x)?.id === e.id && !repetidoId(e.id));
+        || (cerca(x) && ([ev, norm(conDisciplina(ev, e.deporte))].includes(norm(llano(x.title?.raw))) || marcaDe(x)?.id === e.id)) || (marcaDe(x)?.id === e.id && !repetidoId(e.id));
       return libre.filter(esEl).sort((p, q) => dias(p.meta?.ad_inicio || ini, ini) - dias(q.meta?.ad_inicio || ini, ini))[0];
     };
     const pares = lista.map((e) => { const ini = inicioDe(e), x = buscar(vivos, e, ini); if (x) usados.add(x.id); return { e, ini, x }; });
@@ -2285,7 +2357,8 @@
         }
         const cuerpo = await cuerpoAgenda(e);
         if (!par.x) { // mismo deporte y mismas fechas, y no es de otro evento del Doc: le cambiaron el nombre
-          const x = cuerpo.deportes[0] && vivos.find((v) => !usados.has(v.id) && (v.deportes || []).includes(cuerpo.deportes[0]) && v.meta?.ad_inicio === ini && (v.meta?.ad_fin || "") === cuerpo.meta.ad_fin);
+          const x = cuerpo.deportes[0] && vivos.find((v) => !usados.has(v.id) && (v.deportes || []).includes(cuerpo.deportes[0]) && v.meta?.ad_inicio === ini && (v.meta?.ad_fin || "") === cuerpo.meta.ad_fin
+            && (!disciplinaCiclismo(e.deporte) || norm(v.title?.raw).includes(norm(disciplinaCiclismo(e.deporte))))); // Ciclismo junta varias disciplinas
           if (x) { usados.add(x.id); par.x = x; }
         }
         if (par.x) {
@@ -2307,7 +2380,7 @@
     if (!cuerpo) return { hecho: "sinfecha" };
     if (!clic && dias(cuerpo.meta.ad_fecha, hoyAR()) > 7) return { hecho: "viejo" };
     const ev = (e.evento || e.titulo || "").trim();
-    const x = await resultadoRepetido(ruta, ev, cuerpo.slug, cuerpo.meta.ad_fecha, cuerpo.deportes[0] || 0);
+    const x = await resultadoRepetido(ruta, ev, cuerpo.slug, cuerpo.meta.ad_fecha, cuerpo.deportes[0] || 0, cuerpo.meta.ad_competencia);
     let hecho, id, status;
     if (x) {
       const cambio = (x.status === "publish" || clic) && await actualizar(ruta, e, x, cuerpo);
@@ -2350,7 +2423,7 @@
   let pasando = false;
   async function pasada({ agenda, resultados }) {
     if (!conexion() || pasando) return null;
-    const clave = huella(JSON.stringify([agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
+    const clave = huella(JSON.stringify(["v182", agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
     let antes = {}; try { antes = JSON.parse(localStorage.getItem("ad-autoweb-pasada")) || {}; } catch { /* primera vez */ }
     if (antes.clave === clave && Date.now() - antes.ts < 36e5) return null;
     pasando = true;
@@ -2442,5 +2515,5 @@
   // Al volver de un "A la web": mostrar los borradores de esa sección.
   function irABorradores(seccion, status, id) { irA(seccion); if (id) est.abrirId = id; est.estado = status === "publish" ? "publish" : "draft"; }
 
-  window.Web = { dibujar, irA, irABorradores, pasada, poner, sacar, enWeb, pasarResultado: async (e) => { await apoyo(); return pasarResultado(e, true); }, publicarBorradores, resumenAgenda, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
+  window.Web = { dibujar, irA, irABorradores, pasada, poner, sacar, enWeb, pasarResultado: async (e) => { await apoyo(); return pasarResultado(e, true); }, publicarBorradores, resumenAgenda, canalesTV, ordenarTV, disciplinaCiclismo, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
 })();
