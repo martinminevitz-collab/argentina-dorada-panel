@@ -49,15 +49,17 @@
     const u = m[2].toLowerCase().replace(/^(mts|metros)$/, "m").replace(/^(seg|segundos)$/, "s").replace(/^puntos$/, "pts");
     return `${m[1]} ${u}`;
   }
+  // para usar la portada sola (sin carrusel) o como primera imagen de otra cosa
+  const DESLIZA = { k: "desliza", label: "Cartel \"Deslizá\"", opciones: [["si", "Mostrar"], ["no", "Sacar"]] };
   const TIPOS = {
-    portada: { formato: "feed", nombre: "Portada", campos: ["deporte", "torneo", "titulo", "credito"] },
+    portada: { formato: "feed", nombre: "Portada", campos: ["deporte", "torneo", "titulo", "credito", DESLIZA] },
     placa: { formato: "feed", nombre: "Placa de texto", campos: ["titulo", "texto", "tam", "credito",
       { k: "fondo", label: "Fondo", opciones: [["oscuro", "Oscuro"], ["claro", "Claro"]] },
       { k: "acento", label: "Color del número", opciones: [["celeste", "Celeste"], ["naranja", "Naranja"], ["dorado", "Dorado"]] } ] },
     medalla: { formato: "feed", nombre: "Portada medalla", campos: [
       { k: "prueba", label: "Deporte · prueba", ej: "Natación · 200 m espalda" }, { k: "nombre", label: "Deportista", ej: "Cecilia Dieleke" },
       { k: "medalla", label: "Medalla", opciones: [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] },
-      { k: "evento", label: "Evento", ej: "Dakar 2026 - Juegos Olímpicos de la Juventud" }, "credito"] },
+      { k: "evento", label: "Evento", ej: "Dakar 2026 - Juegos Olímpicos de la Juventud" }, "credito", DESLIZA] },
     "s-portada": { formato: "story", nombre: "Historia portada", campos: ["deporte", "torneo", "instancia",
       { k: "linea1", label: "Título (línea blanca)", ej: "Argentina" }, { k: "linea2", label: "Título (línea celeste)", ej: "a la final" }, "credito"] },
     "s-texto": { formato: "story", nombre: "Historia con texto", campos: ["deporte", "torneo", "instancia", "titulo", "texto", "tam", "credito"] },
@@ -337,7 +339,7 @@
       <div class="g-pt-arriba">${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}<div class="g-pt-torneo" data-lineas="2">${esc(d.torneo)}</div></div>
       ${logoAD()}
       <div class="g-pt-titulo" data-fit><div class="g-linea"></div><h1 data-fs="titulo" data-ancho>${tit(d.titulo)}</h1></div>
-      ${credito(d, "caja")}<div class="g-desliza">Deslizá <span>⟶</span></div>`; },
+      ${credito(d, "caja")}${d.desliza === "no" ? "" : `<div class="g-desliza">Deslizá <span>⟶</span></div>`}`; },
     placa: (p, i) => { const d = p.datos; return `<div class="g-placa ${d.fondo === "claro" ? "claro" : ""}">
       ${foto(p, "g-pl-foto")}${credito(d, "g-pl-cred")}
       <div class="g-pl-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
@@ -346,7 +348,7 @@
       <div class="g-md-prueba">${esc(d.prueba)}</div><div class="g-md-nombre">${esc(d.nombre)}</div>
       ${logoAD()}
       <h1 class="g-md-titulo ${cls}" data-ancho>${esc(txt)}</h1><div class="g-md-evento">${esc(d.evento)}</div>
-      <div class="g-guarda"></div><div class="g-desliza naranja">Deslizá <span>⟶</span></div>${credito(d, "g-md-cred")}`; },
+      <div class="g-guarda"></div>${d.desliza === "no" ? "" : `<div class="g-desliza naranja">Deslizá <span>⟶</span></div>`}${credito(d, "g-md-cred")}`; },
     "s-portada": (p) => { const d = p.datos; return `${foto(p, "g-full")}<div class="g-degrade story"></div>${marcaAD("g-s-head")}
       ${caja(d, "g-sp-caja")}<div class="g-sp-zona" data-fit><h1 class="g-sp-titulo" data-ancho><span data-fs="titulo">${esc(d.linea1)}</span><span class="celeste" data-fs="titulo">${esc(d.linea2)}</span></h1></div>
       <div class="g-marco"></div>${credito(d, "g-s-cred-abajo")}`; },

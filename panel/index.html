@@ -17,13 +17,13 @@
     let t = "dark"; try { t = localStorage.getItem("ad-tema") || "dark"; } catch (e) {}
     document.documentElement.dataset.theme = t;
   </script>
-  <link rel="stylesheet" href="estilos.css?v=176">
+  <link rel="stylesheet" href="estilos.css?v=177">
 </head>
 <body>
   <div class="app">
     <aside class="lateral">
       <header class="top">
-        <div class="marca" id="ir-inicio" role="link" tabindex="0" title="Ir a Resultados" style="cursor:pointer">
+        <div class="marca" id="ir-inicio" role="link" tabindex="0" title="Ir a Hoy" style="cursor:pointer">
           <img src="iconos/icono.svg" alt="" width="36" height="36">
           <div>
             <h1>Panel AD</h1>
@@ -37,10 +37,11 @@
       </header>
 
       <nav class="pestanas" aria-label="Secciones del panel">
+        <button role="tab" data-tab="hoy" class="activa hoy-tab">Hoy <span class="n"></span></button>
         <span id="tabs-multi"></span>
         <p class="lateral__grupo">Redes</p>
         <p class="lateral__sub">Eventos</p>
-        <button role="tab" data-tab="resultados" class="activa en-sub">Resultados <span class="n"></span></button>
+        <button role="tab" data-tab="resultados" class="en-sub">Resultados <span class="n"></span></button>
         <button role="tab" data-tab="agenda" class="en-sub">Agenda <span class="n"></span></button>
         <button role="tab" data-tab="ba" class="en-sub">Bs. As. <span class="n"></span></button>
         <button role="tab" data-tab="m:prox" class="en-sub" hidden>Multideportivos <span class="n"></span></button>
@@ -83,7 +84,7 @@
     </aside>
 
     <div class="principal">
-      <header class="pant-cab"><h1 id="titulo-pantalla">Resultados</h1></header>
+      <header class="pant-cab"><h1 id="titulo-pantalla">Hoy</h1></header>
       <section class="filtros">
         <div class="chips-filtro" id="filtro-estado" data-para="resultados">
           <button data-v="" class="activo">Todos</button>
@@ -140,18 +141,19 @@
 
   <div id="aviso" class="aviso" hidden></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.min.js"></script>
-  <script src="config.js?v=176"></script>
-  <script src="base.js?v=176"></script>
-  <script src="graficas.js?v=176"></script>
-  <script src="previas.js?v=176"></script>
-  <script src="reel-medidas.js?v=176"></script>
-  <script src="reel.js?v=176"></script>
-  <script src="detalle.js?v=176"></script>
-  <script src="web.js?v=176"></script>
-  <script src="numeros.js?v=176"></script>
-  <script src="programar.js?v=176"></script>
-  <script src="menus.js?v=176"></script>
-  <script src="app.js?v=176"></script>
-  <script src="flechas.js?v=176"></script>
+  <script src="config.js?v=177"></script>
+  <script src="base.js?v=177"></script>
+  <script src="graficas.js?v=177"></script>
+  <script src="previas.js?v=177"></script>
+  <script src="reel-medidas.js?v=177"></script>
+  <script src="reel.js?v=177"></script>
+  <script src="detalle.js?v=177"></script>
+  <script src="web.js?v=177"></script>
+  <script src="numeros.js?v=177"></script>
+  <script src="hoy.js?v=177"></script>
+  <script src="programar.js?v=177"></script>
+  <script src="menus.js?v=177"></script>
+  <script src="app.js?v=177"></script>
+  <script src="flechas.js?v=177"></script>
 </body>
 </html>

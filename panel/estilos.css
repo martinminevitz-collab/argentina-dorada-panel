@@ -1604,3 +1604,41 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .g-equipo span { flex: 0 1 auto; }
 .g-equipo.mal { color: var(--texto); padding: 10px 12px; border: 1px solid var(--oro); border-radius: 8px; }
 .g-equipo button { min-height: 36px; }
+
+/* ---------- Hoy (hoy.js): primera pantalla ---------- */
+.lista.modo-hoy { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 8px 16px; }
+.hoy-arriba { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.hoy-fecha { margin: 0; font: 600 18px/1.3 var(--f-texto); color: var(--texto); }
+.hoy-frase { margin: 4px 0 0; font: 500 14px/1.5 var(--f-texto); color: var(--texto-2); }
+.hoy-col { display: contents; }
+.hoy-pub { order: 1; } .hoy-com { order: 2; } .hoy-not { order: 3; } .hoy-dia { order: 4; } .hoy-ig { order: 5; }
+.hoy-bloque { min-width: 0; padding: 16px 20px 8px; background: var(--tarjeta); border: 1px solid var(--borde-suave); border-radius: var(--radio); }
+.hoy-cab { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.hoy-cab h2 { margin: 0; font: 400 24px/1 var(--f-titulo); letter-spacing: .03em; color: var(--texto); }
+.hoy-ver { flex: none; min-height: 32px; padding: 0 0 0 8px; border: 0; background: none; color: var(--celeste); font: 600 13px var(--f-texto); cursor: pointer; }
+.hoy-fila { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--borde-suave); }
+.hoy-toca { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 16px; padding: 12px 0; border: 0; background: none; text-align: left; cursor: pointer; }
+.hoy-cuando { flex: 0 0 88px; font: 600 13px/1.4 var(--f-texto); font-variant-numeric: tabular-nums; color: var(--celeste); }
+.hoy-cuando.ya { color: var(--oro); }
+.hoy-txt { min-width: 0; display: grid; gap: 4px; }
+.hoy-tit { font: 600 15px/1.35 var(--f-texto); color: var(--texto); overflow-wrap: anywhere; }
+.hoy-meta { font: 500 13px/1.4 var(--f-texto); color: var(--texto-2); }
+.hoy-acc { flex: none; display: flex; gap: 8px; }
+.hoy-acc button { height: 36px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 6px; background: none; color: var(--texto-2); font: 600 13px var(--f-texto); cursor: pointer; }
+.hoy-acc .hoy-bien { color: var(--texto); }
+.hoy-nada { margin: 0; padding: 12px 0; border-top: 1px solid var(--borde-suave); font: 500 14px/1.4 var(--f-texto); color: var(--texto-2); }
+.hoy-cifras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-top: 1px solid var(--borde-suave); }
+.hoy-cifras > div { display: grid; gap: 4px; align-content: start; }
+.hoy-cifras b { font: 400 36px/1 var(--f-titulo); letter-spacing: .02em; font-variant-numeric: tabular-nums; color: var(--texto); }
+.hoy-cifras span { font: 500 13px/1.4 var(--f-texto); color: var(--texto-2); }
+@media (hover: hover) { .hoy-toca:hover .hoy-tit, .hoy-ver:hover, .hoy-acc button:hover { color: var(--oro); } }
+@media (min-width: 1000px) {
+  .lista.modo-hoy { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px; padding: 0; }
+  .hoy-arriba { grid-column: 1 / -1; }
+  .hoy-col { display: grid; gap: 20px; align-content: start; min-width: 0; }
+}
+@media (max-width: 600px) {
+  .hoy-not .hoy-fila { flex-wrap: wrap; gap: 0; padding-bottom: 12px; }
+  .hoy-not .hoy-toca { flex: 1 0 100%; }
+  .hoy-cuando { flex-basis: 72px; }
+}

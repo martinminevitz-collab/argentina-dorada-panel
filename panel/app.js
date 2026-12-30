@@ -10,8 +10,8 @@ const ETIQUETAS = {
   publicable: "Publicable", en_curso: "En curso", mas_info: "Falta info", agenda: "Agenda",
 };
 const estado = {
-  tab: (() => { try { const u = JSON.parse(localStorage.getItem("ad-ultima-tab") || "null"); // volver a donde estabas (12 h)
-    return u && Date.now() - u.ts < 12 * 3600e3 && !String(u.tab).startsWith("m:") ? u.tab : "resultados"; } catch { return "resultados"; } })(), eventos: [], noticias: [], doc: null, corrida: {},
+  tab: (() => { try { const u = JSON.parse(localStorage.getItem("ad-ultima-tab") || "null"); // el panel abre en Hoy; si lo usaste hace menos de 30 minutos (o el navegador recargó la pestaña), sigue donde estabas
+    return u && Date.now() - u.ts < 30 * 60e3 && !String(u.tab).startsWith("m:") ? u.tab : "hoy"; } catch { return "hoy"; } })(), eventos: [], noticias: [], doc: null, corrida: {},
   filtroEstado: "", filtroTipo: "", abiertos: new Set(), publicados: leerPublicados(),
 };
 
@@ -821,11 +821,11 @@ function pestanasMulti() {
   caja.querySelectorAll("button[data-tab]").forEach((b) => (b.onclick = () => { estado.tab = b.dataset.tab; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); }));
   // si la pestaña elegida ya no existe (terminó el evento), volvemos a Resultados
   if (estado.tab.startsWith("m:") && !tabs.some((t) => t.tab === estado.tab) && !(estado.tab === "m:prox" && multiProximo())) estado.tab = "resultados";
-  if (!estado.eligioTab && tabs[0]?.en_vivo) { estado.tab = tabs[0].tab; estado.eligioTab = true; }
 }
 
+function anotarTab() { try { localStorage.setItem("ad-ultima-tab", JSON.stringify({ tab: estado.tab, ts: Date.now() })); } catch {} }
 function dibujar() {
-  try { localStorage.setItem("ad-ultima-tab", JSON.stringify({ tab: estado.tab, ts: Date.now() })); } catch {}
+  anotarTab();
   if (estado.fondo && (estado.tab === "web" || estado.tab === "graficas" || estado.tab === "reel")) return; // no pisar lo que se está editando
   pestanasMulti();
   const esMulti = estado.tab.startsWith("m:");
@@ -833,18 +833,19 @@ function dibujar() {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "graficas" || t === "reel" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
+    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "hoy" || t === "graficas" || t === "reel" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
-  document.querySelector(".filtros").hidden = esMulti || estado.tab === "graficas" || estado.tab === "reel" || estado.tab === "web" || estado.tab === "numeros" || estado.tab === "programados";
+  document.querySelector(".filtros").hidden = esMulti || estado.tab === "hoy" || estado.tab === "graficas" || estado.tab === "reel" || estado.tab === "web" || estado.tab === "numeros" || estado.tab === "programados";
 
   const lista = $("#lista");
   lista.innerHTML = "";
-  lista.classList.remove("modo-multi", "modo-graficas", "modo-web", "modo-numeros", "modo-reel");
+  lista.classList.remove("modo-multi", "modo-graficas", "modo-web", "modo-numeros", "modo-reel", "modo-hoy");
   if (estado.tab === "reel") return window.Reel?.dibujar(lista);
   window.Reel?.pausar();
   if (estado.tab === "graficas") return window.Graficas?.dibujar(lista);
+  if (estado.tab === "hoy") return window.Hoy?.dibujar(lista);
   if (estado.tab === "web") return window.Web?.dibujar(lista);
   if (estado.tab === "numeros") return window.Numeros?.dibujar(lista, estado.igStats);
   if (estado.tab === "programados") return window.Programar?.dibujar(lista);
@@ -1889,6 +1890,17 @@ function agruparNoticias(items) {
   return grupos.map((g) => g.n);
 }
 
+// marca la noticia y todas las iguales de su tarjeta (tocar de nuevo lo mismo la devuelve a la lista)
+async function marcarNoticias(todas, version, txt) {
+  const sacar = estado.publicados["n:" + todas[0].id]?.v === version;
+  const antes = Object.fromEntries(todas.map((x) => ["n:" + x.id, estado.publicados["n:" + x.id]]));
+  for (const x of todas) { const id = "n:" + x.id; if (sacar) delete estado.publicados[id]; else estado.publicados[id] = { v: version, por: window.Base?.mail(), en: new Date().toISOString() }; }
+  guardarPublicados(); dibujar();
+  try {
+    if (window.Base?.activa()) for (const x of todas) { if (sacar) await Base.desmarcar({ id: "n:" + x.id }); else await Base.marcar({ id: "n:" + x.id, version, titulo: x.titulo }); }
+    avisar(sacar ? "Volvió a la lista" : txt);
+  } catch { for (const [id, v] of Object.entries(antes)) { if (v) estado.publicados[id] = v; else delete estado.publicados[id]; } dibujar(); avisar("No se pudo guardar. Probá de nuevo"); }
+}
 function tarjetaNoticia(n, tpl, iguales = []) {
   const t = tpl.content.firstElementChild.cloneNode(true);
   if (iguales.length) { // las otras notas del mismo tema, plegadas
@@ -1938,17 +1950,7 @@ function tarjetaNoticia(n, tpl, iguales = []) {
   }));
   const ahora = estadoNoticia(n);
   t.classList.toggle("ya-publicado", !!ahora);
-  // marca la noticia y todas las iguales de su tarjeta
-  const marcar = (version, txt) => async () => {
-    const sacar = estado.publicados["n:" + n.id]?.v === version, todas = [n, ...iguales];
-    const antes = Object.fromEntries(todas.map((x) => ["n:" + x.id, estado.publicados["n:" + x.id]]));
-    for (const x of todas) { const id = "n:" + x.id; if (sacar) delete estado.publicados[id]; else estado.publicados[id] = { v: version, por: window.Base?.mail(), en: new Date().toISOString() }; }
-    guardarPublicados(); dibujar();
-    try {
-      if (window.Base?.activa()) for (const x of todas) { if (sacar) await Base.desmarcar({ id: "n:" + x.id }); else await Base.marcar({ id: "n:" + x.id, version, titulo: x.titulo }); }
-      avisar(sacar ? "Volvió a la lista" : txt);
-    } catch { for (const [id, v] of Object.entries(antes)) { if (v) estado.publicados[id] = v; else delete estado.publicados[id]; } dibujar(); avisar("No se pudo guardar. Probá de nuevo"); }
-  };
+  const marcar = (version, txt) => () => marcarNoticias([n, ...iguales], version, txt);
   const bPub = boton(ahora === "publicada" ? "Volver a la lista" : "✓ Publicada", marcar("1", "Marcada como publicada"));
   bPub.className = "publicado" + (ahora === "publicada" ? " marcado" : "");
   const bDes = boton(ahora === "descartada" ? "Volver a la lista" : "✕ Descartar", marcar("descartada", "Descartada"));
@@ -2308,7 +2310,7 @@ function listaDias(horizonte = 60) {
     const [a, mm, dd] = o.fecha.split("-").map(Number);
     const f = proxima(mm, dd), anios = f.getFullYear() - a;
     if (!REDONDOS.includes(anios)) continue;
-    items.push({ id: "oro-" + o.fecha + "-" + sinTildes(o.quien).slice(0, 12), fecha: f, tipo: "oro", anios, nombre: `${anios} años del oro de ${o.quien}`, nota: `${o.prueba} · ${o.juegos}${o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}`, o });
+    items.push({ id: "oro-" + o.fecha + "-" + sinTildes(o.quien).slice(0, 12), fecha: f, tipo: "oro", anios, nombre: `${anios} años de la dorada de ${o.quien}`, nota: `${o.prueba} · ${o.juegos}${o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}`, o });
   }
   return items.map((d) => ({ ...d, falta: Math.round((d.fecha - hoy) / 864e5) })).filter((d) => d.falta <= horizonte).sort((a, b) => a.falta - b.falta);
 }
@@ -2337,6 +2339,11 @@ function formDia() {
   };
   return caja;
 }
+function graficaDia(d) {
+  if (d.tipo === "oro") Graficas.conDatos("marca", { titulo: `Hace ${d.anios} años`, texto: `${d.o.quien} ganaba la medalla DORADA en ${d.o.juegos}${d.o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}: ${d.o.prueba}.`, credito: "" });
+  else Graficas.conDatos("marca", { titulo: d.nombre, texto: d.nota || "", credito: "" });
+  estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
+}
 function dibujarDias(lista) {
   lista.append(formDia());
   const ds = listaDias();
@@ -2349,11 +2356,7 @@ function dibujarDias(lista) {
     t.querySelector(".mc-que").textContent = d.nota || "";
     t.querySelector(".meta").textContent = fmt(d.fecha);
     const pie = document.createElement("div"); pie.className = "pie";
-    if (window.Graficas) pie.append(boton("Gráfica", () => {
-      if (d.tipo === "oro") Graficas.conDatos("marca", { titulo: `Hace ${d.anios} años`, texto: `${d.o.quien} ganaba la medalla DORADA en ${d.o.juegos}${d.o.tipo === "paralimpico" ? " (Paralímpicos)" : ""}: ${d.o.prueba}.`, credito: "" });
-      else Graficas.conDatos("marca", { titulo: d.nombre, texto: d.nota || "", credito: "" });
-      estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
-    }));
+    if (window.Graficas) pie.append(boton("Gráfica", () => graficaDia(d)));
     if (d.tipo === "dia" && window.Base?.activa()) pie.append(boton("Quitar", async () => {
       try { await (d.idBase ? Base.borrarDato(d.idBase) : Base.agregarDato({ evento_id: "dia:" + d.id, evento_titulo: d.nombre.slice(0, 200), tipo: "dato", texto: "[QUITAR-DIA] " + d.id })); avisar("Quitado"); } catch { avisar("No se pudo quitar"); }
     }));
@@ -2404,15 +2407,15 @@ $("#tema").onclick = () => {
 };
 pintarBotonTema();
 // al volver a la pestaña se actualizan los datos, pero sin redibujar si estás escribiendo una nota o armando una gráfica (se perdía lo abierto)
-document.addEventListener("visibilitychange", () => { if (!document.hidden) enFondo(cargar); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) enFondo(cargar); else anotarTab(); });
 // (es un contador: si dos cosas corren a la vez, la que termina primero no habilita a la otra a redibujar)
 function enFondo(fn) { estado.fondo = (estado.fondo || 0) + 1; const fin = () => (estado.fondo = Math.max(0, estado.fondo - 1)); try { const r = fn(); if (r?.finally) r.finally(fin); else fin(); } catch (e) { fin(); throw e; } }
 
 // links que abren una pestaña o un evento (los usa el widget de Android): #ver=marcas · #ver=resultados:<id> · #ver=crear
 function abrirDesdeLink() {
-  const m = location.hash.match(/^#ver=(resultados|agenda|marcas|dias|numeros|graficas|crear)(?::([\w-]+))?$/); if (!m) return;
+  const m = location.hash.match(/^#ver=(hoy|resultados|agenda|marcas|dias|numeros|graficas|crear)(?::([\w-]+))?$/); if (!m) return;
   history.replaceState(null, "", location.pathname + location.search);
-  estado.tab = m[1] === "crear" ? "resultados" : m[1]; estado.eligioTab = true; if (m[2]) estado.abiertos.add(m[2]);
+  estado.tab = m[1] === "crear" ? "resultados" : m[1]; if (m[2]) estado.abiertos.add(m[2]);
   estado.irA = m[2] || null;
   if (estado.listo) { llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); irAlEvento(); }
   if (m[1] === "crear") abrirCrear();
@@ -2468,9 +2471,9 @@ window.alCambiarManuales = (filas) => { estado.manualesBase = filas; combinar();
 window.Base?.iniciar();
 cargar();
 
-// el logo de arriba vuelve al inicio (Resultados)
+// el logo de arriba vuelve al inicio (Hoy)
 {
-  const ir = () => { estado.tab = "resultados"; estado.eligioTab = true; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); };
+  const ir = () => { estado.tab = "hoy"; llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); };
   const m = document.getElementById("ir-inicio");
   m?.addEventListener("click", ir);
   m?.addEventListener("keydown", (ev) => { if (ev.key === "Enter") ir(); });
