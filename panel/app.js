@@ -2252,7 +2252,7 @@ function dibujarMarcas(lista) {
   for (const m of ms) {
     const falta = faltaMarca(m), pct = m.record ? Math.max(0, Math.min(100, (m.actual / m.record) * 100)) : 0;
     const t = document.createElement("article"); t.className = "noticia marca-cercana";
-    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.puesto ? `<span class="chip puesto"></span>` : ""}${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">A mano</span>` : ""}</div>
+    t.innerHTML = `<div class="chips"><span class="chip deporte"></span>${m.logrado ? `<span class="chip logrado">¡Lo logró!</span>` : ""}${m.mano ? `<span class="chip manual">A mano</span>` : ""}</div>
       <h2></h2><p class="mc-que"></p>
       <div class="mc-numeros"><b class="mc-falta"></b><span class="mc-de"></span></div>
       <div class="mc-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct.toFixed(1)}%"></i></div>
@@ -2260,8 +2260,7 @@ function dibujarMarcas(lista) {
     t.querySelector(".deporte").textContent = m.deporte || "—";
     t.querySelector("h2").textContent = m.deportista;
     t.querySelector(".mc-que").textContent = m.que;
-    if (m.puesto) t.querySelector(".puesto").textContent = `Va por el puesto ${m.puesto}`;
-    t.querySelector(".mc-falta").textContent = m.logrado ? (m.puesto ? `Ya es ${m.puesto}.º` : "Récord") : falta > 0 ? `Le ${falta === 1 ? "falta" : "faltan"} ${fmtNum(falta)}${m.unidad ? " " + m.unidad : ""}` : "Lo igualó";
+    t.querySelector(".mc-falta").textContent = m.logrado ? (m.puesto ? `Ya es ${m.puesto}º` : "Récord") : falta > 0 ? `Le ${falta === 1 ? "falta" : "faltan"} ${fmtNum(falta)}${m.unidad ? " " + m.unidad : ""}${m.puesto ? ` para ser ${m.puesto}º` : ""}` : m.puesto ? `Ya es ${m.puesto}º` : "Lo igualó";
     t.querySelector(".mc-de").textContent = m.puesto ? `Tiene ${fmtNum(m.actual)} y ${m.poseedor} ${fmtNum(m.record)}${m.primero ? ` · primero, ${m.primero}` : ""}`
       : `${fmtNum(m.actual)} de ${fmtNum(m.record)}${m.poseedor ? ` · récord de ${m.poseedor}` : ""}`;
     t.querySelector(".meta").textContent = [m.proxima ? "Próxima chance: " + m.proxima : "", m.al_dia ? "al " + m.al_dia.split("-").reverse().join("/") : ""].filter(Boolean).join(" · ");
