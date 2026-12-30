@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Carlos Lauler Zañartu Triunfador con C.D.Valdivia y mejor jugador del partido y de la serie frente al Colegio Los Leones de Quilpue.",
+   "evento_id": "n:2292a744bfe8",
+   "marcado_en": "2026-12-30T18:52:56.493+00:00"
+  },
+  {
+   "titulo": "Ulises Saravia batió el récord argentino en pileta larga en San Sebastián",
+   "evento_id": "n:28eea30b9960",
+   "marcado_en": "2026-12-30T18:52:51.367+00:00"
+  },
+  {
    "titulo": "El nuevejuliense Mariano Navone fue convocado para integrar el equipo argentino de Copa Davis - Diario Tiempo Digital",
    "evento_id": "n:2a590bb85722",
    "marcado_en": "2026-12-30T18:04:55.052+00:00"
@@ -660,11 +670,6 @@
    "titulo": "ESGRIMA - CAMPEONATO SUDAMERICANO INFANTIL Y VETERANOS EN LUQUE, PARAGUAY",
    "evento_id": "29f0b33f9c60",
    "marcado_en": "2026-12-17T01:16:21.077+00:00"
-  },
-  {
-   "titulo": "ESQUÍ CROSS COUNTRY - COPA DEL MUNDO EN DAVOS, SUIZA",
-   "evento_id": "bab4fe06c52b",
-   "marcado_en": "2026-12-15T18:31:16.654+00:00"
   }
  ]
 }
