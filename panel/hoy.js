@@ -94,6 +94,35 @@
   function redondo(icono, que, alTocar) { const b = el("button", "hoy-red " + icono); b.type = "button"; b.innerHTML = ICONO[icono]; b.title = que; b.setAttribute("aria-label", que); b.onclick = alTocar; return b; }
   const lista2 = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " y " + xs.at(-1) : xs[0] || "");
 
+  // ---------- a quién le toca publicar (planilla "Duplas"; 30/12/2026: Valen ya no está) ----------
+  // Para cambiar algo, tocar solo estas líneas. Cada día es una lista de grupos: { q: quiénes, o: quién puede reemplazarlos }.
+  const EVE = { q: ["Eve", "Luca"] }, ZANA = { q: ["Zanatus", "Nati"] }, VICKY = { q: ["Vicky", "Fran"] }, YAN = { q: ["Yannick"] };
+  const TURNOS = { 1: [EVE], 2: [{ q: ["Vicky"], o: "Fran" }], 3: [{ q: ["Fran"] }, YAN], 4: [ZANA, EVE], 5: [{ q: ["Zanatus"] }] }; // 1 = lunes … 5 = viernes
+  const FINDES = [ZANA, VICKY, EVE, YAN], FINDE_0 = [2026, 10, 28]; // rotan cada semana desde el sábado 28/11/2026
+  const SUPLENTES = "Martín y Facu";
+  function turno(f) {
+    if (f.getDay() % 6) return TURNOS[f.getDay()];
+    const sab = new Date(f); if (!f.getDay()) sab.setDate(sab.getDate() - 1);
+    const n = Math.round((sab - new Date(...FINDE_0)) / 6048e5); return [FINDES[((n % 4) + 4) % 4]];
+  }
+  const enDias = (n) => { const d = cero(); d.setDate(d.getDate() + n); return d; };
+  const grupo = (g) => lista2(g.q) + (g.o ? ` (o ${g.o})` : "");
+  function quienPublica() {
+    const s = el("section", "hoy-turno"), hoy = turno(cero()), cab = el("button", "hoy-turno-cab"), semana = el("div", "hoy-turno-sem"); cab.type = "button";
+    const quien = el("span", "hoy-turno-hoy"), man = el("span", "hoy-turno-man"), nombres = el("span", "hoy-turno-nom");
+    hoy.forEach((g, i) => { if (i) nombres.append(el("i", "", "+")); nombres.append(el("b", "", lista2(g.q))); });
+    quien.append(el("span", "hoy-turno-et", hoy.flatMap((g) => g.q).length > 1 ? "Hoy publican" : "Hoy publica"), nombres);
+    const nota = hoy.length > 1 ? "Se dividen por horario o por deporte" : hoy[0].o ? `Si no puede, ${hoy[0].o}` : "";
+    if (nota) quien.append(el("span", "hoy-turno-nota", nota));
+    man.append(el("span", "hoy-turno-et", "Mañana"), el("span", "", turno(enDias(1)).map(grupo).join(" + ")));
+    cab.append(quien, man); cab.insertAdjacentHTML("beforeend", FLECHA);
+    for (let n = 1; n < 8; n++) { const d = enDias(n), f = el("div", "hoy-turno-dia"); f.append(el("span", "", `${CORTO[d.getDay()]} ${d.getDate()}`), el("b", "", turno(d).map(grupo).join(" + "))); semana.append(f); }
+    semana.append(el("p", "hoy-turno-nota", `Si nadie puede, avisen a ${SUPLENTES}.`));
+    const ver = (si) => { semana.hidden = !si; cab.setAttribute("aria-expanded", si); }; ver(false);
+    cab.setAttribute("aria-label", "A quién le toca publicar: ver la semana"); cab.onclick = () => ver(semana.hidden);
+    s.append(cab, semana); return s;
+  }
+
   function dibujarHoy(lista) {
     lista.classList.add("modo-hoy");
     const eventos = eventosDe("resultados", false), pubs = eventos.filter((e) => e.etiqueta === "publicable"), info = eventos.filter((e) => e.etiqueta === "mas_info");
@@ -136,7 +165,7 @@
       if (alto) filas.push(() => fila(String(al.texto || "Posteo").split("\n")[0], `Rinde ${String(al.veces).replace(".", ",")} veces lo normal`, () => window.open(al.link, "_blank", "noopener")));
       der.append(seccion("ig", "Instagram", `${num(g.cuenta.followers_count)} seguidores, ${signo}`, filas, { abierta: false, link: "Números", alTocar: () => ir("numeros") }));
     }
-    lista.append(cab, izq, der);
+    lista.append(quienPublica(), cab, izq, der);
   }
   window.Hoy = { dibujar: dibujarHoy };
 })();
