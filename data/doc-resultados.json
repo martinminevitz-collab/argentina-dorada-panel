@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-30T11:07-03:00",
+ "leido": "2026-12-30T13:18-03:00",
  "actualizado_doc": "30/12/2026 11:10",
  "eventos": [
   {
@@ -1721,6 +1721,48 @@
     "dias": [],
     "deportes": []
    },
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "RAFTING - CAMPEONATO MUNDIAL EN TUNCELI, TURQUÍA (25 al 28 de agosto de 2027)",
+   "deporte": "RAFTING",
+   "evento": "CAMPEONATO MUNDIAL EN TUNCELI, TURQUÍA",
+   "fechas": "25 al 28 de agosto de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fechas: 25 al 28 de agosto, según la prensa de Neuquén; la web oficial todavía no las publicó (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se prepara el Patagonia Team, de Aluminé, Neuquén: Matías Cordero, Denis Gelves, Mauro Solano y Sebastián Contreras"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Web oficial: "
+      },
+      {
+       "t": "https://worldrafting.com/competitions/upcoming-events/754-2027-senior-world-rafting-championships-tunceli-tuerkiye",
+       "href": "https://worldrafting.com/competitions/upcoming-events/754-2027-senior-world-rafting-championships-tunceli-tuerkiye"
+      }
+     ]
+    }
+   ],
+   "id": "88dc6c69e44d",
+   "version": "b840b2df79",
    "publicado_en_doc": false
   },
   {
