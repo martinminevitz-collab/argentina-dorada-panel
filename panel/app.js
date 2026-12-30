@@ -2408,13 +2408,21 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) enFo
 // (es un contador: si dos cosas corren a la vez, la que termina primero no habilita a la otra a redibujar)
 function enFondo(fn) { estado.fondo = (estado.fondo || 0) + 1; const fin = () => (estado.fondo = Math.max(0, estado.fondo - 1)); try { const r = fn(); if (r?.finally) r.finally(fin); else fin(); } catch (e) { fin(); throw e; } }
 
-// links que abren una pestaña o un evento (los usa el widget de Android): #ver=marcas · #ver=resultados:<id>
+// links que abren una pestaña o un evento (los usa el widget de Android): #ver=marcas · #ver=resultados:<id> · #ver=crear
 function abrirDesdeLink() {
-  const m = location.hash.match(/^#ver=(resultados|agenda|marcas)(?::([\w-]+))?$/); if (!m) return;
+  const m = location.hash.match(/^#ver=(resultados|agenda|marcas|dias|numeros|graficas|crear)(?::([\w-]+))?$/); if (!m) return;
   history.replaceState(null, "", location.pathname + location.search);
-  estado.tab = m[1]; estado.eligioTab = true; if (m[2]) estado.abiertos.add(m[2]);
+  estado.tab = m[1] === "crear" ? "resultados" : m[1]; estado.eligioTab = true; if (m[2]) estado.abiertos.add(m[2]);
   estado.irA = m[2] || null;
   if (estado.listo) { llenarDeportes(); dibujar(); window.scrollTo({ top: 0 }); irAlEvento(); }
+  if (m[1] === "crear") abrirCrear();
+}
+// espera a que el panel cargue y a que entre la sesión (hasta 10 segundos) y toca "+ Crear evento"
+function abrirCrear(vuelta = 0) {
+  if (estado.creando || estado.tab !== "resultados") return;
+  const b = document.querySelector("#lista .btn-crear, .btn-crear");
+  if (estado.listo && b && (window.Base?.activa() || vuelta > 24)) return b.click();
+  if (vuelta < 40) setTimeout(() => abrirCrear(vuelta + 1), 400);
 }
 function irAlEvento() { if (!estado.irA) return; const id = estado.irA; estado.irA = null;
   document.querySelector(`#lista [data-evento="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "center" }); }
