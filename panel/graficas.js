@@ -32,8 +32,9 @@
     credito: { label: "Crédito de la foto", ej: "CAB" },
     tam: { label: "Tamaño del texto", rango: [60, 150, 5] },
   };
-  // plantillas apagadas por ahora: "medalla" (Medalla multideportivo / Portada medalla) tiene el estilo de Dakar 2026 → que no la usen sin querer. Para volver, sacarla de acá.
-  const APAGADAS = new Set(["medalla"]);
+  // plantillas apagadas por ahora: "medalla-juegos" (cintas y franja naranja) tiene el estilo de Dakar 2026 → que no la usen sin querer. Para volver, sacarla de acá.
+  // La de todos los días es "medalla".
+  const APAGADAS = new Set(["medalla-juegos"]);
   // marca de un resultado: primero un tiempo (2:08.31, 1:02:45), si no un número con unidad después de "con/marca/tiempo/registro"
   // o después de la posición (78,45 m · 10.23 s · 8.123 puntos · 145 kg). Nunca la prueba ("200 m espalda" va antes).
   function marcaDe(l) {
@@ -53,10 +54,11 @@
   const DESLIZA = { k: "desliza", label: "Cartel \"Deslizá\"", opciones: [["si", "Mostrar"], ["no", "Sacar"]] };
   const TIPOS = {
     portada: { formato: "feed", nombre: "Portada", campos: ["deporte", "torneo", "titulo", "credito", DESLIZA] },
-    placa: { formato: "feed", nombre: "Placa de texto", campos: ["titulo", "texto", "tam", "credito",
-      { k: "fondo", label: "Fondo", opciones: [["oscuro", "Oscuro"], ["claro", "Claro"]] },
-      { k: "acento", label: "Color del número", opciones: [["celeste", "Celeste"], ["naranja", "Naranja"], ["dorado", "Dorado"]] } ] },
-    medalla: { formato: "feed", nombre: "Portada medalla", campos: [
+    placa: { formato: "feed", nombre: "Placa de texto", campos: ["titulo", "texto", "tam", "credito"] },
+    medalla: { formato: "feed", nombre: "Portada medalla", campos: ["deporte", "torneo",
+      { k: "medalla", label: "Medalla", opciones: [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] },
+      { k: "nombre", label: "Deportista o equipo", ej: "Nombre Apellido" }, { k: "prueba", label: "Prueba o categoría (opcional)", ej: "74 kg · Estilo libre" }, "credito", DESLIZA] },
+    "medalla-juegos": { formato: "feed", nombre: "Portada medalla Juegos", campos: [
       { k: "prueba", label: "Deporte · prueba", ej: "Natación · 200 m espalda" }, { k: "nombre", label: "Deportista", ej: "Cecilia Dieleke" },
       { k: "medalla", label: "Medalla", opciones: [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] },
       { k: "evento", label: "Evento", ej: "Dakar 2026 - Juegos Olímpicos de la Juventud" }, "credito", DESLIZA] },
@@ -103,8 +105,7 @@
     "s-grupos": { formato: "story", nombre: "Historia grupos", sinFoto: true, campos: ["deporte", "torneo", "instancia",
       { k: "titulo", label: "Título (opcional, ej. cuando va un solo grupo)", ej: "El grupo de Argentina" },
       { k: "grupos", label: "Grupos (uno por línea: \"Grupo A: Argentina, Brasil, Chile\")", ej: "Grupo A: Argentina, Brasil, Chile, Perú", area: true, filas: 8 }] },
-    lateral: { formato: "feed", nombre: "Placa foto al costado", campos: ["titulo", "texto", "tam", "credito",
-      { k: "acento", label: "Color del número", opciones: [["celeste", "Celeste"], ["naranja", "Naranja"], ["dorado", "Dorado"]] }] },
+    lateral: { formato: "feed", nombre: "Placa foto al costado", campos: ["titulo", "texto", "tam", "credito"] },
     sede: { formato: "feed", nombre: "Sede confirmada", campos: ["deporte",
       { k: "etiqueta", label: "Arriba del evento", ej: "¡Es oficial!" }, { k: "evento", label: "Evento", ej: "Mundial de Hockey 2030" },
       { k: "ciudad", label: "Sede (ciudad, país)", ej: "Buenos Aires, Argentina" }, { k: "fechas", label: "Fechas (opcional)", ej: "Del 4 al 18 de julio de 2030" },
@@ -140,8 +141,12 @@
       pag("lateral", { titulo: "La regata", texto: "El doble par ligero terminó segundo en su semifinal y se metió entre los seis mejores del mundo.", credito: "AAR" }),
       pag("lateral", { titulo: "Lo que viene", texto: "La final se corre el domingo a las 9:30 (hora argentina).", credito: "AAR", acento: "dorado" }),
     ] },
-    medalla: { nombre: "Medalla multideportivo", paginas: () => [
-      pag("medalla", { prueba: "Natación · 200 m espalda", nombre: "Cecilia Dieleke", medalla: "oro", evento: "Dakar 2026 - Juegos Olímpicos de la Juventud", credito: "Olympics" }),
+    medalla: { nombre: "Medalla", paginas: () => [
+      pag("medalla", { deporte: "Lucha", torneo: "Panamericano 2026", medalla: "oro", nombre: "Nombre Apellido", prueba: "74 kg · Estilo libre", credito: "Nombre Apellido / Agencia" }),
+      pag("placa", { titulo: "La final", texto: "Cómo fue la final y qué significa la medalla.", credito: "Nombre Apellido / Agencia" }),
+    ] },
+    "medalla-juegos": { nombre: "Medalla multideportivo", paginas: () => [
+      pag("medalla-juegos", { prueba: "Natación · 200 m espalda", nombre: "Cecilia Dieleke", medalla: "oro", evento: "Dakar 2026 - Juegos Olímpicos de la Juventud", credito: "Olympics" }),
       pag("placa", { titulo: "La final", texto: "Ganó los 200 m espalda con 2:10.05: nuevo récord argentino y sudamericano.", credito: "Olympics", acento: "naranja" }),
       pag("placa", { titulo: "El momento", texto: "“Esto es lo que venía a buscar. Es un sueño cumplido.”\nCecilia Dieleke, 17 años.", credito: "Olympics", fondo: "claro", acento: "naranja" }),
     ] },
@@ -340,11 +345,18 @@
       ${logoAD()}
       <div class="g-pt-titulo" data-fit><div class="g-linea"></div><h1 data-fs="titulo" data-ancho>${tit(d.titulo)}</h1></div>
       ${credito(d, "caja")}${d.desliza === "no" ? "" : `<div class="g-desliza">Deslizá <span>⟶</span></div>`}`; },
-    placa: (p, i) => { const d = p.datos; return `<div class="g-placa ${d.fondo === "claro" ? "claro" : ""}">
+    placa: (p, i) => { const d = p.datos; return `<div class="g-placa">
       ${foto(p, "g-pl-foto")}${credito(d, "g-pl-cred")}
       <div class="g-pl-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
-      ${marcaAD("g-pl-ad")}<div class="g-pl-num ${d.acento || "celeste"}">${num(i)}</div></div>`; },
-    medalla: (p) => { const d = p.datos; const [txt, cls] = MEDALLAS[d.medalla] || MEDALLAS.oro; return `${foto(p, "g-full")}<div class="g-degrade suave"></div>
+      ${marcaAD("g-pl-ad")}<div class="g-pl-num">${num(i)}</div></div>`; },
+    // medalla del día a día: el nombre va abajo, así la cara queda libre (d.evento: gráficas guardadas con la plantilla vieja)
+    medalla: (p) => { const d = p.datos; const [txt, cls] = MEDALLAS[d.medalla] || MEDALLAS.oro; return `${foto(p, "g-full")}<div class="g-degrade"></div>
+      <div class="g-pt-arriba">${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}<div class="g-pt-torneo" data-lineas="2">${esc(d.torneo || d.evento || "")}</div></div>
+      ${logoAD()}
+      <div class="g-mm-cuerpo"><div class="g-linea"></div><h1 class="g-mm-titulo ${cls}" data-ancho>${esc(txt.replace(/[¡!]/g, ""))}</h1>
+        ${d.nombre ? `<h2 class="g-mm-nombre" data-lineas="2">${esc(d.nombre)}</h2>` : ""}${d.prueba ? `<p class="g-mm-prueba" data-lineas="2">${esc(d.prueba)}</p>` : ""}</div>
+      ${credito(d, "caja")}${d.desliza === "no" ? "" : `<div class="g-desliza">Deslizá <span>⟶</span></div>`}`; },
+    "medalla-juegos": (p) => { const d = p.datos; const [txt, cls] = MEDALLAS[d.medalla] || MEDALLAS.oro; return `${foto(p, "g-full")}<div class="g-degrade suave"></div>
       <div class="g-md-prueba">${esc(d.prueba)}</div><div class="g-md-nombre">${esc(d.nombre)}</div>
       ${logoAD()}
       <h1 class="g-md-titulo ${cls}" data-ancho>${esc(txt)}</h1><div class="g-md-evento">${esc(d.evento)}</div>
@@ -482,7 +494,7 @@
   // placa con la foto vertical a la izquierda y el texto a la derecha
   DIBUJO.lateral = (p, i) => { const d = p.datos; return `<div class="g-placa g-lat">${foto(p, "g-lat-foto")}${credito(d, "g-lat-cred")}
       <div class="g-lat-cuerpo" data-fit><div class="g-linea"></div><h2 data-fs="titulo" data-ancho>${tit(d.titulo)}</h2><p data-fs="texto">${br(d.texto)}</p></div>
-      ${marcaAD("g-lat-ad")}<div class="g-pl-num ${d.acento || "celeste"}">${num(i)}</div></div>`; };
+      ${marcaAD("g-lat-ad")}<div class="g-pl-num">${num(i)}</div></div>`; };
   // sede confirmada: foto de la ciudad/estadio, "¡Es oficial!", evento y la sede con un pin
   const sedeHTML = (d, story) => `<div class="${story ? "g-sd-abajo story" : "g-sd-abajo"}" data-fit>
       ${d.deporte ? `<span class="g-pill oro">${esc(d.deporte)}</span>` : ""}${d.etiqueta ? `<div class="g-sd-etiqueta">${esc(d.etiqueta)}</div>` : ""}
@@ -663,7 +675,7 @@
       const tipo = raiz.querySelector(".g-agregar select").value;
       const base = G.paginas.at(-1);
       const nueva = pag(tipo, { credito: base.datos.credito, deporte: base.datos.deporte, torneo: base.datos.torneo, instancia: base.datos.instancia,
-        acento: base.datos.acento, fondo: base.datos.fondo, titulo: "Título", texto: "Texto" });
+        titulo: "Título", texto: "Texto" });
       G.paginas.push(nueva); G.sel = G.paginas.length - 1; guardar(); armar();
     };
     const menu = raiz.querySelector(".g-bajar-menu");
@@ -1044,7 +1056,7 @@
       if (aparte && !conVideo) { fotoQuieta = new Image(); fotoQuieta.src = p.foto.src; await fotoQuieta.decode().catch(() => {}); }
       // una capa por texto
       const capas = [];
-      nodo.style.background = "transparent";
+      nodo.style.background = "transparent"; nodo.classList.add("g-capa"); // el marco celeste y la pestaña dorada van solo en la capa de abajo, quietos
       for (const [k, el] of todos.entries()) {
         b.textContent = `Preparando… ${k + 1}/${todos.length}`;
         nodo.querySelectorAll("*").forEach((x) => (x.style.visibility = "hidden"));
@@ -1308,9 +1320,8 @@
     // máximo 3 renglones por placa: si hay más, sigue en otra placa con el mismo título (así la letra no queda chiquita)
     if (!porColor) placas = placas.flatMap((pl) => { const r = []; for (let i = 0; i < pl.texto.length; i += 3) r.push({ ...pl, texto: pl.texto.slice(i, i + 3) }); return r; });
     if (!plantilla || APAGADAS.has(plantilla)) plantilla = "carrusel"; // (antes con medallaAuto salía "medalla", hoy apagada)
-    const acento = plantilla === "medalla" ? "naranja" : undefined;
     const tipoPlaca = plantilla === "lateral" ? "lateral" : "placa";
-    const lasPlacas = placas.slice(0, 9).map((pl) => pag(tipoPlaca, { titulo: pl.titulo, texto: pl.texto.join("\n"), credito: "", acento }));
+    const lasPlacas = placas.slice(0, 9).map((pl) => pag(tipoPlaca, { titulo: pl.titulo, texto: pl.texto.join("\n"), credito: "" }));
     const base = { deporte: o.deporte, torneo: o.evento, instancia: "", credito: "" };
     // marcador: "2-0 vs Nueva Zelanda (NZL)", "21-16, 21-12 vs X (DOM)"
     const lineaVs = lineas.find((l) => /\bvs\.?\b/i.test(l) && /\d+\s*-\s*\d+/.test(l)) || "";
@@ -1322,7 +1333,9 @@
       const txt = medalla?.texto || lineas[0] || "";
       // "Cecilia Dieleke ganó la medalla..." -> nombre = lo que está antes del verbo
       const m = txt.match(/^(.+?)\s+(?:les?\s+)?(gan[oó]|logr[oó]|se (colg[oó]|qued[oó]|consagr[oó]|llev[oó])|conquist[oó]|obtuvo|consigui[oó]|fue|termin[oó]|sum[oó])(?=\s|$)/i);
-      pags = [pag("medalla", { prueba: o.deporte, nombre: m ? m[1].replace(/\(.*?\)/g, "").trim() : "", medalla: medalla?.clave || "oro", evento: o.evento, credito: "" }), ...lasPlacas];
+      // "…la medalla DORADA en los 200 m espalda (2:10.05)" -> prueba = lo que sigue a la medalla
+      const pr = (txt.match(/(?:dorada|plateada|bronce|oro|plata)\s+en\s+(?:el\s+|la\s+|los\s+|las\s+)?(.+?)(?=\s*[(:;]|\s+con\s|,\s|\.(?:\s|$)|$)/i) || [])[1] || "";
+      pags = [pag("medalla", { deporte: o.deporte, torneo: o.evento, nombre: m ? m[1].replace(/\(.*?\)/g, "").trim() : "", prueba: pr.length < 60 ? pr : "", medalla: medalla?.clave || "oro", credito: "" }), ...lasPlacas];
     } else if (plantilla === "historia") {
       const pls = placas.slice(0, 6).map((pl) => pag("s-texto", { ...base, titulo: pl.titulo, texto: pl.texto.join("\n") }));
       pags = [pag("s-portada", { ...base, linea1: "Argentina", linea2: "", credito: "" }), ...pls];
@@ -1357,7 +1370,7 @@
     } else {
       pags = [pag("portada", { ...base, titulo: o.titulo || tituloAuto(lineas, lineasMed, o.deporte, o.evento || o.titulo || "") }), ...lasPlacas];
     }
-    if (pags.length === 1 && TIPOS[pags[0].tipo].formato === "feed" && ["carrusel", "medalla", "lateral"].includes(plantilla)) pags.push(pag("placa", { titulo: "Título", texto: "", credito: "", acento }));
+    if (pags.length === 1 && TIPOS[pags[0].tipo].formato === "feed" && ["carrusel", "medalla", "lateral"].includes(plantilla)) pags.push(pag("placa", { titulo: "Título", texto: "", credito: "" }));
     return { plantilla, sel: 0, paginas: pags, origen: o };
   }
 
