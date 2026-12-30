@@ -2,6 +2,41 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Los Gladiadores comenzaron la concentración para el Mundial de handball 2027: los convocados",
+   "evento_id": "n:d12c4d82987a",
+   "marcado_en": "2026-12-30T02:50:33.822+00:00"
+  },
+  {
+   "titulo": "Colapinto está a tres carreras de superar a Fangio y quedar detrás de un solo argentino en la historia de la F1",
+   "evento_id": "n:8f80296efa0f",
+   "marcado_en": "2026-12-30T02:50:32.03+00:00"
+  },
+  {
+   "titulo": "El DT del seleccionado argentino Matías Lucuix fue nominado a los premios Futsal Planet",
+   "evento_id": "n:f413dc775fc5",
+   "marcado_en": "2026-12-30T02:34:05.739+00:00"
+  },
+  {
+   "titulo": "Campeón mundial y Olimpia de Plata al mejor boxeador argentino: Nico Peralta despide un año histórico y ya piensa en los Juegos Olímpicos de 2028",
+   "evento_id": "n:de33cd2fb78d",
+   "marcado_en": "2026-12-30T02:34:02.832+00:00"
+  },
+  {
+   "titulo": "Juan Cruz Mallía volvió a jugar en Toulouse tras su lesión con Los Pumas",
+   "evento_id": "n:67ac7be24e08",
+   "marcado_en": "2026-12-30T02:33:55.96+00:00"
+  },
+  {
+   "titulo": "Los Pumas y un 2026 marcado por las lesiones: las bajas que condicionaron a Felipe Contepomi en la temporada",
+   "evento_id": "n:eae8ec8eb9c9",
+   "marcado_en": "2026-12-30T02:33:55.779+00:00"
+  },
+  {
+   "titulo": "Andrés Laesprella, convocado a la selección argentina de Beach Sprint 2027",
+   "evento_id": "n:ddb423f38416",
+   "marcado_en": "2026-12-30T02:33:52.139+00:00"
+  },
+  {
    "titulo": "ATLETISMO - CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
    "evento_id": "42b3d4a6e87f",
    "marcado_en": "2026-12-30T00:05:31.946+00:00"
