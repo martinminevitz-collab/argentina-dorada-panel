@@ -20,6 +20,8 @@
     {"nombre": "OCR", "buscar": "\"carrera de obstáculos\" OR \"OCR mundial\"", "activo": true},
     {"nombre": "Escalada", "buscar": "\"escalada deportiva\" OR escaladora OR escalador OR boulder OR \"muro de escalada\"", "excluir": ["remedios de escalada", "escalada diplomatica", "escalada de tension", "escalada con iran"], "activo": true},
     {"nombre": "Lucha", "buscar": "\"lucha olímpica\" OR \"lucha grecorromana\" OR \"lucha libre olímpica\" OR \"luchadora argentina\" OR \"luchador argentino\" OR \"Federación Argentina de Lucha\"", "excluir": ["lucha contra", "wwe", "jornada de lucha", "semana nacional de lucha"], "activo": true},
-    {"nombre": "Natacion", "buscar": "natación Sudamericano OR Mundial OR Panamericano OR récord", "activo": true}
+    {"nombre": "Natacion", "buscar": "natación Sudamericano OR Mundial OR Panamericano OR récord", "activo": true},
+    {"nombre": "Rafting", "buscar": "rafting (selección OR mundial OR panamericano OR sudamericano OR \"copa del mundo\" OR campeonato)", "activo": true},
+    {"nombre": "Canotaje oceánico", "buscar": "\"canotaje oceánico\" OR surfski OR \"surf ski\" OR \"kayak de mar\" OR \"canoe ocean racing\"", "activo": true}
   ]
 }
