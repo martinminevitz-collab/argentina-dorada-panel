@@ -1772,6 +1772,10 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 
 .g-pagina.g-capa::before,.g-pagina.g-capa::after{display:none}
 /* medalla del día a día */
+/* historia: lo que se lee va entre 250 y 1620 px (Instagram tapa el resto) */
+.g-pagina.g-s-medalla .g-degrade{background:linear-gradient(to top,rgba(10,22,38,.98) 0,rgba(10,22,38,.9) 36%,rgba(10,22,38,.5) 52%,rgba(10,22,38,0) 68%)}
+.g-pagina.g-s-medalla .g-pt-arriba{position:static;max-width:none;justify-items:start;text-align:left;margin-bottom:24px} .g-pagina.g-s-medalla .g-logo-ad{top:270px;right:74px;width:110px;height:110px}
+.g-pagina.g-s-medalla .g-mm-cuerpo{bottom:370px} .g-pagina.g-s-medalla .g-credito{left:80px;bottom:308px}
 .g-pagina.g-medalla .g-degrade{background:linear-gradient(to top,rgba(10,22,38,.98) 0,rgba(10,22,38,.88) 26%,rgba(10,22,38,.45) 46%,rgba(10,22,38,0) 64%)}
 .g-pagina.g-medalla .g-pt-arriba{left:80px;top:80px;justify-items:start;text-align:left}
 .g-mm-cuerpo{position:absolute;left:80px;right:80px;bottom:136px}

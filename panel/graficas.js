@@ -58,6 +58,9 @@
     medalla: { formato: "feed", nombre: "Portada medalla", campos: ["deporte", "torneo",
       { k: "medalla", label: "Medalla", opciones: [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] },
       { k: "nombre", label: "Deportista o equipo", ej: "Nombre Apellido" }, { k: "prueba", label: "Prueba o categoría (opcional)", ej: "74 kg · Estilo libre" }, "credito", DESLIZA] },
+    "s-medalla": { formato: "story", nombre: "Historia medalla", campos: ["deporte", "torneo",
+      { k: "medalla", label: "Medalla", opciones: [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] },
+      { k: "nombre", label: "Deportista o equipo", ej: "Nombre Apellido" }, { k: "prueba", label: "Prueba o categoría (opcional)", ej: "74 kg · Estilo libre" }, "credito"] },
     "medalla-juegos": { formato: "feed", nombre: "Portada medalla Juegos", campos: [
       { k: "prueba", label: "Deporte · prueba", ej: "Natación · 200 m espalda" }, { k: "nombre", label: "Deportista", ej: "Cecilia Dieleke" },
       { k: "medalla", label: "Medalla", opciones: [["oro", "Dorada"], ["plata", "Plateada"], ["bronce", "Bronce"]] },
@@ -150,6 +153,8 @@
       pag("placa", { titulo: "La final", texto: "Ganó los 200 m espalda con 2:10.05: nuevo récord argentino y sudamericano.", credito: "Olympics", acento: "naranja" }),
       pag("placa", { titulo: "El momento", texto: "“Esto es lo que venía a buscar. Es un sueño cumplido.”\nCecilia Dieleke, 17 años.", credito: "Olympics", fondo: "claro", acento: "naranja" }),
     ] },
+    "s-medalla": { nombre: "Historia medalla", paginas: () => [
+      pag("s-medalla", { deporte: "Lucha", torneo: "Panamericano 2026", medalla: "oro", nombre: "Nombre Apellido", prueba: "74 kg · Estilo libre", credito: "Nombre Apellido / Agencia" }) ] },
     historia: { nombre: "Historia portada + texto", paginas: () => [
       pag("s-portada", { deporte: "Tenis", torneo: "Copa Davis 2026", instancia: "Cuartos de final", linea1: "Argentina", linea2: "a la final", credito: "Nombre Apellido / Agencia" }),
       pag("s-texto", { deporte: "Tenis", torneo: "Copa Davis 2026", instancia: "Cuartos de final", titulo: "Histórico", texto: "Argentina volvió a demostrar su carácter en una jornada decisiva. El equipo ganó con autoridad y avanzó a la próxima instancia.", credito: "Nombre Apellido / Agencia" }),
@@ -446,6 +451,9 @@
   DIBUJO["s-clasificado"] = (p) => DIBUJO.clasificado(p).replace(foto(p, "g-c1-foto"), foto(p, "g-full")).replace('<div class="g-c1-degrade"></div>', '<div class="g-degrade story"></div>')
     .replace(logoAD(), logoAD().replace('class="g-logo-ad"', 'class="g-logo-ad g-sc1-ad"')).replace('class="g-c1-abajo"', 'class="g-c1-abajo g-sc1"');
   DIBUJO["s-convocados"] = (p) => DIBUJO.convocados(p).replace(logoAD(), marcaAD("g-s-head"));
+  // en la historia el deporte y el torneo van abajo con el resto: arriba suele estar la cara
+  DIBUJO["s-medalla"] = (p) => { const h = DIBUJO.medalla({ ...p, datos: { ...p.datos, desliza: "no" } }), arriba = h.match(/<div class="g-pt-arriba">.*?<\/div><\/div>/s)[0];
+    return h.replace(arriba, "").replace('<div class="g-mm-cuerpo">', () => `<div class="g-mm-cuerpo">${arriba}`); };
   DIBUJO["s-grupos"] = DIBUJO.grupos;
   DIBUJO["s-records"] = DIBUJO.records;
   const STICKER = { oro: "Dorada", plata: "Plateada", bronce: "Bronce" };
@@ -1235,7 +1243,7 @@
     let placas = [];
     const lineas = [], agregados = [];
     let actual = null, medalla = null, vioSub = false;
-    const fnMedalla = o.medallaAuto || plantilla === "medalla" ? window.tipoMedalla : null;
+    const fnMedalla = o.medallaAuto || /^(s-)?medalla$/.test(plantilla) ? window.tipoMedalla : null;
     for (const b of o.bloques) {
       if (b.tipo === "espacio") { actual = null; continue; } // un renglón vacío en el Doc corta la placa
       const txt = b.tipo === "texto" ? soloArg(limpio(b.partes) || "") : limpio(b.partes);
@@ -1329,13 +1337,13 @@
     const marcadores = [...lineaVs.matchAll(/(\d{1,3})\s*-\s*(\d{1,3})/g)].map((m) => [m[1], m[2]]);
     const rival = (lineaVs.match(/\bvs\.?\s+([^(,0-9]+?)(?:\s*\(|\s+por\b|,|$)/i) || [])[1] || "";
     let pags;
-    if (plantilla === "medalla") {
+    if (plantilla === "medalla" || plantilla === "s-medalla") {
       const txt = medalla?.texto || lineas[0] || "";
       // "Cecilia Dieleke ganó la medalla..." -> nombre = lo que está antes del verbo
       const m = txt.match(/^(.+?)\s+(?:les?\s+)?(gan[oó]|logr[oó]|se (colg[oó]|qued[oó]|consagr[oó]|llev[oó])|conquist[oó]|obtuvo|consigui[oó]|fue|termin[oó]|sum[oó])(?=\s|$)/i);
       // "…la medalla DORADA en los 200 m espalda (2:10.05)" -> prueba = lo que sigue a la medalla
       const pr = (txt.match(/(?:dorada|plateada|bronce|oro|plata)\s+en\s+(?:el\s+|la\s+|los\s+|las\s+)?(.+?)(?=\s*[(:;]|\s+con\s|,\s|\.(?:\s|$)|$)/i) || [])[1] || "";
-      pags = [pag("medalla", { deporte: o.deporte, torneo: o.evento, nombre: m ? m[1].replace(/\(.*?\)/g, "").trim() : "", prueba: pr.length < 60 ? pr : "", medalla: medalla?.clave || "oro", credito: "" }), ...lasPlacas];
+      pags = [pag(plantilla, { deporte: o.deporte, torneo: o.evento, nombre: m ? m[1].replace(/\(.*?\)/g, "").trim() : "", prueba: pr.length < 60 ? pr : "", medalla: medalla?.clave || "oro", credito: "" }), ...(plantilla === "medalla" ? lasPlacas : [])];
     } else if (plantilla === "historia") {
       const pls = placas.slice(0, 6).map((pl) => pag("s-texto", { ...base, titulo: pl.titulo, texto: pl.texto.join("\n") }));
       pags = [pag("s-portada", { ...base, linea1: "Argentina", linea2: "", credito: "" }), ...pls];
