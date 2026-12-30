@@ -1703,3 +1703,9 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .editar-evento .pie-editar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
 .editar-evento .pie-editar button { border: 1px solid var(--borde); background: var(--tarjeta); color: var(--texto); border-radius: 8px; padding: 8px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
 .editar-evento .pie-editar .principal { background: var(--oro); border-color: var(--oro); color: #0C1A2C; }
+
+/* LA 2028: Olímpicos / Paralímpicos (v186) */
+.la28-juegos { margin-bottom: 14px; } .lista > .la28-juegos { grid-column: 1 / -1; }
+.la28-juegos button { height: 44px !important; padding: 0 20px !important; font-size: 15px !important; }
+.la28-juegos button span { opacity: .75; margin-left: 4px; }
+.la28-cuenta.una { grid-template-columns: 1fr; }

@@ -449,6 +449,8 @@ def clasificados(eventos):
             if b.get("tipo") != "texto" or not t or not SI_CLASIFICO.search(t) or NO_ES.search(t):
                 continue
             juegos = next((n for n, r in reversed(JUEGOS) if re.search(r, t, re.I)), None)
+            if juegos and re.search(r"^para\b|^para(ciclismo|canotaje|triatl|remo|nataci|atletismo)|adaptad|en silla|sentado|para ciegos|boccia|goalball", e.get("deporte", ""), re.I):
+                juegos = JUEGOS[1][0]  # un deporte paralímpico nunca va con los olímpicos
             if not juegos or not re.search(r"clasific|plaza|cupo|pasaje|boleto|lugar", t, re.I):
                 continue
             cid = hashlib.sha1(_norm(t).encode()).hexdigest()[:10]

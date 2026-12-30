@@ -282,8 +282,8 @@ function fechasLargas(a, b) { // "5 al 27 de junio de 2027"
   if (a === b) return fin;
   return ya !== yb ? `${da} de ${MES_LARGO[ma - 1]} de ${ya} al ${fin}` : ma !== mb ? `${da} de ${MES_LARGO[ma - 1]} al ${fin}` : `${da} ${db - da === 1 ? "y" : "al"} ${fin}`;
 }
-function torneosLA28() {
-  const T = estado.tracker, dep = new Map((T?.deportes || []).map((d) => [d.id, d.nombre]));
+function torneosLA28(T = estado.tracker) {
+  const dep = new Map((T?.deportes || []).map((d) => [d.id, d.nombre]));
   return (T?.torneos || []).filter((t) => Array.isArray(t) && dep.has(t[0])).map(([d, nombre, desde, hasta, detalle, agenda, da]) => {
     const tipo = DA_LA28[da] ? da : "camino";
     // "Mundial masculino, en Alemania" → lugar "Alemania"
@@ -488,7 +488,7 @@ function cajaAgregarDato(e, t) {
       if (sel.value === "clasificado") { // va a la pestaña (no al Doc)
         const quien = (texto.match(/^(.+?)\s+(?:se\s+)?(?:clasific|consigui|obtuv|asegur|logr|gan)/i) || [])[1] || texto.split(/[.,]/)[0];
         texto = "[CLASIFICADO] " + JSON.stringify({ quien: quien.replace(/\*\*/g, "").slice(0, 200), texto: texto.replace(/\*\*/g, "").slice(0, 400),
-          deporte: e.deporte || "", evento: e.evento || e.titulo, juegos: /paral[ií]mpic/i.test(texto) ? "Paralímpicos LA 2028" : "Los Ángeles 2028" });
+          deporte: e.deporte || "", evento: e.evento || e.titulo, juegos: /paral[ií]mpic/i.test(texto) || deportePara(e.deporte) ? "Paralímpicos LA 2028" : "Los Ángeles 2028" });
       }
       await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: ["clasificado", "transmision"].includes(sel.value) ? "dato" : sel.value, texto });
       delete estado.borradorDato[e.id];
@@ -2112,6 +2112,12 @@ function barraNoticia() {
 
 // ---------- clasificados a los Juegos (LA 2028) ----------
 // del Doc (lo detecta el lector) + a mano ("Agregar dato" → Clasificó) - los que alguien quitó
+// LA 2028 va separado en Olímpicos ("o") y Paralímpicos ("p"): lista, cupos, clasificatorios y gráficas (v186)
+const JUEGOS28 = {
+  o: { nombre: "Olímpicos", guarda: "Los Ángeles 2028", titulo: "Los Ángeles 2028", tracker: "tracker" },
+  p: { nombre: "Paralímpicos", guarda: "Paralímpicos LA 2028", titulo: "los Paralímpicos de Los Ángeles 2028", tracker: "trackerPara" } };
+const deportePara = (d) => /^para\b|^para(?:ciclismo|canotaje|triatlon|remo|natacion|atletismo)|adaptad|paralimpic|en silla|sentado|para ciegos|boccia|goalball|quad rugby/.test(sinTildes(d));
+const juegosDe = (c) => /paral/i.test(c.juegos || "") || deportePara(c.deporte) ? "p" : "o";
 function listaClasif() {
   const base = estado.agregadosBase ?? [];
   const leer = (a) => { try { return JSON.parse(String(a.texto).replace(/^\[CLASIFICADO\]\s*/, "")); } catch { return null; } };
@@ -2124,7 +2130,8 @@ function listaClasif() {
   // manda el de a mano y completa lo que le falte con el otro; "Quitar" saca los dos
   const unidos = new Map();
   for (const c of [...todos.values()].filter((c) => !quitados.has(c.id))) {
-    const k = sinTildes(c.quien).replace(/[^a-z0-9]/g, "") + "|" + (/paral/i.test(c.juegos || "") ? "p" : "o");
+    // "Argentina" (plaza del país) puede estar varias veces: paraciclismo hombres y mujeres, equipos…
+    const k = sinTildes(c.quien).replace(/[^a-z0-9]/g, "") + "|" + juegosDe(c) + (/^argentina\b/i.test(c.quien.trim()) ? "|" + sinTildes(c.deporte) + "|" + sinTildes(c.texto) : "");
     const ya = unidos.get(k);
     if (!ya) { unidos.set(k, { ...c, otros: [] }); continue; }
     const [pri, seg] = (c.mano && !ya.mano) ? [c, ya] : [ya, c];
@@ -2145,8 +2152,8 @@ function formClasif(lista) {
     b.className = "btn-crear"; caja.append(b); return caja;
   }
   caja.innerHTML = `<form class="crear"><h3>Agregar clasificado</h3>
-    <label>Juegos<select name="juegos"><option>Los Ángeles 2028</option><option>Paralímpicos LA 2028</option></select></label>
-    <label>Deporte *<input name="deporte" list="deps-clasif" required placeholder="Ej: Hockey"></label><datalist id="deps-clasif">${listaDeportes().map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
+    <label>Juegos<select name="juegos">${["o", "p"].map((k) => `<option value="${JUEGOS28[k].guarda}"${k === estado.la28Juegos ? " selected" : ""}>${JUEGOS28[k].nombre}</option>`).join("")}</select></label>
+    <label>Deporte *<input name="deporte" list="deps-clasif" required placeholder="Ej: Hockey"></label><datalist id="deps-clasif">${[...new Set([...(estado.la28Juegos === "p" ? (estado.la28?.cupos || []).map((c) => c.deporte).filter(deportePara) : []), ...listaDeportes()])].map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
     <label>Quién *<input name="quien" required maxlength="200" placeholder="Ej: Las Leonas / Nombre Apellido"></label>
     <label>Cómo clasificó (opcional)<input name="texto" maxlength="400" placeholder="Ej: Ganó el Preolímpico de Santiago"></label>
     <div class="fila2"><label>Plaza (opcional)<input name="plaza" maxlength="10" placeholder="Ej: 12"></label>
@@ -2159,13 +2166,14 @@ function formClasif(lista) {
     ev.preventDefault();
     const d = Object.fromEntries(new FormData(f)); for (const k in d) d[k] = d[k].trim();
     d.deporte = nombreDeporte(d.deporte);
-    const ya = listaClasif().find((c) => sinTildes(c.quien) === sinTildes(d.quien) && sinTildes(c.juegos || "Los Ángeles 2028") === sinTildes(d.juegos));
+    if (deportePara(d.deporte)) d.juegos = JUEGOS28.p.guarda; // un deporte paralímpico nunca va con los olímpicos
+    const ya = listaClasif().find((c) => sinTildes(c.quien) === sinTildes(d.quien) && juegosDe(c) === juegosDe(d));
     if (ya && !confirm(`${d.quien} ya está en la lista. ¿Cargarlo igual?`)) return;
     f.querySelector("[type=submit]").disabled = true;
     try {
       await Base.agregarDato({ evento_id: "clasif-mano:" + Date.now().toString(36), evento_titulo: d.quien.slice(0, 200), tipo: "dato",
         texto: "[CLASIFICADO] " + JSON.stringify({ quien: d.quien, texto: d.texto || d.quien, deporte: d.deporte, evento: "", juegos: d.juegos, plaza: d.plaza || "", link: d.link || "" }) });
-      estado.cargandoClasif = false; avisar("Clasificado agregado"); dibujar();
+      estado.cargandoClasif = false; estado.la28Juegos = juegosDe(d); avisar("Clasificado agregado a " + JUEGOS28[juegosDe(d)].nombre); dibujar();
     } catch { f.querySelector("[type=submit]").disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
   };
   return caja;
@@ -2176,17 +2184,20 @@ const LA28 = { olimpicos: new Date(2028, 6, 14), paralimpicos: new Date(2028, 7,
 function cabeceraLA28() {
   const caja = document.createElement("section"); caja.className = "la28";
   if (estado.la28 === undefined) { estado.la28 = null; bajarJSON("la2028.json").then((d) => { estado.la28 = d || {}; if (estado.tab === "clasif") dibujar(); }).catch(() => { estado.la28 = {}; }); }
+  const jj = estado.la28Juegos || "o", mio = (dep) => deportePara(dep) === (jj === "p");
+  if (jj === "p" && estado.trackerPara === undefined) { estado.trackerPara = null; bajarJSON("tracker-la28-paralimpicos.json").then((d) => { estado.trackerPara = d; if (estado.tab === "clasif") dibujar(); }).catch(() => {}); }
+  const tracker = estado[JUEGOS28[jj].tracker];
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
   const dias = (f) => Math.max(0, Math.round((f - hoy) / 864e5));
-  caja.innerHTML = `<div class="la28-cuenta">
-      <div><b>${dias(LA28.olimpicos).toLocaleString("es-AR")}</b><span>días para los Juegos Olímpicos<br><small>14 de julio de 2028</small></span></div>
-      <div><b>${dias(LA28.paralimpicos).toLocaleString("es-AR")}</b><span>días para los Paralímpicos<br><small>15 de agosto de 2028</small></span></div>
-    </div>`;
+  caja.innerHTML = `<div class="la28-cuenta una">${jj === "o"
+    ? `<div><b>${dias(LA28.olimpicos).toLocaleString("es-AR")}</b><span>días para los Juegos Olímpicos<br><small>14 de julio de 2028</small></span></div>`
+    : `<div><b>${dias(LA28.paralimpicos).toLocaleString("es-AR")}</b><span>días para los Juegos Paralímpicos<br><small>15 de agosto de 2028</small></span></div>`}</div>`;
   const d = estado.la28 || {};
-  const cs = listaClasif();
-  if ((d.cupos || []).length) {
-    const tiene = (dep) => cs.filter((c) => sinTildes(nombreDeporte(c.deporte)) === sinTildes(nombreDeporte(dep))).length;
-    const filas = d.cupos.map((c) => ({ ...c, arg: c.argentina ?? tiene(c.deporte) })).sort((a, b) => b.arg - a.arg || a.deporte.localeCompare(b.deporte, "es"));
+  const cs = listaClasif().filter((c) => juegosDe(c) === jj), cupos = (d.cupos || []).filter((c) => mio(c.deporte));
+  if (cupos.length) {
+    const clave = (x) => sinTildes(nombreDeporte(x)).replace(/^para(?=\s|ciclismo|canotaje|triatlon|remo|natacion|atletismo)/, "").replace(/\s/g, ""); // "Para ciclismo" = "Paraciclismo" = "Ciclismo"
+    const tiene = (dep) => cs.filter((c) => clave(c.deporte) === clave(dep)).length;
+    const filas = cupos.map((c) => ({ ...c, arg: c.argentina ?? tiene(c.deporte) })).sort((a, b) => b.arg - a.arg || a.deporte.localeCompare(b.deporte, "es"));
     const det = document.createElement("details"); det.className = "la28-bloque"; det.open = matchMedia("(min-width: 900px)").matches; // en compu abierto, al lado de los clasificatorios
     det.innerHTML = `<summary>Cupos por deporte <small>(${filas.length} deportes · ${filas.filter((f) => f.arg).length} con argentinos)</small></summary>
       <div class="la28-scroll"><table class="la28-tabla"><thead><tr><th>Deporte</th><th>Cupos totales</th><th>Argentina</th></tr></thead><tbody>${filas.map((f) =>
@@ -2194,10 +2205,10 @@ function cabeceraLA28() {
     caja.append(det);
   }
   // clasificatorios: los del tracker (los mismos que muestra la web) + los de la2028.json de deportes que el tracker todavía no tiene (vela, rugby 7s…)
-  const enTracker = new Set((estado.tracker?.deportes || []).map((x) => sinTildes(nombreDeporte(x.nombre)))), hoyISO = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
-  const otros = (d.clasificatorios || []).filter((c) => !enTracker.has(sinTildes(nombreDeporte(c.deporte)))).map((c) => ({ deporte: c.deporte, nombre: c.evento, sede: c.sede, desde: c.desde, hasta: c.hasta || c.desde,
+  const enTracker = new Set((tracker?.deportes || []).map((x) => sinTildes(nombreDeporte(x.nombre)))), hoyISO = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
+  const otros = (d.clasificatorios || []).filter((c) => mio(c.deporte) && !enTracker.has(sinTildes(nombreDeporte(c.deporte)))).map((c) => ({ deporte: c.deporte, nombre: c.evento, sede: c.sede, desde: c.desde, hasta: c.hasta || c.desde,
     fechas: c.fechas, detalle: c.reparte || "", tipo: /^suma/i.test(c.reparte || "") ? "tabla" : "clasifica" }));
-  const prox = [...torneosLA28(), ...otros].filter((c) => c.hasta >= hoyISO).sort((a, b) => a.desde.localeCompare(b.desde) || a.hasta.localeCompare(b.hasta));
+  const prox = [...torneosLA28(tracker), ...otros].filter((c) => c.hasta >= hoyISO).sort((a, b) => a.desde.localeCompare(b.desde) || a.hasta.localeCompare(b.hasta));
   if (prox.length) {
     const f = estado.la28Filtro || "", grupo = (c) => DA_LA28[c.tipo][1], ver = prox.filter((c) => !f || grupo(c) === f), todos = estado.la28Todos;
     const det = document.createElement("details"); det.className = "la28-bloque"; det.open = true;
@@ -2211,20 +2222,22 @@ function cabeceraLA28() {
     caja.append(det);
   }
   const alDia = (x) => escapar(x.split("-").reverse().join("/"));
-  if (d.actualizado) caja.insertAdjacentHTML("beforeend", `<p class="ayuda">Cupos al ${alDia(d.actualizado)} (se revisan cada mes).${estado.tracker?.actualizado ? ` Clasificatorios al ${alDia(estado.tracker.actualizado)} (se revisan cada semana; son los mismos que muestra la web).` : ""}</p>`);
+  if (d.actualizado) caja.insertAdjacentHTML("beforeend", `<p class="ayuda">Cupos al ${alDia(d.actualizado)} (se revisan cada mes).${tracker?.actualizado ? ` Clasificatorios al ${alDia(tracker.actualizado)} (se revisan cada semana; son los mismos que muestra la web).` : ""}</p>`);
   return caja;
 }
 
 function dibujarClasif(lista) {
+  const jj = (estado.la28Juegos ||= "o"), todos = listaClasif();
   lista.append(formClasif(lista)); // el botón arriba de todo; la lista de clasificados queda al fondo
-  lista.append(cabeceraLA28());
-  const cs = listaClasif();
-  if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = "Todavía no hay clasificados. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → en un evento)."; lista.append(p); }
-  const porJuegos = {};
-  for (const c of cs) (porJuegos[c.juegos || "Los Ángeles 2028"] ||= []).push(c);
-  for (const [juegos, grupo] of Object.entries(porJuegos)) {
+  const sel = document.createElement("div"); sel.className = "chips-filtro la28-juegos";
+  sel.innerHTML = Object.entries(JUEGOS28).map(([k, j]) => `<button type="button" data-j="${k}" class="${k === jj ? "activo" : ""}" aria-pressed="${k === jj}">${j.nombre} <span>${todos.filter((c) => juegosDe(c) === k).length}</span></button>`).join("");
+  sel.querySelectorAll("[data-j]").forEach((b) => (b.onclick = () => { estado.la28Juegos = b.dataset.j; estado.la28Filtro = ""; estado.la28Todos = false; dibujar(); }));
+  lista.append(sel, cabeceraLA28());
+  const cs = todos.filter((c) => juegosDe(c) === jj);
+  if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = `Todavía no hay clasificados a los ${JUEGOS28[jj].nombre}. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → en un evento).`; lista.append(p); }
+  if (cs.length) { const juegos = JUEGOS28[jj].titulo, grupo = cs;
     const cab = document.createElement("div"); cab.className = "clasif-cab";
-    cab.innerHTML = `<h3>${escapar(juegos)} <small>${grupo.length} ${grupo.length === 1 ? "clasificado" : "clasificados"}</small></h3>`;
+    cab.innerHTML = `<h3>Clasificados a los ${JUEGOS28[jj].nombre} <small>${grupo.length} ${grupo.length === 1 ? "clasificado" : "clasificados"}</small></h3>`;
     const pieCab = document.createElement("div"); pieCab.className = "pie"; cab.append(pieCab);
     if (window.Graficas) pieCab.append(boton("Gráfica con todos", () => {
       const orden = [...grupo].sort((a, b) => (a.deporte || "").localeCompare(b.deporte || "", "es"));
