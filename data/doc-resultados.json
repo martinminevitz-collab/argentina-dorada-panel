@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-29T23:07-03:00",
- "actualizado_doc": "29/12/2026 22:55",
+ "leido": "2026-12-30T11:07-03:00",
+ "actualizado_doc": "30/12/2026 11:10",
  "eventos": [
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
@@ -75,11 +75,15 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: TyC Sports "
-      },
+       "t": "Singles previstos: Etcheverry vs Alexander Blockx (BEL) y Sierra vs Elise Mertens (BEL); después Sierra vs Paula Badosa (ESP) y Etcheverry vs Rafael Jódar (ESP) (Creo)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
       {
-       "t": "https://blog.siete.com/tenis/united-cup/",
-       "href": "https://blog.siete.com/tenis/united-cup/"
+       "t": "Transmisión: TyC Sports"
       }
      ]
     }
@@ -88,7 +92,7 @@
     "7a46917e"
    ],
    "id": "7a7ae83319ac",
-   "version": "5fd564cd92",
+   "version": "e8fce8910c",
    "publicado_en_doc": false
   },
   {
@@ -169,13 +173,13 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Transmisión: TyC Sports y DirecTV Sports"
+       "t": "Transmisión: TyC Sports y DSports"
       }
      ]
     }
    ],
    "id": "783aba970ded",
-   "version": "c90970d27a",
+   "version": "ac29b92e2b",
    "publicado_en_doc": false
   },
   {
@@ -917,6 +921,31 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "MMA - UFC VEGAS 126: ESTEBAN RIBOVICS VS RAFAEL FIZIEV (AZE) EN LAS VEGAS, ESTADOS UNIDOS (27 de febrero de 2027)",
+   "deporte": "MMA",
+   "evento": "UFC VEGAS 126: ESTEBAN RIBOVICS VS RAFAEL FIZIEV (AZE) EN LAS VEGAS, ESTADOS UNIDOS",
+   "fechas": "27 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Es la pelea estelar de UFC Vegas 126"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2bf62c67"
+   ],
+   "id": "1b93af721435",
+   "version": "c478fc6a52",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "BÁSQUET - CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS BAHAMAS EN BAHAMAS (28 de febrero de 2027)",
    "deporte": "BÁSQUET",
    "evento": "CLASIFICATORIOS AL MUNDIAL QATAR 2027 (6TA VENTANA): VS BAHAMAS EN BAHAMAS",
@@ -994,6 +1023,43 @@
    ],
    "id": "b4ceb5a5ab6e",
    "version": "4cea9e8495",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "JIU-JITSU - BUENOS AIRES OPEN EN BUENOS AIRES, ARGENTINA (7 de marzo de 2027)",
+   "deporte": "JIU-JITSU",
+   "evento": "BUENOS AIRES OPEN EN BUENOS AIRES, ARGENTINA",
+   "fechas": "7 de marzo de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/cajj.oficial/",
+       "href": "https://www.instagram.com/cajj.oficial/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se compite en el complejo polideportivo de Núñez (Cramer 3249), Ciudad de Buenos Aires"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "5fbd0e0c"
+   ],
+   "id": "2c9ca11a72d4",
+   "version": "a8cb024dde",
    "publicado_en_doc": false
   },
   {
@@ -1198,6 +1264,63 @@
    ],
    "id": "7b3dd56c93f2",
    "version": "be8a6d5057",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "SURF - XX PANAMERICAN SURFING GAMES EN PLAYA VENAO, PANAMÁ (16 al 25 de abril de 2027)",
+   "deporte": "SURF",
+   "evento": "XX PANAMERICAN SURFING GAMES EN PLAYA VENAO, PANAMÁ",
+   "fechas": "16 al 25 de abril de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Da cupos para los Juegos Panamericanos Lima 2027:"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Shortboard: 7 cupos mujeres y 7 cupos hombres"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Longboard: 4 cupos mujeres y 4 cupos hombres"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "SUP Surf: 4 cupos mujeres y 4 cupos hombres"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "SUP Race: 4 cupos mujeres y 4 cupos hombres"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "2279ab67"
+   ],
+   "id": "681f918a1d67",
+   "version": "1004de09df",
    "publicado_en_doc": false
   },
   {
