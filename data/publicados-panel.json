@@ -2,6 +2,26 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Copa Davis: volvió Etcheverry y Zeballos quedó afuera ante Eslovaquia",
+   "evento_id": "n:d90dd061185f",
+   "marcado_en": "2026-12-30T22:29:45.752+00:00"
+  },
+  {
+   "titulo": "record en el futbol americano universitario - Temas",
+   "evento_id": "n:f92f64df5079",
+   "marcado_en": "2026-12-30T22:26:11.442+00:00"
+  },
+  {
+   "titulo": "Andrés Laesprella fue convocado al seleccionado argentino",
+   "evento_id": "n:7867862bbd7c",
+   "marcado_en": "2026-12-30T22:25:53.708+00:00"
+  },
+  {
+   "titulo": "Un platense convocado por Los Pumas 7’s para comenzar el 2027",
+   "evento_id": "n:ab0562e1ff4b",
+   "marcado_en": "2026-12-30T22:23:44.117+00:00"
+  },
+  {
    "titulo": "Carlos Lauler Zañartu Triunfador con C.D.Valdivia y mejor jugador del partido y de la serie frente al Colegio Los Leones de Quilpue.",
    "evento_id": "n:2292a744bfe8",
    "marcado_en": "2026-12-30T18:52:56.493+00:00"
