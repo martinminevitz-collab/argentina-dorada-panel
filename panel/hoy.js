@@ -1,4 +1,5 @@
-// "Hoy": la primera pantalla del panel. Junta lo que hay para hacer: publicar, noticias sin revisar, quién compite, días especiales e Instagram.
+// "Hoy": la primera pantalla del panel. Arriba, UNA cosa grande (dorado: hay para publicar; celeste: está todo al día).
+// Abajo, cuatro secciones cortas que se abren y cierran con la flecha (cerradas muestran un resumen de un renglón).
 // No guarda nada propio: usa las mismas listas de cada pestaña (app.js) y cada bloque lleva a la suya.
 (function () {
   const SEMANA = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"], CORTO = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
@@ -54,78 +55,86 @@
   }
   function irA(e) { ir(e.multideportivo && e.seccion === "resultados" ? "m:" + e.id : e.seccion === "agenda" ? "agenda" : "resultados", e.multideportivo ? null : e.id); }
 
-  function bloque(clase, titulo, link, alTocar) {
-    const s = el("section", "hoy-bloque " + clase), cab = el("div", "hoy-cab");
-    cab.append(el("h2", "", titulo));
-    if (link) { const b = boton(link, alTocar); b.className = "hoy-ver"; cab.append(b); }
-    s.append(cab); return s;
+  // qué secciones dejó abiertas o cerradas cada uno (queda en ese dispositivo)
+  const leer = () => { try { return JSON.parse(localStorage.getItem("ad-hoy") || "{}"); } catch { return {}; } };
+  const anotar = (k, v) => { try { localStorage.setItem("ad-hoy", JSON.stringify({ ...leer(), [k]: v })); } catch {} };
+  const masDe = new Set(); // secciones con "Ver más" tocado (hasta que se recarga)
+  const FLECHA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  const ICONO = { bien: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>', no: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>' };
+
+  // sección con flecha: cerrada muestra solo el título y el resumen
+  function seccion(clave, titulo, resumen, filas, { abierta = true, link, alTocar, vacio } = {}) {
+    const s = el("section", `hoy-sec hoy-${clave}`), guardada = leer()[clave], abre = guardada ?? abierta;
+    const cab = el("button", "hoy-cab"); cab.type = "button"; cab.setAttribute("aria-expanded", abre);
+    const h = el("h2", "", titulo), r = el("span", "hoy-res", resumen); cab.append(h, r); cab.insertAdjacentHTML("beforeend", FLECHA);
+    const cuerpo = el("div", "hoy-cuerpo"); cuerpo.hidden = !abre; r.hidden = abre;
+    cab.onclick = () => { const ya = cuerpo.hidden; cuerpo.hidden = !ya; r.hidden = ya; cab.setAttribute("aria-expanded", ya); anotar(clave, ya); };
+    const pintar = () => {
+      const mas = masDe.has(clave), pie = el("div", "hoy-pie");
+      cuerpo.replaceChildren(...filas.slice(0, mas ? 10 : 3).map((f) => f()));
+      if (!filas.length) cuerpo.append(el("p", "hoy-nada", vacio));
+      if (filas.length > 3) { const b = boton(mas ? "Ver menos" : "Ver más", () => { mas ? masDe.delete(clave) : masDe.add(clave); pintar(); }); b.className = "hoy-mas" + (mas ? " menos" : ""); b.insertAdjacentHTML("beforeend", FLECHA); pie.append(b); }
+      if (link) { const b = boton(link, alTocar); b.className = "hoy-ir"; pie.append(b); }
+      if (pie.childNodes.length) cuerpo.append(pie);
+    };
+    pintar(); s.append(cab, cuerpo); return s;
   }
-  // renglón que se toca entero; a la derecha pueden ir botones
-  function fila(titulo, meta, alTocar, { fecha = "", ya = false, acciones = [] } = {}) {
-    const f = el("div", "hoy-fila" + (fecha ? " con-fecha" : "")), b = el("button", "hoy-toca"); b.type = "button"; b.onclick = alTocar;
-    if (fecha) b.append(el("span", "hoy-cuando" + (ya ? " ya" : ""), fecha));
+  function fila(titulo, meta, alTocar, { antes, acciones = [] } = {}) {
+    const f = el("div", "hoy-fila"), b = el("button", "hoy-toca"); b.type = "button"; b.onclick = alTocar;
+    if (antes) b.append(antes);
     const txt = el("span", "hoy-txt"); txt.append(el("span", "hoy-tit", titulo)); if (meta) txt.append(el("span", "hoy-meta", meta));
-    b.append(txt); f.append(b);
-    if (acciones.length) { const a = el("div", "hoy-acc"); a.append(...acciones); f.append(a); }
-    return f;
+    b.append(txt); f.append(b, ...acciones); return f;
   }
-  const nada = (txt) => el("p", "hoy-nada", txt);
+  // el día en grande, como una hoja de almanaque
+  function almanaque(f) {
+    const n = faltan(f), x = el("span", "hoy-alm" + (n <= 0 ? " ya" : ""));
+    if (n <= 0) x.append(el("b", "", "Hoy")); else x.append(el("b", "", f.getDate()), el("i", "", n === 1 ? "mañana" : MESES_C[f.getMonth()]));
+    return x;
+  }
+  function redondo(icono, que, alTocar) { const b = el("button", "hoy-red " + icono); b.type = "button"; b.innerHTML = ICONO[icono]; b.title = que; b.setAttribute("aria-label", que); b.onclick = alTocar; return b; }
+  const lista2 = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " y " + xs.at(-1) : xs[0] || "");
 
   function dibujarHoy(lista) {
     lista.classList.add("modo-hoy");
     const eventos = eventosDe("resultados", false), pubs = eventos.filter((e) => e.etiqueta === "publicable"), info = eventos.filter((e) => e.etiqueta === "mas_info");
-    const noticias = agruparNoticias(noticiasParaPublicar(false)), todosDias = listaDias(400), dias = todosDias.filter((d, i) => i < 3 || d.falta <= 30), juegan = compiten();
-    const cerca = juegan.filter((j) => faltan(j.dia) <= 1), luego = juegan.filter((j) => faltan(j.dia) > 1).slice(0, Math.max(2, 5 - cerca.length));
+    const noticias = agruparNoticias(noticiasParaPublicar(false)), dias = listaDias(400).filter((d, i) => i < 3 || d.falta <= 30), juegan = compiten().slice(0, 10);
+    const nombre = (j) => j.rival || j.titulo.replace(/\s+\S+ 20\d\d, [^,]+$/, ""), hoyL = largo(cero());
 
-    // arriba: la fecha y en una frase lo que hay para hacer
-    const cab = el("div", "hoy-arriba"), hoy = cero(), l = largo(hoy);
-    const partes = [];
-    partes.push(pubs.length ? plural(pubs.length, "resultado para publicar", "resultados para publicar") : "Resultados al día");
-    if (noticias.length) partes.push(plural(noticias.length, "noticia sin revisar", "noticias sin revisar"));
-    if (dias[0] && dias[0].falta <= 7) partes.push(`${dias[0].nombre}: ${dias[0].falta === 0 ? "hoy" : dias[0].falta === 1 ? "mañana" : "en " + dias[0].falta + " días"}`);
-    const tx = el("div", ""); tx.append(el("p", "hoy-fecha", l[0].toUpperCase() + l.slice(1)), el("p", "hoy-frase", partes.join(" · ")));
-    const crear = boton("+ Crear evento", () => { if (!window.Base?.activa()) return avisar("Entrá con tu mail (arriba a la izquierda) para crear eventos"); ir("resultados"); document.querySelector("#lista .btn-crear")?.click(); }); crear.className = "btn-crear";
-    cab.append(tx, crear);
+    // lo grande de arriba
+    const cab = el("section", "hoy-hero" + (pubs.length ? "" : " al-dia"));
+    cab.innerHTML = `<svg class="hoy-curvas" viewBox="0 0 800 240" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M${430 + i * 42} 260 C ${400 + i * 46} ${170 - i * 6}, ${560 + i * 30} ${150 - i * 10}, ${540 + i * 40} ${70 - i * 4} S ${650 + i * 30} -10, ${640 + i * 40} -30"/>`).join("")}</svg>`;
+    const tx = el("div", "hoy-hero-txt"), p0 = juegan[0];
+    tx.append(el("p", "hoy-fecha", hoyL[0].toUpperCase() + hoyL.slice(1)));
+    if (pubs.length) tx.append(el("h2", "", plural(pubs.length, "resultado para publicar", "resultados para publicar")), el("p", "hoy-baj", lista2(pubs.slice(0, 3).map((e) => [e.deporte && tituloLindo(e.deporte), tituloLindo(e.evento || e.titulo)].filter(Boolean).join(", ")).concat(pubs.length > 3 ? [`${pubs.length - 3} más`] : []))));
+    else tx.append(el("h2", "", "Todo publicado"), el("p", "hoy-baj", p0 ? `Lo próximo: ${nombre(p0)}, ${faltan(p0.dia) <= 0 ? "hoy" : faltan(p0.dia) === 1 ? "mañana" : largo(p0.dia)}${p0.hora ? " a las " + p0.hora : ""}` : ""));
+    const bs = el("div", "hoy-botones");
+    const b1 = boton(pubs.length ? "Ir a publicar" : "Ver la agenda", () => (pubs.length ? (pubs.length === 1 ? irA(pubs[0]) : ir("resultados")) : ir("agenda"))); b1.className = "hoy-b1";
+    const b2 = boton("Crear evento", () => { if (!window.Base?.activa()) return avisar("Entrá con tu mail (arriba a la izquierda) para crear eventos"); ir("resultados"); document.querySelector("#lista .btn-crear")?.click(); }); b2.className = "hoy-b2";
+    bs.append(b1, b2);
+    if (info.length) { const b3 = boton(plural(info.length, "con datos que faltan", "con datos que faltan"), () => { document.querySelector('#filtro-estado [data-v="mas_info"]')?.click(); ir("resultados"); }); b3.className = "hoy-b2"; bs.append(b3); }
+    tx.append(bs); cab.append(tx);
 
     const izq = el("div", "hoy-col"), der = el("div", "hoy-col");
+    izq.append(seccion("not", "Noticias", noticias.length ? `${noticias.length} sin revisar` : "Nada nuevo", noticias.map((g) => () => fila(g[0].titulo, g[0].deporte || "", () => { estado.abiertos.add("n:" + g[0].id); ir("noticias"); },
+      { acciones: [redondo("bien", "Ya la publicamos", () => marcarNoticias(g, "1", "Marcada como publicada")), redondo("no", "Descartar", () => marcarNoticias(g, "descartada", "Descartada"))] })),
+      { link: noticias.length ? `Las ${noticias.length}` : "", alTocar: () => ir("noticias"), vacio: "No hay noticias nuevas" }));
 
-    const p = bloque("hoy-pub", "Para publicar", "Ver Resultados", () => ir("resultados"));
-    for (const e of pubs.slice(0, 6)) p.append(fila(tituloLindo(e.evento || e.titulo), [e.deporte && tituloLindo(e.deporte), e.fechas].filter(Boolean).join(" · "), () => irA(e)));
-    if (pubs.length > 6) p.append(nada(`Y ${pubs.length - 6} más en Resultados`));
-    if (!pubs.length) p.append(nada("No hay resultados pendientes"));
-    if (info.length) p.append(fila(plural(info.length, "resultado con datos que faltan", "resultados con datos que faltan"), info.slice(0, 3).map((e) => tituloLindo(e.evento || e.titulo)).join(", "), () => { document.querySelector('#filtro-estado [data-v="mas_info"]')?.click(); ir("resultados"); }));
+    der.append(seccion("com", "Quién compite", p0 ? `${cuando(p0.dia)}: ${nombre(p0)}` : "", juegan.map((j) => () => fila(nombre(j), [[j.deporte, j.rival && j.titulo.replace(/\s+en\s+[^,]+(, .*)?$/i, "")].filter(Boolean).join(", "), j.hora, faltan(j.dia) <= 1 && j.canal, j.duda && "a confirmar"].filter(Boolean).join(" · "), () => irA(j.e), { antes: almanaque(j.dia) })),
+      { link: "Agenda", alTocar: () => ir("agenda"), vacio: "Nada cargado" }));
 
-    const n = bloque("hoy-not", "Noticias sin revisar", noticias.length > 5 ? `Ver las ${noticias.length}` : "Ver Noticias", () => ir("noticias"));
-    for (const g of noticias.slice(0, 5)) {
-      const pub = boton("Publicada", () => marcarNoticias(g, "1", "Marcada como publicada")), des = boton("Descartar", () => marcarNoticias(g, "descartada", "Descartada"));
-      pub.className = "hoy-bien";
-      n.append(fila(g[0].titulo, [g[0].deporte, g[0].fuente, haceCuanto(g[0].publicado || g[0].encontrado)].filter(Boolean).join(" · "), () => { estado.abiertos.add("n:" + g[0].id); ir("noticias"); }, { acciones: [pub, des] }));
-    }
-    if (!noticias.length) n.append(nada("No hay noticias nuevas"));
-    izq.append(p, n);
-
-    const c = bloque("hoy-com", "Quién compite", "Ver Agenda", () => ir("agenda"));
-    if (!cerca.length) c.append(nada("Nada cargado para hoy ni mañana. Lo próximo:"));
-    for (const j of [...cerca, ...luego]) {
-      const d = faltan(j.dia);
-      c.append(fila(j.rival ? `${j.rival}, ${j.titulo}` : j.titulo, [j.deporte, j.vivo ? "En curso" : "", d <= 1 && j.canal, j.duda && "A confirmar"].filter(Boolean).join(" · "), () => irA(j.e), { fecha: [cuando(j.dia), j.hora].filter(Boolean).join(" "), ya: d <= 0 }));
-    }
-
-    const f = bloque("hoy-dia", "Días para no olvidar", "Ver todos", () => ir("dias"));
-    for (const d of dias.slice(0, 4)) f.append(fila(d.nombre, d.falta > 1 ? `En ${d.falta} días${d.nota ? " · " + d.nota : ""}` : d.nota || "", () => ir("dias"), { fecha: cuando(d.fecha), ya: d.falta <= 1, acciones: window.Graficas ? [boton("Gráfica", () => graficaDia(d))] : [] }));
-    if (!dias.length) f.append(nada("Todavía no hay días cargados"));
-    der.append(c, f);
+    const d0 = dias[0];
+    izq.append(seccion("dia", "Días para no olvidar", d0 ? `${d0.falta <= 0 ? "Hoy" : d0.falta === 1 ? "Mañana" : largo(d0.fecha).replace(/^\S+ /, "")}: ${d0.nombre}` : "", dias.map((d) => () => {
+      const g = boton("Gráfica", () => graficaDia(d)); g.className = "hoy-chico"; return fila(d.nombre, d.falta > 1 && d.falta <= 14 ? `En ${d.falta} días` : "", () => ir("dias"), { antes: almanaque(d.fecha), acciones: window.Graficas ? [g] : [] }); }),
+      { abierta: !!d0 && d0.falta <= 7, link: "Todos", alTocar: () => ir("dias"), vacio: "Todavía no hay días cargados" }));
 
     const g = estado.igStats, h = g?.historial || [];
     if (g?.cuenta) {
-      const i = bloque("hoy-ig", "Instagram", "Ver Números", () => ir("numeros")), fig = el("div", "hoy-cifras"), po = (g.posteos || [])[0], al = (g.alertas || []).at(-1);
-      const cifra = (v, t) => { const x = el("div", ""); x.append(el("b", "", v), el("span", "", t)); fig.append(x); };
-      const dif = h.length > 1 ? h.at(-1).seguidores - h.at(-2).seguidores : null;
-      cifra(num(g.cuenta.followers_count), dif == null ? "seguidores" : `seguidores, ${dif >= 0 ? "+" : "−"}${num(Math.abs(dif))} desde ayer`);
-      if (po) cifra(num(po.reach || 0), `alcance del último posteo, ${haceCuanto(po.timestamp)}`);
-      i.append(fig);
-      if (al && Date.now() - new Date(al.cuando) < 48 * 36e5) i.append(fila(String(al.texto || "Posteo").split("\n")[0], `Rinde ${String(al.veces).replace(".", ",")} veces lo normal`, () => window.open(al.link, "_blank", "noopener"), {}));
-      der.append(i);
+      const po = (g.posteos || [])[0], al = (g.alertas || []).at(-1), dif = h.length > 1 ? h.at(-1).seguidores - h.at(-2).seguidores : 0, signo = `${dif >= 0 ? "+" : "−"}${num(Math.abs(dif))} desde ayer`;
+      const cifra = (v, t) => { const x = el("div", ""); x.append(el("b", "", v), el("span", "", t)); return x; };
+      const filas = [() => { const f = el("div", "hoy-cifras"); f.append(cifra(num(g.cuenta.followers_count), `seguidores, ${signo}`)); if (po) f.append(cifra(num(po.reach || 0), "alcance del último posteo")); return f; }];
+      const alto = al && Date.now() - new Date(al.cuando) < 48 * 36e5;
+      if (alto) filas.push(() => fila(String(al.texto || "Posteo").split("\n")[0], `Rinde ${String(al.veces).replace(".", ",")} veces lo normal`, () => window.open(al.link, "_blank", "noopener")));
+      der.append(seccion("ig", "Instagram", `${num(g.cuenta.followers_count)} seguidores, ${signo}`, filas, { abierta: false, link: "Números", alTocar: () => ir("numeros") }));
     }
     lista.append(cab, izq, der);
   }
