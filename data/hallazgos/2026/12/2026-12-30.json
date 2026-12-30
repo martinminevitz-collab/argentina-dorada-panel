@@ -1,5 +1,19 @@
 [
  {
+  "id": "534490087378",
+  "titulo": "El Barça cierra una apuesta TOP de futuro con sello argentino",
+  "resumen": "El Barça cierra una apuesta TOP de futuro con sello argentino Yahoo",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2Y4Mlo0a1IwN2FtUFpYSWhhenlpakxOMzUyaU00a3V1a2pDRTR4UmZ6ejBpQzVIWkFoVTdkd29QbXo3MlhxRGhwb1lGQTE4VkJuZS1tdzByRktGTjVRYm1jVlBsa3gwNUhPWl9PWUc0N2dSWUZRZy10N0xJRkFpekd1NWdRaDZRM1lsZVhFQUV5VEluVzRmNg?oc=5",
+  "fuente": "Yahoo",
+  "deporte": "Futbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-30T08:33+00:00",
+  "encontrado": "2026-12-30T06:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "b1a0533f2629",
   "titulo": "Nürnberg ficha a su quinto argentino en su historia: los cuatro anteriores muestran suertes opuestas",
   "resumen": "Nürnberg ficha a su quinto argentino en su historia: los cuatro anteriores muestran suertes opuestas 懂球帝",
@@ -10,6 +24,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-30T06:34+00:00",
   "encontrado": "2026-12-30T03:42-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "9d1ba0d07f1a",
+  "titulo": "Argentina aumenta a USD 500.000 la inversión para obtener la ciudadanía",
+  "resumen": "Argentina aumenta a USD 500.000 la inversión para obtener la ciudadanía Tvn Panamá",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFB2SWloOGNSd1Q3eTlSRG5qYUhuV0tUd3hMMmxTd1RyaW5TWlRhUVpJdmxGQml2QUdFSEdXU0duYkFyN2lOV1FsN0tyb0VxeDFCbXBjdGZnWUJkYnB6aW10a3Etc2w4Y0tvX2d5UWEwT2xJejA3V0oxSkYzd3lpWjJZV0ZLcG16MjVfU1BLQm9fWnfSAZgBQVVfeXFMTlljcGRKbTFfdnlUZllNUWVkdVUtZ1BCLXVOdUllc2V0clZLbEJXWUxmMElCSVVaMTZjNTZmQUxmNHdTMlVXLWgxaC0tOVE0ZEpXV00tc043TlpPU3hVb0RPTVhjVVBFSWVhWWRYUl9BY0Y5VEZsang1LVhlSzRaVjV2Ny1HdTNYVS1KT1hNVmlzcWxZdkVzQTU?oc=5",
+  "fuente": "Tvn Panamá",
+  "deporte": "Beisbol",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-30T06:01+00:00",
+  "encontrado": "2026-12-30T06:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
