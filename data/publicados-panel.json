@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "ATLETISMO - CROSS INTERNACIONAL DE AMURRIO, ESPAÑA",
+   "evento_id": "42b3d4a6e87f",
+   "marcado_en": "2026-12-30T00:05:31.946+00:00"
+  },
+  {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA",
    "evento_id": "4b971e25b462",
    "marcado_en": "2026-12-29T17:11:10.214+00:00"
