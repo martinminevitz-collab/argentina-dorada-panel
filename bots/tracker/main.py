@@ -147,7 +147,7 @@ def avisos(d, viejo, clasif, para=False):
     nombres = {x["id"]: x["nombre"] for x in d["deportes"]}
     antes = {(f["d"], llano(f["q"])) for f in (viejo or {}).get("filas", []) if f["e"] == 0}
     quitados = set(clasif.get("quitados", []))
-    lista = [c for c in clasif.get("del_doc", []) + clasif.get("a_mano", []) if c.get("id") not in quitados and ("paral" in llano(c.get("juegos"))) == para]
+    lista = [c for c in clasif.get("del_doc", []) + clasif.get("a_mano", []) if c.get("id") not in quitados and not c.get("falta") and ("paral" in llano(c.get("juegos"))) == para]
     en_lista = {llano(c.get("quien")) for c in lista}
     en_tracker = {llano(f["q"]) for f in d["filas"] if f["e"] == 0}
     for f in d["filas"]:

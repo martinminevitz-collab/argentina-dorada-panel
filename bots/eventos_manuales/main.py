@@ -164,6 +164,8 @@ def guardar_clasificados(filas):
                            "deporte": d.get("deporte", ""), "evento": d.get("evento", ""), "texto": str(d.get("texto", ""))[:400],
                            "plaza": str(d.get("plaza", ""))[:10], "link": str(d.get("link", ""))[:300],
                            "desde": str(f.get("creado_en", ""))[:10], "creado_en": f.get("creado_en")}
+        if d.get("falta"):  # plaza ganada que todavía no es oficial: qué falta para confirmarla
+            a_mano[f["id"]]["falta"] = str(d["falta"])[:300]
     nuevo = {**datos, "a_mano": sorted(a_mano.values(), key=lambda c: c["desde"]), "quitados": sorted(quitados)}
     if nuevo != datos:
         guardar.escribir(ruta, nuevo)

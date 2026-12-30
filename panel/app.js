@@ -897,7 +897,7 @@ function dibujar() {
     const t = b.dataset.tab;
     b.classList.toggle("activa", t === estado.tab);
     if (t === "clasif") b.hidden = false; // sector fijo de clasificados (se carga a mano o lo detecta el Doc)
-    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "hoy" || t === "graficas" || t === "reel" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
+    const n = t === "dias" ? listaDias().filter((d) => d.falta <= 30).length : t === "marcas" ? listaMarcas().length : t === "clasif" ? listaClasif().filter((c) => !c.falta).length : t === "radar" ? noticiasFiltradas(false).length : t === "noticias" ? noticiasParaPublicar(false).length : t === "ba" ? eventosBA().length : t.startsWith("m:") || t === "hoy" || t === "graficas" || t === "reel" || t === "web" || t === "numeros" || t === "programados" ? "" : eventosDe(t, false).length;
     b.querySelector(".n").textContent = n || "";
   }
   document.querySelectorAll("[data-para]").forEach((el) => (el.hidden = !el.dataset.para.split(" ").includes(estado.tab)));
@@ -2136,10 +2136,24 @@ function listaClasif() {
     if (!ya) { unidos.set(k, { ...c, otros: [] }); continue; }
     const [pri, seg] = (c.mano && !ya.mano) ? [c, ya] : [ya, c];
     const junto = { ...seg, ...Object.fromEntries(Object.entries(pri).filter(([, v]) => v !== "" && v != null)), otros: [...(ya.otros || []), seg] };
+    if (!c.falta || !ya.falta) delete junto.falta; // si una de las dos ya está confirmada, está confirmada
     if (!pri.texto || pri.texto === pri.quien) junto.texto = seg.texto || pri.texto;
     unidos.set(k, junto);
   }
   return [...unidos.values()];
+}
+// Plazas a confirmar (v187): las ganó, pero todavía no son oficiales ("falta" dice qué falta). No suman como clasificados ni salen en "Gráfica con todos".
+// Las de paraciclismo salen solas del ranking de la UCI: cierra el 31/12/2026 y da plazas al país.
+function plazasUCI(lista) {
+  const P = estado.uci?.pruebas || {}, cerro = "2027-01-01";
+  return [["para-m", "hombres"], ["para-f", "mujeres"]].map(([k, rama]) => {
+    const u = P[k]; if (!u?.en_cupo) return null;
+    if (lista.some((c) => juegosDe(c) === "p" && /ciclismo/.test(sinTildes(c.deporte)) && sinTildes(c.quien + " " + c.texto).includes(rama))) return null; // ya lo cargaron a mano
+    const listo = String(u.leido || "") >= cerro, al = String(u.al || "").split("-").reverse().join("/");
+    return { id: "uci:" + k, auto: true, enZona: !listo, juegos: JUEGOS28.p.guarda, deporte: "Para ciclismo", quien: `Argentina (${rama})`, link: u.link || "", plaza: "",
+      texto: `${u.en_america}.ª de América en el ranking de naciones de la UCI${listo ? "" : `, al ${al}`} (entran ${u.entran}, uno por país)`,
+      falta: (listo ? "Competir en" : "El ranking cierra el 31/12/2026. Después, competir en") + " un Mundial de 2027 o 2028, o en una Copa del Mundo de ruta. La UCI confirma las plazas en junio de 2028." };
+  }).filter(Boolean);
 }
 // formulario para cargar un clasificado directo en el sector (sin pasar por un evento)
 function formClasif(lista) {
@@ -2158,9 +2172,12 @@ function formClasif(lista) {
     <label>Cómo clasificó (opcional)<input name="texto" maxlength="400" placeholder="Ej: Ganó el Preolímpico de Santiago"></label>
     <div class="fila2"><label>Plaza (opcional)<input name="plaza" maxlength="10" placeholder="Ej: 12"></label>
       <label>Link de la fuente (opcional)<input name="link" type="url" placeholder="https://…"></label></div>
+    <label>Estado<select name="estado"><option value="si">Clasificado</option><option value="falta">Plaza a confirmar (la ganó, falta que sea oficial)</option></select></label>
+    <label class="campo-falta" hidden>Qué falta para confirmarla<input name="falta" maxlength="300" placeholder="Ej: Competir en un Mundial o en una Copa del Mundo"></label>
     <p class="ayuda">Queda en el sector al toque y las gráficas ("Gráfica con todos", la de cada uno) salen con la lista actualizada.</p>
     <div class="pie"><button type="submit" class="principal">Guardar</button><button type="button" class="cancelar">Cancelar</button></div></form>`;
   const f = caja.querySelector("form");
+  f.elements.estado.onchange = () => { f.querySelector(".campo-falta").hidden = f.elements.estado.value !== "falta"; };
   f.querySelector(".cancelar").onclick = () => { estado.cargandoClasif = false; dibujar(); };
   f.onsubmit = async (ev) => {
     ev.preventDefault();
@@ -2172,8 +2189,9 @@ function formClasif(lista) {
     f.querySelector("[type=submit]").disabled = true;
     try {
       await Base.agregarDato({ evento_id: "clasif-mano:" + Date.now().toString(36), evento_titulo: d.quien.slice(0, 200), tipo: "dato",
-        texto: "[CLASIFICADO] " + JSON.stringify({ quien: d.quien, texto: d.texto || d.quien, deporte: d.deporte, evento: "", juegos: d.juegos, plaza: d.plaza || "", link: d.link || "" }) });
-      estado.cargandoClasif = false; estado.la28Juegos = juegosDe(d); avisar("Clasificado agregado a " + JUEGOS28[juegosDe(d)].nombre); dibujar();
+        texto: "[CLASIFICADO] " + JSON.stringify({ quien: d.quien, texto: d.texto || d.quien, deporte: d.deporte, evento: "", juegos: d.juegos, plaza: d.plaza || "", link: d.link || "",
+          ...(d.estado === "falta" ? { falta: d.falta || "Confirmación oficial" } : {}) }) });
+      estado.cargandoClasif = false; estado.la28Juegos = juegosDe(d); avisar((d.estado === "falta" ? "Plaza a confirmar agregada a " : "Clasificado agregado a ") + JUEGOS28[juegosDe(d)].nombre); dibujar();
     } catch { f.querySelector("[type=submit]").disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
   };
   return caja;
@@ -2193,15 +2211,16 @@ function cabeceraLA28() {
     ? `<div><b>${dias(LA28.olimpicos).toLocaleString("es-AR")}</b><span>días para los Juegos Olímpicos<br><small>14 de julio de 2028</small></span></div>`
     : `<div><b>${dias(LA28.paralimpicos).toLocaleString("es-AR")}</b><span>días para los Juegos Paralímpicos<br><small>15 de agosto de 2028</small></span></div>`}</div>`;
   const d = estado.la28 || {};
-  const cs = listaClasif().filter((c) => juegosDe(c) === jj), cupos = (d.cupos || []).filter((c) => mio(c.deporte));
+  const todosJJ = listaClasif().filter((c) => juegosDe(c) === jj), cs = todosJJ.filter((c) => !c.falta), cupos = (d.cupos || []).filter((c) => mio(c.deporte));
   if (cupos.length) {
     const clave = (x) => sinTildes(nombreDeporte(x)).replace(/^para(?=\s|ciclismo|canotaje|triatlon|remo|natacion|atletismo)/, "").replace(/\s/g, ""); // "Para ciclismo" = "Paraciclismo" = "Ciclismo"
     const tiene = (dep) => cs.filter((c) => clave(c.deporte) === clave(dep)).length;
+    const esperan = [...todosJJ.filter((c) => c.falta), ...(jj === "p" ? plazasUCI(todosJJ).filter((c) => !c.enZona) : [])], espera = (dep) => esperan.filter((c) => clave(c.deporte) === clave(dep)).length;
     const filas = cupos.map((c) => ({ ...c, arg: c.argentina ?? tiene(c.deporte) })).sort((a, b) => b.arg - a.arg || a.deporte.localeCompare(b.deporte, "es"));
     const det = document.createElement("details"); det.className = "la28-bloque"; det.open = matchMedia("(min-width: 900px)").matches; // en compu abierto, al lado de los clasificatorios
     det.innerHTML = `<summary>Cupos por deporte <small>(${filas.length} deportes · ${filas.filter((f) => f.arg).length} con argentinos)</small></summary>
       <div class="la28-scroll"><table class="la28-tabla"><thead><tr><th>Deporte</th><th>Cupos totales</th><th>Argentina</th></tr></thead><tbody>${filas.map((f) =>
-        `<tr${f.arg ? ' class="con-arg"' : ""}><td>${escapar(f.deporte)}${f.nota ? `<small> · ${escapar(f.nota)}</small>` : ""}</td><td>${escapar(String(f.cupos ?? "—"))}</td><td>${f.arg || "—"}</td></tr>`).join("")}</tbody></table></div>`;
+        `<tr${f.arg ? ' class="con-arg"' : ""}><td>${escapar(f.deporte)}${f.nota ? `<small> · ${escapar(f.nota)}</small>` : ""}</td><td>${escapar(String(f.cupos ?? "—"))}</td><td>${f.arg || (espera(f.deporte) ? "" : "—")}${espera(f.deporte) ? `<small> ${espera(f.deporte)} a confirmar</small>` : ""}</td></tr>`).join("")}</tbody></table></div>`;
     caja.append(det);
   }
   // clasificatorios: los del tracker (los mismos que muestra la web) + los de la2028.json de deportes que el tracker todavía no tiene (vela, rugby 7s…)
@@ -2226,15 +2245,48 @@ function cabeceraLA28() {
   return caja;
 }
 
+function dibujarEspera(lista, cs) {
+  if (!cs.length) return;
+  const cab = document.createElement("div"); cab.className = "clasif-cab";
+  cab.innerHTML = `<h3>Plazas a confirmar <small>${cs.length}</small></h3>`; lista.append(cab);
+  for (const c of cs) {
+    const t = document.createElement("article"); t.className = "noticia espera";
+    t.innerHTML = `<div class="chips"><span class="chip deporte">${escapar(c.deporte || "—")}</span><span class="chip rumbo ${c.enZona ? "" : "clasifica"}">${c.enZona ? "En zona de clasificación" : "Plaza a confirmar"}</span></div>
+      <h2>${escapar(c.quien)}</h2>${c.texto && c.texto !== c.quien ? `<p class="resumen-noticia">${escapar(c.texto)}</p>` : ""}<p class="resumen-noticia"><b>Falta:</b> ${escapar(c.falta)}</p>`;
+    const pie = document.createElement("div"); pie.className = "pie";
+    if (/^https?:/i.test(c.link || "")) pie.append(Object.assign(document.createElement("a"), { className: "btn-link", href: c.link, target: "_blank", rel: "noopener", textContent: "Ver fuente" }));
+    const abrir = (plantilla) => () => {
+      Graficas.conDatos(plantilla, { deporte: c.deporte || "", titulo: c.enZona ? "En zona de clasificación a LA 2028" : "¡Plaza ganada para LA 2028!", nombre: c.quien, detalle: [c.texto !== c.quien ? c.texto : "", c.enZona ? "" : "Falta la confirmación oficial"].filter(Boolean).join(". ").slice(0, 160), plaza: "" });
+      estado.tab = "graficas"; dibujar(); window.scrollTo({ top: 0 });
+    };
+    if (window.Graficas) pie.append(boton("Gráfica", abrir("clasificado")), boton("Historia", abrir("s-clasificado")));
+    if (window.Base?.activa() && !c.enZona) pie.append(boton("Ya es oficial", async () => {
+      if (!confirm(`¿${c.quien} ya está confirmado por la federación? Pasa a Clasificados.`)) return;
+      try {
+        await Base.agregarDato({ evento_id: "clasif-mano:" + Date.now().toString(36), evento_titulo: c.quien.slice(0, 200), tipo: "dato",
+          texto: "[CLASIFICADO] " + JSON.stringify({ quien: c.quien, texto: c.texto || c.quien, deporte: c.deporte, evento: c.evento || "", juegos: c.juegos, plaza: c.plaza || "", link: c.link || "" }) });
+        for (const x of [c, ...(c.otros || [])]) if (x.falta && !x.auto) await (x.idBase ? Base.borrarDato(x.idBase) : Base.agregarDato({ evento_id: "clasif:" + x.id, evento_titulo: x.quien.slice(0, 200), tipo: "dato", texto: "[QUITAR-CLASIFICADO] " + x.id }));
+        avisar("Pasó a Clasificados"); dibujar();
+      } catch { avisar("No se pudo. Probá de nuevo"); }
+    }));
+    if (window.Base?.activa() && !c.auto) pie.append(boton("Quitar", async () => {
+      try { for (const x of [c, ...(c.otros || [])]) await (x.idBase ? Base.borrarDato(x.idBase) : Base.agregarDato({ evento_id: "clasif:" + x.id, evento_titulo: x.quien.slice(0, 200), tipo: "dato", texto: "[QUITAR-CLASIFICADO] " + x.id })); avisar("Quitado"); }
+      catch { avisar("No se pudo quitar"); }
+    }));
+    t.append(pie); lista.append(t);
+  }
+}
 function dibujarClasif(lista) {
-  const jj = (estado.la28Juegos ||= "o"), todos = listaClasif();
+  const jj = (estado.la28Juegos ||= "o"), conEspera = listaClasif(), todos = conEspera.filter((c) => !c.falta);
+  if (estado.uci === undefined) { estado.uci = null; bajarJSON("uci-ranking.json").then((d) => { estado.uci = d; if (estado.tab === "clasif") dibujar(); }).catch(() => {}); }
   lista.append(formClasif(lista)); // el botón arriba de todo; la lista de clasificados queda al fondo
   const sel = document.createElement("div"); sel.className = "chips-filtro la28-juegos";
   sel.innerHTML = Object.entries(JUEGOS28).map(([k, j]) => `<button type="button" data-j="${k}" class="${k === jj ? "activo" : ""}" aria-pressed="${k === jj}">${j.nombre} <span>${todos.filter((c) => juegosDe(c) === k).length}</span></button>`).join("");
   sel.querySelectorAll("[data-j]").forEach((b) => (b.onclick = () => { estado.la28Juegos = b.dataset.j; estado.la28Filtro = ""; estado.la28Todos = false; dibujar(); }));
   lista.append(sel, cabeceraLA28());
   const cs = todos.filter((c) => juegosDe(c) === jj);
-  if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = `Todavía no hay clasificados a los ${JUEGOS28[jj].nombre}. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → en un evento).`; lista.append(p); }
+  dibujarEspera(lista, [...conEspera.filter((c) => c.falta && juegosDe(c) === jj), ...(jj === "p" ? plazasUCI(conEspera) : [])]);
+  if (!cs.length) { const p = document.createElement("p"); p.className = "vacio"; p.textContent = `Todavía no hay clasificados confirmados a los ${JUEGOS28[jj].nombre}. Cargá el primero con «+ Agregar clasificado» (o con «+ Agregar dato» → en un evento).`; lista.append(p); }
   if (cs.length) { const juegos = JUEGOS28[jj].titulo, grupo = cs;
     const cab = document.createElement("div"); cab.className = "clasif-cab";
     cab.innerHTML = `<h3>Clasificados a los ${JUEGOS28[jj].nombre} <small>${grupo.length} ${grupo.length === 1 ? "clasificado" : "clasificados"}</small></h3>`;
