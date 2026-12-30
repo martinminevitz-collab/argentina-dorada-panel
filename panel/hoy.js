@@ -97,7 +97,7 @@
   // ---------- a quién le toca publicar (planilla "Duplas"; 30/12/2026: Valen ya no está) ----------
   // Para cambiar algo, tocar solo estas líneas. Cada día es una lista de grupos: { q: quiénes, o: quién puede reemplazarlos }.
   const EVE = { q: ["Eve", "Luca"] }, ZANA = { q: ["Zanatus", "Nati"] }, VICKY = { q: ["Vicky", "Fran"] }, YAN = { q: ["Yannick"] };
-  const TURNOS = { 1: [EVE], 2: [{ q: ["Vicky"], o: "Fran" }], 3: [{ q: ["Fran"] }, YAN], 4: [ZANA, EVE], 5: [{ q: ["Zanatus"] }] }; // 1 = lunes … 5 = viernes
+  const TURNOS = { 1: [{ q: ["Eve", "Luca", "Yannick"] }], 2: [{ q: ["Vicky"], o: "Fran" }], 3: [{ q: ["Fran", "Yannick"] }], 4: [ZANA, EVE], 5: [{ q: ["Zanatus"] }] }; // 1 = lunes … 5 = viernes
   const FINDES = [ZANA, VICKY, EVE, YAN], FINDE_0 = [2026, 10, 28]; // rotan cada semana desde el sábado 28/11/2026
   const SUPLENTES = "Martín y Facu";
   function turno(f) {
