@@ -711,7 +711,7 @@
       ${t.sinFoto ? "" : `<div class="g-foto-ctrl"><label class="g-subir">${p.foto.src ? "Cambiar foto o video" : "Subir foto o video"}<input type="file" accept="image/*,video/*" hidden></label>
         ${p.foto.src ? `<label>Zoom<input type="range" data-f="z" min="1" max="3" step="0.05" value="${p.foto.z}"></label>
         <label>↔<input type="range" data-f="x" min="0" max="100" value="${p.foto.x}"></label>
-        <label>↕<input type="range" data-f="y" min="0" max="100" value="${p.foto.y}"></label>` : ""}</div>`}
+        <label>↕<input type="range" data-f="y" min="0" max="100" value="${p.foto.y}"></label>` : ""}</div>${p.foto.video ? `<div class="g-recorte"></div>` : ""}`}
       ${t.logo ? `<div class="g-foto-ctrl"><label class="g-subir">${LOGO ? "Cambiar logo" : "Subir logo (ej. LA28)"}<input type="file" accept="image/*" data-logo hidden></label>
         ${LOGO ? `<button class="g-sin-logo">Quitar logo</button>` : ""}<small>Queda guardado en este celu/compu.</small></div>` : ""}
       <div class="g-stk-ctrl"><span>Sticker de medalla</span>${Object.entries(STICKER).map(([k, t]) => `<button type="button" data-stk="${k}" class="${p.datos.sticker === k ? "activo" : ""}">${t}</button>`).join("")}
@@ -727,6 +727,7 @@
     caja.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => { p.datos[el.dataset.k] = el.value; vista(); guardar(); }));
     caja.querySelectorAll("button[data-stk]").forEach((b) => (b.onclick = () => { p.datos.sticker = b.dataset.stk; guardar(); vista(); campos(); }));
     caja.querySelectorAll("[data-f]").forEach((el) => el.addEventListener("input", () => { p.foto[el.dataset.f] = Number(el.value); vista(); guardar(); }));
+    if (p.foto.video) cajaRecorte(caja.querySelector(".g-recorte"), p);
     const subirLogo = caja.querySelector("input[data-logo]");
     if (subirLogo) subirLogo.onchange = (ev) => {
       const archivo = ev.target.files[0]; if (!archivo) return;
@@ -747,7 +748,7 @@
       if (archivo.type.startsWith("video/")) {
         // video: se guarda solo en memoria (no se sube a ningún lado); para la vista se usa un cuadro del principio
         const url = URL.createObjectURL(archivo);
-        cuadroDeVideo(url).then((src) => { p.foto = { src, video: url, z: 1, x: 50, y: 50 }; guardar(); vista(); campos(); armar(); })
+        cuadroDeVideo(url).then(({ src, dur }) => { p.foto = { src, video: url, z: 1, x: 50, y: 50, dur, ini: 0, fin: Math.min(MAX_VIDEO, dur) }; guardar(); vista(); campos(); armar(); })
           .catch(() => alertar("No se pudo abrir ese video"));
         return;
       }
@@ -759,14 +760,47 @@
     caja.querySelector(".g-quitar")?.addEventListener("click", () => { G.paginas.splice(G.sel, 1); G.sel = Math.max(0, G.sel - 1); guardar(); armar(); });
   }
 
-  function cuadroDeVideo(url) {
+  // ---------- recortar el video de una página (v188) ---------- de dónde a dónde va; el archivo original no se toca
+  const MAX_VIDEO = 20;
+  const reloj = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, "0")}`;
+  const recorteDe = (f) => { const ini = Number(f.ini) || 0; return { ini, fin: Math.min(Number(f.fin) || ini + MAX_VIDEO, ini + MAX_VIDEO) }; };
+  function cajaRecorte(caja, p) {
+    const f = p.foto, dur = f.dur || 0; if (!caja || !dur) return;
+    caja.innerHTML = `<b>Recortar el video</b><video src="${f.video}" playsinline controls preload="auto"></video>
+      <div class="g-rec-btns"><button type="button" data-r="ini">Empieza acá</button><button type="button" data-r="fin">Termina acá</button><button type="button" data-r="ver">Ver el recorte</button></div>
+      <label>Empieza<input type="range" data-t="ini" min="0" max="${dur}" step="0.1"></label>
+      <label>Termina<input type="range" data-t="fin" min="0" max="${dur}" step="0.1"></label>
+      <p class="g-rec-dice"></p>`;
+    const v = caja.querySelector("video"), ri = caja.querySelector('[data-t="ini"]'), rf = caja.querySelector('[data-t="fin"]');
+    let hasta = null, espera;
+    const mostrar = () => { const { ini, fin } = recorteDe(f); ri.value = ini; rf.value = fin;
+      caja.querySelector(".g-rec-dice").textContent = `Va del ${reloj(ini)} al ${reloj(fin)}: ${(fin - ini).toFixed(1).replace(".", ",")} s (máximo ${MAX_VIDEO}). El video entero dura ${reloj(dur)}.`; };
+    // si se pasa de 20 s o se cruzan, se corre la otra punta. Mientras no elijan el final, mover el comienzo lleva los 20 s enteros
+    let largo = recorteDe(f).fin - recorteDe(f).ini;
+    const poner = (cual, t) => {
+      let { ini, fin } = recorteDe(f); t = Math.round(Math.min(dur, Math.max(0, t)) * 10) / 10;
+      if (cual === "ini") { ini = Math.min(t, Math.max(0, dur - 1)); if (!f.finFijo || fin - ini < 1 || fin - ini > MAX_VIDEO) fin = Math.min(dur, ini + (f.finFijo && fin - ini > MAX_VIDEO ? MAX_VIDEO : largo)); }
+      else { fin = Math.max(Math.min(1, dur), t); if (fin - ini > MAX_VIDEO) ini = fin - MAX_VIDEO; if (fin - ini < 1) ini = Math.max(0, fin - 1); f.finFijo = true; largo = fin - ini; }
+      f.ini = ini; f.fin = fin; hasta = null; mostrar(); guardar();
+      clearTimeout(espera); espera = setTimeout(() => cuadroDeVideo(f.video, ini).then(({ src }) => { if (f.ini === ini) { f.src = src; guardar(); vista(); } }).catch(() => {}), 400); // la vista muestra donde arranca
+    };
+    ri.oninput = () => { poner("ini", Number(ri.value)); v.pause(); v.currentTime = f.ini; };
+    rf.oninput = () => { poner("fin", Number(rf.value)); v.pause(); v.currentTime = f.fin; };
+    caja.querySelector('[data-r="ini"]').onclick = () => poner("ini", v.currentTime);
+    caja.querySelector('[data-r="fin"]').onclick = () => { v.pause(); poner("fin", v.currentTime); };
+    caja.querySelector('[data-r="ver"]').onclick = () => { const r = recorteDe(f); v.currentTime = r.ini; hasta = r.fin; v.play().catch(() => {}); };
+    v.ontimeupdate = () => { if (hasta !== null && v.currentTime >= hasta) { hasta = null; v.pause(); } };
+    mostrar();
+  }
+
+  function cuadroDeVideo(url, en = null) {
     return new Promise((ok, mal) => {
       const v = document.createElement("video"); v.muted = true; v.playsInline = true; v.preload = "auto"; v.src = url;
-      v.onloadeddata = () => { v.currentTime = Math.min(0.3, (v.duration || 1) / 2); };
+      v.onloadeddata = () => { v.currentTime = en === null ? Math.min(0.3, (v.duration || 1) / 2) : Math.min(en + 0.05, Math.max(0, v.duration - 0.05)); };
       v.onseeked = () => {
         const s = Math.min(1, 1600 / Math.max(v.videoWidth, v.videoHeight));
         const c = document.createElement("canvas"); c.width = v.videoWidth * s; c.height = v.videoHeight * s;
-        c.getContext("2d").drawImage(v, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", 0.85));
+        c.getContext("2d").drawImage(v, 0, 0, c.width, c.height); ok({ src: c.toDataURL("image/jpeg", 0.85), dur: Number.isFinite(v.duration) ? v.duration : 0 });
       };
       v.onerror = mal;
     });
@@ -867,7 +901,7 @@
     if (window.Mp4Muxer) return Promise.resolve();
     return new Promise((ok, mal) => { const s = document.createElement("script"); s.src = MUXER; s.onload = ok; s.onerror = mal; document.head.append(s); });
   }
-  async function videoCuadroPorCuadro({ w, h, dur, cuadro, lienzo, video, b }) {
+  async function videoCuadroPorCuadro({ w, h, dur, cuadro, lienzo, video, desde = 0, b }) {
     await cargarMuxer();
     const FPS = 30, total = Math.max(1, Math.round(dur * FPS));
     // códec: H.264 (lo que mejor toma Instagram); se prueba de mayor a menor perfil
@@ -901,18 +935,18 @@
     if (video && video.requestVideoFrameCallback) {
       // con video de fondo: se reproduce una vez (mudo) y se toma CADA cuadro que entrega el navegador con su tiempo exacto.
       // Tarda lo que dura el video (no hay que buscar cuadro por cuadro, que es lo lento) y no se saltea nada.
-      video.muted = true; video.pause(); video.currentTime = 0;
+      video.muted = true; video.pause(); video.currentTime = desde;
       await new Promise((ok) => { video.onseeked = () => ok(); setTimeout(ok, 1500); });
       let ultimoT = -1, k = 0;
-      const tope = Math.min(dur, (video.duration || dur));
+      const tope = Math.min(dur, (video.duration || desde + dur) - desde);
       await new Promise((ok, mal) => {
         const tomar = (_, meta) => {
           try {
             if (fallo) return mal(fallo);
-            const t = meta.mediaTime;
-            if (t > ultimoT + 0.001 && t <= tope) {
+            const t0 = meta.mediaTime - desde, t = Math.max(0, t0); // el cuadro donde arranca el recorte puede ser apenas anterior
+            if (t0 > -0.1 && t > ultimoT + 0.001 && t <= tope) {
               cuadro(t);
-              const fr = new VideoFrame(lienzo, { timestamp: Math.round(t * 1e6) });
+              const fr = new VideoFrame(lienzo, { timestamp: Math.round(t * 1e6), duration: Math.round(1e6 / FPS) });
               venc.encode(fr, { keyFrame: k % (FPS * 2) === 0 }); fr.close(); k++; ultimoT = t;
               if (k % 10 === 0) progreso(t / tope);
             }
@@ -926,12 +960,12 @@
       });
       video.pause();
       // lo que falte hasta el final (si el video es más corto que la duración pedida) queda quieto en el último cuadro
-      for (let t = ultimoT + 1 / FPS; t < dur; t += 1 / FPS) { cuadro(t); const fr = new VideoFrame(lienzo, { timestamp: Math.round(t * 1e6) }); venc.encode(fr); fr.close(); }
+      for (let t = ultimoT + 1 / FPS; t < dur; t += 1 / FPS) { cuadro(t); const fr = new VideoFrame(lienzo, { timestamp: Math.round(t * 1e6), duration: Math.round(1e6 / FPS) }); venc.encode(fr); fr.close(); }
     } else for (let k = 0; k < total; k++) {
       if (fallo) throw fallo;
       const t = k / FPS;
       if (video) { // se lleva el video subido justo a ese instante (sin depender de que se reproduzca a tiempo)
-        const destinoT = Math.min(t, Math.max(0, (video.duration || dur) - 0.04));
+        const destinoT = Math.min(desde + t, Math.max(0, (video.duration || desde + dur) - 0.04));
         if (Math.abs(video.currentTime - destinoT) > 0.001) await new Promise((ok) => { video.onseeked = () => ok(); video.currentTime = destinoT; setTimeout(ok, 1500); });
       }
       cuadro(t);
@@ -944,10 +978,10 @@
     if (sonido) {
       const aenc = new AudioEncoder({ output: (c, m) => muxer.addAudioChunk(c, m), error: (e) => (fallo = e) });
       aenc.configure(aconf);
-      const sr = sonido.sampleRate, canales = aconf.numberOfChannels, largo = Math.min(sonido.length, Math.round(dur * sr)), PASO = sr; // de a 1 segundo
+      const sr = sonido.sampleRate, canales = aconf.numberOfChannels, corrido = Math.round(desde * sr), largo = Math.max(0, Math.min(sonido.length - corrido, Math.round(dur * sr))), PASO = sr; // de a 1 segundo
       for (let ini = 0; ini < largo; ini += PASO) {
         const n = Math.min(PASO, largo - ini), plano = new Float32Array(n * canales);
-        for (let c = 0; c < canales; c++) plano.set(sonido.getChannelData(Math.min(c, sonido.numberOfChannels - 1)).subarray(ini, ini + n), c * n);
+        for (let c = 0; c < canales; c++) plano.set(sonido.getChannelData(Math.min(c, sonido.numberOfChannels - 1)).subarray(corrido + ini, corrido + ini + n), c * n);
         const ad = new AudioData({ format: "f32-planar", sampleRate: sr, numberOfFrames: n, numberOfChannels: canales, timestamp: Math.round(ini * 1e6 / sr), data: plano });
         aenc.encode(ad); ad.close();
       }
@@ -1029,7 +1063,8 @@
         await new Promise((ok, mal) => { video.onloadeddata = ok; video.onerror = mal; });
       }
       const ultimo = capas.reduce((m, c, k) => m + (k ? (c.renglon && capas[k - 1].renglon ? 0.25 : 0.45) : 0.3), 0);
-      const dur = conVideo ? Math.min(20, video.duration || 6) : Math.min(20, Math.max(6, ultimo + 1.6 + 5)); // 5 s quieto al final para que se llegue a leer
+      const recorte = recorteDe(p.foto), desde = conVideo ? recorte.ini : 0;
+      const dur = conVideo ? Math.max(0.5, Math.min(recorte.fin, video.duration || recorte.fin) - desde) : Math.min(20, Math.max(6, ultimo + 1.6 + 5)); // 5 s quieto al final para que se llegue a leer
       const lienzo = document.createElement("canvas"); lienzo.width = w; lienzo.height = h;
       const ctx = lienzo.getContext("2d");
       const stream = lienzo.captureStream(30);
@@ -1072,20 +1107,22 @@
       // la compu o el celu estén lentos. Grabar "en vivo" (MediaRecorder) salteaba cuadros y quedaba trabado.
       if (window.VideoEncoder && window.VideoFrame) {
         try {
-          stream.getTracks().forEach((tr) => tr.stop());
-          const blob = await videoCuadroPorCuadro({ w, h, dur, cuadro, lienzo, video: conVideo ? video : null, b });
+          const blob = await videoCuadroPorCuadro({ w, h, dur, cuadro, lienzo, video: conVideo ? video : null, desde, b });
+          stream.getTracks().forEach((tr) => tr.stop()); // recién acá: si falla, la grabación en vivo los necesita
           const archivo = new File([blob], `argentina-dorada-${G.plantilla}-${num(i)}.mp4`, { type: "video/mp4" });
           if (quieto) return archivo;
           mostrarVideo(archivo, "mp4"); return null;
         } catch (err) { console.warn("Cuadro por cuadro no anduvo, grabo en vivo:", err); }
       }
+      if (conVideo) { video.pause(); await new Promise((ok) => { video.onseeked = ok; video.currentTime = desde; setTimeout(ok, 1500); }); }
+      if (video) video.muted = false; // cuadro por cuadro lo deja mudo
       cuadro(0); rec.start(250);
-      if (conVideo) { video.currentTime = 0; await audio?.resume().catch(() => {});
+      if (conVideo) { await audio?.resume().catch(() => {});
         await video.play().catch(() => { video.muted = true; return video.play(); }); } // si el navegador no deja con sonido, va sin sonido
       const t0 = performance.now();
       await new Promise((ok) => {
         const paso = () => {
-          const t = conVideo ? video.currentTime : (performance.now() - t0) / 1000;
+          const t = conVideo ? Math.max(0, video.currentTime - desde) : (performance.now() - t0) / 1000;
           cuadro(t); b.textContent = `Grabando… ${Math.ceil(dur - t)} s`;
           if (t >= dur || (conVideo && video.ended)) return ok();
           requestAnimationFrame(paso);
