@@ -1,0 +1,239 @@
+{
+ "_nota": "Argentina en los rankings de la UCI que dan plazas para LA 2028 (olímpicos y paralímpicos). Lo escribe un bot los martes; lo usa la tarea semanal del tracker.",
+ "fuente": "https://dataride.uci.ch/iframe/rankings/10",
+ "cambios": [],
+ "pruebas": {
+  "ruta-m": {
+   "prueba": "Ruta masculina",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2027",
+   "entran": 45,
+   "en_lista": 134,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/9?disciplineId=10&groupId=1&momentId=208803&disciplineSeasonId=477&rankingTypeId=3&categoryId=22&raceTypeId=0",
+   "puesto": 49,
+   "puntos": 819.0,
+   "en_cupo": false,
+   "ultimo_que_entra": {
+    "pais": "MRI",
+    "puesto": 45,
+    "puntos": 851.99
+   },
+   "diferencia": 32.99
+  },
+  "ruta-f": {
+   "prueba": "Ruta femenina",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2027",
+   "entran": 45,
+   "en_lista": 118,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/34?disciplineId=10&groupId=2&momentId=208805&disciplineSeasonId=477&rankingTypeId=3&categoryId=23&raceTypeId=0",
+   "puesto": 50,
+   "puntos": 366.0,
+   "en_cupo": false,
+   "ultimo_que_entra": {
+    "pais": "JPN",
+    "puesto": 45,
+    "puntos": 461.66
+   },
+   "diferencia": 95.66
+  },
+  "mtb-m": {
+   "prueba": "Mountain bike masculino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 19,
+   "en_lista": 96,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/220?disciplineId=7&groupId=136&momentId=208727&disciplineSeasonId=453&rankingTypeId=3&categoryId=22&raceTypeId=0",
+   "puesto": 25,
+   "puntos": 991.0,
+   "en_cupo": false,
+   "ultimo_que_entra": {
+    "pais": "ROU",
+    "puesto": 19,
+    "puntos": 1340.0
+   },
+   "diferencia": 349.0
+  },
+  "mtb-f": {
+   "prueba": "Mountain bike femenino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 19,
+   "en_lista": 89,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/221?disciplineId=7&groupId=137&momentId=208730&disciplineSeasonId=453&rankingTypeId=3&categoryId=23&raceTypeId=0",
+   "puesto": 34,
+   "puntos": 721.0,
+   "en_cupo": false,
+   "ultimo_que_entra": {
+    "pais": "FRA",
+    "puesto": 19,
+    "puntos": 1418.0
+   },
+   "diferencia": 697.0
+  },
+  "bmx-m": {
+   "prueba": "BMX racing masculino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 10,
+   "en_lista": 44,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/234?disciplineId=1&groupId=150&momentId=208879&disciplineSeasonId=451&rankingTypeId=3&categoryId=22&raceTypeId=0",
+   "puesto": 8,
+   "puntos": 1617.0,
+   "en_cupo": true,
+   "primero_afuera": {
+    "pais": "JPN",
+    "puesto": 11,
+    "puntos": 1401.0
+   },
+   "diferencia": 216.0
+  },
+  "bmx-f": {
+   "prueba": "BMX racing femenino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 10,
+   "en_lista": 32,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/235?disciplineId=1&groupId=151&momentId=208884&disciplineSeasonId=451&rankingTypeId=3&categoryId=23&raceTypeId=0",
+   "puesto": 16,
+   "puntos": 506.0,
+   "en_cupo": false,
+   "ultimo_que_entra": {
+    "pais": "FRA",
+    "puesto": 10,
+    "puntos": 1898.0
+   },
+   "diferencia": 1392.0
+  },
+  "omnium-m": {
+   "prueba": "Pista, ómnium masculino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 13,
+   "en_lista": 23,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/227?disciplineId=9&groupId=143&momentId=208849&disciplineSeasonId=461&rankingTypeId=3&categoryId=22&raceTypeId=118",
+   "puesto": 22,
+   "puntos": 117.0,
+   "en_cupo": false,
+   "ultimo_que_entra": {
+    "pais": "AUT",
+    "puesto": 13,
+    "puntos": 350.0
+   },
+   "diferencia": 233.0
+  },
+  "omnium-f": {
+   "prueba": "Pista, ómnium femenino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 13,
+   "en_lista": 23,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/233?disciplineId=9&groupId=149&momentId=208850&disciplineSeasonId=461&rankingTypeId=3&categoryId=23&raceTypeId=118",
+   "puesto": null,
+   "puntos": null,
+   "en_cupo": false
+  },
+  "madison-m": {
+   "prueba": "Pista, madison masculino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 6,
+   "en_lista": 18,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/224?disciplineId=9&groupId=140&momentId=208843&disciplineSeasonId=461&rankingTypeId=3&categoryId=22&raceTypeId=48",
+   "puesto": null,
+   "puntos": null,
+   "en_cupo": false
+  },
+  "madison-f": {
+   "prueba": "Pista, madison femenino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 6,
+   "en_lista": 18,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/230?disciplineId=9&groupId=146&momentId=208846&disciplineSeasonId=461&rankingTypeId=3&categoryId=23&raceTypeId=48",
+   "puesto": null,
+   "puntos": null,
+   "en_cupo": false
+  },
+  "velocidad-m": {
+   "prueba": "Pista, velocidad y keirin masculino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 14,
+   "en_lista": 34,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/373?disciplineId=9&groupId=211&momentId=208833&disciplineSeasonId=461&rankingTypeId=1&categoryId=22&raceTypeId=0",
+   "argentinos": [
+    {
+     "nombre": "VILAR Lucas Oscar",
+     "puesto": 20,
+     "puntos": 453.0
+    }
+   ],
+   "puesto": 20,
+   "puntos": 453.0,
+   "en_cupo": false
+  },
+  "velocidad-f": {
+   "prueba": "Pista, velocidad y keirin femenino",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 14,
+   "en_lista": 36,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/374?disciplineId=9&groupId=212&momentId=208838&disciplineSeasonId=461&rankingTypeId=1&categoryId=23&raceTypeId=0",
+   "argentinos": [],
+   "puesto": null,
+   "puntos": null,
+   "en_cupo": false
+  },
+  "para-m": {
+   "prueba": "Paraciclismo hombres",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 10,
+   "en_lista": 73,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/348?disciplineId=8&groupId=196&momentId=208769&disciplineSeasonId=469&rankingTypeId=3&categoryId=22&raceTypeId=0",
+   "puesto": 21,
+   "puntos": 1870.0,
+   "en_america": 4,
+   "en_cupo": true,
+   "primero_afuera": {
+    "pais": "ECU",
+    "puesto": 61,
+    "puntos": 113.0
+   },
+   "diferencia": 1757.0
+  },
+  "para-f": {
+   "prueba": "Paraciclismo mujeres",
+   "leido": "2026-12-30",
+   "al": "2026-12-29",
+   "temporada": "2026",
+   "entran": 6,
+   "en_lista": 50,
+   "link": "https://dataride.uci.ch/iframe/RankingDetails/349?disciplineId=8&groupId=197&momentId=208770&disciplineSeasonId=469&rankingTypeId=3&categoryId=23&raceTypeId=0",
+   "puesto": 32,
+   "puntos": 484.0,
+   "en_america": 6,
+   "en_cupo": true,
+   "primero_afuera": {
+    "pais": "PAN",
+    "puesto": 39,
+    "puntos": 240.0
+   },
+   "diferencia": 244.0
+  }
+ }
+}

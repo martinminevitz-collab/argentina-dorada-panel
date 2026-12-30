@@ -6,7 +6,7 @@
   "-57": {
    "categoria": "Hasta 57 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 507,
    "argentinos": [
     {
@@ -50,7 +50,7 @@
   "-78": {
    "categoria": "Hasta 78 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 407,
    "argentinos": [
     {
@@ -76,7 +76,7 @@
   "-70": {
    "categoria": "Hasta 70 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 645,
    "argentinos": [
     {
@@ -120,7 +120,7 @@
   "-52": {
    "categoria": "Hasta 52 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 490,
    "argentinos": [
     {
@@ -152,7 +152,7 @@
   "-48": {
    "categoria": "Hasta 48 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 296,
    "argentinos": [
     {
@@ -196,7 +196,7 @@
   "-63": {
    "categoria": "Hasta 63 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 503,
    "argentinos": [
     {
@@ -234,7 +234,7 @@
   "+78": {
    "categoria": "Más de 78 kg",
    "rama": "mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 351,
    "argentinos": [
     {
@@ -248,7 +248,7 @@
   "-60": {
    "categoria": "Hasta 60 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 403,
    "argentinos": [
     {
@@ -298,7 +298,7 @@
   "-66": {
    "categoria": "Hasta 66 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 446,
    "argentinos": [
     {
@@ -354,7 +354,7 @@
   "-73": {
    "categoria": "Hasta 73 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 596,
    "argentinos": [
     {
@@ -428,7 +428,7 @@
   "-81": {
    "categoria": "Hasta 81 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 478,
    "argentinos": [
     {
@@ -490,7 +490,7 @@
   "-90": {
    "categoria": "Hasta 90 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 464,
    "argentinos": [
     {
@@ -534,7 +534,7 @@
   "-100": {
    "categoria": "Hasta 100 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 575,
    "argentinos": [
     {
@@ -566,7 +566,7 @@
   "+100": {
    "categoria": "Más de 100 kg",
    "rama": "varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "corte": 490,
    "argentinos": [
     {

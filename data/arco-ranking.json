@@ -5,7 +5,7 @@
  "pruebas": {
   "RM": {
    "prueba": "Recurvo masculino",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 500,
    "argentinos": [
     {
@@ -47,7 +47,7 @@
   },
   "RW": {
    "prueba": "Recurvo femenino",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 500,
    "argentinos": [
     {
@@ -94,7 +94,7 @@
   },
   "CX": {
    "prueba": "Compuesto mixto (países)",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 83,
    "argentinos": [
     {

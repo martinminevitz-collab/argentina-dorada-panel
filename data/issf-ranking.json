@@ -5,7 +5,7 @@
  "pruebas": {
   "ARM": {
    "prueba": "Rifle de aire 10 m, varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 117,
    "argentinos": [
     {
@@ -27,7 +27,7 @@
   },
   "R3PM": {
    "prueba": "Rifle 3 posiciones, varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 117,
    "argentinos": [
     {
@@ -54,7 +54,7 @@
   },
   "ARW": {
    "prueba": "Rifle de aire 10 m, mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 173,
    "argentinos": [
     {
@@ -76,7 +76,7 @@
   },
   "R3PW": {
    "prueba": "Rifle 3 posiciones, mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 122,
    "argentinos": [
     {
@@ -93,7 +93,7 @@
   },
   "APM": {
    "prueba": "Pistola de aire 10 m, varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 168,
    "argentinos": [
     {
@@ -110,13 +110,13 @@
   },
   "RFPM": {
    "prueba": "Pistola tiro rápido 25 m, varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 84,
    "argentinos": []
   },
   "APW": {
    "prueba": "Pistola de aire 10 m, mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 158,
    "argentinos": [
     {
@@ -133,13 +133,13 @@
   },
   "SPW": {
    "prueba": "Pistola 25 m, mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 103,
    "argentinos": []
   },
   "TRM": {
    "prueba": "Fosa olímpica, varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 140,
    "argentinos": [
     {
@@ -161,7 +161,7 @@
   },
   "SKM": {
    "prueba": "Skeet, varones",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 122,
    "argentinos": [
     {
@@ -178,13 +178,13 @@
   },
   "TRW": {
    "prueba": "Fosa olímpica, mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 94,
    "argentinos": []
   },
   "SKW": {
    "prueba": "Skeet, mujeres",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 71,
    "argentinos": []
   }

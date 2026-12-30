@@ -5,7 +5,7 @@
  "pruebas": {
   "11": {
    "prueba": "Individual masculino",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 315,
    "argentinos": [
     {
@@ -20,7 +20,7 @@
     },
     {
      "puesto": 246,
-     "puntos": 76.97999999999999,
+     "puntos": 76.98,
      "nombre": "Tadeo Baruffato"
     },
     {
@@ -42,7 +42,7 @@
   },
   "12": {
    "prueba": "Individual femenino",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 243,
    "argentinos": [
     {
@@ -52,14 +52,14 @@
     },
     {
      "puesto": 216,
-     "puntos": 62.84999999999999,
+     "puntos": 62.85,
      "nombre": "Moira Miranda"
     }
    ]
   },
   "64": {
    "prueba": "Posta mixta",
-   "leido": "2026-12-29",
+   "leido": "2026-12-30",
    "en_lista": 45,
    "argentinos": [
     {
