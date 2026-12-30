@@ -331,17 +331,33 @@
     return caja;
   }
 
+  // Agenda: el orden es por la fecha del evento (la web solo sabe ordenar por la de carga). Se bajan las fechas y se ordena acá.
+  const ordenDe = () => est["orden_" + est.seccion] || (est.seccion === "agenda" ? "asc" : "desc");
+  async function idsPorFecha(q) {
+    const p = new URLSearchParams(q); for (const k of ["page", "per_page", "_embed", "orderby", "order"]) p.delete(k);
+    const todos = await todo(`${SECCIONES[est.seccion].ruta}?${p}&_fields=id,meta`), s = ordenDe() === "asc" ? 1 : -1;
+    const f = (x) => x.meta?.ad_inicio || ""; // sin fecha: al final
+    return todos.sort((a, b) => !f(a) || !f(b) ? (f(a) ? -1 : f(b) ? 1 : b.id - a.id) : s * f(a).localeCompare(f(b)) || a.id - b.id).map((x) => x.id);
+  }
   async function cargar() {
     const s = SECCIONES[est.seccion];
     const q = new URLSearchParams({ status: est.estado, context: "edit", per_page: 20, page: est.pagina, _embed: "wp:featuredmedia" });
     // orden por fecha: más nuevas primero (por defecto) o más viejas primero
-    q.set("orderby", "date"); q.set("order", est.orden === "asc" ? "asc" : "desc");
+    q.set("orderby", "date"); q.set("order", ordenDe());
     if (est.buscar) q.set("search", est.buscar);
     if (est.deporte && CAMPOS[est.seccion]?.some((c) => c[2] === "deporte")) q.set("deportes", est.deporte);
     if (s.categoria) q.set("categories", est.cat[s.categoria]?.id || 0);
     if (est.seccion === "medallas" && (est.edicion || est.competencia)) {
       q.set("ediciones[terms]", est.edicion || est.competencia);
       q.set("ediciones[include_children]", "true"); // solo el tipo: todas sus ediciones
+    }
+    if (est.seccion === "agenda") {
+      if (est.pagina === 1 || !est.ids) est.ids = await idsPorFecha(q);
+      const van = est.ids.slice((est.pagina - 1) * 20, est.pagina * 20); let items = [];
+      if (van.length) items = (await api(`${s.ruta}?${new URLSearchParams({ status: est.estado, context: "edit", per_page: 20, _embed: "wp:featuredmedia", include: van.join(","), orderby: "include" })}`)).datos;
+      items.sort((a, b) => van.indexOf(a.id) - van.indexOf(b.id));
+      est.items = est.pagina === 1 ? items : est.items.concat(items); est.total = est.ids.length;
+      return;
     }
     const { datos, total } = await api(`${s.ruta}?${q}`);
     est.items = est.pagina === 1 ? datos : est.items.concat(datos);
@@ -364,14 +380,14 @@
         <button type="button" class="${est.estado === "draft" ? "activo" : ""}" data-estado="draft">Para revisar</button>
         <button type="button" class="${est.estado === "publish" ? "activo" : ""}" data-estado="publish">Publicados</button>
         ${est.seccion === "investigaciones" ? `<button type="button" class="${est.estado === "ideas" ? "activo" : ""}" data-estado="ideas">Ideas</button>` : ""}
-        ${est.estado !== "ideas" ? `<button type="button" class="w-orden" title="Cambiar el orden por fecha">${est.orden === "asc" ? "Más viejas primero" : "Más nuevas primero"}</button>` : ""}
+        ${est.estado !== "ideas" ? `<button type="button" class="w-orden" title="${est.seccion === "agenda" ? "Cambiar el orden, por fecha del evento" : "Cambiar el orden por fecha"}">${ordenDe() === "asc" ? "Más viejas primero" : "Más nuevas primero"}</button>` : ""}
       </div>
       <form><input type="search" placeholder="Buscar por nombre o título" value="${esc(est.buscar)}"></form>`;
     barra.querySelectorAll("[data-estado]").forEach((b) => (b.onclick = () => { est.estado = b.dataset.estado; est.pagina = 1; dibujar(lista); }));
     $("form", barra).onsubmit = (ev) => { ev.preventDefault(); est.buscar = $("input", barra).value.trim(); est.pagina = 1; dibujar(lista); };
     lista.append(barra);
     const bOrden = $(".w-orden", barra);
-    if (bOrden) bOrden.onclick = () => { est.orden = est.orden === "asc" ? "desc" : "asc"; est.pagina = 1; lista.innerHTML = ""; dibujar(lista); };
+    if (bOrden) bOrden.onclick = () => { est["orden_" + est.seccion] = ordenDe() === "asc" ? "desc" : "asc"; est.pagina = 1; lista.innerHTML = ""; dibujar(lista); };
     if (est.estado === "ideas" && est.seccion !== "investigaciones") est.estado = "draft";
     if (est.estado === "ideas") { $("form", barra).remove(); $(".w-nuevo", barra).remove(); return dibujarIdeas(lista); }
 

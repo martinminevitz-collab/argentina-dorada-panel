@@ -111,7 +111,8 @@ async function cargar() {
     estado.instagram = Object.entries(insta.cuentas || {}).sort((a, b) => b[0].length - a[0].length);
     estado.homonimos = Object.entries(insta.homonimos || {}).sort((a, b) => b[0].length - a[0].length);
     estado.federaciones = insta.federaciones || {};
-    estado.agregadosBot = [...(agregados.pendientes || []), ...(agregados.noticias || [])];
+    estado.agregadosBot = [...(agregados.pendientes || []), ...(agregados.noticias || []), ...(agregados.ediciones || [])];
+    estado.edicionesBot = agregados.ediciones || [];
     estado.ba = ba;
     estado.manualesBot = manuales.pendientes || [];
     // multideportivos que suma solo la tarea mensual (data/multideportivos-auto.json): aparecen como cargados a mano
@@ -314,11 +315,13 @@ function mismoTorneo(t, e) {
 // el evento que ya está (Doc o cargado a mano) manda y solo suma el cartel; si no está y va Argentina, aparece solo en la Agenda
 function sumarCaminoLA28(eventos) {
   const hoy = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10), out = eventos.slice();
+  // si le cambiaron el nombre en el panel y el Doc ya usa el nuevo, sigue siendo el mismo torneo
+  const conEdicion = (t, e) => { const c = estado.edicionesLA28?.[t.id]; return Boolean(c?.evento) && mismoTorneo({ ...t, nombre: c.evento, lugar: c.lugar || t.lugar }, e); };
   for (const t of torneosLA28()) {
     if (t.hasta < hoy) continue;
     const la28 = { id: t.id, tipo: t.tipo, cartel: cartelLA28(t), detalle: t.detalle };
     let esta = false;
-    out.forEach((e, i) => { if (!e.la28 && !e.multideportivo && !e.esMulti && mismoTorneo(t, e)) { out[i] = { ...e, la28 }; esta = true; } });
+    out.forEach((e, i) => { if (!e.la28 && !e.multideportivo && !e.esMulti && (mismoTorneo(t, e) || conEdicion(t, e))) { out[i] = { ...e, la28 }; esta = true; } });
     if (esta || !t.agenda) continue;
     const titulo = t.nombre.replace(/,\s+en\s+/, " en ");
     out.push({ id: t.id, delTracker: true, titulo, evento: titulo, deporte: t.deporte, seccion: "agenda", etiqueta: "agenda", lugar: t.lugar,
@@ -342,7 +345,7 @@ function combinar() {
   const todos = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => !refs.has(refDe(a)));
   // marcas especiales (se guardan como "correccion" con [ELIMINAR] / [PUBLICABLE] adelante: no hace falta tocar la base)
   const esMarca = (a, m) => a.tipo === m.toLowerCase() || String(a.texto || "").startsWith(`[${m}]`);
-  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTA") && !esMarca(a, "NOTICIA") && !esMarca(a, "NOTICIA-EDIT") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
+  const ags = todos.filter((a) => !esMarca(a, "ELIMINAR") && !esMarca(a, "EDITAR") && !esMarca(a, "PUBLICABLE") && !esMarca(a, "ESTADO") && !esMarca(a, "NOTA") && !esMarca(a, "NOTICIA") && !esMarca(a, "NOTICIA-EDIT") && !esMarca(a, "CLASIFICADO") && !esMarca(a, "QUITAR-CLASIFICADO"));
   // noticias cargadas a mano en la pestaña 📰 Noticias (se guardan como dato con [NOTICIA] adelante)
   estado.noticiasMano = (estado.agregadosBase ?? estado.agregadosBot ?? []).filter((a) => esMarca(a, "NOTICIA")).map((a) => {
     let d = {}; try { d = JSON.parse(String(a.texto).replace(/^\[NOTICIA\]\s*/, "")); } catch {}
@@ -357,9 +360,19 @@ function combinar() {
   const enDoc = new Set(doc.flatMap((e) => (e.partes || [e]).map((x) => x.id)));
   const archivados = (estado.archivo || []).filter((e) => !enDoc.has(e.id)).map((e) => ({ ...e, publicado_en_doc: true, archivado: true }));
   const esDe = (a, e) => (e.partes || [e]).some((x) => a.evento_id === x.id || sinTildes(a.evento_titulo) === sinTildes(x.titulo));
+  // "Editar" en la Agenda (v184): título, fechas, lugar o deporte cambiados a mano; manda sobre el Doc y el tracker hasta que el agente lo pasa al Doc
+  // la base borra todo a los 30 días: las ediciones más viejas salen de la copia que guarda el bot
+  const guardadas = estado.agregadosBase ? (estado.edicionesBot || []).filter((a) => Date.now() - Date.parse(a.creado_en) > 29 * 864e5 && !refs.has(refDe(a)) && !todos.some((b) => b.id === a.id)).map((a) => ({ ...a, vieja: true })) : [];
+  const ediciones = [...todos.filter((a) => esMarca(a, "EDITAR")), ...guardadas].sort((a, b) => String(a.creado_en).localeCompare(String(b.creado_en)));
+  estado.edicionesLA28 = Object.fromEntries(ediciones.filter((a) => String(a.evento_id).startsWith("la28:")).map((a) => [a.evento_id, leerEdicion(a)]));
   const todosEv = sumarCaminoLA28([...manuales, ...doc, ...archivados]);
   estado.eventos = todosEv.filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
     const baja = bajas.find((a) => esDe(a, e));
+    const suyas = ediciones.filter((a) => esDe(a, e) || (e.la28 && a.evento_id === e.la28.id)), edicion = suyas.at(-1);
+    if (edicion) { const c = leerEdicion(edicion);
+      // torneo del tracker que ya entró al Doc: del cambio queda el nombre; las fechas y la sede las lleva el Doc
+      if (!esDe(edicion, e)) { delete c.fechas; delete c.lugar; delete c.deporte; }
+      if (Object.keys(c).length) e = { ...e, ...c, version: e.version + ":" + huella(JSON.stringify(c)), editado: { filas: suyas.filter((a) => !a.vieja).map((a) => a.id).filter((id) => String(id || "").includes("-")), vieja: suyas.some((a) => a.vieja), antes: { evento: e.evento, fechas: e.fechas, lugar: e.lugar, deporte: e.deporte } } }; }
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
     const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e) && !refs.has(refDe(a)));
     if (listo) e = { ...e, etiqueta: "publicable", pasadoAPublicable: { antes: e.etiqueta, idBase: String(listo.id || "").includes("-") ? listo.id : null } };
@@ -373,6 +386,57 @@ function combinar() {
       bloques: [...e.bloques, ...mios.map((a) => ({ tipo: "texto", agregado: true, idBase: String(a.id || "").includes("-") ? a.id : null,
         partes: partesConNegrita((a.tipo === "correccion" ? "Corrección: " : "") + a.texto) }))] };
   });
+}
+
+const leerEdicion = (a) => { try { const d = JSON.parse(String(a.texto).slice(String(a.texto).indexOf("{"))); return Object.fromEntries(["evento", "fechas", "lugar", "deporte"].filter((k) => typeof d[k] === "string" && (d[k] || k === "lugar")).map((k) => [k, d[k]])); } catch { return {}; } };
+
+// ---------- editar un evento de la Agenda ----------
+// Se guarda como "correccion" con [EDITAR] y los campos cambiados (no hace falta tocar la base). Lo ven todos y sube a la web.
+const sedeDe = (titulo) => (String(titulo || "").replace(/\s*\([^)]*\)\s*$/, "").match(/^.*(?:\sen\s+|:\s+)(.+)$/i)?.[1] || "").replace(/^(el|la|los|las)\s+(?=\p{Ll})/iu, "").trim();
+function cajaEditar(e, t) {
+  const f = document.createElement("form"), titulo = tituloLindo(e.evento || e.titulo), [ini = "", fin = ini] = window.Web?.fechasDoc?.(e.fechas || "") || [];
+  const lugar = e.lugar ?? (e.manual ? (e.fechas || "").split(" · ").slice(1).join(" · ") : "") ?? "";
+  const sede = lugar || sedeDe(titulo);
+  f.className = "crear editar-evento";
+  f.innerHTML = `<label>Evento<input name="evento" required minlength="3" maxlength="200" value="${escapar(titulo)}"></label>
+    <div class="fila2"><label>Empieza<input type="date" name="ini" value="${ini}"></label><label>Termina<input type="date" name="fin" value="${fin}"></label></div>
+    <div class="fila2"><label>Lugar<input name="lugar" maxlength="120" value="${escapar(sede)}"></label><label>Deporte<input name="deporte" maxlength="60" list="deportes-editar" value="${escapar(nombreDeporte(e.deporte))}"></label></div>
+    <datalist id="deportes-editar">${listaDeportes().map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
+    <p class="ayuda">Lo ven todos y también cambia en la web. Para sumar horarios, rivales o dónde se ve, usá «+ Agregar dato».</p>
+    <div class="pie-editar"><button type="submit" class="principal">Guardar</button><button type="button" class="cancelar">Cancelar</button></div>`;
+  const cerrar = () => { estado.editandoEn = null; };
+  f.querySelector(".cancelar").onclick = () => { cerrar(); t.replaceWith(tarjetaEvento(e, $("#tpl-evento"))); };
+  // una edición de hace más de 30 días ya no está en la base: se anula con otra vacía
+  const anular = () => Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: "[EDITAR] Dejar el título de este evento como estaba. {}" });
+  if (e.editado) f.querySelector(".pie-editar").append(Object.assign(boton("Volver al original", async () => {
+    try { for (const id of e.editado.filas) await Base.borrarDato(id); if (e.editado.vieja) await anular(); cerrar(); dibujar(); avisar("Volvió a como estaba"); } catch { avisar("No se pudo. Probá de nuevo"); }
+  }), { type: "button" }));
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const d = Object.fromEntries([...new FormData(f)].map(([k, v]) => [k, String(v).trim().replace(/\s+/g, " ")])), o = e.editado?.antes || e, c = {};
+    if (d.ini && d.fin && d.fin < d.ini) return avisar("La fecha en que termina es anterior a la que empieza");
+    if (!d.ini && ini) return avisar("Falta la fecha en que empieza");
+    // cambió la ciudad en el título y no tocaron "Lugar": va la del título
+    if (d.evento !== titulo && d.lugar === sede && sede && !sinTildes(d.evento).includes(sinTildes(sede))) d.lugar = sedeDe(d.evento) || sede;
+    if (d.evento !== tituloLindo(o.evento || o.titulo)) c.evento = d.evento;
+    if (d.deporte && nombreDeporte(d.deporte) !== nombreDeporte(o.deporte)) c.deporte = nombreDeporte(d.deporte);
+    const cambioLugar = d.lugar !== sede, cambioFecha = d.ini && (d.ini !== ini || (d.fin || d.ini) !== fin);
+    if (cambioLugar || (e.editado && e.lugar !== o.lugar)) c.lugar = d.lugar;
+    if (cambioFecha || (e.manual && cambioLugar && d.ini)) c.fechas = fechasLargas(d.ini, d.fin || d.ini) + (e.manual && d.lugar ? " · " + d.lugar : "");
+    else if (e.editado && e.fechas !== o.fechas) c.fechas = e.fechas;
+    if (!Object.keys(c).length && !e.editado) { cerrar(); return t.replaceWith(tarjetaEvento(e, $("#tpl-evento"))); }
+    const b = f.querySelector("[type=submit]"); b.disabled = true;
+    try {
+      const viejas = e.editado?.filas || [];
+      if (Object.keys(c).length) {
+        const dice = [c.evento && `se llama «${c.evento}»`, c.deporte && `el deporte es ${c.deporte}`, c.fechas && `las fechas son ${c.fechas.split(" · ")[0]}`, c.lugar && `el lugar es ${c.lugar}`].filter(Boolean).join("; ");
+        await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: `[EDITAR] Cambiar el título del bloque de este evento: ${dice}. ${JSON.stringify(c)}` });
+      } else if (e.editado?.vieja) await anular();
+      for (const id of viejas) await Base.borrarDato(id).catch(() => {});
+      cerrar(); dibujar(); avisar("Evento cambiado");
+    } catch (err) { console.warn(err); b.disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
+  };
+  return f;
 }
 
 function sinTildes(t) { return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim(); }
@@ -900,6 +964,7 @@ function tarjetaEvento(e, tpl) {
   t.classList.toggle("abierto", abierto);
   if (e.la28) { const c = document.createElement("span"); c.className = "chip rumbo " + e.la28.tipo; c.textContent = e.la28.cartel; t.querySelector(".chips").append(c); }
   if (abierto) { detalle.hidden = false;
+    if (estado.editandoEn === e.id && window.Base?.activa()) detalle.append(cajaEditar(e, t));
     if (e.la28) { const p = document.createElement("p"); p.className = "la28-da"; p.innerHTML = `<b>${escapar(e.la28.cartel)}.</b> ${escapar(e.la28.detalle ? e.la28.detalle.replace(/\.?$/, ".") : "")}`; detalle.append(p); }
     detalle.append(...renderBloques(e.bloques)); if (!e.id.startsWith("ba:")) detalle.append(cajaAgregarDato(e, t)); }
   cabeza.onclick = () => {
@@ -941,6 +1006,13 @@ function tarjetaEvento(e, tpl) {
       } catch (err) { avisar("No se pudo crear la nota: " + err.message); n.disabled = false; n.textContent = txt; }
     });
     t.querySelector(".pie").insertBefore(n, t.querySelector(".pie .publicado") || null);
+  }
+  if (e.seccion === "agenda" && !e.archivado && !e.eliminado && !e.multideportivo && !e.partes && !e.id.startsWith("ba:")) {
+    const b = boton("Editar", () => {
+      if (!window.Base?.activa()) return avisar("Entrá con tu mail (arriba a la izquierda) para editar");
+      estado.editandoEn = e.id; estado.abiertos.add(e.id); const n = tarjetaEvento(e, tpl); t.replaceWith(n); n.querySelector(".editar-evento input")?.focus();
+    });
+    b.classList.add("b-editar"); t.querySelector(".pie").insertBefore(b, t.querySelector(".pie .publicado") || null);
   }
   if (!e.manual && !e.archivado && !e.delTracker && !e.id.startsWith("ba:")) botonEliminar(e, t);
   if (!e.archivado && e.etiqueta !== "agenda") selectorEstado(e, t);

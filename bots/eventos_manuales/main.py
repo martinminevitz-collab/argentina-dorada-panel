@@ -10,6 +10,7 @@ sin los mails de quién los cargó.
 Para probarlo:  python -m bots.eventos_manuales.main
 """
 import json
+from datetime import datetime, timezone
 import re
 import urllib.request
 
@@ -70,6 +71,18 @@ def main():
     publicados_panel()
 
 
+def conservar_ediciones(nuevas, guardadas, en_base, refs):
+    """La base borra las filas a los 30 días, pero un torneo de mayo se puede renombrar en diciembre: acá queda la última
+    edición de cada evento. Si alguien la borró desde el panel (tiene menos de 29 días y ya no está), no se conserva."""
+    hoy = datetime.now(timezone.utc)
+    dias = lambda f: (hoy - datetime.fromisoformat(str(f.get("creado_en")).replace("Z", "+00:00"))).days
+    viejas = [f for f in guardadas if f["id"] not in en_base and f["id"].replace("-", "")[:REF] not in refs and 29 <= dias(f) < 500]
+    ultima = {}
+    for f in sorted(viejas + nuevas, key=lambda f: str(f.get("creado_en"))):
+        ultima[f.get("evento_id")] = f
+    return list(ultima.values())
+
+
 def agregados(refs):
     """Datos agregados a un evento desde el panel ("+ Agregar dato") -> data/agregados.json."""
     try:
@@ -77,7 +90,7 @@ def agregados(refs):
     except Exception as e:
         print(f"⚠️  No se pudieron leer los datos agregados: {e}")
         return
-    pendientes, eliminados, noticias, clasif, marcas, dias, notas = [], [], [], [], [], [], []
+    pendientes, eliminados, noticias, clasif, marcas, dias, notas, ediciones = [], [], [], [], [], [], [], []
     for f in filas:
         ref = f["id"].replace("-", "")[:REF]
         if str(f.get("texto") or "").startswith(("[CLASIFICADO]", "[QUITAR-CLASIFICADO]")):  # pestaña 🎯: no va al Doc
@@ -100,13 +113,19 @@ def agregados(refs):
             continue
         if ref in refs:
             continue
+        # "Editar" de la Agenda: el panel lo lee de "ediciones". Los del tracker (la28:) no van al agente: todavía no tienen bloque en el Doc
+        if str(f.get("texto") or "").startswith("[EDITAR]"):
+            ediciones.append({k: f.get(k) for k in ("id", "evento_id", "evento_titulo", "tipo", "texto", "creado_en")})
+            if str(f.get("evento_id") or "").startswith("la28:"):
+                continue
         pendientes.append({"ref": ref, **{k: f.get(k) for k in ("evento_id", "evento_titulo", "tipo", "texto", "creado_en")}})
     ruta = guardar.DATA / "agregados.json"
     nuevo = {"_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. "
                       "El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
-             "pendientes": pendientes, "noticias": noticias}
+             "pendientes": pendientes, "noticias": noticias, "ediciones": ediciones}
     viejo = guardar.leer(ruta, {})
-    if viejo.get("pendientes") != pendientes or viejo.get("noticias", []) != noticias:
+    ediciones[:] = conservar_ediciones(ediciones, viejo.get("ediciones", []), {f["id"] for f in filas}, refs)
+    if viejo.get("pendientes") != pendientes or viejo.get("noticias", []) != noticias or viejo.get("ediciones", []) != ediciones:
         guardar.escribir(ruta, nuevo)
     print(f"✅ Datos agregados: {len(filas)} en la base, {len(pendientes)} pendientes de pasar al Doc")
     guardar_clasificados(clasif)

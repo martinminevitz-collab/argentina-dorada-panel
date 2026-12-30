@@ -1694,3 +1694,10 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 @media (max-width: 999px) { .pant-cab { margin: 12px 16px 8px; padding: 16px 20px; } }
 .grupo-actual { color: var(--celeste); }
 .g-armar-copy { height: 36px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 6px; background: none; color: var(--texto); font: 600 13px var(--f-texto); cursor: pointer; }
+
+/* Editar un evento de la Agenda (v184) */
+.editar-evento, .editar-evento label, .editar-evento .ayuda { font-family: inherit; }
+.editar-evento { margin-bottom: 12px; }
+.editar-evento .pie-editar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.editar-evento .pie-editar button { border: 1px solid var(--borde); background: var(--tarjeta); color: var(--texto); border-radius: 8px; padding: 8px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.editar-evento .pie-editar .principal { background: var(--oro); border-color: var(--oro); color: #0C1A2C; }
