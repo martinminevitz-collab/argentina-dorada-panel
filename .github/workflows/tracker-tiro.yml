@@ -1,5 +1,5 @@
-# RANKINGS DE TIRO, JUDO, TRIATLÓN Y TIRO CON ARCO: los martes baja los rankings oficiales (sin IA) y guarda los argentinos
-# en data/issf-, ijf-, triatlon- y arco-ranking.json, con quién pasó a quién.
+# RANKINGS DE TIRO, JUDO, TRIATLÓN, TIRO CON ARCO Y CICLISMO: los martes baja los rankings oficiales (sin IA) y guarda los argentinos
+# en data/issf-, ijf-, triatlon-, arco- y uci-ranking.json, con quién pasó a quién.
 # Lo usa la tarea semanal que mantiene "Camino a LA 2028".
 name: Rankings LA 2028
 
@@ -34,6 +34,9 @@ jobs:
       - name: Triatlón y tiro con arco
         run: python -m bots.tracker.triatlon_arco
         continue-on-error: true
+      - name: Ciclismo
+        run: python -m bots.tracker.uci
+        continue-on-error: true
       - name: Judo
         run: python -m bots.tracker.ijf
         continue-on-error: true
@@ -41,7 +44,7 @@ jobs:
         run: |
           git config user.name "bot-argentina-dorada"
           git config user.email "bot@users.noreply.github.com"
-          for f in issf ijf triatlon arco; do [ -f "data/$f-ranking.json" ] && git add "data/$f-ranking.json"; done
+          for f in issf ijf triatlon arco uci; do [ -f "data/$f-ranking.json" ] && git add "data/$f-ranking.json"; done
           git diff --cached --quiet && exit 0
           git commit -m "Rankings LA 2028"
           git pull --rebase && git push
