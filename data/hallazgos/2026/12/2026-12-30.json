@@ -84,6 +84,20 @@
   "noticia": false
  },
  {
+  "id": "ffcaa69517ea",
+  "titulo": "Se jubilaron, se subieron a sus bicicletas y partieron de Ushuaia rumbo a La Quiaca para convertir su recorrido por Argentina en una aventura de vida",
+  "resumen": "Se jubilaron, se subieron a sus bicicletas y partieron de Ushuaia rumbo a La Quiaca para convertir su recorrido por Argentina en una aventura de vida Los Andes",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWFJ6NUNtdVIyeFpveWtSMjdjOUFwWXo3OUYzVkNZN1JfeE9jS1U4WExLd2I2a0lZVTdaekxEM1B0dWE4alQ4WEVvZGJ6Mm55SzZvb1BpY3l4ZTF0VlFEeWRpbUxUOVo5MVEydWlBbHB4cGEtaktsU1NzUHpYM1BFc2lUWFdGYkRWR1BrWDFrRE9LSWlnOEVMRlRhb1FFRE9vY0w2bm4wbUp2QU9LY2xkVEpzVmU5ODAtelBhWmpqdC1MOHZCeHI4SVZLc1pQZS1aZG5DX0JIX1JiWmtlUTdpR1ktaTlScHpRYVZRZmwwMmxxQWFYcnF2dnpYNjhsVDZfRl9jYzdoX1Q?oc=5",
+  "fuente": "Los Andes",
+  "deporte": "Ciclismo de ruta",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-29T19:00+00:00",
+  "encontrado": "2026-12-30T03:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "58a7657912cd",
   "titulo": "Correntino cierra el 2026 como N° 1 de Argentina en el ranking Mega Finisher",
   "resumen": "Correntino cierra el 2026 como N° 1 de Argentina en el ranking Mega Finisher Diario Época Corrientes",
@@ -192,6 +206,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-28T11:20+00:00",
   "encontrado": "2026-12-30T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ebc9ebba9f10",
+  "titulo": "Medios argentinos: Nacional quiere fichar a Renato Sanches gratis, pero la brecha salarial sigue siendo amplia",
+  "resumen": "Medios argentinos: Nacional quiere fichar a Renato Sanches gratis, pero la brecha salarial sigue siendo amplia 懂球帝",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XWjE1dy14WUNlQTlFVFZKUW8zd0M0WFYzVHpoUjdkdFQtdjZlMXRvNDBvWURtLW5rYXNydk5McTh1NWdDalUyU0dWRi1UbWFKUEx4TVlfWQ?oc=5",
+  "fuente": "懂球帝",
+  "deporte": "Hockey sobre hielo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-28T08:50+00:00",
+  "encontrado": "2026-12-30T03:18-03:00",
   "bot": "resultados",
   "noticia": false
  }
