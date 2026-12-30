@@ -135,16 +135,21 @@
   // links a notas de diarios o blogs no son donde se ve: queda el canal sin link
   const NO_ES_CANAL = /^https?:\/\/(?:www\.)?(?:blog\.|(?:[\w-]+\.)*(?:infobae|lanacion|clarin|ole|pagina12|ambito|perfil|cronica|minutouno|google|bing)\.|[\w.-]*(?:diario|noticias)[\w-]*\.)/i;
   function linkLimpio(u) { let l = String(u || "").trim().replace(/[).,;]+$/, ""); try { l = decodeURI(l); } catch { return ""; } if (NO_ES_CANAL.test(l)) return ""; return /^https?:\/\/[^\s|<>"]+$/i.test(l) && !/%[0-9a-f]{2}/i.test(l) ? l : ""; }
-  const SITIO_TV = [[/youtu\.?be/i, "YouTube"], [/twitch\./i, "Twitch"], [/olympics\.com/i, "Olympics.com"], [/tycsports/i, "TyC Sports"], [/disneyplus|espn/i, "ESPN"], [/instagram\./i, "Instagram"], [/facebook\./i, "Facebook"]];
+  const SITIO_TV = [[/youtu\.?be/i, "YouTube"], [/twitch\./i, "Twitch"], [/olympics\.com/i, "Olympic Channel"], [/tycsports/i, "TyC Sports"], [/disneyplus/i, "Disney+"], [/\bespn\./i, "ESPN"],
+    [/deportv/i, "DeporTV"], [/dsports/i, "DSports"], [/foxsports/i, "Fox Sports"], [/tvpublica/i, "TV Pública"], [/panamsports/i, "Panam Sports Channel"], [/instagram\./i, "Instagram"], [/facebook\./i, "Facebook"]];
   const nombreTV = (link) => SITIO_TV.find(([re]) => re.test(link))?.[1] || (link.match(/^https?:\/\/(?:www\.)?([^/?#]+)/i)?.[1] ?? "");
+  // los que la web muestra con logo, siempre con el mismo nombre; los demás salen como texto
+  const canalWeb = (n) => [[/\bdirec ?tv sports\b|\bd ?sports\b/gi, "DSports"], [/\bdisney\s*(?:\+|plus\b)/gi, "Disney+"], [/\btyc sports?\b/gi, "TyC Sports"], [/\bdepor ?tv\b/gi, "DeporTV"], [/\bfox sports?\b/gi, "Fox Sports"],
+    [/(?<![\p{L}])(?:tv|televisi[oó]n) p[uú]blica(?![\p{L}])/giu, "TV Pública"], [/\byou ?tube\b/gi, "YouTube"], [/\bolympics\.com\b|\bolympics?(?: channel)?(?![\w.])/gi, "Olympic Channel"], [/\bpanam ?sports?(?: channel)?\b/gi, "Panam Sports Channel"], [/\bespn\b/gi, "ESPN"]]
+    .reduce((t, [re, bien]) => t.replace(re, bien), n);
   function juntarTV(canales) { // sin repetidos: si uno tiene link, queda ese
     const m = new Map();
-    for (const [n, l] of canales) { const nom = (n || nombreTV(l)).replace(/\|/g, "/").trim(); if (!nom) continue; const k = sinT(nom); if (!m.has(k) || (l && !m.get(k)[1])) m.set(k, [nom, l]); }
+    for (const [n, l] of canales) { const nom = canalWeb(n || nombreTV(l)).replace(/\|/g, "/").trim(); if (!nom) continue; const k = sinT(nom); if (!m.has(k) || (l && !m.get(k)[1])) m.set(k, [nom, l]); }
     return [...m.values()].map(([n, l]) => l ? `${n} | ${l}` : n).join("\n");
   }
   // lo que escriben a mano: acomoda la barra si pegaron "Canal https://..."
   const ordenarTV = (t) => juntarTV(String(t || "").split(/\n/).map((r) => { const u = r.match(/https?:\/\/\S+/i)?.[0] || ""; return [r.replace(u, "").replace(/[\s|:–-]+$/, "").trim(), linkLimpio(u)]; }));
-  const CANAL = "(?:tyc|directv|dsports|dgo|espn|tnt|fox|disney|youtube|deportv|tv p|star|flow|claro|olympics|twitch|telefe|canal|hbo|max\\b|prime|paramount|red bull|[\\w.]+ ?tv\\b)";
+  const CANAL = "(?:tyc|directv|panam|olympic|dsports|dgo|espn|tnt|fox|disney|youtube|deportv|tv p|star|flow|claro|olympics|twitch|telefe|canal|hbo|max\\b|prime|paramount|red bull|[\\w.]+ ?tv\\b)";
   // la línea "Transmisión: ..." del bloque. Sin dato confirmado → ""
   const ES_LINEA_TV = /^\W*transmisi[oó]n(?:es)?\s*:\s*(.+)$/i;
   function canalesTV(e) {
@@ -160,7 +165,7 @@
         if (!ns.length && link) ns.push("");
         ns.forEach((n, j) => sal.push([n, j === ns.length - 1 ? link : ""])); // el link es del último que nombra
       };
-      for (const m of t.matchAll(/https?:\/\/\S+/gi)) { tramo(m.index, linkLimpio(m[0])); i = m.index + m[0].length; }
+      for (const m of t.matchAll(/https?:\/\/\S+/gi)) { tramo(m.index, esLinkTV(m[0].replace(/[).,;]+$/, "")) ? linkLimpio(m[0]) : ""); i = m.index + m[0].length; }
       if (i < t.length) tramo(t.length, "");
     }
     return juntarTV(sal);
@@ -1983,7 +1988,7 @@
         label.append(Object.assign(document.createElement("small"), { className: "ayuda", textContent: falta ? "La web todavía no tiene este campo: lo que pongas no se va a guardar. Falta subir el cambio de Code." : "Si tiene más de uno, separalos con comas. Sin comillas: la web las pone sola." }));
       }
       if (k === "ad_transmision") label.append(Object.assign(document.createElement("small"), { className: "ayuda", textContent: it.id && it.meta && !(k in it.meta)
-        ? "La web todavía no tiene este campo: lo que pongas no se va a guardar. Falta subir el cambio de Code." : "Un canal por renglón. Si tiene link, va después de una barra. Si no está confirmado, dejalo vacío." }));
+        ? "La web todavía no tiene este campo: lo que pongas no se va a guardar. Falta subir el cambio de Code." : "Un canal por renglón, el exacto (Disney+ no es ESPN). El link es donde se ve, no el de la nota, y va después de una barra. Si no está confirmado, dejalo vacío." }));
       form.append(label);
     }
     // fecha de publicación: se manda siempre la que tiene la nota, así WordPress no le pone la de hoy al editarla
@@ -2423,7 +2428,7 @@
   let pasando = false;
   async function pasada({ agenda, resultados }) {
     if (!conexion() || pasando) return null;
-    const clave = huella(JSON.stringify(["v182", agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
+    const clave = huella(JSON.stringify(["v183", agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
     let antes = {}; try { antes = JSON.parse(localStorage.getItem("ad-autoweb-pasada")) || {}; } catch { /* primera vez */ }
     if (antes.clave === clave && Date.now() - antes.ts < 36e5) return null;
     pasando = true;

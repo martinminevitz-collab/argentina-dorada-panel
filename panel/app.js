@@ -401,8 +401,8 @@ function cajaAgregarDato(e, t) {
   ta.value = b.texto || ""; sel.value = b.tipo || "dato"; li.value = b.link || "";
   const guardarBorrador = () => (estado.borradorDato[e.id] = { texto: ta.value, tipo: sel.value, link: li.value });
   const ayudaTipo = () => { const tv = sel.value === "transmision";
-    ta.placeholder = tv ? "Dónde se ve. Ej: YouTube de la federación / DSports" : "Ej: Juana Pérez ganó la medalla de **BRONCE** en -57kg";
-    li.placeholder = tv ? "Pegá acá el link de la transmisión" : "Link de la fuente (opcional): así el agente lo puede seguir"; };
+    ta.placeholder = tv ? "El canal exacto. Ej: Disney+ (o: ESPN y Disney+)" : "Ej: Juana Pérez ganó la medalla de **BRONCE** en -57kg";
+    li.placeholder = tv ? "Link donde se ve (no el de la nota)" : "Link de la fuente (opcional): así el agente lo puede seguir"; };
   ayudaTipo();
   ta.oninput = guardarBorrador; sel.onchange = () => { guardarBorrador(); ayudaTipo(); }; li.oninput = guardarBorrador;
   caja.querySelector(".cancelar").onclick = () => { estado.agregandoEn = null; delete estado.borradorDato[e.id]; t.replaceWith(tarjetaEvento(e, $("#tpl-evento"))); };
@@ -971,12 +971,23 @@ function tarjetaEvento(e, tpl) {
 // "Falta info" que ya completaron con "+ Agregar dato": se pasa a Publicable para todos (el agente cambia el título en el Doc)
 // dónde se ve: si el evento ya tiene un link de transmisión lo abre; si no, busca en Google y abre "+ Agregar dato" → Transmisión para pegar el link
 const ES_TRANSMISION = /youtube\.com|youtu\.be|twitch\.tv|olympics\.com\/.*(live|en-vivo|directo)|\btv\b|dsports|espn|tyc|deportv|disney|star\+|stream|en vivo|directo|transmisi/i;
+// ¿el link lleva a donde se ve, o es la nota de donde salió el dato? (30/12) Vale YouTube/Twitch, la web de un canal o una dirección de vivo;
+// las notas ("canal.com/noticias/…") no.
+const CANAL_WEB = /(^|\.)(tycsports|tycsportsplay|deportv|dsports|dgo|directvgo|espn|disneyplus|foxsports|tvpublica|contar|cont|olympics|panamsportschannel|panamsports|paramountplus|flow|telefe|eltrecetv|redbull)\./i;
+function esLinkTV(href) {
+  let u; try { u = new URL(href); } catch { return false; }
+  if (/(^|\.)(youtube\.com|youtu\.be|twitch\.tv|kick\.com)$/i.test(u.hostname)) return true;
+  const ruta = u.pathname.toLowerCase();
+  if (/^blog\.|noticias|diario|substack|wordpress/i.test(u.hostname) || /\/(notas?|noticias?|news|articulos?|articles?|blog|story|historia)\b|nid:?\d|\/20\d\d\/\d\d?\/|\.html?$/.test(ruta)) return false;
+  if (CANAL_WEB.test(u.hostname)) return (ruta.split("/").filter(Boolean).at(-1) || "").split("-").length < 6; // "copa-davis-argentina-volvera-a-jugar…" es una nota
+  return /\.tv$|(^|[./-])(tv|live|watch|stream(ing)?|play|en-?vivo|directo|channel)([./-]|$)/i.test(u.hostname + ruta);
+}
 function linkTransmision(e) {
   for (const b of e.bloques || []) {
     const txt = (b.partes || []).map((p) => p.t).join(" ");
-    const conLink = (b.partes || []).find((p) => p.href && (ES_TRANSMISION.test(p.href) || /transmisi|c[oó]mo ver|en vivo|tv/i.test(txt)));
+    const conLink = (b.partes || []).find((p) => p.href && esLinkTV(p.href) && (ES_TRANSMISION.test(p.href) || /transmisi|c[oó]mo ver|en vivo|tv/i.test(txt)));
     if (conLink) return conLink.href;
-    const m = /transmisi[oó]n:?[^\n]*?(https?:\/\/\S+)/i.exec(txt); if (m) return m[1];
+    const m = /transmisi[oó]n:?[^\n]*?(https?:\/\/\S+)/i.exec(txt); if (m && esLinkTV(m[1])) return m[1];
   }
   return "";
 }
