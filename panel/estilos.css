@@ -1611,7 +1611,7 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 /* el título "Hoy" queda para lectores de pantalla: lo grande es el recuadro de arriba */
 .principal:has(.modo-hoy) .pant-cab { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
 .hoy-hero { position: relative; overflow: hidden; border-radius: var(--radio); background: #D4AE5C; color: #0C1A2C; }
-.hoy-hero.al-dia { background: #A9D0F0; }
+.hoy-hero.al-dia { background: var(--cel-claro); }
 .hoy-curvas { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #0C1A2C; stroke-width: 1.5; opacity: .16; pointer-events: none; }
 .hoy-hero-txt { position: relative; max-width: 720px; padding: 28px 32px 32px; }
 .hoy-fecha { margin: 0; font: 600 14px/1.4 var(--f-texto); }
@@ -1653,8 +1653,10 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 .hoy-cifras b { font: 400 40px/1 var(--f-titulo); font-variant-numeric: tabular-nums; color: var(--texto); }
 .hoy-cifras span { font: 500 13px/1.4 var(--f-texto); color: var(--texto-2); }
 
-/* Noticias: papel claro de noche, azul noche de día */
-.hoy-not { --texto: #0C1A2C; --texto-2: #5C6270; --linea-hoy: #E0DACB; padding: 16px 24px; border-radius: var(--radio); background: #F6F3EC; color: #0C1A2C; }
+/* Noticias: de noche, un celeste grisado que no encandila; de día, azul noche */
+.hoy-not, .hoy-com { padding: 16px 24px; border-radius: var(--radio); }
+.hoy-not { --texto: #0C1A2C; --texto-2: #33475C; --linea-hoy: rgba(12, 26, 44, .2); background: #9DB4C9; color: #0C1A2C; }
+.hoy-com { background: var(--tarjeta); box-shadow: inset 0 0 0 1px var(--borde-suave); }
 :root[data-theme="light"] .hoy-not { --texto: #FFFFFF; --texto-2: #A7B7CA; --linea-hoy: #24405F; background: #0C1A2C; color: #FFFFFF; }
 .hoy-not .hoy-fila + .hoy-fila { border-top: 1px solid var(--linea-hoy); }
 .hoy-red { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--linea-hoy); border-radius: 50%; background: none; color: var(--texto-2); cursor: pointer; }
@@ -1662,12 +1664,11 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
 @media (hover: hover) { .hoy-toca:hover .hoy-tit { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; } .hoy-red:hover { border-color: currentColor; color: var(--texto); } .hoy-ir:hover { color: var(--texto); } }
 @media (prefers-reduced-motion: reduce) { .hoy-cab svg { transition: none; } }
 @media (min-width: 1000px) {
-  .lista.modo-hoy { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 48px; padding: 0; }
+  .lista.modo-hoy { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px; padding: 0; }
   .hoy-hero { grid-column: 1 / -1; }
-  .hoy-col { display: grid; gap: 28px; align-content: start; min-width: 0; }
+  .hoy-col { display: grid; gap: 20px; align-content: start; min-width: 0; }
   .hoy-com, .hoy-not, .hoy-dia, .hoy-ig { order: 0; }
-  .hoy-com { padding-top: 16px; }
-  .hoy-dia { padding-inline: 24px; }
+  .hoy-dia, .hoy-ig { padding-inline: 24px; }
 }
 @media (max-width: 600px) {
   .hoy-hero-txt { padding: 20px 20px 24px; }
@@ -1675,5 +1676,21 @@ input[type=search], select { height: 38px; padding: 0 12px; border-radius: 6px; 
   .hoy-cab { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
   .hoy-res { grid-column: 1; grid-row: 2; }
   .hoy-cab svg { grid-column: 2; grid-row: 1; }
-  .hoy-not { padding: 12px 16px; }
+  .hoy-not, .hoy-com { padding: 12px 16px; }
 }
+
+/* ---------- Celeste en todo el panel (pedido de Martín, 29/12) ----------
+   Regla: celeste = dónde estás y qué elegiste (título, menú, filtros). Dorado = botones para hacer algo y medallas. */
+:root { --cel-claro: #A9D0F0; }
+.pant-cab { background: var(--cel-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='120' viewBox='0 0 520 120' fill='none' stroke='%230C1A2C' stroke-opacity='.16' stroke-width='1.5'%3E%3Cpath d='M60 130C80 80 150 90 160 40S200 0 210-10M120 130C140 84 205 88 218 42S262 2 274-10M180 130C202 88 262 86 278 44S324 4 338-10M240 130C264 92 318 84 338 46S386 6 402-10M300 130C326 96 376 82 398 48S448 8 466-10M360 130C388 100 434 80 458 50S510 10 530-10'/%3E%3C/svg%3E") right center / auto 100% no-repeat; border-radius: var(--radio); padding: 20px 24px; }
+.pant-cab h1 { color: #0C1A2C; }
+.pestanas button.activa, .pestanas button.activa:not(.multi) { background: var(--cel-claro); color: #0C1A2C; box-shadow: none; }
+.pestanas .n { background: rgba(142, 195, 238, .18); color: var(--celeste); }
+.pestanas button.activa .n { background: #0C1A2C; color: #fff; }
+.chips-filtro button.activo, .g-plantillas button.activo { background: var(--cel-claro); border-color: var(--cel-claro); color: #0C1A2C; }
+.selector button.activo { background: var(--cel-claro); border-color: var(--cel-claro); color: #0C1A2C; }
+.g-formatos button.elegido, .g-formatos button[aria-expanded="true"], .pestanas .grupo-btn.elegido { border-color: var(--celeste); }
+.w-partes button[aria-selected="true"] { border-bottom-color: var(--celeste); }
+@media (max-width: 999px) { .pant-cab { margin: 12px 16px 8px; padding: 16px 20px; } }
+.grupo-actual { color: var(--celeste); }
+.g-armar-copy { height: 36px; padding: 0 12px; border: 1px solid var(--borde); border-radius: 6px; background: none; color: var(--texto); font: 600 13px var(--f-texto); cursor: pointer; }
