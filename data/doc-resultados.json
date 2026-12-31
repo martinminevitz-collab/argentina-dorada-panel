@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-30T23:07-03:00",
- "actualizado_doc": "30/12/2026 22:55",
+ "leido": "2026-12-31T11:07-03:00",
+ "actualizado_doc": "31/12/2026 11:20",
  "eventos": [
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
@@ -108,6 +108,129 @@
    "publicado_en_doc": false
   },
   {
+   "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA (1 al 3 de enero de 2027)",
+   "deporte": "ESQUÍ DE FONDO",
+   "evento": "COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA",
+   "fechas": "1 al 3 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Primeras tres etapas del Tour de Ski, que sigue en Oberstdorf y termina en Val di Fiemme"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Franco Dal Farra (@francoo_df)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "dc4ec40b"
+   ],
+   "id": "b251881cf11c",
+   "version": "abd558073f",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO FEMENINA EN FLACHAU, AUSTRIA (4 al 5 de enero de 2027)",
+   "deporte": "ESQUÍ ALPINO",
+   "evento": "COPA DEL MUNDO FEMENINA EN FLACHAU, AUSTRIA",
+   "fechas": "4 al 5 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.derstandard.at/story/3000000355652/katharina-truppe-in-courchevel-auf-podestkurs",
+       "href": "https://www.derstandard.at/story/3000000355652/katharina-truppe-in-courchevel-auf-podestkurs"
+      },
+      {
+       "t": " (Fechas)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corren un gigante y un slalom"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Francesca Baruzzi (@franbaruzzi)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "fa26bf30"
+   ],
+   "id": "f91e721b9375",
+   "version": "b02ddeb0e7",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN OBERSTDORF, ALEMANIA (5 al 6 de enero de 2027)",
+   "deporte": "ESQUÍ DE FONDO",
+   "evento": "COPA DEL MUNDO (TOUR DE SKI) EN OBERSTDORF, ALEMANIA",
+   "fechas": "5 al 6 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Etapas 4 y 5 del Tour de Ski"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Franco Dal Farra (@francoo_df)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "06a32b9c"
+   ],
+   "id": "0ea1fef05dd5",
+   "version": "2c9f7cc7e4",
+   "publicado_en_doc": false
+  },
+  {
    "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN VAL DI FASSA, ITALIA (7 al 10 de enero de 2027)",
    "deporte": "ESQUÍ ALPINO",
    "evento": "COPA DEL MUNDO EN VAL DI FASSA, ITALIA",
@@ -116,6 +239,26 @@
    "seccion": "agenda",
    "ya_publicado": false,
    "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fassa.com/programma",
+       "href": "https://www.fassa.com/programma"
+      },
+      {
+       "t": " (Programa)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Se corren un descenso el sábado 9/1 y un super-G el domingo 10/1"
+      }
+     ]
+    },
     {
      "tipo": "texto",
      "partes": [
@@ -129,7 +272,40 @@
     "318fc6f5"
    ],
    "id": "9c4979db592e",
-   "version": "6098a59c3b",
+   "version": "6156569354",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN VAL DI FIEMME, ITALIA (8 al 10 de enero de 2027)",
+   "deporte": "ESQUÍ DE FONDO",
+   "evento": "COPA DEL MUNDO (TOUR DE SKI) EN VAL DI FIEMME, ITALIA",
+   "fechas": "8 al 10 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Últimas tres etapas del Tour de Ski"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Franco Dal Farra (@francoo_df)"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "9742f8f6"
+   ],
+   "id": "c037384a5ba0",
+   "version": "aac0154144",
    "publicado_en_doc": false
   },
   {

@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Frana anunció los convocados de Argentina para la Copa Davis ante Eslovaquia: regresa Etcheverry",
+   "evento_id": "n:678226814ce4",
+   "marcado_en": "2026-12-31T13:24:48.15+00:00"
+  },
+  {
+   "titulo": "El misionero Esteban Kelm fue convocado a Los Gladiadores y sueña con el Mundial 2027",
+   "evento_id": "n:0412e9c2f7d7",
+   "marcado_en": "2026-12-31T13:24:45.47+00:00"
+  },
+  {
    "titulo": "Ulises Saravia a puro récord en España",
    "evento_id": "n:f7f7b6d7e612",
    "marcado_en": "2026-12-31T05:01:25.174+00:00"
