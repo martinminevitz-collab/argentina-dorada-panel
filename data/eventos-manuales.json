@@ -961,6 +961,66 @@
    "detalle": "Slalom Gigante:\nFrancesca Baruzzi finalizó 24ª con un tiempo de 2:16.82. Es el mejor resultado de su carrera y la mejor marca en gigante femenino de la histoia argentina\n\nCompite en Slalom el martes",
    "link": null,
    "creado_en": "2026-12-28T15:23:17.028058+00:00"
+  },
+  {
+   "ref": "fa26bf30",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí alpino",
+   "titulo": "Copa del Mundo",
+   "fechas": "04 al 05/01/2027",
+   "lugar": "Flachau, Austria",
+   "detalle": "Compite Francesca Baruzzi @franbaruzzi",
+   "link": null,
+   "creado_en": "2026-12-31T00:42:18.346715+00:00"
+  },
+  {
+   "ref": "318fc6f5",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí alpino",
+   "titulo": "Copa del Mundo",
+   "fechas": "07 al 10/01/2027",
+   "lugar": "Val Di Fassa, Italia",
+   "detalle": "Compite Nicole Begué @nicky_bt",
+   "link": null,
+   "creado_en": "2026-12-31T00:43:23.58323+00:00"
+  },
+  {
+   "ref": "dc4ec40b",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "Copa del Mundo",
+   "fechas": "01 al 03/01/2027",
+   "lugar": "Les Rousses, Francia",
+   "detalle": "Compite Franco Dal Farra @francoo_df",
+   "link": null,
+   "creado_en": "2026-12-31T00:44:06.585424+00:00"
+  },
+  {
+   "ref": "06a32b9c",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "Copa del Mundo",
+   "fechas": "05 al 06/01/2027",
+   "lugar": "Oberstdorf, Alemania",
+   "detalle": "Compite Franco Dal Farra @francoo_df",
+   "link": null,
+   "creado_en": "2026-12-31T00:44:37.372246+00:00"
+  },
+  {
+   "ref": "9742f8f6",
+   "seccion": "agenda",
+   "estado": "agenda",
+   "deporte": "Esquí cross country",
+   "titulo": "Copa del Mundo",
+   "fechas": "08 al 10/01/2027",
+   "lugar": "Val Di Fiemme, Italia",
+   "detalle": "Compite Franco Dal Farra @francoo_df",
+   "link": null,
+   "creado_en": "2026-12-31T00:45:13.221039+00:00"
   }
  ]
 }
