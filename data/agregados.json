@@ -776,30 +776,6 @@
    "tipo": "correccion",
    "texto": "[ESTADO] publicable — en el título poner PUBLICABLE (sacar \"(Necesito más info)\" o las fechas de en curso)",
    "creado_en": "2026-12-22T03:20:47.364006+00:00"
-  },
-  {
-   "ref": "6196db1a",
-   "evento_id": "961f1e2067dc",
-   "evento_titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - JUEGOS MUNDIALES UNIVERSITARIOS DE INVIERNO EN CHANGCHUN, CHINA (15 al 25 de enero de 2027)",
-   "tipo": "correccion",
-   "texto": "[EDITAR] Cambiar el título del bloque de este evento: se llama «Juegos Mundiales Universitarios de Invierno». {\"evento\":\"Juegos Mundiales Universitarios de Invierno\"}",
-   "creado_en": "2026-12-30T23:47:20.680535+00:00"
-  },
-  {
-   "ref": "9a262414",
-   "evento_id": "783aba970ded",
-   "evento_titulo": "HANDBALL - MUNDIAL MASCULINO EN ALEMANIA (13 al 31 de enero de 2027)",
-   "tipo": "correccion",
-   "texto": "[EDITAR] Cambiar el título del bloque de este evento: se llama «Mundial Masculino». {\"evento\":\"Mundial Masculino\"}",
-   "creado_en": "2026-12-30T23:47:36.054932+00:00"
-  },
-  {
-   "ref": "2d3e7e4a",
-   "evento_id": "5e2f72292422",
-   "evento_titulo": "BEACH VÓLEY - 3RA ETAPA DEL CIRCUITO SUDAMERICANO 2026-27 EN PUNTA DEL ESTE, URUGUAY (15 al 17 de enero de 2027)",
-   "tipo": "correccion",
-   "texto": "[EDITAR] Cambiar el título del bloque de este evento: se llama «3ra Etapa del Circuito Sudamericano 2026-27». {\"evento\":\"3ra Etapa del Circuito Sudamericano 2026-27\"}",
-   "creado_en": "2026-12-30T23:47:46.96432+00:00"
   }
  ],
  "noticias": [
@@ -828,30 +804,5 @@
    "creado_en": "2026-12-04T12:09:18.234661+00:00"
   }
  ],
- "ediciones": [
-  {
-   "id": "6196db1a-25c7-4380-bdb9-fd546cabcda2",
-   "evento_id": "961f1e2067dc",
-   "evento_titulo": "PATINAJE ARTÍSTICO SOBRE HIELO - JUEGOS MUNDIALES UNIVERSITARIOS DE INVIERNO EN CHANGCHUN, CHINA (15 al 25 de enero de 2027)",
-   "tipo": "correccion",
-   "texto": "[EDITAR] Cambiar el título del bloque de este evento: se llama «Juegos Mundiales Universitarios de Invierno». {\"evento\":\"Juegos Mundiales Universitarios de Invierno\"}",
-   "creado_en": "2026-12-30T23:47:20.680535+00:00"
-  },
-  {
-   "id": "9a262414-ec75-4929-b606-c25d04c2e7b7",
-   "evento_id": "783aba970ded",
-   "evento_titulo": "HANDBALL - MUNDIAL MASCULINO EN ALEMANIA (13 al 31 de enero de 2027)",
-   "tipo": "correccion",
-   "texto": "[EDITAR] Cambiar el título del bloque de este evento: se llama «Mundial Masculino». {\"evento\":\"Mundial Masculino\"}",
-   "creado_en": "2026-12-30T23:47:36.054932+00:00"
-  },
-  {
-   "id": "2d3e7e4a-a159-4e56-89cb-af8430bd73c9",
-   "evento_id": "5e2f72292422",
-   "evento_titulo": "BEACH VÓLEY - 3RA ETAPA DEL CIRCUITO SUDAMERICANO 2026-27 EN PUNTA DEL ESTE, URUGUAY (15 al 17 de enero de 2027)",
-   "tipo": "correccion",
-   "texto": "[EDITAR] Cambiar el título del bloque de este evento: se llama «3ra Etapa del Circuito Sudamericano 2026-27». {\"evento\":\"3ra Etapa del Circuito Sudamericano 2026-27\"}",
-   "creado_en": "2026-12-30T23:47:46.96432+00:00"
-  }
- ]
+ "ediciones": []
 }

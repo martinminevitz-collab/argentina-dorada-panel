@@ -1,6 +1,14 @@
 {
  "_nota": "Cuentas de Instagram que están en el Doc y no en la planilla 'Etiquetas Instagram'. 'pendientes' (con nombre) las suma el agente de la mañana; 'sin_nombre' las revisa una persona.",
- "pendientes": [],
+ "pendientes": [
+  {
+   "nombre": "Nicole Begué",
+   "usuario": "nicky_bt",
+   "deporte": "Esquí alpino",
+   "evento": "COPA DEL MUNDO EN VAL DI FASSA, ITALIA",
+   "visto": "2026-12-31"
+  }
+ ],
  "sin_nombre": [
   {
    "nombre": "",
