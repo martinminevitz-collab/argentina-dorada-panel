@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "08685880",
-   "evento_id": "78b397fb3996",
-   "evento_titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
-   "tipo": "dato",
-   "texto": "Jonatan Mattos se consagró **CAMPEÓN** del singles y tambien en dobles SH6 con Martin Casini (@martincasini20)\n• Natalia Caro (Individual femenino): Avanzó a semifinales tras vencer a la brasileña Lucivania Dos Santos por 21-6 y 21-3.\n• Natalia Caro y Ruth Vicente (Dobles femenino): Clasificaron a semifinales al derrotar a una dupla de Brasil por 21-19 y 21-12.\n• Natalia Caro y Sebastián Robledo (Dobles mixto): Pasaron a semifinales tras superar a la pareja conformada por Denis Lara (Perú) y Ruth Vicente.",
-   "creado_en": "2026-12-01T02:32:15.009764+00:00"
-  },
-  {
    "ref": "20036d83",
    "evento_id": "78b397fb3996",
    "evento_titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
