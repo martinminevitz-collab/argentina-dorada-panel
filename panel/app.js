@@ -119,6 +119,7 @@ async function cargar() {
     estado.igStats = await bajarJSON("ig-stats.json").catch(() => null);
     estado.multiAuto = (await bajarJSON("multideportivos-auto.json").catch(() => ({}))).pendientes || [];
     estado.tracker = await bajarJSON("tracker-la28.json").catch(() => null); // "Camino a LA 2028": lo mismo que lee la web
+    estado.circuitos = (await bajarJSON("circuitos.json").catch(() => ({}))).circuitos || []; // circuitos para vigilar (ej. bodyboard): no suben a la web
     estado.medalleros = medalleros;
     estado.doc = doc; estado.corrida = corrida;
     estado.docEventos = unirPorRef(doc?.eventos || []);
@@ -330,6 +331,25 @@ function sumarCaminoLA28(eventos) {
   return out;
 }
 
+// circuitos internacionales donde puede haber argentinos (data/circuitos.json). Cuando el agente confirma uno, carga la etapa en el Doc y manda esa.
+function sumarCircuitos(eventos) {
+  const hoy = new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10), out = eventos.slice();
+  const pal = (x) => sinTildes(x).split(/[^a-z0-9]+/).filter((w) => w.length > 3 && !["bodyboard", "final", "gran", "festival"].includes(w));
+  for (const c of estado.circuitos || []) for (const t of c.eventos || []) {
+    if (t.hasta < hoy) continue;
+    const suyas = new Set(pal(`${t.nombre} ${t.lugar}`));
+    if (eventos.some((e) => { // ya está en el Doc o cargado a mano: mismo deporte, fechas que se pisan y nombre o lugar en común
+      if (sinTildes(nombreDeporte(e.deporte)) !== sinTildes(nombreDeporte(c.deporte))) return false;
+      const [ini, fin = ini] = window.Web?.fechasDoc?.(e.fechas || "") || [];
+      return ini && ini <= t.hasta && fin >= t.desde && pal(`${e.evento || e.titulo} ${e.lugar || ""}`).some((w) => suyas.has(w));
+    })) continue;
+    out.push({ id: `circ:${c.id}-${sinTildes(t.nombre).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-${t.desde.slice(0, 4)}`, delTracker: true, vigilar: true, titulo: t.nombre, evento: t.nombre,
+      deporte: c.deporte, seccion: "agenda", etiqueta: "agenda", lugar: t.lugar, fechas: fechasLargas(t.desde, t.hasta), version: huella(JSON.stringify(t)),
+      bloques: [{ tipo: "texto", partes: [{ t: `${c.nombre}. ${t.detalle}.` }] }, ...(t.fechas_a_confirmar ? [{ tipo: "texto", partes: [{ t: "Las fechas todavía pueden cambiar." }] }] : []), { tipo: "link", partes: [{ t: t.link, href: t.link }] }] });
+  }
+  return out;
+}
+
 function combinar() {
   const doc = estado.docEventos || [];
   // también los que ya estuvieron en el Doc y el agente sacó (publicados/eliminados/vencidos): si no, el de a mano reaparecía
@@ -365,7 +385,7 @@ function combinar() {
   const guardadas = estado.agregadosBase ? (estado.edicionesBot || []).filter((a) => Date.now() - Date.parse(a.creado_en) > 29 * 864e5 && !refs.has(refDe(a)) && !todos.some((b) => b.id === a.id)).map((a) => ({ ...a, vieja: true })) : [];
   const ediciones = [...todos.filter((a) => esMarca(a, "EDITAR")), ...guardadas].sort((a, b) => String(a.creado_en).localeCompare(String(b.creado_en)));
   estado.edicionesLA28 = Object.fromEntries(ediciones.filter((a) => String(a.evento_id).startsWith("la28:")).map((a) => [a.evento_id, leerEdicion(a)]));
-  const todosEv = sumarCaminoLA28([...manuales, ...doc, ...archivados]);
+  const todosEv = sumarCircuitos(sumarCaminoLA28([...manuales, ...doc, ...archivados]));
   estado.eventos = todosEv.filter((e) => !noCubrimos(`${e.deporte} ${e.titulo || e.evento}`)).map((e) => {
     const baja = bajas.find((a) => esDe(a, e));
     const suyas = ediciones.filter((a) => esDe(a, e) || (e.la28 && a.evento_id === e.la28.id)), edicion = suyas.at(-1);
@@ -978,6 +998,7 @@ function tarjetaEvento(e, tpl) {
   cabeza.setAttribute("aria-expanded", abierto);
   t.classList.toggle("abierto", abierto);
   if (e.la28) { const c = document.createElement("span"); c.className = "chip rumbo " + e.la28.tipo; c.textContent = e.la28.cartel; t.querySelector(".chips").append(c); }
+  if (e.vigilar) { const c = document.createElement("span"); c.className = "chip rumbo"; c.textContent = "Falta ver si va Argentina"; t.querySelector(".chips").append(c); }
   if (abierto) { detalle.hidden = false;
     if (estado.editandoEn === e.id && window.Base?.activa()) detalle.append(cajaEditar(e, t));
     if (e.la28) { const p = document.createElement("p"); p.className = "la28-da"; p.innerHTML = `<b>${escapar(e.la28.cartel)}.</b> ${escapar(e.la28.detalle ? e.la28.detalle.replace(/\.?$/, ".") : "")}`; detalle.append(p); }
@@ -1002,7 +1023,7 @@ function tarjetaEvento(e, tpl) {
     if (window.Reel) t.querySelector(".pie").insertBefore(boton("Reel", () => { estado.tab = "reel"; dibujar(); Reel.desdeEvento(e.id); window.scrollTo({ top: 0 }); }), t.querySelector(".pie .publicado"));
   }
   // Web (v169): la agenda sube sola y los resultados suben al tocar "Publicado". Acá queda el botón para sacarlo o volver a ponerlo.
-  if (window.Web?.conectado() && !e.eliminado && (e.seccion === "agenda" || estaPublicado(e) || Web.enWeb(e))) {
+  if (window.Web?.conectado() && !e.eliminado && !e.vigilar && (e.seccion === "agenda" || estaPublicado(e) || Web.enWeb(e))) {
     const w = botonWeb(e); t.querySelector(".pie").insertBefore(w, t.querySelector(".pie .publicado") || null);
   }
   if (window.Web?.conectado() && e.seccion === "resultados" && (e.archivado || e.etiqueta === "publicable" || e.pasadoAPublicable)) {
@@ -1831,6 +1852,7 @@ let tAuto;
 function programarPasada() { clearTimeout(tAuto); tAuto = setTimeout(pasadaWeb, 5000); }
 // "Editar" cambia el evento de la web en el momento (antes esperaba a la pasada automática, y si alguien lo había retocado en la web no cambiaba)
 async function editadoALaWeb(antes) {
+  if (antes.vigilar) return;
   if (!window.Web?.conectado()) return avisar("Evento cambiado. En la web cambia cuando abra el panel alguien conectado a la web");
   const e = estado.eventos.filter((x) => x.id === antes.id).sort((a, b) => (b.titulo === antes.titulo) - (a.titulo === antes.titulo))[0]; if (!e) return;
   try {
@@ -1841,7 +1863,7 @@ async function editadoALaWeb(antes) {
 async function pasadaWeb() {
   if (!estado.listo || !window.Web?.conectado() || !window.Base?.activa() || llegoBase.size < 3 || !estado.doc) return;
   const marca = (e) => (e.partes || [e]).map((x) => estado.publicados[x.id]).find(Boolean);
-  const agenda = estado.eventos.filter((e) => e.seccion === "agenda" && !e.archivado && !e.vencido);
+  const agenda = estado.eventos.filter((e) => e.seccion === "agenda" && !e.archivado && !e.vencido && !e.vigilar);
   const resultados = estado.eventos.filter((e) => e.seccion === "resultados" && !e.multideportivo && !e.eliminado && estaPublicado(e) && !tieneNovedades(e) && marca(e)?.en)
     .map((e) => ({ ...e, marcadoEn: marca(e).en }));
   try {

@@ -35,7 +35,7 @@
   function compiten() {
     const hoy = cero(), out = [];
     for (const e of estado.eventos) {
-      if (e.eliminado || e.vencido || !(e.seccion === "agenda" || e.etiqueta === "en_curso")) continue;
+      if (e.eliminado || e.vencido || e.vigilar || !(e.seccion === "agenda" || e.etiqueta === "en_curso")) continue;
       const [ini, fin = ini] = window.Web?.fechasDoc?.(e.fechas || "") || [];
       const vivo = e.etiqueta === "en_curso" || (ini && deISO(ini) <= hoy);
       if (!vivo && !ini) continue;

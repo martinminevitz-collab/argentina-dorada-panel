@@ -22,6 +22,7 @@
     {"nombre": "Lucha", "buscar": "\"lucha olímpica\" OR \"lucha grecorromana\" OR \"lucha libre olímpica\" OR \"luchadora argentina\" OR \"luchador argentino\" OR \"Federación Argentina de Lucha\"", "excluir": ["lucha contra", "wwe", "jornada de lucha", "semana nacional de lucha"], "activo": true},
     {"nombre": "Natacion", "buscar": "natación Sudamericano OR Mundial OR Panamericano OR récord", "activo": true},
     {"nombre": "Rafting", "buscar": "rafting (selección OR mundial OR panamericano OR sudamericano OR \"copa del mundo\" OR campeonato)", "activo": true},
-    {"nombre": "Canotaje oceánico", "buscar": "\"canotaje oceánico\" OR surfski OR \"surf ski\" OR \"kayak de mar\" OR \"canoe ocean racing\"", "activo": true}
+    {"nombre": "Canotaje oceánico", "buscar": "\"canotaje oceánico\" OR surfski OR \"surf ski\" OR \"kayak de mar\" OR \"canoe ocean racing\"", "activo": true},
+    {"nombre": "Bodyboard", "buscar": "bodyboard OR bodyboarding (mundial OR circuito OR IBC OR panamericano OR sudamericano OR selección OR campeonato)", "activo": true}
   ]
 }
