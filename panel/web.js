@@ -2310,8 +2310,7 @@
     const conTV = await webConTV(), tv = conTV ? canalesTV(e) : "";
     const lineas = (e.bloques || []).filter((b) => b.tipo === "texto" || b.tipo === "sub").map((b) => DetalleWeb.limpiar(DetalleWeb.crudo(b))).filter((l) => !conTV || !/^transmisi[oó]n(es)?\s*:/i.test(l))
       .filter((l) => /\p{L}{2}/u.test(l) && !/^[^:]{3,30}:$/.test(l) && !/\(creo\b/i.test(l) && !/^(ref panel|faltan?\b|etiquetar|hay fotos|fuente\b|ojo\b|confirmar|revisar|pedir|no encontramos)/.test(norm(l)));
-    const lindo = tituloLindo(evento), deporte = await deporteWeb(e.deporte);
-    const lugar = e.lugar ?? (lindo.match(/^.*\sen\s+([^()]+?)\s*(\(|$)/i)?.[1] || "").replace(/^(el|la|los|las)\s+/i, "");
+    const { evento: lindo, lugar } = separarLugar(e), deporte = await deporteWeb(e.deporte); // la web muestra el lugar aparte: en el título no va
     // camino a LA 2028: primer renglón, con lo que da de verdad ("Clasifica a…", "Suma puntos para…")
     const da = e.la28 ? `<p><strong>${esc(e.la28.cartel.replace("LA 2028", "Los Ángeles 2028"))}.</strong>${e.la28.detalle ? " " + esc(e.la28.detalle.replace(/\.?$/, ".")) : ""}</p>` : "";
     // "Sitio oficial" en la web: solo si el Doc dice que es la web oficial (los demás links suelen ser notas de otros medios)
@@ -2332,7 +2331,7 @@
       meta: { ad_atleta: atletasEn(nombran, await todosLosAtletas()), ad_fecha: fecha, ad_competencia: conDisciplina(DetalleWeb.corto(evento), e.deporte), ad_resultado: detalle.principal } };
   }
   async function crear(ruta, e, cuerpo, status) {
-    const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo: { ...conMarca(cuerpo, e.id), status } });
+    const { datos } = await api(`${ruta}?context=edit`, { metodo: "POST", cuerpo: { ...conEdicion(conMarca(cuerpo, e.id), e), status } });
     // si otra persona lo creó en el mismo momento, WordPress le agrega "-2" a la dirección: queda el primero
     if (status === "publish" && datos.slug && datos.slug !== cuerpo.slug && /-\d$/.test(datos.slug) && datos.slug.replace(/-\d$/, "") === cuerpo.slug) {
       const { datos: otro } = await api(`${ruta}?slug=${cuerpo.slug}&status=publish&context=edit&_fields=id,status`);
@@ -2341,12 +2340,46 @@
     return datos;
   }
   // lo que ya está: se actualiza solo si nadie lo tocó a mano y cambió algo. Devuelve true si guardó.
+  // "Editar" del panel manda aunque lo hayan retocado en la web: una vez por cada edición (queda anotada en el texto, invisible),
+  // y solo en lo que se editó (nombre y lugar, fechas, deporte). El resto de lo escrito a mano no se toca.
+  const EDICION = /\s*<!-- ad-edit (\w+) -->\s*/;
+  const huellaEdicion = (e) => e.editado?.campos?.length ? huella(JSON.stringify(["evento", "lugar", "fechas", "deporte"].map((k) => e[k] ?? ""))) : "";
+  const conEdicion = (cuerpo, e) => { const ed = huellaEdicion(e); return ed ? { ...cuerpo, content: `${cuerpo.content}\n<!-- ad-edit ${ed} -->` } : cuerpo; };
   async function actualizar(ruta, e, x, cuerpo) {
-    const m = marcaDe(x); if (!m?.intacta || firma(cuerpo.title, cuerpo.content, cuerpo.meta) === m.firma) return false;
+    const m = marcaDe(x), ed = huellaEdicion(e), crudo = String(x.content?.raw || "");
+    if (!m?.intacta) {
+      if (!ed || crudo.match(EDICION)?.[1] === ed) return false;
+      const c = e.editado.campos, va = {}, meta = {};
+      if (c.includes("evento") || c.includes("lugar")) { va.title = cuerpo.title; meta.ad_lugar = cuerpo.meta.ad_lugar; }
+      if (c.includes("fechas")) Object.assign(meta, { ad_inicio: cuerpo.meta.ad_inicio, ad_fin: cuerpo.meta.ad_fin });
+      if (c.includes("deporte") && cuerpo.deportes.length) va.deportes = cuerpo.deportes;
+      await api(`${ruta}/${x.id}`, { metodo: "POST", cuerpo: { ...va, meta, content: `${crudo.replace(EDICION, "\n")}\n<!-- ad-edit ${ed} -->` } });
+      return true;
+    }
+    if (firma(cuerpo.title, cuerpo.content, cuerpo.meta) === m.firma && (!ed || crudo.match(EDICION)?.[1] === ed)) return false;
     const { slug, ...resto } = cuerpo; // la dirección no cambia: puede estar compartida
     resto.meta = { ...resto.meta, ad_atleta: [...new Set([...(x.meta?.ad_atleta || []).map(Number).filter(Boolean), ...resto.meta.ad_atleta])] };
-    await api(`${ruta}/${x.id}`, { metodo: "POST", cuerpo: conMarca(resto, e.id) });
+    const va = conEdicion(conMarca(resto, e.id), e);
+    await api(`${ruta}/${x.id}`, { metodo: "POST", cuerpo: va });
     return true;
+  }
+  // recién editado en el panel: cambia ya el de la web, sin esperar a la pasada. "antes" = el evento como estaba (la fecha pudo cambiar)
+  async function cambiar(antes, e) {
+    const w = enWeb(antes) || enWeb(e); if (!w?.id) return "despues"; // todavía no se sabe cuál es: lo resuelve la pasada
+    await apoyo();
+    const ruta = SECCIONES.agenda.ruta, { datos: x } = await api(`${ruta}/${w.id}?context=edit&_fields=id,title,slug,status,meta,deportes,content`);
+    if (!["publish", "draft"].includes(x.status)) return "fuera";
+    const cambio = await actualizar(ruta, e, x, await cuerpoAgenda(e));
+    ponerMapa({ [claveAuto(e)]: { ...w, status: x.status } });
+    return x.status !== "publish" ? "fuera" : cambio ? "cambiado" : !marcaDe(x)?.intacta && !e.editado ? "mano" : "igual";
+  }
+  // eventos de la web que siguen con el lugar repetido en el título (cargados a mano, retocados o ya terminados)
+  async function sacarLugarRepetido(ruta, x) {
+    const titulo = llano(x.title?.raw), lugar = llano(x.meta?.ad_lugar); if (!lugar) return false;
+    const s = separarLugar({ evento: titulo, lugar }); if (s.evento === titulo || s.evento.length < 4) return false;
+    const m = marcaDe(x), va = { title: s.evento };
+    if (m?.intacta) va.content = conMarca({ title: s.evento, content: String(x.content.raw).replace(MARCA, "\n").trimEnd(), meta: x.meta }, m.id).content;
+    await api(`${ruta}/${x.id}`, { metodo: "POST", cuerpo: va }); return true;
   }
 
   // ---- Agenda completa ----
@@ -2356,13 +2389,19 @@
     mirarTV(vivos);
     const papelera = await todo(`${ruta}?status=trash&${campos}`).catch(() => []);
     const lista = eventos.filter((e) => { const [ini, fin] = fechasDoc(e.fechas || ""); return ini && (fin || ini) >= hoy; });
-    const usados = new Set(), mapa = {}, cuenta = { nuevos: 0, cambiados: 0, sacados: 0, borradores: 0 }, fallas = [];
+    const usados = new Set(), tocados = new Set(), mapa = {}, cuenta = { nuevos: 0, cambiados: 0, sacados: 0, borradores: 0 }, fallas = [];
     const repetidoId = (id) => lista.filter((e) => e.id === id).length > 1;
     const buscar = (donde, e, ini) => {
       const ev = norm(e.evento || e.titulo), libre = donde.filter((x) => !usados.has(x.id));
+      const s = separarLugar(e), corto = [norm(s.evento), norm(conDisciplina(s.evento, e.deporte))];
+      // "Mundial" o "SVNS 2 Femenino" a secas hay varios: por el nombre corto, solo si coinciden también el deporte y el lugar
+      const panel = (n) => norm(typeof nombreDeporte === "function" ? nombreDeporte(n) : n), dep = disciplinaCiclismo(e.deporte) !== null ? "ciclismo" : panel(e.deporte);
+      const deX = (x) => (x.deportes || []).map((id) => est.deportes.find((d) => d.id === id)?.name).filter(Boolean);
+      const mismoDep = (x) => { const d = deX(x); return !d.length || !dep || d.some((n) => panel(n) === dep || norm(n) === ALIAS_DEPORTE[norm(e.deporte)]); };
+      const porNombre = (x) => { const t = norm(llano(x.title?.raw)); return mismoDep(x) && ((s.lugar && norm(s.evento) !== ev && [ev, norm(conDisciplina(ev, e.deporte))].includes(t)) || (corto.includes(t) && norm(llano(x.meta?.ad_lugar)) === norm(s.lugar)) || (!s.lugar && [ev, norm(conDisciplina(ev, e.deporte))].includes(t))); };
       const cerca = (x) => !x.meta?.ad_inicio || dias(x.meta.ad_inicio, ini) <= 20;
       const esEl = (x) => (e.la28 && marcaDe(x)?.id === e.la28.id) || String(x.slug || "").replace(/__trashed.*$/, "").replace(/-\d$/, "") === `${ev.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 120)}-${ini}`
-        || (cerca(x) && ([ev, norm(conDisciplina(ev, e.deporte))].includes(norm(llano(x.title?.raw))) || marcaDe(x)?.id === e.id)) || (marcaDe(x)?.id === e.id && !repetidoId(e.id));
+        || (cerca(x) && (porNombre(x) || marcaDe(x)?.id === e.id)) || (marcaDe(x)?.id === e.id && !repetidoId(e.id));
       return libre.filter(esEl).sort((p, q) => dias(p.meta?.ad_inicio || ini, ini) - dias(q.meta?.ad_inicio || ini, ini))[0];
     };
     const pares = lista.map((e) => { const ini = inicioDe(e), x = buscar(vivos, e, ini); if (x) usados.add(x.id); return { e, ini, x }; });
@@ -2383,7 +2422,7 @@
           if (x) { usados.add(x.id); par.x = x; }
         }
         if (par.x) {
-          if (par.x.status === "publish" && await actualizar(ruta, e, par.x, cuerpo)) cuenta.cambiados++;
+          if (par.x.status === "publish" && await actualizar(ruta, e, par.x, cuerpo)) { cuenta.cambiados++; tocados.add(par.x.id); }
           if (par.x.status !== "publish" && !String(par.x.content?.raw).includes(SACADO)) cuenta.borradores++;
           mapa[claveAuto(e)] = { s: "agenda", id: par.x.id, status: par.x.status, sacado: String(par.x.content?.raw).includes(SACADO) };
         } else {
@@ -2391,6 +2430,8 @@
         }
       } catch (err) { fallas.push(err.message); if (fallas.length >= 3) break; }
     }
+    if (!fallas.length) for (const x of vivos) if (x.status === "publish" && !tocados.has(x.id))
+      try { if (await sacarLugarRepetido(ruta, x)) cuenta.cambiados++; } catch (err) { fallas.push(err.message); break; }
     ponerMapa(mapa, !fallas.length);
     return { ...cuenta, fallas };
   }
@@ -2444,7 +2485,7 @@
   let pasando = false;
   async function pasada({ agenda, resultados }) {
     if (!conexion() || pasando) return null;
-    const clave = huella(JSON.stringify(["v183", agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
+    const clave = huella(JSON.stringify(["v193", agenda.map((e) => [claveAuto(e), e.version, e.fechas, Boolean(e.eliminado), e.la28?.cartel, e.la28?.detalle]), resultados.map((e) => [e.id, e.version])]));
     let antes = {}; try { antes = JSON.parse(localStorage.getItem("ad-autoweb-pasada")) || {}; } catch { /* primera vez */ }
     if (antes.clave === clave && Date.now() - antes.ts < 36e5) return null;
     pasando = true;
@@ -2536,5 +2577,5 @@
   // Al volver de un "A la web": mostrar los borradores de esa sección.
   function irABorradores(seccion, status, id) { irA(seccion); if (id) est.abrirId = id; est.estado = status === "publish" ? "publish" : "draft"; }
 
-  window.Web = { dibujar, irA, irABorradores, pasada, poner, sacar, enWeb, pasarResultado: async (e) => { await apoyo(); return pasarResultado(e, true); }, publicarBorradores, resumenAgenda, canalesTV, ordenarTV, disciplinaCiclismo, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
+  window.Web = { dibujar, irA, irABorradores, pasada, cambiar, poner, sacar, enWeb, pasarResultado: async (e) => { await apoyo(); return pasarResultado(e, true); }, publicarBorradores, resumenAgenda, canalesTV, ordenarTV, disciplinaCiclismo, notaDesdeDoc, abrirNota, fechasDoc, conectado: () => Boolean(conexion()), secciones: Object.fromEntries(Object.entries(SECCIONES).map(([k, s]) => [k, s.nombre])), actual: () => est.seccion };
 })();

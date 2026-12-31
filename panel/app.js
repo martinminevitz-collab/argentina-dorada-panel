@@ -372,7 +372,7 @@ function combinar() {
     if (edicion) { const c = leerEdicion(edicion);
       // torneo del tracker que ya entró al Doc: del cambio queda el nombre; las fechas y la sede las lleva el Doc
       if (!esDe(edicion, e)) { delete c.fechas; delete c.lugar; delete c.deporte; }
-      if (Object.keys(c).length) e = { ...e, ...c, version: e.version + ":" + huella(JSON.stringify(c)), editado: { filas: suyas.filter((a) => !a.vieja).map((a) => a.id).filter((id) => String(id || "").includes("-")), vieja: suyas.some((a) => a.vieja), antes: { evento: e.evento, fechas: e.fechas, lugar: e.lugar, deporte: e.deporte } } }; }
+      if (Object.keys(c).length) e = { ...e, ...c, version: e.version + ":" + huella(JSON.stringify(c)), editado: { campos: Object.keys(c), filas: suyas.filter((a) => !a.vieja).map((a) => a.id).filter((id) => String(id || "").includes("-")), vieja: suyas.some((a) => a.vieja), antes: { evento: e.evento, fechas: e.fechas, lugar: e.lugar, deporte: e.deporte } } }; }
     if (baja) e = { ...e, eliminado: { en: baja.creado_en, idBase: String(baja.id || "").includes("-") ? baja.id : null } };
     const listo = (e.etiqueta === "mas_info" || e.etiqueta === "en_curso") && listos.find((a) => esDe(a, e) && !refs.has(refDe(a)));
     if (listo) e = { ...e, etiqueta: "publicable", pasadoAPublicable: { antes: e.etiqueta, idBase: String(listo.id || "").includes("-") ? listo.id : null } };
@@ -392,36 +392,50 @@ const leerEdicion = (a) => { try { const d = JSON.parse(String(a.texto).slice(St
 
 // ---------- editar un evento de la Agenda ----------
 // Se guarda como "correccion" con [EDITAR] y los campos cambiados (no hace falta tocar la base). Lo ven todos y sube a la web.
-const sedeDe = (titulo) => (String(titulo || "").replace(/\s*\([^)]*\)\s*$/, "").match(/^.*(?:\sen\s+|:\s+)(.+)$/i)?.[1] || "").replace(/^(el|la|los|las)\s+(?=\p{Ll})/iu, "").trim();
+// El lugar va una sola vez: fuera del nombre y en su propio renglón ("Mundial Masculino en Alemania" → "Mundial Masculino" + "Alemania").
+// Si el nombre no lo tiene ("Mundial Australia 2027") o nombra otro lugar que el cargado, el nombre no se toca.
+const NO_ES_LUGAR = /^(silla|l[ií]nea|pista|ruta|sala|altura|aguas?|equipos?|parejas?|dobles|homenaje|vivo|trampol[ií]n|bicicleta|bote|kayak|canoa|hielo|nieve|playa$|honor|memoria|conjunto|\d)/i;
+function separarLugar(e) {
+  const nombre = tituloLindo(e.evento || e.titulo).trim(), cola = nombre.match(/^(.+?)((?:\s*\([^()]*\))?)$/), cuerpo = cola?.[1] || nombre, parentesis = cola?.[2] || "";
+  const sin = (t) => t.replace(/^(el|la|los|las)\s+(?=\p{L})/u, "").trim(), limpio = (t) => sinTildes(t).replace(/^(el|la|los|las) /, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const m = cuerpo.match(/^(.+)\sen\s+([^()]+)$/i), sede = m && !NO_ES_LUGAR.test(m[2].trim()) ? sin(m[2]) : "";
+  let lugar = e.lugar ?? (e.manual ? (e.fechas || "").split(" · ").slice(1).join(" · ") || undefined : undefined);
+  if (lugar === undefined) lugar = sede || (e.editado ? separarLugar(e.editado.antes).lugar : ""); // al renombrarlo le sacaron el lugar: sigue siendo el de antes
+  lugar = String(lugar || "").trim();
+  const a = limpio(lugar), b = limpio(sede), junta = (x) => (x + parentesis).trim();
+  if (a && b && (` ${a} `.includes(` ${b} `) || ` ${b} `.includes(` ${a} `)) && m[1].trim().length > 2) return { evento: junta(m[1].trim().replace(/[,:]$/, "")), lugar: b.length > a.length ? sede : sin(lugar) };
+  const fin = a && cuerpo.match(/^(.+?)\s*[,:]\s+([^,:]+(?:,[^,:]+)?)$/); // "Copa del Mundo, El Cairo"
+  if (fin && limpio(fin[2]) === a && fin[1].length > 2) return { evento: junta(fin[1]), lugar };
+  return { evento: nombre, lugar: lugar && lugar === sede ? sede : sin(lugar) };
+}
 function cajaEditar(e, t) {
-  const f = document.createElement("form"), titulo = tituloLindo(e.evento || e.titulo), [ini = "", fin = ini] = window.Web?.fechasDoc?.(e.fechas || "") || [];
-  const lugar = e.lugar ?? (e.manual ? (e.fechas || "").split(" · ").slice(1).join(" · ") : "") ?? "";
-  const sede = lugar || sedeDe(titulo);
+  const f = document.createElement("form"), { evento: titulo, lugar: sede } = separarLugar(e), [ini = "", fin = ini] = window.Web?.fechasDoc?.(e.fechas || "") || [];
   f.className = "crear editar-evento";
   f.innerHTML = `<label>Evento<input name="evento" required minlength="3" maxlength="200" value="${escapar(titulo)}"></label>
     <div class="fila2"><label>Empieza<input type="date" name="ini" value="${ini}"></label><label>Termina<input type="date" name="fin" value="${fin}"></label></div>
     <div class="fila2"><label>Lugar<input name="lugar" maxlength="120" value="${escapar(sede)}"></label><label>Deporte<input name="deporte" maxlength="60" list="deportes-editar" value="${escapar(nombreDeporte(e.deporte))}"></label></div>
     <datalist id="deportes-editar">${listaDeportes().map((d) => `<option value="${escapar(d)}">`).join("")}</datalist>
-    <p class="ayuda">Lo ven todos y también cambia en la web. Para sumar horarios, rivales o dónde se ve, usá «+ Agregar dato».</p>
+    <p class="ayuda">El lugar va solo en «Lugar», no hace falta repetirlo en el nombre. Lo ven todos y también cambia en la web. Para sumar horarios, rivales o dónde se ve, usá «+ Agregar dato».</p>
     <div class="pie-editar"><button type="submit" class="principal">Guardar</button><button type="button" class="cancelar">Cancelar</button></div>`;
   const cerrar = () => { estado.editandoEn = null; };
   f.querySelector(".cancelar").onclick = () => { cerrar(); t.replaceWith(tarjetaEvento(e, $("#tpl-evento"))); };
   // una edición de hace más de 30 días ya no está en la base: se anula con otra vacía
   const anular = () => Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: "[EDITAR] Dejar el título de este evento como estaba. {}" });
   if (e.editado) f.querySelector(".pie-editar").append(Object.assign(boton("Volver al original", async () => {
-    try { for (const id of e.editado.filas) await Base.borrarDato(id); if (e.editado.vieja) await anular(); cerrar(); dibujar(); avisar("Volvió a como estaba"); } catch { avisar("No se pudo. Probá de nuevo"); }
+    try { for (const id of e.editado.filas) await Base.borrarDato(id); if (e.editado.vieja) await anular(); cerrar(); dibujar(); avisar("Volvió a como estaba"); editadoALaWeb(e); } catch { avisar("No se pudo. Probá de nuevo"); }
   }), { type: "button" }));
   f.onsubmit = async (ev) => {
     ev.preventDefault();
     const d = Object.fromEntries([...new FormData(f)].map(([k, v]) => [k, String(v).trim().replace(/\s+/g, " ")])), o = e.editado?.antes || e, c = {};
     if (d.ini && d.fin && d.fin < d.ini) return avisar("La fecha en que termina es anterior a la que empieza");
     if (!d.ini && ini) return avisar("Falta la fecha en que empieza");
-    // cambió la ciudad en el título y no tocaron "Lugar": va la del título
-    if (d.evento !== titulo && d.lugar === sede && sede && !sinTildes(d.evento).includes(sinTildes(sede))) d.lugar = sedeDe(d.evento) || sede;
-    if (d.evento !== tituloLindo(o.evento || o.titulo)) c.evento = d.evento;
+    // escribieron el lugar en el nombre: pasa a "Lugar" (salvo que también hayan cambiado "Lugar")
+    const esc = separarLugar({ evento: d.evento });
+    if (esc.lugar && (d.lugar === sede || !d.lugar)) { d.evento = esc.evento; d.lugar = esc.lugar; } else d.evento = separarLugar({ evento: d.evento, lugar: d.lugar }).evento;
+    const orig = separarLugar({ ...o, manual: e.manual });
     if (d.deporte && nombreDeporte(d.deporte) !== nombreDeporte(o.deporte)) c.deporte = nombreDeporte(d.deporte);
     const cambioLugar = d.lugar !== sede, cambioFecha = d.ini && (d.ini !== ini || (d.fin || d.ini) !== fin);
-    if (cambioLugar || (e.editado && e.lugar !== o.lugar)) c.lugar = d.lugar;
+    if (d.evento !== orig.evento || d.lugar !== orig.lugar) { c.evento = d.evento; c.lugar = d.lugar; } // juntos: así el lugar no se pierde al cambiar el nombre
     if (cambioFecha || (e.manual && cambioLugar && d.ini)) c.fechas = fechasLargas(d.ini, d.fin || d.ini) + (e.manual && d.lugar ? " · " + d.lugar : "");
     else if (e.editado && e.fechas !== o.fechas) c.fechas = e.fechas;
     if (!Object.keys(c).length && !e.editado) { cerrar(); return t.replaceWith(tarjetaEvento(e, $("#tpl-evento"))); }
@@ -433,7 +447,7 @@ function cajaEditar(e, t) {
         await Base.agregarDato({ evento_id: e.id, evento_titulo: e.titulo, tipo: "correccion", texto: `[EDITAR] Cambiar el título del bloque de este evento: ${dice}. ${JSON.stringify(c)}` });
       } else if (e.editado?.vieja) await anular();
       for (const id of viejas) await Base.borrarDato(id).catch(() => {});
-      cerrar(); dibujar(); avisar("Evento cambiado");
+      cerrar(); dibujar(); avisar("Evento cambiado"); editadoALaWeb(e);
     } catch (err) { console.warn(err); b.disabled = false; avisar("No se pudo guardar. Probá de nuevo"); }
   };
   return f;
@@ -955,8 +969,9 @@ function tarjetaEvento(e, tpl) {
   const et = t.querySelector(".etiqueta");
   et.textContent = ETIQUETAS[e.etiqueta] || e.etiqueta; et.classList.add(e.etiqueta);
   t.querySelector(".novedad").hidden = !tieneNovedades(e);
-  t.querySelector(".titulo").textContent = tituloLindo(e.evento || e.titulo);
-  const f = t.querySelector(".fechas"); f.textContent = e.fechas || ""; f.hidden = !e.fechas;
+  const enAgenda = e.seccion === "agenda" && !e.multideportivo ? separarLugar(e) : null; // el lugar, al lado de la fecha y una sola vez
+  t.querySelector(".titulo").textContent = enAgenda ? enAgenda.evento : tituloLindo(e.evento || e.titulo);
+  const f = t.querySelector(".fechas"); f.textContent = enAgenda ? [(e.fechas || "").split(" · ")[0], enAgenda.lugar].filter(Boolean).join(" · ") : e.fechas || ""; f.hidden = !f.textContent;
 
   const abierto = estado.abiertos.has(e.id);
   const cabeza = t.querySelector(".cabeza"), detalle = t.querySelector(".detalle");
@@ -1812,6 +1827,15 @@ async function publicadoALaWeb(e, desmarcar) {
 // pasada automática: espera a que esté todo cargado (Doc, base) y a que haya sesión, así no sube algo que eliminaron
 let tAuto;
 function programarPasada() { clearTimeout(tAuto); tAuto = setTimeout(pasadaWeb, 5000); }
+// "Editar" cambia el evento de la web en el momento (antes esperaba a la pasada automática, y si alguien lo había retocado en la web no cambiaba)
+async function editadoALaWeb(antes) {
+  if (!window.Web?.conectado()) return avisar("Evento cambiado. En la web cambia cuando abra el panel alguien conectado a la web");
+  const e = estado.eventos.filter((x) => x.id === antes.id).sort((a, b) => (b.titulo === antes.titulo) - (a.titulo === antes.titulo))[0]; if (!e) return;
+  try {
+    const r = await Web.cambiar(antes, e);
+    avisar(r === "cambiado" ? "Listo: también cambió en la web" : r === "fuera" ? "Evento cambiado. No está publicado en la web" : r === "mano" ? "Volvió en el panel. En la web lo habían retocado a mano: ahí cambialo en Web → Agenda" : r === "igual" ? "Evento cambiado. La web ya estaba así" : "Evento cambiado. Sube a la web en unos segundos");
+  } catch (err) { avisar("Se guardó en el panel, pero la web no respondió: " + err.message); try { localStorage.removeItem("ad-autoweb-pasada"); } catch { /* nada */ } }
+}
 async function pasadaWeb() {
   if (!estado.listo || !window.Web?.conectado() || !window.Base?.activa() || llegoBase.size < 3 || !estado.doc) return;
   const marca = (e) => (e.partes || [e]).map((x) => estado.publicados[x.id]).find(Boolean);
