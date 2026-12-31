@@ -1301,7 +1301,9 @@ function emojiDe(linea) {
   return "";
 }
 // nombres que ya tuvieron su Instagram en el Doc (data/instagram.json): se etiquetan solos
+const sinAcento = (s) => s.replace(/[áéíóúüÁÉÍÓÚÜ]/g, (c) => "aeiouuAEIOUU"["áéíóúüÁÉÍÓÚÜ".indexOf(c)]); // mismo largo: sirve para ubicar el texto
 function etiquetar(txt) {
+  txt = txt.normalize("NFC");
   // dos con el mismo nombre (ej. dos atletas): gana el que tiene el deporte/disciplina que aparece en el evento; si no se puede saber, no se etiqueta
   const ctx = sinTildes(estado.ctxIG || "") + " " + sinTildes(txt);
   const palabras = (s) => sinTildes(s || "").split(/[^a-z0-9]+/).filter((w) => w.length > 3);
@@ -1312,7 +1314,7 @@ function etiquetar(txt) {
   }).filter(Boolean);
   for (const [nombre, usuario] of [...(estado.instagram || []), ...elegidos]) {
     if (txt.includes("@" + usuario)) continue;
-    const i = txt.indexOf(nombre);
+    const i = sinAcento(txt).indexOf(sinAcento(nombre)); // "Nicolas Pretto" en la planilla = "Nicolás Pretto" en el Doc
     if (i < 0) continue;
     const fin = i + nombre.length;
     if (/[\p{L}]/u.test(txt[fin] || "") || (i > 0 && /[\p{L}]/u.test(txt[i - 1]))) continue;

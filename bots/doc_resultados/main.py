@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 
 from bots.comun import guardar
 from bots.comun.red import bajar
+from bots.doc_resultados import cuentas_ig
 
 ROJO = ("#ff0000", "#cc0000", "#e06666", "#ea4335", "#c00000", "#980000")
 GRIS = ("#999999", "#666666", "#b7b7b7", "#cccccc", "#808080", "#a6a6a6", "#888888")
@@ -425,10 +426,6 @@ def archivar(eventos):
                             "eventos": dict(sorted(archivo.items()))})
 
 
-# "Delfina Arancibia (https://www.instagram.com/arancibiadelfi_/)" -> nombre antes del link
-NOMBRE_ANTES = re.compile(r"((?:[A-ZÁÉÍÓÚÑÜ][\wáéíóúñü'.-]+\s+){1,3}[A-ZÁÉÍÓÚÑÜ][\wáéíóúñü'.-]+)\s*[(\[]?\s*$")
-
-
 # ---------- clasificados a los Juegos (pestaña 🎯 del panel: aparece sola cuando hay alguno) ----------
 JUEGOS = [("Los Ángeles 2028", r"los [aá]ngeles 2028|\bla ?28\b|\bla 2028\b|juegos ol[ií]mpicos(?! de la juventud)|\bjjoo\b"),
           ("Paralímpicos LA 2028", r"paral[ií]mpicos (de )?(los [aá]ngeles|la) ?2028|\bla28 paral|juegos paral[ií]mpicos")]
@@ -467,26 +464,51 @@ def clasificados(eventos):
     print(f"🎯 Clasificados (del Doc): {len(viejos)}")
 
 
+def nombre_deporte(d):
+    """"BEACH TENIS" -> "Beach tenis" (como se escribe en la planilla)."""
+    d = (d or "").strip()
+    return d[:1].upper() + d[1:].lower() if d.isupper() else d
+
+
+def nuevas_para_planilla(vistos, en_planilla):
+    """data/ig-nuevas.json: cuentas del Doc que faltan en la planilla "Etiquetas Instagram". Las suma el agente de la mañana (el bot no puede escribir ahí).
+    'ya_estuvieron' = las que alguna vez figuraron en la planilla: si alguien borra una fila a propósito, no se vuelve a sumar."""
+    ruta = guardar.DATA / "ig-nuevas.json"
+    viejo = guardar.leer(ruta, {})
+    ya = set(viejo.get("ya_estuvieron", [])) | {u for u in en_planilla if not u.startswith("-")}
+    pend = {c["usuario"].lower(): c for c in viejo.get("pendientes", []) + viejo.get("sin_nombre", [])}
+    for u, c in vistos.items():
+        if u not in pend or (c["nombre"] and not pend[u]["nombre"]):
+            pend[u] = {**c, "visto": pend.get(u, {}).get("visto") or date.today().isoformat()}
+    pend = [c for u, c in pend.items() if u not in ya and "-" + _norm(c["nombre"]) not in en_planilla]
+    orden = lambda c: (c["visto"], c["usuario"].lower())
+    nuevo = {"_nota": "Cuentas de Instagram que están en el Doc y no en la planilla 'Etiquetas Instagram'. 'pendientes' (con nombre) las suma el agente de la mañana; 'sin_nombre' las revisa una persona.",
+             "pendientes": sorted((c for c in pend if c["nombre"]), key=orden), "sin_nombre": sorted((c for c in pend if not c["nombre"]), key=orden),
+             "ya_estuvieron": sorted(ya)}
+    if nuevo != viejo:
+        guardar.escribir(ruta, nuevo)
+    print(f"📇 Instagram: {len(nuevo['pendientes'])} para sumar a la planilla, {len(nuevo['sin_nombre'])} sin nombre")
+
+
 def directorio_instagram(eventos):
     """data/instagram.json = nombre -> @usuario, juntado de todo lo que el agente escribió en el Doc.
     Se acumula para siempre: si un deportista tuvo su Instagram una vez, el panel lo etiqueta en los próximos posteos."""
     ruta = guardar.DATA / "instagram.json"
-    cuentas = guardar.leer(ruta, {}).get("cuentas", {})
+    cuentas, vistos = guardar.leer(ruta, {}).get("cuentas", {}), {}
     for e in eventos:
         for b in e["bloques"]:
-            partes = b.get("partes") or []
-            for i, p in enumerate(partes):
-                href = p.get("href") or ""
-                if "instagram.com/" not in href or i == 0:
-                    continue
-                usuario = urlparse(href).path.strip("/").split("/")[0]
-                m = NOMBRE_ANTES.search(partes[i - 1]["t"])
-                if usuario and m and usuario not in ("p", "reel", "explore", "stories"):
-                    cuentas[m.group(1).strip()] = usuario
+            # con link o escrito como texto: "Marcos Darman (@darmanmarcos)"
+            for nombre, usuario in cuentas_ig.en_partes(b.get("partes")):
+                vistos.setdefault(usuario.lower(), {"nombre": nombre, "usuario": usuario, "deporte": nombre_deporte(e.get("deporte", "")), "evento": e.get("evento") or e["titulo"]})
+                if nombre and not vistos[usuario.lower()]["nombre"]:
+                    vistos[usuario.lower()]["nombre"] = nombre
+                if nombre and usuario.lower() not in {u.lower() for u in cuentas.values()}:
+                    cuentas[nombre] = usuario
     # "Compiten Bianca Chimento" sobra si ya está "Bianca Chimento"
     cuentas = {k: v for k, v in cuentas.items() if not any(k != o and k.endswith(" " + o) for o in cuentas)}
     # la planilla "Etiquetas Instagram" (config/instagram.json) manda: suma, corrige y con "-" saca
     cfg = guardar.leer(guardar.RAIZ / "config" / "instagram.json", {})
+    en_planilla, leida = set(), False  # usuarios que ya están (también los que tienen "-" se respetan por nombre)
     de_planilla = {}  # nombre -> [{usuario, deporte, disciplina}] (puede haber homónimos)
     federaciones = {}  # deporte -> [usuarios]: se etiquetan en todo posteo de ese deporte
     for url in cfg.get("csv", []):
@@ -507,9 +529,13 @@ def directorio_instagram(eventos):
             if not nombre:
                 continue
             if ig == "-":
-                cuentas.pop(nombre, None)
+                en_planilla.add("-" + _norm(nombre))
+                if nombre in cuentas:
+                    en_planilla.add(cuentas.pop(nombre).lower())
                 continue
             ig = re.sub(r"^https?://(www\.)?instagram\.com/", "", ig).strip("/@ ").split("/")[0].split("?")[0]
+            en_planilla.add(ig.lower())
+            leida = True
             # TIPO = FEDERACION: se etiqueta en todo posteo de ese deporte (DEPORTE puede traer varios: "Remo, Remo Costal")
             es_fed = _norm(col(f, "TIPO")).startswith("federac") if "TIPO" in cab else bool(re.match(
                 r"(federaci|confederaci|asociaci[oó]n argentina|uni[oó]n argentina)", _norm(nombre)))
@@ -524,6 +550,8 @@ def directorio_instagram(eventos):
                 lista = de_planilla.setdefault(nombre, [])
                 if ig not in [x["usuario"] for x in lista]:
                     lista.append({"usuario": ig, "deporte": col(f, "DEPORTE"), "disciplina": col(f, "DISCIPLINA")})
+    if leida:
+        nuevas_para_planilla(vistos, en_planilla)
     # mismo nombre con distintas cuentas → "homonimos": el panel elige según el deporte/disciplina del evento
     homonimos = {}
     for nombre, lista in de_planilla.items():
