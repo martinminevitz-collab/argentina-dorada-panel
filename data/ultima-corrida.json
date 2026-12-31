@@ -1,23 +1,23 @@
 {
  "resultados": {
-  "cuando": "2026-12-31T14:23-03:00",
-  "nuevos": 11,
-  "resultado": 4,
+  "cuando": "2026-12-31T15:22-03:00",
+  "nuevos": 5,
+  "resultado": 0,
   "agenda": 0,
-  "otro": 7,
-  "noticias": 1,
+  "otro": 5,
+  "noticias": 0,
   "en_buenos_aires": 0,
-  "revisadas": 3191,
+  "revisadas": 3155,
   "viejas": 361,
   "no_argentinas": 921,
   "excluidas": 67,
-  "repetidas": 291,
+  "repetidas": 328,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
+   "Totallympics (Argentina)",
    "AllSportDB (calendario)",
    "Olé – Polideportivo",
    "cadda.org.ar",
-   "cada-atletismo.com",
    "bwfbadminton.com",
    "feva.org.ar",
    "wbsc.org",
@@ -31,6 +31,7 @@
    "faarg.com.ar",
    "fifa.com",
    "olympics.com",
+   "totallympics.com",
    "infinity.worldskate.org",
    "hyroxargentina.com",
    "wkf.net",
@@ -43,10 +44,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 374
+  "segundos": 293
  },
  "doc": {
-  "cuando": "2026-12-31T15:07-03:00",
+  "cuando": "2026-12-31T15:22-03:00",
   "ok": true,
   "eventos": 50,
   "publicable": 0,
