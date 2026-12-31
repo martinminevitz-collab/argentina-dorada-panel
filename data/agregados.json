@@ -2,14 +2,6 @@
  "_nota": "Datos que los compañeros agregaron a un evento desde el panel y que todavía no están en el Doc. El agente los suma al bloque de ese evento y al final escribe 'Ref panel: <ref>'. 'noticias' son noticias cargadas a mano: son solo para el panel, el agente no las toca.",
  "pendientes": [
   {
-   "ref": "20036d83",
-   "evento_id": "78b397fb3996",
-   "evento_titulo": "PARA BÁDMINTON - VIII CAMPEONATO SUDAMERICANO EN ASUNCIÓN, PARAGUAY (27 de noviembre al 2 de diciembre)",
-   "tipo": "dato",
-   "texto": "@natycaro13\n@sebastianroble2\n@ruthvicente.arg",
-   "creado_en": "2026-12-01T02:34:45.244266+00:00"
-  },
-  {
    "ref": "1c78607f",
    "evento_id": "051702656cd1",
    "evento_titulo": "PREMIOS OLIMPIA 2026 EN TANGO PORTEÑO, BUENOS AIRES (21 de diciembre)",
