@@ -1,4 +1,11 @@
 {
  "_nota": "Notas pedidas con 'Convertir en nota' que Claude todavía no escribió.",
- "pendientes": []
+ "pendientes": [
+  {
+   "evento_id": "4b971e25b462",
+   "post": 18448,
+   "titulo": "ESQUÍ ALPINO - COPA DEL MUNDO EN DACHSTEIN WEST / GOSAU, AUSTRIA",
+   "pedida": "2026-12-31T22:46:47.15531+00:00"
+  }
+ ]
 }
