@@ -1,10 +1,10 @@
 {
- "actualizado": "2027-01-01T06:22-03:00",
+ "actualizado": "2027-01-01T09:22-03:00",
  "dias": [
   {
    "fecha": "2027-01-01",
    "archivo": "hallazgos/2027/01/2027-01-01.json",
-   "cantidad": 26
+   "cantidad": 32
   },
   {
    "fecha": "2026-12-31",
