@@ -1,7 +1,96 @@
 {
- "leido": "2026-12-31T23:07-03:00",
- "actualizado_doc": "31/12/2026 22:54",
+ "leido": "2027-01-01T11:07-03:00",
+ "actualizado_doc": "01/01/2027 11:00",
  "eventos": [
+  {
+   "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA (1 al 3 de enero de 2027)",
+   "deporte": "ESQUÍ DE FONDO",
+   "evento": "COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA",
+   "fechas": "1 al 3 de enero de 2027",
+   "etiqueta": "en_curso",
+   "seccion": "resultados",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027",
+       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52111",
+       "href": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52111"
+      },
+      {
+       "t": " (Resultados sprint)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Primeras tres etapas del Tour de Ski, que sigue en Oberstdorf y termina en Val di Fiemme"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compite Franco Dal Farra (@francoo_df)"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Sprint clásico (1,3 km) - viernes 1/1",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Franco Dal Farra fue 104° en la clasificación con 3:43.48 y no pasó a los cuartos de final"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "20 km con largada masiva en clásico el sábado 2/1 y 15 km persecución en libre el domingo 3/1",
+       "b": true
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "dc4ec40b"
+   ],
+   "id": "b251881cf11c",
+   "version": "034d5a1f51",
+   "publicado_en_doc": false
+  },
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
    "deporte": "TENIS",
@@ -105,51 +194,6 @@
    ],
    "id": "7a7ae83319ac",
    "version": "af8df91506",
-   "publicado_en_doc": false
-  },
-  {
-   "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA (1 al 3 de enero de 2027)",
-   "deporte": "ESQUÍ DE FONDO",
-   "evento": "COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA",
-   "fechas": "1 al 3 de enero de 2027",
-   "etiqueta": "agenda",
-   "seccion": "agenda",
-   "ya_publicado": false,
-   "bloques": [
-    {
-     "tipo": "link",
-     "partes": [
-      {
-       "t": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027",
-       "href": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
-      },
-      {
-       "t": " (Web oficial)"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Primeras tres etapas del Tour de Ski, que sigue en Oberstdorf y termina en Val di Fiemme"
-      }
-     ]
-    },
-    {
-     "tipo": "texto",
-     "partes": [
-      {
-       "t": "Compite Franco Dal Farra (@francoo_df)"
-      }
-     ]
-    }
-   ],
-   "refs_panel": [
-    "dc4ec40b"
-   ],
-   "id": "b251881cf11c",
-   "version": "abd558073f",
    "publicado_en_doc": false
   },
   {

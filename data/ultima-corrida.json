@@ -47,13 +47,13 @@
   "segundos": 291
  },
  "doc": {
-  "cuando": "2027-01-01T10:07-03:00",
+  "cuando": "2027-01-01T11:07-03:00",
   "ok": true,
   "eventos": 54,
   "publicable": 0,
-  "en_curso": 0,
+  "en_curso": 1,
   "mas_info": 0,
-  "agenda": 54,
-  "actualizado_doc": "31/12/2026 22:54"
+  "agenda": 53,
+  "actualizado_doc": "01/01/2027 11:00"
  }
 }
