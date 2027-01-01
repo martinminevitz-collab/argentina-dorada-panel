@@ -2,6 +2,36 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Un entrerriano fue convocado a Los Pumas 7s para iniciar la temporada 2027",
+   "evento_id": "n:08f7356d5ef6",
+   "marcado_en": "2027-01-01T04:52:53.247+00:00"
+  },
+  {
+   "titulo": "Ulises Saravia volvió a hacer historia: récord argentino en San Sebastián",
+   "evento_id": "n:d7d0f68baa4a",
+   "marcado_en": "2027-01-01T04:52:50.409+00:00"
+  },
+  {
+   "titulo": "Esteban Kelm fue convocado a Los Gladiadores previo al Mundial de Alemania",
+   "evento_id": "n:9f3821346426",
+   "marcado_en": "2027-01-01T04:52:48.957+00:00"
+  },
+  {
+   "titulo": "Javier Frana anunció el equipo de Argentina para la Copa Davis: la figura que quedó afuera",
+   "evento_id": "n:dd663f8b6cb2",
+   "marcado_en": "2027-01-01T04:52:47.202+00:00"
+  },
+  {
+   "titulo": "Mariano Navone fue convocado al seleccionado argentino de Copa Davis para enfrentar a Eslovaquia - Cadena Nueve",
+   "evento_id": "n:3b5c37d50827",
+   "marcado_en": "2027-01-01T04:52:46.898+00:00"
+  },
+  {
+   "titulo": "Copa Davis: los convocados por Argentina para la máxima competencia - Diario Inforama",
+   "evento_id": "n:8c05b78e79a3",
+   "marcado_en": "2027-01-01T04:52:45.106+00:00"
+  },
+  {
    "titulo": "Leandro Paredes es el Rei da América 2026 y Argentina llega a 18 títulos en el premio",
    "evento_id": "n:105f7757d427",
    "marcado_en": "2026-12-31T19:36:22.856+00:00"
