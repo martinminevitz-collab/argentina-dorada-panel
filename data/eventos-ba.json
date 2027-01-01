@@ -57,6 +57,66 @@
    "orden": "2027-04-09"
   },
   {
+   "deporte": "Futbol",
+   "evento": "Selección Argentina vs Uruguay (amistoso Fecha FIFA)",
+   "inicio": "13/11",
+   "fin": "13/11",
+   "lugar": "La Bombonera (CABA)",
+   "fuente": "https://diariopanorama.com/noticia/571304/seleccion-argentina-confirmo-sedes-sus-amistosos-ante-uruguay-costa-rica-cuando-donde-se-jugaran",
+   "nota": "Horario sin confirmar. El 17/11 juega vs Costa Rica en Córdoba",
+   "orden": "2027-11-13"
+  },
+  {
+   "deporte": "Futbol Gaelico",
+   "evento": "Torneo Almirante Brown (Equipos de Chile, Peru, Paraguay y Colombia)",
+   "inicio": "14/11",
+   "fin": "14/11",
+   "lugar": "San Isidro",
+   "fuente": "https://www.instagram.com/reels/DfItnM7pHmH/",
+   "nota": "Desde las 14hs",
+   "orden": "2027-11-14"
+  },
+  {
+   "deporte": "Básquet",
+   "evento": "Clasificatorios FIBA al Mundial Qatar 2027 (5ta ventana): Argentina vs Bahamas",
+   "inicio": "26/11",
+   "fin": "26/11",
+   "lugar": "Espacio DAM, Zárate (Prov. de Buenos Aires)",
+   "fuente": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/",
+   "nota": "Horario a confirmar. Se mudó desde Mar del Plata",
+   "orden": "2027-11-26"
+  },
+  {
+   "deporte": "Básquet",
+   "evento": "Clasificatorios FIBA al Mundial Qatar 2027 (5ta ventana): Argentina vs Canadá",
+   "inicio": "30/11",
+   "fin": "30/11",
+   "lugar": "Espacio DAM, Zárate (Prov. de Buenos Aires)",
+   "fuente": "https://www.lacapitalmdp.com/sorpresivo-cambio-de-sede-para-la-seleccion-de-basquet-no-jugara-en-mar-del-plata/",
+   "nota": "Fecha y horario a confirmar",
+   "orden": "2027-11-30"
+  },
+  {
+   "deporte": "Boccia",
+   "evento": "Copa de Campeones",
+   "inicio": "11/12",
+   "fin": "13/12",
+   "lugar": "CeNARD",
+   "fuente": "",
+   "nota": "",
+   "orden": "2027-12-11"
+  },
+  {
+   "deporte": "Remo",
+   "evento": "Campeonato Americano de Remo Indoor Paralímpico y Adaptado",
+   "inicio": "12/12",
+   "fin": "12/12",
+   "lugar": "CeNARD",
+   "fuente": "",
+   "nota": "",
+   "orden": "2027-12-12"
+  },
+  {
    "deporte": "Polo",
    "evento": "133° Abierto Argentino de Polo",
    "inicio": "Noviembre",
