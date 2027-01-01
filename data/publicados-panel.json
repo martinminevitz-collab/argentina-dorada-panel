@@ -2,6 +2,16 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Los Pumas 7’s confirmaron el plantel para el Súper Seven de Mar del Plata: hay 17 convocados",
+   "evento_id": "n:83152421f7a8",
+   "marcado_en": "2027-01-01T22:26:49.562+00:00"
+  },
+  {
+   "titulo": "Argentina será sede de dos Copas Libertadores en 2027 y la Conmebol oficializó las fechas",
+   "evento_id": "n:1d4f06638189",
+   "marcado_en": "2027-01-01T22:26:45.591+00:00"
+  },
+  {
    "titulo": "Un entrerriano fue convocado a Los Pumas 7s para iniciar la temporada 2027",
    "evento_id": "n:08f7356d5ef6",
    "marcado_en": "2027-01-01T04:52:53.247+00:00"
