@@ -1,6 +1,6 @@
 {
- "leido": "2026-12-31T11:07-03:00",
- "actualizado_doc": "31/12/2026 11:20",
+ "leido": "2026-12-31T23:07-03:00",
+ "actualizado_doc": "31/12/2026 22:54",
  "eventos": [
   {
    "titulo": "TENIS - UNITED CUP EN AUSTRALIA (1 al 10 de enero de 2027)",
@@ -306,6 +306,285 @@
    ],
    "id": "c037384a5ba0",
    "version": "aac0154144",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "AUTOMOVILISMO - RALLY DAKAR 2027 DE PORTUGAL A MARRUECOS (9 al 23 de enero de 2027)",
+   "deporte": "AUTOMOVILISMO",
+   "evento": "RALLY DAKAR 2027 DE PORTUGAL A MARRUECOS",
+   "fechas": "9 al 23 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Motos",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Luciano Benavides: compite en RallyGP con el número 77"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Juan Santiago Rostán: participa en la división Rally2 con el dorsal 29"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Diego Duplessis: corre en Rally2 con el número 50"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Baltazar Frezze: debuta en Rally2 con el dorsal 114"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Julián Sánchez: se estrena en Rally2 con el número 124"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Ultimate",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Nicolás Cavigliasso: piloto del coche 218"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Valentina Pertegarini: navegante en el vehículo 218"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Kevin Benavides: piloto de la unidad 247"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Lisandro Sisterna: navegante en el auto 247"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Challenger",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Jeremías González Ferioli: piloto del prototipo 307"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gonzalo Rinaldi: navegante en el vehículo 307"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Manuel Andújar: piloto de la máquina 308"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Andrés Frini: navegante en el prototipo 308"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernando Álvarez Castellano: piloto del coche 309 junto a un navegante francés"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Sebastián Cesana: navegante en el auto 301 de un piloto chileno"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Augusto Sanz: navegante en la unidad 302 de una piloto neerlandesa"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Bruno Jacomy: navegante en el prototipo 305 de un piloto chileno"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "SSV",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Omar Gándara: piloto del vehículo 423"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Adriano Di Battista: navegante debutante en el coche 423"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Fernando Acosta: navegante en la unidad 410 junto a un piloto español"
+      }
+     ]
+    },
+    {
+     "tipo": "espacio"
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Dakar Classic",
+       "b": true
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Gastón Mattarucco: navegante en el coche 706 junto a un piloto colombiano"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "ebd83ffa"
+   ],
+   "id": "23cb55e486c5",
+   "version": "ec7041741b",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ NÁUTICO - MUNDIAL SUB 21 EN BUJAMA LACUS, PERÚ (10 al 16 de enero de 2027)",
+   "deporte": "ESQUÍ NÁUTICO",
+   "evento": "MUNDIAL SUB 21 EN BUJAMA LACUS, PERÚ",
+   "fechas": "10 al 16 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ems.iwwf.sport/Competitions/Details?Id=3e4306b8-9ff7-4a07-9707-e37cabd34656",
+       "href": "https://ems.iwwf.sport/Competitions/Details?Id=3e4306b8-9ff7-4a07-9707-e37cabd34656"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Bautista Ahumada, Sara Gramatica, Francisco Giorgis, Tomás Renosto y Delfina Renosto"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "261d1f79"
+   ],
+   "id": "909a446823a0",
+   "version": "dd719c866b",
    "publicado_en_doc": false
   },
   {
@@ -976,6 +1255,43 @@
    ],
    "id": "7ded1795b99c",
    "version": "5bfa56cc28",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "ESQUÍ NÁUTICO - MUNDIAL EN MULWALA, AUSTRALIA (16 al 21 de febrero de 2027)",
+   "deporte": "ESQUÍ NÁUTICO",
+   "evento": "MUNDIAL EN MULWALA, AUSTRALIA",
+   "fechas": "16 al 21 de febrero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://ems.iwwf.sport/Competitions/Details?Id=2c9c2a20-3d28-4d07-9fe9-a8d044eabd32",
+       "href": "https://ems.iwwf.sport/Competitions/Details?Id=2c9c2a20-3d28-4d07-9fe9-a8d044eabd32"
+      },
+      {
+       "t": " (Web oficial)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Compiten Bautista Ahumada y Tobías Giorgis"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "67ea052e"
+   ],
+   "id": "b19815411e7a",
+   "version": "6134f709c3",
    "publicado_en_doc": false
   },
   {
@@ -2026,6 +2342,22 @@
    ],
    "id": "e50ed2c57db9",
    "version": "2471533fd6",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "LUCHA DE BRAZOS - FIST OF STEEL ELITE EN BUENOS AIRES, ARGENTINA (9 de octubre de 2027)",
+   "deporte": "LUCHA DE BRAZOS",
+   "evento": "FIST OF STEEL ELITE EN BUENOS AIRES, ARGENTINA",
+   "fechas": "9 de octubre de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [],
+   "refs_panel": [
+    "1bb723fb"
+   ],
+   "id": "83c14c15521a",
+   "version": "97d170e155",
    "publicado_en_doc": false
   },
   {
