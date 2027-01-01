@@ -1,5 +1,19 @@
 [
  {
+  "id": "341ae1da1ff6",
+  "titulo": "El 2026 de Telesol: las noticias más impactantes del año en San Juan y Argentina",
+  "resumen": "El 2026 de Telesol: las noticias más impactantes del año en San Juan y Argentina Del Sur Diario",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW9sUVd6b1d4aFM5RWtsNjVpU3lyeFg3RW9nWmh3XzE4bW9LV285Wml3dnctcmxJMTY2RzlGbnhIRGxrZnFEbXptOHV5V0ZpX2hZcGVuUlBfMUxSd3FwdHJCelZPcXJneExkU3NCaUNVQzE1ZWFPOWZDeEdCcnJzazZzMEVWWUNEME41eV9VUE81elFlcy1yc1hIWEdwbWdGak1Vc0VMbXhwbk1xam9sdDhEN0ozQVFp?oc=5",
+  "fuente": "Del Sur Diario",
+  "deporte": "Hockey sobre patines",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T07:00+00:00",
+  "encontrado": "2027-01-01T04:07-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "40dd48a04763",
   "titulo": "Matias Esquivel cierra su \"capítulo más difícil\" en Mamelodi Sundowns y vuelve a Argentina",
   "resumen": "Matias Esquivel cierra su \"capítulo más difícil\" en Mamelodi Sundowns y vuelve a Argentina 懂球帝",
@@ -68,6 +82,20 @@
   "encontrado": "2027-01-01T00:18-03:00",
   "bot": "resultados",
   "noticia": true
+ },
+ {
+  "id": "87467dc9cc9a",
+  "titulo": "¿Dónde queda la Patagonia? Conozca esta región natural entre Argentina y Chile",
+  "resumen": "¿Dónde queda la Patagonia? Conozca esta región natural entre Argentina y Chile www.diariodelsur.com.co",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXZhdi1CcENPV3lTeGo4SnR2eGNRXzgyX2lBS3NjYnotSFI2UnJhVjVLbkw4UkllT0J1RlJTcjJuclhzTF9yRlBCVC1VUmMycW9yMHhxaU9obWViRmkyOE1QSGc4eE1ZbjRiMU04V0NSdWRPOHJHTGhkYjdLcWVaRFI1ZDZ3Wms0R24yVHlrcWpxbzRpZFA5QUNScl9hTlRBeW5ES1RnZl9lZmJaYmh2Z21teTJkUzk0?oc=5",
+  "fuente": "www.diariodelsur.com.co",
+  "deporte": "Invierno",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-31T21:11+00:00",
+  "encontrado": "2027-01-01T04:07-03:00",
+  "bot": "resultados",
+  "noticia": false
  },
  {
   "id": "3b5c37d50827",
