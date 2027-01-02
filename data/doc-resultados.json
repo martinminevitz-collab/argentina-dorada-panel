@@ -1,6 +1,6 @@
 {
- "leido": "2027-01-01T11:07-03:00",
- "actualizado_doc": "01/01/2027 11:00",
+ "leido": "2027-01-01T23:07-03:00",
+ "actualizado_doc": "01/01/2027 22:54",
  "eventos": [
   {
    "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA (1 al 3 de enero de 2027)",
@@ -221,7 +221,19 @@
      "tipo": "texto",
      "partes": [
       {
-       "t": "Se corren un gigante y un slalom"
+       "t": "Se corren un gigante y un slalom, las dos carreras de noche"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-alpino-flachau-2027-programma-orari-tv-streaming-gigante-e-slalom-femminile-in-notturna/",
+       "href": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-alpino-flachau-2027-programma-orari-tv-streaming-gigante-e-slalom-femminile-in-notturna/"
+      },
+      {
+       "t": " (Programa)"
       }
      ]
     },
@@ -232,13 +244,22 @@
        "t": "Compite Francesca Baruzzi (@franbaruzzi)"
       }
      ]
+    },
+    {
+     "tipo": "sub",
+     "partes": [
+      {
+       "t": "Slalom gigante el lunes 4/1 y slalom el martes 5/1 (1ra manga a las 14hs y 2da a las 17hs)",
+       "b": true
+      }
+     ]
     }
    ],
    "refs_panel": [
     "fa26bf30"
    ],
    "id": "f91e721b9375",
-   "version": "b02ddeb0e7",
+   "version": "7ce78d55d1",
    "publicado_en_doc": false
   },
   {
@@ -350,6 +371,68 @@
    ],
    "id": "c037384a5ba0",
    "version": "aac0154144",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "RUGBY 7S - SÚPER SEVEN EN MAR DEL PLATA, ARGENTINA (8 al 9 de enero de 2027)",
+   "deporte": "RUGBY 7S",
+   "evento": "SÚPER SEVEN EN MAR DEL PLATA, ARGENTINA",
+   "fechas": "8 al 9 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.espn.com.ar/rugby/nota/_/id/17684631/rugby-los-pumas-7s-plantel-super-seven-mar-del-plata-pretemporada-pinamar-argentina",
+       "href": "https://www.espn.com.ar/rugby/nota/_/id/17684631/rugby-los-pumas-7s-plantel-super-seven-mar-del-plata-pretemporada-pinamar-argentina"
+      },
+      {
+       "t": " (Plantel)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://hoydia.com.ar/deportes/rugby/los-pumas-7s-vuelven-a-mar-del-plata-para-defender-la-corona-del-super-seven/",
+       "href": "https://hoydia.com.ar/deportes/rugby/los-pumas-7s-vuelven-a-mar-del-plata-para-defender-la-corona-del-super-seven/"
+      },
+      {
+       "t": " (Sede)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Los Pumas 7s juegan como \"Argentina 7\" la tercera edición del torneo, en Newbery Athletic. Defienden el título y después hacen la pretemporada en Pinamar (del 11 al 15/1)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Plantel: Pedro Addiechi, Santiago Álvarez, Martiniano Arrieta, Juan Patricio Batac, Francisco Calello, Santiago Castro, Sebastián Dubuc, Luciano González, Matteo Graziano, Bautista Lescano, Santiago Mare, Juan Cruz Massun, Marcos Moneta, Joaquín Pellandini, Gregorio Pérez Pardo, Santiago Vera Feld y Santino Zangara"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: ESPN 3 y Disney+"
+      }
+     ]
+    }
+   ],
+   "id": "eb0d0e864d4f",
+   "version": "6921f24baf",
    "publicado_en_doc": false
   },
   {
@@ -709,6 +792,26 @@
      "tipo": "texto",
      "partes": [
       {
+       "t": "El MIDAR Grand 6 se juega en El Cairo del 6 al 10/1 y Argentina integra el grupo con Egipto y Turquía"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.maspero.eg/sport/2026/12/28/1017778/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D9%86%D8%AF-6-%D8%AA%D8%B6%D8%B9-%D9%85%D8%B5%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%8A%D8%AF",
+       "href": "https://www.maspero.eg/sport/2026/12/28/1017778/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A7%D8%AA-%D8%AC%D8%B1%D8%A7%D9%86%D8%AF-6-%D8%AA%D8%B6%D8%B9-%D9%85%D8%B5%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%8A%D8%AF"
+      },
+      {
+       "t": " (Grand 6)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
        "t": "Transmisión: TyC Sports y DSports"
       }
      ]
@@ -718,7 +821,7 @@
     "9a262414"
    ],
    "id": "783aba970ded",
-   "version": "ac29b92e2b",
+   "version": "d4859dc6a9",
    "publicado_en_doc": false
   },
   {
