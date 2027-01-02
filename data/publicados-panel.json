@@ -2,6 +2,11 @@
  "_nota": "Eventos marcados como Publicado en el panel (últimos 15 días). Para el agente: equivale a tildar la casilla en el Doc.",
  "publicados": [
   {
+   "titulo": "Javier Frana anunció los convocados de Argentina para enfrentar a Eslovaquia por la Copa Davis con el regreso de Tomás Etcheverry",
+   "evento_id": "n:9a8d3112b97d",
+   "marcado_en": "2027-01-02T12:17:39.115+00:00"
+  },
+  {
    "titulo": "Los Pumas 7’s confirmaron el plantel para el Súper Seven de Mar del Plata: hay 17 convocados",
    "evento_id": "n:83152421f7a8",
    "marcado_en": "2027-01-01T22:26:49.562+00:00"
@@ -640,11 +645,6 @@
    "titulo": "PÁDEL - FINAL DE LA AMERICA PADEL CUP EN BUENOS AIRES, ARGENTINA",
    "evento_id": "187ed38eae67",
    "marcado_en": "2026-12-21T13:38:23.582+00:00"
-  },
-  {
-   "titulo": "ESQUÍ ALPINO - NOR-AM CUP EN SUN PEAKS, CANADÁ",
-   "evento_id": "c367d727fc5d",
-   "marcado_en": "2026-12-18T13:06:30.642+00:00"
   }
  ]
 }
