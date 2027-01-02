@@ -1,6 +1,6 @@
 {
- "leido": "2027-01-01T23:07-03:00",
- "actualizado_doc": "01/01/2027 22:54",
+ "leido": "2027-01-02T11:07-03:00",
+ "actualizado_doc": "02/01/2027 10:54",
  "eventos": [
   {
    "titulo": "ESQUÍ DE FONDO - COPA DEL MUNDO (TOUR DE SKI) EN LES ROUSSES, FRANCIA (1 al 3 de enero de 2027)",
@@ -668,13 +668,21 @@
        "t": "Gastón Mattarucco: navegante en el coche 706 junto a un piloto colombiano"
       }
      ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Transmisión: ESPN y Disney+"
+      }
+     ]
     }
    ],
    "refs_panel": [
     "ebd83ffa"
    ],
    "id": "23cb55e486c5",
-   "version": "ec7041741b",
+   "version": "af391e69b1",
    "publicado_en_doc": false
   },
   {
@@ -876,6 +884,63 @@
    ],
    "id": "5e2f72292422",
    "version": "97d170e155",
+   "publicado_en_doc": false
+  },
+  {
+   "titulo": "FÚTBOL - HOMELESS WORLD CUP EN CIUDAD DE MÉXICO, MÉXICO (17 al 23 de enero de 2027)",
+   "deporte": "FÚTBOL",
+   "evento": "HOMELESS WORLD CUP EN CIUDAD DE MÉXICO, MÉXICO",
+   "fechas": "17 al 23 de enero de 2027",
+   "etiqueta": "agenda",
+   "seccion": "agenda",
+   "ya_publicado": false,
+   "bloques": [
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.instagram.com/homelessworldcup/",
+       "href": "https://www.instagram.com/homelessworldcup/"
+      },
+      {
+       "t": " (Info)"
+      }
+     ]
+    },
+    {
+     "tipo": "link",
+     "partes": [
+      {
+       "t": "https://www.record.com.mx/historia/otro-mundial-para-mexico-asi-es-la-homeless-world-cup-el-torneo-que-regresa-a-nuestro-pais-en-2027-2026123020453952872",
+       "href": "https://www.record.com.mx/historia/otro-mundial-para-mexico-asi-es-la-homeless-world-cup-el-torneo-que-regresa-a-nuestro-pais-en-2027-2026123020453952872"
+      },
+      {
+       "t": " (Países participantes)"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Por primera vez hicieron unión con la FIFA para el evento"
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "partes": [
+      {
+       "t": "Argentina tiene equipo en la rama masculina y en la femenina. Se juega en canchas armadas en el Zócalo, con 40 países"
+      }
+     ]
+    }
+   ],
+   "refs_panel": [
+    "d4ab92f5"
+   ],
+   "id": "fb916e7b7ee4",
+   "version": "0b917234ff",
    "publicado_en_doc": false
   },
   {

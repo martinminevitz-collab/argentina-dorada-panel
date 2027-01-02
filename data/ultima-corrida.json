@@ -45,13 +45,13 @@
   "segundos": 292
  },
  "doc": {
-  "cuando": "2027-01-02T10:07-03:00",
+  "cuando": "2027-01-02T11:07-03:00",
   "ok": true,
-  "eventos": 55,
+  "eventos": 56,
   "publicable": 0,
   "en_curso": 1,
   "mas_info": 0,
-  "agenda": 54,
-  "actualizado_doc": "01/01/2027 22:54"
+  "agenda": 55,
+  "actualizado_doc": "02/01/2027 10:54"
  }
 }
