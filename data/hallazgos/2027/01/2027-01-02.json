@@ -1,5 +1,19 @@
 [
  {
+  "id": "9bd84b40146b",
+  "titulo": "Argentina con aspiración de quinto lugar en Panamericanos 2027",
+  "resumen": "Argentina con aspiración de quinto lugar en Panamericanos 2027 Prensa Latina",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWlfT19iLUZwemZwOFFRbEZyTU04dFJja1Q5aml2Nk5MNTdPeGRuTUMwWXNWeENZZGl1U0pqOTdTNk1lUWtlU3pkMTZYQ0ZLNk9mRnRQRjFFVW44VVhHWExOclg0cjhfR0p2UjNpUUxqMnc1ZXFFZk9mOEE2QlR1Y01pTFE1MGFGSHFMV3YyQXZIVTJoZFlOUWNqOWFBbWtQWTFiNlZB?oc=5",
+  "fuente": "Prensa Latina",
+  "deporte": "Canotaje",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-02T05:45+00:00",
+  "encontrado": "2027-01-02T03:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "d106cc9a93a5",
   "titulo": "Los Pumas 7’s ya tienen su hoja de ruta para enero",
   "resumen": "Los Pumas 7’s ya tienen su hoja de ruta para enero El Esquiú",
@@ -70,6 +84,20 @@
   "noticia": false
  },
  {
+  "id": "e2646508e490",
+  "titulo": "Los Pumas llegan al Mundial de Australia 2027 como un equipo expectante",
+  "resumen": "Los Pumas llegan al Mundial de Australia 2027 como un equipo expectante LA17",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV195Mkt1SjRVUjNBN3c1eTFJMVNabmdVcU9TTXRvVWNFR3VVV2pXcnNtQzc3aGhlX0hiUTVxVkp3TEdNeXpSeW10QWs2S0pLRl9rYnN4aHFNZzJVMUkxN0x1MHYwOV9WVUlLTkRBZGd5SmVNT2VMbzVfczJ6ZlVMTmx2SGMzdjNiVmRrMGRwUDBpRXdXck9yRXRWbXBwaDFtaFcwQmxSVUc?oc=5",
+  "fuente": "LA17",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T21:45+00:00",
+  "encontrado": "2027-01-02T03:22-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "088bf03bc2b3",
   "titulo": "Alejandro Yapuncic: el año en que Mar del Plata representó a la Argentina en el mundo",
   "resumen": "Alejandro Yapuncic: el año en que Mar del Plata representó a la Argentina en el mundo El retrato de Hoy",
@@ -94,6 +122,20 @@
   "en_buenos_aires": false,
   "publicado": "2027-01-01T19:50+00:00",
   "encontrado": "2027-01-02T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "7a46d514626f",
+  "titulo": "Tres tenistas argentinos comenzarán la temporada 2027 en Brisbane: quiénes serán sus primeros rivales",
+  "resumen": "Tres tenistas argentinos comenzarán la temporada 2027 en Brisbane: quiénes serán sus primeros rivales Diario Neuquino",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnhhMFYxdFVwR2VRTjhUSEdpSjAtQzBZc3pFQnRNMXNqcmhYeURULVZNRktIYlZoeGNqUkhhZFJYOGx0ZmRubjMwN3Y3cVFjMWtITXdEaFBiLXpONG5LNGcwXzdjR2hQa2lxTEc3YUVaMExLQWoxVWM0akpkVmZiZGpBSlNVVkhKQWpnOU5SekQ1bGxmUGxVcDl2Ykl4OUZwejljZC1CODZhVDNiYnpjbmdRSGNEVFBKSW5ybWFRRllSYl81MVM0MkE4cw?oc=5",
+  "fuente": "Diario Neuquino",
+  "deporte": "Tenis",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T19:35+00:00",
+  "encontrado": "2027-01-02T03:21-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -248,6 +290,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-31T09:00+00:00",
   "encontrado": "2027-01-02T00:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ea8138d9f1a6",
+  "titulo": "El tandilense Ignacio Díaz, está en la concentración de Los Pumas 7",
+  "resumen": "El tandilense Ignacio Díaz, está en la concentración de Los Pumas 7 El diario de Tandil",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJyblhsMGdGb2NVNHNTT1pMVkJWODRyV0RiTmROY3ZOUDJNaW54WFVwMFF1a3hfVHNmbFd5QndvN1pXQjYyM01CVWh0TG5JRTZpVmRCLUxENnBhNjlWcDNNbGpBeUQyZDktS1VTRDNpQ1ZjSXlybTd2T0JCVGNsckR2ZVJMbWktRzBmczhmQjFKQXFGUTdyeDhHVFNSZ2xjVU1Na1pSUzd1Y0lPRHkzZmhJQQ?oc=5",
+  "fuente": "El diario de Tandil",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-31T08:00+00:00",
+  "encontrado": "2027-01-02T03:22-03:00",
   "bot": "resultados",
   "noticia": false
  },
