@@ -57,16 +57,18 @@
     }
     const r = await fetch(`${c.web}/wp-json/wp/v2/${ruta}`, { method: metodo, headers: cab, body });
     const datos = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(datos.message || `La web respondió ${r.status}`);
+    if (!r.ok) throw Object.assign(new Error(datos.message || `La web respondió ${r.status}`), { codigo: datos.code || "" });
     return { datos, total: Number(r.headers.get("X-WP-Total") || 0) };
   }
   // Todas las páginas de una lista corta (deportes, ediciones, secciones).
   async function todo(ruta) {
     let pag = 1, sal = [];
     for (;;) {
-      const { datos } = await api(`${ruta}${ruta.includes("?") ? "&" : "?"}per_page=100&page=${pag}`);
+      // si la lista tiene justo 100 (o 200…), la página siguiente no existe y la web contesta con un error: ahí ya está todo leído
+      const { datos, total } = await api(`${ruta}${ruta.includes("?") ? "&" : "?"}per_page=100&page=${pag}`)
+        .catch((err) => { if (pag > 1 && err.codigo === "rest_post_invalid_page_number") return { datos: [], total: sal.length }; throw err; });
       sal = sal.concat(datos);
-      if (datos.length < 100) return sal;
+      if (datos.length < 100 || (total && sal.length >= total)) return sal;
       pag++;
     }
   }
