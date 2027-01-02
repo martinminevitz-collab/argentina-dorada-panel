@@ -504,6 +504,20 @@
   "noticia": false
  },
  {
+  "id": "5bb615f1b29f",
+  "titulo": "Mundial Australia 2027: los favoritos para el máximo torneo del rugby y el panorama de los Pumas",
+  "resumen": "Mundial Australia 2027: los favoritos para el máximo torneo del rugby y el panorama de los Pumas La Nación",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSjRFaC1uRThXS05NaTcxa0JQSFJpOS1tbUtXWk1vZ3R4MVhPRjBtdTBHa0Y0REc1VEx2czV3UnFRZ3ItOEx2TzB5OVlQMEFxSldvRDJHX0xadFBfLXItWXRwOWFha3UtTUFkYzRxeDFyMjhKWDNZWkRVTnFydlNSWGlTbHVVSGJVZ1FZclQzdzJ5NC1OX1pTX3VBWkVSNUhhVE0wd0hBREJyOEY1cFdlNWMteFV4bzlUcmUtVGlWUmw0U2pONS14MHZhMUNQb0NQcEhocG1sbk9iNlJpUEFBbDV0elNwQQ?oc=5",
+  "fuente": "La Nación",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T13:02+00:00",
+  "encontrado": "2027-01-01T21:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "72020d3fd3e0",
   "titulo": "Los 10 deportistas argentinos para seguir de cerca en 2027",
   "resumen": "Los 10 deportistas argentinos para seguir de cerca en 2027 El Marplatense",
@@ -1018,6 +1032,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-31T03:14+00:00",
   "encontrado": "2027-01-01T09:18-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "346549126fec",
+  "titulo": "Cuatro santiagueñas van por un lugar en la Selección Argentina: el tenis de mesa provincial se proyecta al sudamericano 2027 - Exclusiva",
+  "resumen": "Cuatro santiagueñas van por un lugar en la Selección Argentina: el tenis de mesa provincial se proyecta al sudamericano 2027 Exclusiva | Plataforma de noticias",
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOX0NPUEhPLTcyQ1ZYWWxFODJlVzZhc3VUc0xIVmpzQ2xWaHVsSzJYMkJhYUhQaHRZdU9Jak1qd1ZzcG1EZ0FMVnp2UWx0NS0tZlN1cW5wdS1jQXhEZ2ZuU3pDbFgxRGNxMFJQRDBaQWdKcXltYkhrY1JpWkFzdTMzY1o5clVydmhUTDI4NWotbFZFZW9ETVhXSllnTTZiZmJUNVdOME5qcDRNamlIMUY3Q21GeDV2MXc0RGdQeWNuQk9SSkNQSGgwalpLMzlvUjJxMm9ldGt3YTY0TmE5bkVVUm5sX2Z3M2sxSG9tWjlLcDF1YWx1RnBPVw?oc=5",
+  "fuente": "Exclusiva | Plataforma de noticias",
+  "deporte": "Tenis de mesa",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-31T01:51+00:00",
+  "encontrado": "2027-01-01T21:19-03:00",
   "bot": "resultados",
   "noticia": false
  },
