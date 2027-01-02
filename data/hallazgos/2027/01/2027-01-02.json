@@ -1,5 +1,47 @@
 [
  {
+  "id": "d693db669732",
+  "titulo": "United Rugby Championship: presencia argentina para abrir el año en la fecha 9",
+  "resumen": "United Rugby Championship: presencia argentina para abrir el año en la fecha 9 ESPN Colombia",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDFLM2tyR2MtQTVQd2xhVlYtbGxJcVNkQjJ2d1dIc19Tc0lwZDl1M3RLdTRtWFljaXpsQ3lTdFhLOWl3bk9IX2tJSW1idmRxbXgxcGNjVkIzelI0dHFNeGtMTVpsV29nc3FYVUkyMTRycGx2d2cyQS1mRm5WU1JLRzBkMU05VTJJbnd3RkNCWXJTY3luR1dwbThoZkRIcDdLT2RlbnpuZ09pZk1qbDZVTXZ5anMzVFF0Q3kyQ1JJdDdvOW5GaHJ6SHZNUkhaY2pHQ2JURQ?oc=5",
+  "fuente": "ESPN Colombia",
+  "deporte": "Rugby",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-02T11:34+00:00",
+  "encontrado": "2027-01-02T09:20-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "2adcc17538de",
+  "titulo": "Argentina y el olimpismo: de menor a mayor, cuatro eventos que marcarán el camino durante 2027",
+  "resumen": "Argentina y el olimpismo: de menor a mayor, cuatro eventos que marcarán el camino durante 2027 La Nueva Provincia",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSDdxcWllbkRSc2J1d3dNZW9qYXZ0NTBwN2ZjdFFkanJHMHctTFQzMmEtNmw0ekhMQ1JMTHlhemZteHpsVERWcFZlRVhLMXQyYnJDbVBKNDVFcF9UYUJSRGw3cEkydEFRQ1BzbFNvZmUxZEhIT2NPMkhnVlNwdzRPVmFRYmpIbmZDU2FOLWcwa1RxTU8tQm9zUWRXVFJKU3B0Z3hibVdxTjFhLXhNdHo5UlZTUmFLbGpIS19ZYjdlTVBuWkRWLV9vcWtqUm92LUw1UmZqbXhR?oc=5",
+  "fuente": "La Nueva Provincia",
+  "deporte": "Aguas abiertas",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-02T11:30+00:00",
+  "encontrado": "2027-01-02T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "dbd2c51b12c7",
+  "titulo": "Una marca francesa de calzado planea abrir nuevos locales en Argentina: de cuál se trata",
+  "resumen": "Una marca francesa de calzado planea abrir nuevos locales en Argentina: de cuál se trata Radio Mitre",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXZmdDl2Y2lqcWMzQmlJV3ZJSHZEcGlXZXktMFZ1UVVIQTF6Yk1WWWh2V0VVSndsc3pjcWVsYmRGN0ZXRXkxUDFIeVRJVl9UMURQdUItWTBDRUx6NTZqMEJMSS0tYmVtbndORzVDTHptaWUzMXY0SU5sUXhmbDdHMXY2V2x3dng1cjU3WldtQnZSamlGd0NuVV9QN2tyT1dEdmdfUHFlWHcwTV9EM1YyZFhHWjdLelJySjVjSHV5OUVmamxlQWRILXdSRQ?oc=5",
+  "fuente": "Radio Mitre",
+  "deporte": "Padel",
+  "tipo": "resultado",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-02T11:00+00:00",
+  "encontrado": "2027-01-02T09:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "e29f220d9106",
   "titulo": "La carrera de patinaje en la que los tres punteros pensaron en sortear al ganador",
   "resumen": "La carrera de patinaje en la que los tres punteros pensaron en sortear al ganador Cadena 3 Argentina",
@@ -10,6 +52,34 @@
   "en_buenos_aires": false,
   "publicado": "2027-01-02T08:45+00:00",
   "encontrado": "2027-01-02T06:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "0e76eb366131",
+  "titulo": "La fuerte recomendación del Gobierno Argentino tras el ataque de Estados Unidos e Israel contra Irán",
+  "resumen": "La fuerte recomendación del Gobierno Argentino tras el ataque de Estados Unidos e Israel contra Irán El Destape",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMERaOWltdXhLd3NHYVAxSkM5UGVfcUhrVWpWbVNDdDJJNVE2QlBqVV83LXliYkRYQVJHclRYdXNlN3ByNTlCUTBrSXEyaDUtQlhjWGJ0LTdlZEdVRjRzZ1J3NEVacWF5U3A5eWpoZjNEdkZZRWFOdXV0Zkw3c3EyOFVYNUZzUlZkTG01VDdPSVduZ09ibDJDa1hRblZyQkNmbmtIY2hQb0tmbWVNWTVtajJFMFp2SE5WS3FLSHp3TmVfX09h0gHYAUFVX3lxTE8wYm5xbTVoejZmQjVVamRNZS10ZkdQNlFEbTZKVjBEdmY3cDFwTjgwZEp1SEVrV29WNHBCdVBiMXhNN3pFQVY0UGUzU2xHSjNkMm55RGRtcEdrd2lzSGQ4clpNN2RHTElLZF9rcnpMSGNQZ1lWdDZEbXJQd2JNRk5BcmpFazBhbkhGVXkxTks0TE1QeVlwcWxoSUZZRmcwRDBwS25Mak8yVzBLUXNXZzczS0VvcnNSbVYyY29xY2d1ZnY5LTZrbGNweFh2b0ZTSHdCQ29majEwUQ?oc=5",
+  "fuente": "El Destape",
+  "deporte": "Boxeo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-02T08:45+00:00",
+  "encontrado": "2027-01-02T09:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "09462e157147",
+  "titulo": "Una mesa, una silla y un micrófono para el adiós de Miguel Induráin",
+  "resumen": "Una mesa, una silla y un micrófono para el adiós de Miguel Induráin Cadena 3 Argentina",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3dwSFUycGhNQ3pWSF9EX1o5S3REQ09GXzRSZjBYdHBjYU9fM05rUFFBS1dYRE5CTEdSQ08tUnFsZExrampCREc3dXJRZmpuUTh3dlM2YnBzQm5zMzRHUl9QV21oRW9pWXRBQlpqZk5GRXJTLThWOVo2LXpqVThDWVJJMVgxcVA0Rm9kZDZFOGZ1S2VvSWpKQk5yUWZXR3RjQllvbTB2MVpTRTZoV0xjaTVOUm9PMXI5V3pr0gG7AUFVX3lxTE9Td3BIVTJwaE1DelZIX0RfWjlLdERDT0ZfNFJmMFh0cGNhT18zTmtQUUFLV1hETkJMR1JDTy1ScWxkTGtqakJERzd1clFmam5ROHd2UzZicHNCbnMzNEdSX1BXbWhFb2lZdEFCWmpmTkZFclMtOFY5WjYtempVOENZUkkxWDFxUDRGb2RkNkU4ZnVLZW9JakpCTnJRZldHdGNCWW9tMHYxWlNFNmhXTGNpNU5Sb08xcjlXems?oc=5",
+  "fuente": "Cadena 3 Argentina",
+  "deporte": "Ciclismo de ruta",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-02T08:41+00:00",
+  "encontrado": "2027-01-02T09:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -112,6 +182,20 @@
   "noticia": false
  },
  {
+  "id": "16388377996d",
+  "titulo": "Una numeróloga salteña anticipó qué le espera a la Argentina en 2027",
+  "resumen": "Una numeróloga salteña anticipó qué le espera a la Argentina en 2027 Informate Salta",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3VCcHhhaW4tNDZMMkp6UWR5LW5ubVhZNnozaVh2dzRydDFoUDVOWXJSS25mRGxCZ1FjWFZlVHF2eHJMSngxRl9MemUzX2xnZ1RkS1lxZUpJQm5xbFAzdHVsUzhweThuRFlIRTFYbGNwSkJYT29CRGtTbWpXSGZ1VGVLYjAyYTdKdjhnTEhTYy04T2NQQm9DVG9zTElFUHlPOFpNdGpPM2xKOHVtd3lvQnU3X0ZlLVYzV3BSZUpKS1NFMkhpZm8zcC1wVXduUdIB3AFBVV95cUxNZ3FpSzRSa3JFS2xWdDgtTTE2a1o5RjBreEMySDgtNG95d3lvT2ZFWndZSm1kVnc4ZFNLUmJtZ1FCZjV5R1BhaVhXeEdDc2tVYnFjdWU3QnJmODZRUDhrbEtkdThVX25LTm12X3hYX0FNZzFaSlBGV2RWX3ZvenBzSDBfU1daUDJIUFc1WG81MllCZlF3ZC1aMUlnZ3pSdUhnZ0ttQzFYWnZzM19vUl8tU1JUZmxkTERxdW1ZVkxrQVA0TnY1STRVUUlaMlJ0QURiQWVKOC0xMGhmbGJp?oc=5",
+  "fuente": "Informate Salta",
+  "deporte": "Remo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T22:00+00:00",
+  "encontrado": "2027-01-02T09:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "e2646508e490",
   "titulo": "Los Pumas llegan al Mundial de Australia 2027 como un equipo expectante",
   "resumen": "Los Pumas llegan al Mundial de Australia 2027 como un equipo expectante LA17",
@@ -150,6 +234,20 @@
   "en_buenos_aires": false,
   "publicado": "2027-01-01T21:35+00:00",
   "encontrado": "2027-01-02T00:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "f47db5fa539f",
+  "titulo": "2027, año de Mundiales: qué torneos importantes habrá y qué grupos integrarán los equipos argentinos",
+  "resumen": "2027, año de Mundiales: qué torneos importantes habrá y qué grupos integrarán los equipos argentinos https://santafedeportivo.com.ar/",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWG8zZW51alpTRVRhdndrSHpZSUpnbm1Gemd3Ql9lbGJIUmJGcjJxdG85czM3aFVEelp1YmpxT3hFd08wcWRGaFZKQ0E3U1FCbVJxa0NPS2xOd3NCSmlsbHBMS0dzeGZBODFHakRZay03bWJMZ1FicU5nd3k5dlZETTdsdDI4Rld5SjNTOXptMFJoZkpLRE8xV0Q5S3VRZjVyaFB3ZUMzX2FYM2oyRHV0RlE4NWdTRi1kRU1GTXZPV3dHZGl6T0ZQemw1aW9qZ0JlU1lHeWRGbmlxdw?oc=5",
+  "fuente": "https://santafedeportivo.com.ar/",
+  "deporte": "Atletismo",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T21:07+00:00",
+  "encontrado": "2027-01-02T09:17-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -210,6 +308,20 @@
   "noticia": false
  },
  {
+  "id": "2773b2e5952c",
+  "titulo": "Arranca la temporada 2027: los argentinos confirmados para el ATP de Brisbane",
+  "resumen": "Arranca la temporada 2027: los argentinos confirmados para el ATP de Brisbane Diario Río Negro",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNVYxV0xtaGJ6OXNNZ1hMakw5RzhST3ZwaUs3U2toZkgtV1h0Wk9yTTFoaDNnSzBGQWVNTlBmcFgydENBSWpnTkE0bjdxb2hFSUtGenZHN3VSUzNIeFoyUnpQVFRqeHdmMEQ4SmhlTE0zVlZvZ1hJLW0tX1prUVBtVkNRR2F1WjF3UGlxcWFuanp2aVpBVjRiU3lXMW1sY3lMZ0JBaEUzeU9LaFFUbDJNV3FRUnBWclVLYWgzR2hWZ9IBxwFBVV95cUxPRENvcUJYWTdVYzkxQS12OWRJRVVHWE5WbFN2RkpaNDlhamIwbXlTak1jaVNCeUJ0MXltc0V0RWp6TnRSUy1DNTU5NVo0ODQ0NGpub1ZMcXphdVBBTnB5SGdsWGxhTWhtYVNHVlYwU1JSYmVORUI2dXZ1bVV5Q0xfUnpzckdRSVpjakh2QTM1QzlVUEVhN1VhZHMwZDJYSGQ4dE5saEtZbndVOW5BeXdNM0JtaWFIOUtSdE1XazFXMHZBN010M3N3?oc=5",
+  "fuente": "Diario Río Negro",
+  "deporte": "Tenis",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T18:42+00:00",
+  "encontrado": "2027-01-02T09:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
   "id": "c4305008696d",
   "titulo": "El Abierto de Australia 2027 ya tiene 21 argentinos: fechas, horarios y TV",
   "resumen": "El Abierto de Australia 2027 ya tiene 21 argentinos: fechas, horarios y TV NewsDigitales",
@@ -220,6 +332,20 @@
   "en_buenos_aires": false,
   "publicado": "2027-01-01T17:44+00:00",
   "encontrado": "2027-01-02T00:19-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "ce83b1a254d9",
+  "titulo": "Argentina debuta ante Bélgica en la United Cup 2027 de tenis, que se juega en Sídney",
+  "resumen": "Argentina debuta ante Bélgica en la United Cup 2027 de tenis, que se juega en Sídney Diario Río Negro",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnVBUndEeFVUME00ZGdkUmprTmtnQ21hV0NpV1RjZnUtYzR3bzNoNUd4YnRMV2JLMHVObnFlRzhqOG1RZ2tLb3RHZzNCV3d2UVkxdGRLTUItcGVqcE5maUc0TmNpM1EtWkJiZ0JDeTRaczlmWVk3QzhuMEZ6OGRCbGhzdm1WbUlGVk1Ea2NIM1BSMExYWHZKU1hsUTM4TGhVXy1iYk95d3Z1bTdkMVBDcnVOX25lUUtkUDFLbERBcXBTSWY3dGptd9IB0AFBVV95cUxONm5URWZpRzRSRzh3RjBtUEhad2ZkZDJBU0t2TlFRaGc1REpEVHFPeHhzc3ZPOWVUNExjeWVBYzF1V3UxNTdDOHM3dm1iX1JsUHlBbkNpbGgtM2V6aUpJSVZkZ3V2ZWo4eDVILU1RV0tXNUY2ay1vd09QZ3FFYlQ3UmV6OXBaTWhMek9WUkhLTXlvNU80WTFWVU4teEYxMmI4VHZoVTVCQzh3Wk92X1M4MXRxQ3dCdXRUc0FDVEFhX3J0OVJNUTBuUU1qbmZrallj?oc=5",
+  "fuente": "Diario Río Negro",
+  "deporte": "Tenis",
+  "tipo": "agenda",
+  "en_buenos_aires": false,
+  "publicado": "2027-01-01T16:12+00:00",
+  "encontrado": "2027-01-02T09:19-03:00",
   "bot": "resultados",
   "noticia": false
  },
@@ -318,6 +444,20 @@
   "en_buenos_aires": false,
   "publicado": "2026-12-31T17:17+00:00",
   "encontrado": "2027-01-02T00:17-03:00",
+  "bot": "resultados",
+  "noticia": false
+ },
+ {
+  "id": "f15b38a70816",
+  "titulo": "El emocionante video de la AFA y la Selección Argentina para despedir el 2026",
+  "resumen": "El emocionante video de la AFA y la Selección Argentina para despedir el 2026 Diario Mendoza",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0pTb1d6ZXd0SDdZN1poM24wUFV0alJvQ3JVU0dDcGZEdXVneWpNaGUzeWQ2SDlsSzd0TnhUeWRaQXh2S2xra3RBVFRpNmNQQmdzTFZ5NWptMlhNYTdTSno4YkJmY1AwMUZkMFl5TVNQWEh3ZGFkYTVsbEJMOW40QnZtNWYwTk85QXMxQ1h4TW9pbU9aMXdqT2NTaWNzM0h3SzFXLVZwVEhEMzhZ0gGyAUFVX3lxTE90QUhlSkJqTEd1TjZ1S25xQmR5aVBMVm5NanZqS09WYlpIZUowN1c0OHU0Q0dSVFhaZXBiT0dIemxhb1c1QlNrbnBxaklzS3RKUHNKeUFhQWZIbS1MNDA3NkgtNHZERURSVWR1eUZBMmV3ckFUOUZzZmVvTXY2cHZDUG1LeFExTTZNX25GRzhRWW5uamhPaXJaV2drcjJJVl92X2t5Q2E4VndYb2ZjbC16S2c?oc=5",
+  "fuente": "Diario Mendoza",
+  "deporte": "Padel",
+  "tipo": "otro",
+  "en_buenos_aires": false,
+  "publicado": "2026-12-31T14:15+00:00",
+  "encontrado": "2027-01-02T09:19-03:00",
   "bot": "resultados",
   "noticia": false
  },
