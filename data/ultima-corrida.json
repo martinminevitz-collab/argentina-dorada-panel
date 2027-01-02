@@ -1,17 +1,17 @@
 {
  "resultados": {
-  "cuando": "2027-01-01T21:22-03:00",
-  "nuevos": 2,
-  "resultado": 0,
-  "agenda": 0,
-  "otro": 2,
-  "noticias": 0,
+  "cuando": "2027-01-02T00:22-03:00",
+  "nuevos": 19,
+  "resultado": 4,
+  "agenda": 1,
+  "otro": 14,
+  "noticias": 1,
   "en_buenos_aires": 0,
-  "revisadas": 3005,
-  "viejas": 362,
-  "no_argentinas": 769,
-  "excluidas": 84,
-  "repetidas": 307,
+  "revisadas": 2978,
+  "viejas": 364,
+  "no_argentinas": 753,
+  "excluidas": 85,
+  "repetidas": 276,
   "fuentes_caidas": [
    "Comité Olímpico Argentino",
    "Totallympics (Argentina)",
@@ -42,10 +42,10 @@
    "ittf.com",
    "sailing.org"
   ],
-  "segundos": 298
+  "segundos": 295
  },
  "doc": {
-  "cuando": "2027-01-02T00:07-03:00",
+  "cuando": "2027-01-02T00:22-03:00",
   "ok": true,
   "eventos": 55,
   "publicable": 0,
